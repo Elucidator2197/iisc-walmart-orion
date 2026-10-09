@@ -25,9 +25,11 @@ os.environ["ORION_IGNORE_TUNED"] = "1"   # studies always start from the untuned
 for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
     os.environ.setdefault(_var, "1")
 
-from orion_ew.tuning import calibration, common, final, fusion_study, kg, predictor, root_cause, text, windows  # noqa: E402
+from orion_ew.tuning import (calibration, common, final, fusion_study, kg, onset, predictor,  # noqa: E402
+                             root_cause, text, windows)
 
 STUDIES = [("windows", windows, "1_windows", "window"), ("predictor", predictor, "2_predictor", "predictor"),
+           ("onset", onset, "9_onset", "features"),
            ("text", text, "3_text", "text_model"), ("kg", kg, "4_kg", "kg"),
            ("fusion", fusion_study, "5_fusion", "fusion"), ("root_cause", root_cause, "7_root_cause", "root_cause"),
            ("calibration", calibration, "8_calibration", "calibration"), ("final", final, None, None)]

@@ -127,6 +127,12 @@ def run(ctx):
                      f"extras {fs['winner']}; wins every development week: {fs['wins_every_week']} "
                      f"({fs['n_cases']:,} identical cases).")
     cb = load_json("8_calibration") or {}
+    on = load_json("9_onset") or {}
+    if on:
+        b, o = on["rows"][0], on["rows"][1]
+        rep.para(f"9. Onset features: {'adopted' if on['decision']['onset'] else 'not adopted'} - development AUC "
+                 f"{o['dev_auc']:.4f} vs {b['dev_auc']:.4f} ({on['gain']:+.4f}, needs +0.02 and a win on both weeks: "
+                 f"{on['wins_both_weeks']}) (9_onset_summary.txt).")
     if cb:
         dc = cb["decision"]
         row = next(r for r in cb["calibration"] if r["key"] == dc["method"])

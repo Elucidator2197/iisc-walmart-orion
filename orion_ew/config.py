@@ -136,3 +136,10 @@ MIN_PATTERN_SUPPORT = _KG.get("min_support", MIN_PATTERN_SUPPORT)
 KG_METHOD = _KG.get("method", KG_METHOD)
 PATTERN_SCORING = _KG.get("scoring", PATTERN_SCORING)
 KG_K = _KG.get("k", KG_K)
+# Onset = last few days vs the device's own earlier days; switched on only if study 9 adopts it.
+ONSET = _T.get("features", {}).get("onset", False)
+if ONSET:
+    STATS = STATS + ("onset",)
+    TREND_STATS = TREND_STATS | {"onset"}
+    FEATURE_COLS = [f"{m}_{s}" for m in METRICS for s in STATS]
+    EXTRA_FEATURE_COLS = [f"{m}_{s}" for m in EXTRA_METRICS for s in STATS]

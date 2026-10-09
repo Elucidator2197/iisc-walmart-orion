@@ -100,7 +100,41 @@ def window_stats(days, vals, sign=SIGN):
         running = np.maximum(0.0, running + row)
         peak = np.maximum(peak, running)
     out[:, 8] = np.where(has, peak, np.nan)
+    if N_STATS > 9:
+        out[:, 9] = onset_stats(vals, sign)
     return out.ravel()
+
+
+ONSET_DAYS = 3
+
+
+def onset_stats(vals, sign=SIGN):
+    """Per metric: (mean of the last ONSET_DAYS readings - mean of the earlier ones) / the device's own std.
+
+    Positive = getting worse. Measures a problem STARTING, which level stats (current state) cannot.
+    """
+    nm = vals.shape[1]
+    if len(vals) < ONSET_DAYS + 3:
+        return np.full(nm, np.nan)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        recent = np.nanmean(vals[-ONSET_DAYS:], 0)
+        before = np.nanmean(vals[:-ONSET_DAYS], 0)
+        sd = np.nanstd(vals, 0)
+    d = sign * (recent - before)
+    out = np.divide(d, sd, out=np.zeros_like(d), where=sd > 0)
+    out[np.isnan(d) | np.isnan(sd)] = np.nan
+    return out
+
+
+def onset_matrix(store, hosts, end_days, span):
+    """Onset features only, for the same windows feature_matrix() uses."""
+    out = np.full((len(hosts), len(store.metrics)), np.nan)
+    for i, (h, end) in enumerate(zip(hosts, end_days)):
+        if h in store.index:
+            _, v = store.window(h, end, span)
+            out[i] = onset_stats(v, store.sign)
+    return out
 
 
 def feature_matrix(store, hosts, end_days, span):
