@@ -1,0 +1,52 @@
+====================================================================================================
+STUDY 6 - FINAL CHECK ON THE UNTOUCHED WEEK + DECISION RECORD
+====================================================================================================
+Generated: 2026-10-05 10:12:41
+QUESTION : Does the tuned configuration beat the previous product configuration on data nobody looked at?
+PROTOCOL : Both configurations trained on the development weeks, scored once on 2026-W37. Previous: raw score, cut-offs from week-blocked OOF. Tuned: calibration + cut-off rule from study 8, learned from 5-fold OOF on the development weeks, applied unchanged.
+
+PREVIOUS vs TUNED (device-health target, untouched week)
+--------------------------------------------------------
+  Configuration          AUC      AP   P@10   P@25   P@50   P@100   Brier     ECE
+  Previous            0.7156  0.2868    90%    88%    64%     40%  0.0502  0.0712
+  Tuned               0.7121  0.2953   100%    80%    60%     43%  0.0440  0.0040
+
+RISK TIERS ON THE UNTOUCHED WEEK (cut-offs set on development weeks)
+--------------------------------------------------------------------
+  Config          Tier  Target  Cut-off  Dev prec  Test prec  Flagged
+  Previous    Critical     80%        -         -          -        0
+  Previous        High     60%    0.462       60%        73%       37
+  Previous    Elevated     40%    0.348       40%        56%       61
+  Tuned       Critical     80%    0.800       71%       100%        6
+  Tuned           High     60%    0.600       78%        86%       21
+  Tuned       Elevated     40%    0.400       68%        74%       35
+  'Test prec' is the honest number: the precision those cut-offs actually achieved on unseen data.
+
+DECISION RECORD - WHAT WE CHOSE AND WHY
+---------------------------------------
+  1. Window: 21-day lookback, >= 7 days of data - best of 8 window settings by CV AUC
+  (1_windows_summary.txt).
+  2. Predictor: Extra Trees (class_weight=balanced, max_depth=None, min_samples_leaf=5,
+  n_estimators=200) - best of 297 combinations across 10 algorithms, CV AUC 0.7247
+  (2_predictor_summary.txt, every combination in 2_predictor_detailed.txt).
+  3. Text model: Logistic Regression (C=10, class_weight=None, min_df=3, ngram_range=[1, 2],
+  sublinear_tf=True) - best of 264 combinations; honest AUC on unseen ticket templates 0.9865 vs
+  random-split 0.9894 (3_text_summary.txt).
+  4. Knowledge Graph: cases method, symptom threshold p80, support 30, scoring lift_log_support -
+  best of 36 settings by accuracy of likely issue + usual fix on the untouched week
+  (4_kg_summary.txt).
+  5. Fusion: Text only (Signal A) (Text only (Signal A)) - chosen from 16 methods by 25-fold
+  device-grouped CV with the one-standard-error rule (5_fusion_summary.txt).
+  7a. Root cause, mode Cd (predicted incident, device causes, telemetry only): PCA-whitened
+  Euclidean (10 comps) | k=1 | uniform | prior λ=0.2 - best dev macro-F1 0.259 of 813
+  configurations among those whose top-1 and top-3 are at least the baseline's; untouched acc@1
+  29.4%, acc@3 79.9% (baseline 29.4% / 78.4%) (7_root_cause_summary.txt).
+  7b. Root cause, mode B (new ticket, text + telemetry): Text Logistic Regression {'C': 3,
+  'class_weight': 'balanced'} - best dev macro-F1 0.416 of 307 configurations among those whose
+  top-1 and top-3 are at least the baseline's; untouched acc@1 66.4%, acc@3 87.0% (baseline 50.3%
+  / 74.6%) (7_root_cause_summary.txt).
+  7c. Extra Orion tables for root cause: not adopted - best with extras Base + Driver errors |
+  Random Forest | prior λ=0.4; wins every development week: True (654 identical cases).
+  8. Calibration: Platt (sigmoid on score) - lowest development Brier of 8 methods (0.0484 vs raw
+  0.0702); tier cut-offs: Calibrated probability >= target - smallest development precision
+  shortfall of 5 rules (8_calibration_summary.txt).

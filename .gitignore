@@ -1,0 +1,32 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+# Private data, secrets and logs - never committed (THESIS_GAPS rule 6)
+data/
+data_synthetic/
+.secrets/
+logs/
+*.log
+*.partial
+orion_downloads_*/
+orion_eda_outputs/
+
+# Pipeline artifacts (models, telemetry, alerts, feedback contain device identifiers)
+artifacts/
+*.parquet
+*.joblib
+*.pkl
+*.jsonl
+
+# Research outputs contain raw hostnames, serials and incident numbers.
+# Only identifier-free evidence is tracked; outputs/thesis/ is added after anonymisation (T41).
+outputs/*
+!outputs/tuning/
+!outputs/RESULTS_CHANGELOG.md
+
+# Separate repository owned by another team
+tickets-subgraph/

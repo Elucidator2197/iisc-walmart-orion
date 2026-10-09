@@ -1,0 +1,11 @@
+google-cloud-bigquery>=3.30.0
+google-cloud-bigquery-storage>=2.29.0
+pyarrow>=18.0.0
+duckdb>=1.2.0
+pandas>=2.2.0
+numpy>=2.0
+scikit-learn>=1.5
+joblib>=1.4
+networkx>=3.3
+streamlit>=1.40
+altair>=5.4

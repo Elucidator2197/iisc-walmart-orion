@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Pre-commit guard: block secrets, private data paths and raw device identifiers (THESIS_GAPS T01, rule 6).
+
+Bare words like "password" are allowed (ticket-text rules match "password reset"); assigned secret VALUES are not.
+Add `pragma: allowlist secret` on a line to allow a deliberate test fixture.
+"""
+import re
+import subprocess
+import sys
+
+BLOCKED_DIRS = (".secrets/", "data/", "logs/", "artifacts/")
+BLOCKED_SUFFIXES = (".parquet", ".joblib", ".pkl", ".jsonl")
+SECRET = re.compile(
+    r"Authorization[\"']?\s*[:=]\s*[\"']?\s*(Basic|Bearer|Token)\s+\S"
+    r"|Bearer\s+[A-Za-z0-9._~+/=-]{12,}"
+    r"|\bpass(word|wd)?\b[\"']?\s*[:=]\s*[\"']?[^\s\"',)`]+"
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY-----"
+    r"|\b(api[_-]?key|secret|token)\b[\"']?\s*[:=]\s*[\"'][A-Za-z0-9._\-]{12,}", re.I)
+INCIDENT = re.compile(r"\bINC(?!0{7}\b)\d{7,}\b")
+TOKEN = re.compile(r"[a-z0-9]{7,}")
+ALLOW = "pragma: allowlist secret"
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, check=True).stdout
+
+
+def known_identifiers():
+    """Real hostnames + serials from the local device table, if it exists (never committed itself)."""
+    try:
+        import pandas as pd
+        dev = pd.read_parquet("artifacts/devices.parquet", columns=["host", "serial_number"])
+    except Exception:
+        return set()
+    ids = set(dev["host"].dropna().astype(str).str.lower())
+    ids |= set(dev["serial_number"].dropna().astype(str).str.strip().str.lower())
+    # Real hostnames/serials contain a digit; this skips junk values like "unknown" that match ordinary words.
+    return {i for i in ids if len(i) >= 7 and any(c.isdigit() for c in i)}
+
+
+def main():
+    staged = [p for p in git("diff", "--cached", "--name-only", "--diff-filter=ACM").decode().splitlines() if p]
+    ids = known_identifiers()
+    problems = []
+    for path in staged:
+        if path.startswith(BLOCKED_DIRS) or path.endswith(BLOCKED_SUFFIXES):
+            problems.append(f"{path}: private path / data file")
+            continue
+        blob = git("show", f":{path}")
+        if b"\0" in blob:
+            continue
+        for n, line in enumerate(blob.decode("utf-8", "ignore").splitlines(), 1):
+            if ALLOW in line:
+                continue
+            if SECRET.search(line):
+                problems.append(f"{path}:{n}: looks like a secret value")
+            if INCIDENT.search(line):
+                problems.append(f"{path}:{n}: raw incident number")
+            if ids and set(TOKEN.findall(line.lower())) & ids:
+                problems.append(f"{path}:{n}: raw hostname or serial number")
+    if problems:
+        print("pre-commit: commit blocked (values are not printed):", file=sys.stderr)
+        for p in problems[:50]:
+            print("  " + p, file=sys.stderr)
+        if len(problems) > 50:
+            print(f"  ... and {len(problems) - 50} more", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,603 @@
+╔══════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║   SNOW × Orion Incident Triage & Root Cause Pipeline                           ║
+║   Architecture & Implementation Plan                                           ║
+║                                                                                ║
+║   Adapting the Incident-Triage-Pipeline to Walmart SNOW + Orion Data           ║
+║                                                                                ║
+╚══════════════════════════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. PROBLEM STATEMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Walmart generates ~30,000 SNOW incidents per day. Of these:
+
+  • 32% (67K/week) involve physical devices (computers, POS, self-checkouts, servers)
+  • 10% (22K/week) are ambiguously classified — filed as software but show hardware signals
+  • 1,060/week are provably misclassified (category doesn't match actual resolution)
+  • Median resolution time is 171 hours (~7 days)
+
+Meanwhile, Orion tracks 433K devices with daily health telemetry — health scores,
+disk usage, CPU, memory, crashes, WiFi signal, driver errors — across 17 tables in
+BigQuery with 32 billion rows.
+
+THE GAP: These two systems don't talk to each other. When a user files "app not
+working," nobody checks if Orion already knows the device is sick. When Orion shows
+a device degrading for days, nobody proactively creates a ticket.
+
+THIS PROJECT: Build a pipeline that fuses SNOW incident data with Orion device
+telemetry to (1) classify incidents accurately, (2) identify root causes, and
+(3) predict incidents before they're filed.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. ARCHITECTURE OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Original (Public Data)                    Walmart Adaptation
+──────────────────────                    ──────────────────────
+GH Archive Issues (text)          →       SNOW Incidents (via SM API)
+HDFS Logs (log anomalies)         →       Orion Events/Crashes (BigQuery)
+NAB Metrics (time-series)         →       Orion Health Scores (BigQuery)
+
+
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                 │
+│                    SNOW × ORION TRIAGE PIPELINE                                 │
+│                                                                                 │
+│  ┌─────────────────────────────────────────────────────────────┐                │
+│  │              1. DATA SOURCES                                │                │
+│  │                                                             │                │
+│  │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────┐  │                │
+│  │  │  SNOW API     │  │  Orion       │  │  Orion           │  │                │
+│  │  │  Incidents    │  │  Events &    │  │  Health Score    │  │                │
+│  │  │  (SM API)     │  │  Crashes     │  │  Time-Series     │  │                │
+│  │  │              │  │  (BigQuery)  │  │  (BigQuery)      │  │                │
+│  │  │  • number    │  │              │  │                  │  │                │
+│  │  │  • desc      │  │  • appcrash  │  │  • CPU Score     │  │                │
+│  │  │  • category  │  │  • diskcap   │  │  • Disk Score    │  │                │
+│  │  │  • cmdb_ci   │  │  • netlat    │  │  • Memory Score  │  │                │
+│  │  │  • close_    │  │  • netoutage │  │  • WiFi Score    │  │                │
+│  │  │    notes     │  │  • boottime  │  │  • Boot Score    │  │                │
+│  │  │  • dept_id   │  │  • mem       │  │  • Overall Score │  │                │
+│  │  └──────┬───────┘  └──────┬───────┘  └────────┬─────────┘  │                │
+│  └─────────┼────────────────┼───────────────────┼─────────────┘                │
+│            │                │                   │                               │
+│            ▼                ▼                   ▼                               │
+│  ┌─────────────────────────────────────────────────────────────┐                │
+│  │              2. DETECT (Per-Signal Anomaly Detection)       │                │
+│  │                                                             │                │
+│  │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────┐  │                │
+│  │  │  Incident    │  │  Event       │  │  Health Score    │  │                │
+│  │  │  Classifier  │  │  Anomaly     │  │  Anomaly         │  │                │
+│  │  │              │  │  Detector    │  │  Detector        │  │                │
+│  │  │  TF-IDF +    │  │              │  │                  │  │                │
+│  │  │  LogReg      │  │  Isolation   │  │  ZScore +        │  │                │
+│  │  │              │  │  Forest      │  │  CUSUM            │  │                │
+│  │  │  P(hardware) │  │  event       │  │  sustained       │  │                │
+│  │  │  P(software) │  │  anomaly     │  │  metric           │  │                │
+│  │  │  P(ambiguous)│  │  score       │  │  drift score     │  │                │
+│  │  └──────┬───────┘  └──────┬───────┘  └────────┬─────────┘  │                │
+│  └─────────┼────────────────┼───────────────────┼─────────────┘                │
+│            │                │                   │                               │
+│            ▼                ▼                   ▼                               │
+│  ┌─────────────────────────────────────────────────────────────┐                │
+│  │              3. FUSE & RANK                                 │                │
+│  │                                                             │                │
+│  │  risk = w_clf × clf_signal + w_log × log_signal             │                │
+│  │       + w_met × metric_signal                               │                │
+│  │                                                             │                │
+│  │  Weights derived via:                                       │                │
+│  │    Method A: AUC-proportional (no fitting)                  │                │
+│  │    Method B: LogReg on signals (learned)                    │                │
+│  │  Final = average(A, B), validated by ablation               │                │
+│  │                                                             │                │
+│  │  Output: risk ∈ [0,1] per incident                          │                │
+│  └──────────────────────────┬──────────────────────────────────┘                │
+│                             │                                                   │
+│                             ▼                                                   │
+│  ┌─────────────────────────────────────────────────────────────┐                │
+│  │              4. EXPLAIN                                     │                │
+│  │                                                             │                │
+│  │  Per-incident breakdown:                                    │                │
+│  │    "Risk 0.87 because:                                      │                │
+│  │     - 45% from Orion: CPU Very Poor 5 days, disk 94%        │                │
+│  │     - 35% from Events: 12 netlat events, 3 app crashes     │                │
+│  │     - 20% from Text: filed as 'Application' but mentions   │                │
+│  │       'reboot', 'power', 'offline'"                         │                │
+│  └──────────────────────────┬──────────────────────────────────┘                │
+│                             │                                                   │
+│                             ▼                                                   │
+│  ┌─────────────────────────────────────────────────────────────┐                │
+│  │              5. OUTPUT                                      │                │
+│  │                                                             │                │
+│  │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────┐  │                │
+│  │  │  Ranked      │  │  Root Cause  │  │  Streamlit       │  │                │
+│  │  │  Triage      │  │  Report      │  │  Dashboard       │  │                │
+│  │  │  Queue       │  │  (per device)│  │                  │  │                │
+│  │  └──────────────┘  └──────────────┘  └──────────────────┘  │                │
+│  └─────────────────────────────────────────────────────────────┘                │
+│                                                                                 │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. DATA FLOW (Step by Step)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Step 1: INGEST
+  SNOW API (/incident/list) → 212K incidents/week → snow_incidents_raw.json
+  Orion BigQuery (17 tables) → device telemetry → queried on-demand per device
+
+Step 2: JOIN
+  For each incident with cmdb_ci (hostname):
+    incident.cmdb_ci → Orion device_daily_detail.computer_name
+  Lookup window: 7 days before → 3 days after incident opened_at
+
+Step 3: EXTRACT SIGNALS
+  Signal A (Text):    incident short_description + description + category
+                      → TF-IDF vectorize → LogReg → P(hardware), P(software), P(ambiguous)
+  
+  Signal B (Events):  Orion event_daily_summary for that device in time window
+                      → device × event_category occurrence matrix
+                      → IsolationForest → event anomaly score [0,1]
+  
+  Signal C (Metrics): Orion performance_category_daily_detail for that device
+                      → daily health scores (CPU, Disk, Memory, WiFi, etc.)
+                      → ZScore + CUSUM on each metric → metric anomaly score [0,1]
+
+Step 4: FUSE
+  risk = w_A × clf_signal + w_B × event_signal + w_C × metric_signal
+  Weights derived from data (AUC-proportional + LogReg learned)
+
+Step 5: EXPLAIN
+  Decompose risk into per-signal contributions
+  Generate human-readable explanation with evidence
+
+Step 6: OUTPUT
+  Ranked triage queue (highest risk first)
+  Per-incident root cause report
+  Streamlit dashboard
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. DATA MAPPING: Public → Walmart
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│ SIGNAL A: TEXT CLASSIFICATION (Incident Understanding)                          │
+├──────────────────────┬───────────────────────────────────────────────────────────┤
+│ Original             │ Walmart                                                  │
+├──────────────────────┼───────────────────────────────────────────────────────────┤
+│ Source: GH Archive   │ Source: SNOW SM API                                      │
+│ Input: issue title   │ Input: short_description + description                   │
+│   + body text        │   + category + subcategory + close_notes                 │
+│ Labels: Bug /        │ Labels: HARDWARE / SOFTWARE / AMBIGUOUS                  │
+│   Enhancement /      │   (derived from 6-signal scoring we built)               │
+│   Support            │                                                          │
+│ Size: 199K issues    │ Size: 212K incidents                                     │
+│ Model: TF-IDF+LogReg│ Model: TF-IDF+LogReg (same algorithm, new data)          │
+│ Output: P(Bug)       │ Output: P(hardware), P(software), P(ambiguous)           │
+└──────────────────────┴───────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│ SIGNAL B: EVENT/LOG ANOMALY DETECTION                                          │
+├──────────────────────┬───────────────────────────────────────────────────────────┤
+│ Original             │ Walmart                                                  │
+├──────────────────────┼───────────────────────────────────────────────────────────┤
+│ Source: HDFS logs    │ Source: Orion BigQuery                                    │
+│ Parser: Drain3 →     │ Already parsed: event_category field                     │
+│   template IDs       │   (appcrash, diskcap, netlat, mem, boottime, etc.)       │
+│ Feature: session ×   │ Feature: device × event_category occurrence count        │
+│   template count     │   in 7-day window                                        │
+│ Model: Isolation     │ Model: IsolationForest (same)                            │
+│   Forest             │                                                          │
+│ Size: 575K sessions  │ Size: 127M event rows, ~433K devices                     │
+│ Labels: anomaly Y/N  │ Labels: incident filed Y/N (join with SNOW)              │
+│ Output: anomaly      │ Output: event anomaly score [0,1]                        │
+│   score [0,1]        │                                                          │
+│                      │ Tables used:                                             │
+│                      │   device_performance_event_daily_summary                 │
+│                      │   application_crash_daily_log                            │
+│                      │   device_driver_errors_daily_detail                      │
+└──────────────────────┴───────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│ SIGNAL C: METRIC ANOMALY DETECTION                                             │
+├──────────────────────┬───────────────────────────────────────────────────────────┤
+│ Original             │ Walmart                                                  │
+├──────────────────────┼───────────────────────────────────────────────────────────┤
+│ Source: NAB CSV       │ Source: Orion BigQuery                                   │
+│ Metrics: AWS Cloud   │ Metrics: Per-device daily health scores                  │
+│   Watch, Twitter     │   CPU Score, Disk Capacity Score, Memory Score,          │
+│   volume, Yahoo,     │   WiFi Signal Score, Network Outage Score,               │
+│   ad exchange        │   Boot Time Score, App Crash Score                       │
+│ Model: ZScore +      │ Model: ZScore + CUSUM (same)                             │
+│   CUSUM              │                                                          │
+│ Size: 58 series      │ Size: 1.6B score rows, ~433K devices                     │
+│ Labels: anomaly      │ Labels: incident filed Y/N (join with SNOW)              │
+│   windows from NAB   │                                                          │
+│ Output: anomaly      │ Output: metric anomaly score [0,1]                       │
+│   score [0,1]        │                                                          │
+│                      │ Tables used:                                             │
+│                      │   device_performance_category_daily_detail               │
+│                      │   device_performance_daily_summary                       │
+│                      │   device_daily_detail (disk%, uptime, reboot)            │
+└──────────────────────┴───────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│ FUSION & TRIAGE                                                                │
+├──────────────────────┬───────────────────────────────────────────────────────────┤
+│ Original             │ Walmart                                                  │
+├──────────────────────┼───────────────────────────────────────────────────────────┤
+│ Fusion: weighted     │ Fusion: same approach                                    │
+│   linear combination │                                                          │
+│ Weight derivation:   │ Weight derivation: same two methods                      │
+│   AUC-proportional   │   Method A: AUC-proportional                             │
+│   + LogReg learned   │   Method B: LogReg on 3 signals                          │
+│ Validation:          │ Validation: same framework                               │
+│   7-way ablation     │   7-way ablation study                                   │
+│   3-tier sensitivity │   Sensitivity analysis                                   │
+│ Strategies compared: │ Strategies: same 4                                       │
+│   Linear, Stacking,  │   Linear, Logistic Stacking,                             │
+│   Borda Rank,        │   Borda Rank, Calibrated Average                         │
+│   Calibrated Avg     │                                                          │
+│ Ground truth:        │ Ground truth:                                            │
+│   GH issue labels    │   close_notes keywords + misclassification detection     │
+│                      │   (1,060 confirmed software→hardware misclassifications) │
+└──────────────────────┴───────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. IMPLEMENTATION PLAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PHASE 1: DATA PREPARATION & LABELING
+─────────────────────────────────────
+  Status: ✅ DONE
+
+  What we did:
+    • Fetched 212,250 SNOW incidents via SM API (7 days, open + closed)
+    • Ran comprehensive EDA (18-section report)
+    • Built 6-signal classifier to label: HARDWARE / SOFTWARE / AMBIGUOUS
+    • Identified 14,057 incidents with Orion-joinable hostnames
+    • Identified 1,060 confirmed misclassifications (ground truth)
+
+  Deliverables:
+    • snow_incidents_raw.json (882MB, 212K incidents)
+    • snow_eda_report.txt (42KB, 18-section EDA)
+    • Classification logic (6-signal scoring in snow_eda.py)
+
+
+PHASE 2: INCIDENT TEXT CLASSIFIER (Signal A)
+─────────────────────────────────────────────
+  Status: 🔲 TO DO
+
+  Goal: Classify SNOW incidents as Hardware / Software / Ambiguous from text
+
+  ALGORITHM CANDIDATES (beginner → advanced, to be compared):
+    Beginner:
+      • Multinomial Naive Bayes
+      • K-Nearest Neighbors (KNN)
+      • Decision Tree
+    Intermediate:
+      • TF-IDF + Logistic Regression
+      • TF-IDF + LinearSVC
+      • TF-IDF + Random Forest
+    Advanced:
+      • TF-IDF + XGBoost
+      • Sentence-BERT embeddings + LogReg
+
+  EVALUATION:
+    • Metric: Macro F1, per-class precision/recall, confusion matrix
+    • Split: Temporal (train on days 1-5, validate day 6, test day 7)
+    • Hyperparameter search: GridSearchCV per candidate
+    • Final selection: best macro-F1 on test set + calibration quality
+
+  Input:
+    • 212K incidents with short_description + description
+    • Labels from: category + close_notes keyword matching + 6-signal score
+      - HARDWARE: category=Hardware/Network/End user equipment + hw keywords
+      - SOFTWARE: category=Application/Access + sw keywords
+      - AMBIGUOUS: mixed signals
+
+  Steps:
+    1. Prepare labeled dataset from 212K incidents using existing classification
+    2. Feature extraction: TF-IDF on short_description + description
+    3. Train ALL candidates with GridSearchCV
+    4. Temporal train/val/test split (by opened_at date, no leakage)
+    5. Compare all candidates on identical test set
+    6. Select best by macro-F1 + calibration quality
+    7. Document comparison with charts (ROC, confusion matrix, F1 table)
+    8. Output per incident: P(hardware), P(software), P(ambiguous)
+
+  Script: scripts/02_train_classifier.py
+  Output: models/incident_classifier.pkl, classifier_results.json
+
+
+PHASE 3: EVENT ANOMALY DETECTOR (Signal B)
+──────────────────────────────────────────
+  Status: 🔲 TO DO
+
+  Goal: Detect anomalous event patterns per device using Orion events
+
+  ALGORITHM CANDIDATES (beginner → advanced, to be compared):
+    Beginner:
+      • Threshold on total event count
+      • Standard deviation based detection
+    Intermediate:
+      • IsolationForest
+      • Local Outlier Factor (LOF)
+      • K-Means clustering (distance from centroid)
+    Advanced:
+      • One-Class SVM (RBF kernel)
+      • DBSCAN (density-based clustering)
+      • Autoencoder (reconstruction error)
+
+  EVALUATION:
+    • Metric: ROC-AUC, Average Precision, P@50, P@100
+    • Positive class: devices that had SNOW incidents
+    • Negative class: devices with no incidents in window
+    • Compare training speed at scale (433K devices)
+    • Final selection: best AUC + practical scalability
+
+  Input:
+    • Orion device_performance_event_daily_summary (127M rows)
+    • Per device: event_category counts over 7-day window
+    • Feature matrix: device × [appcrash, diskcap, netlat, netoutage,
+      mem, boottime, logontime, wifisignal, cpu, ...] counts
+
+  Steps:
+    1. For each of the 14,057 incident devices, query Orion events
+       in the 7-day window before incident
+    2. Also sample ~14K devices WITHOUT incidents (negative set)
+    3. Build occurrence matrix: rows=devices, cols=event_category counts
+    4. Train ALL candidates on negative set
+    5. Score all devices — higher = more anomalous
+    6. Normalize to [0,1]
+    7. Compare candidates on identical test set
+    8. Document with ROC curves, AUC comparison table, speed benchmarks
+
+  Additional Orion tables to include:
+    • application_crash_daily_log (crash counts per app)
+    • device_driver_errors_daily_detail (driver error counts)
+
+  Script: scripts/03_event_anomaly.py
+  Output: event_anomaly_scores.json
+
+
+PHASE 4: METRIC ANOMALY DETECTOR (Signal C)
+───────────────────────────────────────────
+  Status: 🔲 TO DO
+
+  Goal: Detect sustained health degradation per device using Orion scores
+
+  ALGORITHM CANDIDATES (beginner → advanced, to be compared):
+    Beginner:
+      • Fixed Threshold (e.g., score < 50 = anomaly)
+      • Simple Moving Average deviation
+    Intermediate:
+      • Z-Score (point anomaly — flags instantaneous spikes)
+      • CUSUM (sustained shift — flags gradual degradation)
+      • Exponential Moving Average (EMA)
+    Advanced:
+      • STL Decomposition (seasonal-aware — separates trend/season/residual)
+      • Combined Z-Score + CUSUM (union of both)
+      • Prophet / Changepoint Detection
+
+  EVALUATION:
+    • Metric: Recall, Precision, F1 per metric type
+    • Test complementarity: which series does each detector catch uniquely?
+    • Compare: point anomaly detection vs sustained drift detection
+    • Final selection: best complementary combination
+
+  Input:
+    • Orion device_performance_category_daily_detail (1.6B rows)
+    • Per device: daily scores for CPU, Disk, Memory, WiFi, Network, Boot
+    • Orion device_daily_detail: disk_used_percent, uptime, reboot_required
+
+  Steps:
+    1. For each incident device, pull 30 days of daily health scores
+    2. Per metric (CPU Score, Disk Score, etc.):
+       - Run ALL candidate detectors
+       - Compare detection results
+    3. Test complementarity (unique true positives per detector)
+    4. Select best combination based on F1 + complementarity proof
+    5. Aggregate across metrics → single metric anomaly score [0,1]
+    6. Document with per-detector comparison charts
+
+  Script: scripts/04_metric_anomaly.py
+  Output: metric_anomaly_scores.json
+
+
+PHASE 5: SIGNAL FUSION & TRIAGE
+────────────────────────────────
+  Status: 🔲 TO DO
+
+  Goal: Combine 3 signals into a single risk score per incident
+
+  Input:
+    • Signal A: P(hardware) from classifier
+    • Signal B: event anomaly score from IsolationForest
+    • Signal C: metric anomaly score from ZScore+CUSUM
+
+  Steps:
+    1. Align: for each incident, collect all 3 signals
+       (incidents without Orion match get signal B=0, C=0)
+    2. Derive weights:
+       Method A: w_i ∝ max(0, AUC_i - 0.5)
+       Method B: Fit LogReg(y ~ A + B + C), w_i = |β_i| / Σ|β_j|
+       Final weights = average(A, B)
+    3. Compute risk = w_A×A + w_B×B + w_C×C, clamped [0,1]
+    4. Validate:
+       - 7-way ablation (every non-empty subset of signals)
+       - Sensitivity analysis (perturb weights ±5/10/15%)
+    5. Compare 4 strategies: Linear, Stacking, Borda Rank, Calibrated Avg
+
+  Ground truth for evaluation:
+    • 1,060 known misclassified incidents (filed SW, resolved HW)
+    • 663 reverse misclassified (filed HW, resolved SW)
+    • These should rank HIGH in the triage queue
+
+  Script: scripts/05_fusion.py
+  Output: triage_results.json, fusion_weights.json
+
+
+PHASE 6: EXPLAINER
+──────────────────
+  Status: 🔲 TO DO
+
+  Goal: Generate human-readable root cause explanation per incident
+
+  For each incident, output:
+    "Incident INC0000000 — Risk: 0.87
+     ├── 45% from Device Health: CPU Very Poor for 5 days,
+     │   Disk 94% full, reboot pending since Aug 15
+     ├── 35% from Events: 12 network latency events, 3 app crashes,
+     │   WiFi signal alerts for 7 consecutive days
+     └── 20% from Ticket Text: Filed as 'Application' but description
+         mentions 'reboot', 'power cycle', 'not responding'"
+
+  Script: scripts/06_explain.py
+  Output: explanations.json
+
+
+PHASE 7: DASHBOARD
+──────────────────
+  Status: 🔲 TO DO
+
+  Goal: Streamlit dashboard showing the full pipeline output
+
+  Sections:
+    1. Overview — pipeline status, data freshness, incident counts
+    2. Triage Queue — ranked list of incidents by risk score
+    3. Incident Detail — click an incident → full root cause with Orion data
+    4. Signal Performance — AUC/AP/F1 for each detector
+    5. Fusion Weights — current weights, ablation results
+    6. Store Analysis — which stores generate most high-risk incidents
+    7. Device Analysis — repeat offenders, model failure rates
+    8. Misclassification Report — software tickets that are actually hardware
+
+  Script: dashboard/app.py
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. SCHEMA MAPPING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Original Schema (Pydantic)              Walmart Schema
+──────────────────────────              ──────────────────────────
+
+IncidentRecord:                         SNOWIncident:
+  incident_id    →                        number (INC0000000)
+  title          →                        short_description
+  body           →                        description
+  labels[]       →                        category, subcategory, u_ci_class_name
+  created_at     →                        opened_at
+  component      →                        cmdb_ci (device hostname)
+                 NEW:                     u_department_id, u_serial_number,
+                                          close_notes, close_code, state,
+                                          assignment_group, priority
+
+LogRecord:                              OrionEvent:
+  timestamp      →                        load_date
+  source         →                        computer_name (join key)
+  node           →                        (same as source)
+  level          →                        (not applicable — Orion pre-categorizes)
+  template_id    →                        event_category (appcrash, netlat, etc.)
+  message        →                        event_match_count
+  label          →                        (derived: incident in window Y/N)
+
+MetricRecord:                           OrionMetric:
+  timestamp      →                        load_date
+  source         →                        computer_name (join key)
+  metric_name    →                        performance_key (CPU Score, Disk Score...)
+  value          →                        performance_value (0-100)
+  label          →                        health_status (Good/Fair/Poor/Very Poor)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. FILE STRUCTURE (Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+orion/
+├── src/
+│   ├── schema.py                    # Pydantic models (adapted from original)
+│   ├── loaders/
+│   │   ├── snow_loader.py           # Fetch incidents from SNOW SM API
+│   │   └── orion_loader.py          # Query Orion BigQuery tables
+│   ├── classifier/
+│   │   └── incident_classifier.py   # TF-IDF + LogReg on SNOW text
+│   ├── event_detector/
+│   │   └── detector.py              # IsolationForest on Orion events
+│   ├── metric_detector/
+│   │   └── detector.py              # ZScore + CUSUM on Orion scores
+│   ├── triage/
+│   │   └── scorer.py                # Signal fusion + weight derivation
+│   └── explainer/
+│       └── explainer.py             # Per-incident explanation generator
+├── scripts/
+│   ├── 01_fetch_incidents.py        # SNOW API fetch (already built)
+│   ├── 02_train_classifier.py       # Train text classifier
+│   ├── 03_event_anomaly.py          # Run event anomaly detection
+│   ├── 04_metric_anomaly.py         # Run metric anomaly detection
+│   ├── 05_fusion.py                 # Fuse signals + derive weights
+│   ├── 06_explain.py                # Generate explanations
+│   └── 07_eda.py                    # EDA (already built)
+├── dashboard/
+│   └── app.py                       # Streamlit dashboard
+├── data/
+│   ├── snow_incidents_raw.json      # 212K incidents (already have)
+│   └── output/
+│       ├── classifier_results.json
+│       ├── event_anomaly_scores.json
+│       ├── metric_anomaly_scores.json
+│       ├── triage_results.json
+│       └── explanations.json
+├── orion_config.py                  # BigQuery config (already have)
+└── requirements.txt
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8. WHAT TRANSFERS vs WHAT'S NEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TRANSFERS DIRECTLY (algorithm choices):
+  ✅ IsolationForest for event anomaly detection
+  ✅ ZScore + CUSUM for metric anomaly detection
+  ✅ TF-IDF + LogReg for text classification
+  ✅ Weighted linear fusion with AUC-proportional + LogReg weight derivation
+  ✅ 7-way ablation validation framework
+  ✅ 3-tier sensitivity analysis
+  ✅ 4 fusion strategy comparison (Linear, Stacking, Rank, Calibrated)
+  ✅ Per-signal explainability decomposition
+
+MUST BE REBUILT (data-specific):
+  🔲 Feature extraction (Orion event categories ≠ HDFS template IDs)
+  🔲 Label generation (SNOW close_notes keywords ≠ GH issue labels)
+  🔲 Timestamp alignment (Orion is daily grain, SNOW has exact timestamps)
+  🔲 Schema definitions (new Pydantic models for SNOW + Orion)
+  🔲 Data loaders (SNOW API + BigQuery ≠ GH Archive + HDFS files)
+  🔲 Dashboard (new data, same Streamlit layout)
+
+ALREADY DONE:
+  ✅ SNOW data ingestion (212K incidents fetched and saved)
+  ✅ EDA (18-section analysis)
+  ✅ Incident classification logic (6-signal scoring)
+  ✅ Orion BigQuery access and queries (tested on 121 incidents)
+  ✅ Misclassification detection (1,060 confirmed)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+9. TIMELINE ESTIMATE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Phase 1 (Data Prep)           ✅ Done
+  Phase 2 (Text Classifier)     ~2-3 days
+  Phase 3 (Event Detector)      ~2-3 days  
+  Phase 4 (Metric Detector)     ~2-3 days
+  Phase 5 (Fusion + Triage)     ~2-3 days
+  Phase 6 (Explainer)           ~1-2 days
+  Phase 7 (Dashboard)           ~2-3 days

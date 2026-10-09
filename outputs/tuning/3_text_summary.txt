@@ -1,0 +1,46 @@
+====================================================================================================
+STUDY 3 - SIGNAL A TEXT MODEL
+====================================================================================================
+Generated: 2026-10-05 09:47:15
+QUESTION : Which text model best predicts a hardware root cause from the ticket's words - on ticket templates it has never seen?
+PROTOCOL : 36,974 tickets labeled by how they were fixed (hardware fix vs software fix). 20% of ticket TEMPLATES held out for the final test. 3-fold GroupKFold by template on a 15,000-ticket tuning sample. Selection by mean CV ROC-AUC.
+
+WHY TEMPLATE-HELD-OUT
+---------------------
+  The previous 0.99 AUC came from a random split. There are 13,660 distinct templates (the largest
+  covers 1.6% of tickets); with a random split the same template appears in train and test, so the
+  model can memorise templates. Holding templates out measures real generalisation to new ticket
+  wording.
+
+LEADERBOARD (best combination per family)
+-----------------------------------------
+  Algorithm               combos   CV AUC   ± std   CV F1  Held-out AUC  Held-out F1   sec
+  Logistic Regression         80   0.9853  0.0004  0.9451        0.9865       0.9433    22
+  SGD                         48   0.9851  0.0009  0.9457        0.9860       0.9433    12
+  Ridge                       24   0.9847  0.0016  0.9429        0.9816       0.9404    11
+  Linear SVM                  32   0.9846  0.0010  0.9454        0.9829       0.9427    12
+  Passive Aggressive          24   0.9837  0.0013  0.9474        0.9813       0.9443     9
+  Multinomial NB              32   0.9830  0.0022  0.9402        0.9794       0.9265     8
+  Complement NB               24   0.9828  0.0020  0.9362        0.9797       0.9205     7
+
+CHOSEN SETTINGS PER FAMILY
+--------------------------
+  Logistic Regression    C=10, class_weight=None, min_df=3, ngram_range=[1, 2], sublinear_tf=True
+  SGD                    alpha=1e-05, loss=log_loss, min_df=1, ngram_range=[1, 2], sublinear_tf=False
+  Ridge                  alpha=1.0, min_df=3, ngram_range=[1, 2], sublinear_tf=False
+  Linear SVM             C=0.3, min_df=3, ngram_range=[1, 2], sublinear_tf=False
+  Passive Aggressive     C=0.03, min_df=1, ngram_range=[1, 2], sublinear_tf=True
+  Multinomial NB         alpha=0.01, min_df=1, ngram_range=[1, 1], sublinear_tf=False
+  Complement NB          alpha=0.1, min_df=1, ngram_range=[1, 1], sublinear_tf=False
+
+MEMORISATION GAP (chosen model)
+-------------------------------
+  Evaluation                             ROC-AUC
+  Random split (templates shared)         0.9894
+  Unseen templates (honest)               0.9865
+
+DECISION
+--------
+  Chosen: Logistic Regression (C=10, class_weight=None, min_df=3, ngram_range=[1, 2],
+  sublinear_tf=True). Honest AUC on unseen templates 0.9865; random-split AUC 0.9894. Quote the
+  unseen-template number as the text model's real skill.

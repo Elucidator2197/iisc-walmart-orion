@@ -1,0 +1,60 @@
+====================================================================================================
+STUDY 2 - PREDICTOR ALGORITHM + HYPERPARAMETERS
+====================================================================================================
+Generated: 2026-10-05 09:45:52
+QUESTION : Which algorithm and settings best rank devices that will file a device-health ticket?
+PROTOCOL : Window 21d / min coverage 7d. Blocked-by-week CV over 2026-W35, 2026-W36 (6,708 devices, 373 positives). Selection by mean CV ROC-AUC. Week 2026-W37 (3,102 devices, 167 positives) is reported but never used to choose.
+
+WHAT WAS COMPARED
+-----------------
+  10 algorithm families, 297 hyperparameter combinations in total. Every combination's CV score is
+  listed in 2_predictor_detailed.txt.
+
+LEADERBOARD (best combination per family, ranked by CV AUC)
+-----------------------------------------------------------
+  Algorithm                    combos   CV AUC   ± std   CV AP  Test AUC  Test AP  Test P@25    sec
+  Extra Trees                      24   0.7247  0.0279  0.2575    0.7121   0.2953        80%      7
+  Random Forest                    48   0.7153  0.0201  0.2578    0.7017   0.2929        80%     54
+  K-Nearest Neighbors              16   0.6799  0.0299  0.2311    0.7039   0.2598        88%      4
+  Hist Gradient Boosting           36   0.6755  0.0241  0.2165    0.6850   0.2576        76%     24
+  Decision Tree                    48   0.6303  0.0172  0.1517    0.6415   0.2134        76%      2
+  SGD                              72   0.6291  0.0103  0.1043    0.4680   0.0506         0%      9
+  Logistic Regression              32   0.6279  0.0128  0.0997    0.6488   0.1311        28%     79
+  Linear SVM                       16   0.6263  0.0103  0.0984    0.3973   0.0429         0%     40
+  Gaussian NB                       4   0.5868  0.0213  0.0770    0.6015   0.0816         0%      2
+  Baseline (most frequent)          1   0.5000  0.0000  0.0571    0.5000   0.0538         4%      2
+
+WHY EACH FAMILY WAS A CANDIDATE
+-------------------------------
+  Extra Trees                 More randomised forest; lower variance.
+  Random Forest               Bagged trees; robust on noisy tabular data.
+  K-Nearest Neighbors         Devices that look alike share outcomes.
+  Hist Gradient Boosting      Boosted trees; usually the strongest tabular learner.
+  Decision Tree               Single interpretable tree.
+  SGD                         Scalable linear model; several loss functions.
+  Logistic Regression         Interpretable linear model with native probabilities.
+  Linear SVM                  Max-margin linear classifier.
+  Gaussian NB                 Fast probabilistic baseline; assumes independent features.
+  Baseline (most frequent)    Sanity floor - no skill.
+
+CHOSEN SETTINGS PER FAMILY
+--------------------------
+  Extra Trees                 class_weight=balanced, max_depth=None, min_samples_leaf=5, n_estimators=200
+  Random Forest               class_weight=balanced_subsample, max_depth=20, max_features=sqrt, min_samples_leaf=5, n_estimators=200
+  K-Nearest Neighbors         metric=manhattan, n_neighbors=45, weights=distance
+  Hist Gradient Boosting      l2_regularization=1.0, learning_rate=0.1, max_depth=None, max_iter=400
+  Decision Tree               class_weight=None, criterion=gini, max_depth=10, min_samples_leaf=20
+  SGD                         alpha=0.01, class_weight=balanced, loss=hinge, penalty=l2
+  Logistic Regression         C=0.3, class_weight=None, penalty=l2
+  Linear SVM                  C=0.03, class_weight=None
+  Gaussian NB                 var_smoothing=1e-06
+  Baseline (most frequent)    (defaults)
+
+DECISION
+--------
+  Chosen: Extra Trees (class_weight=balanced, max_depth=None, min_samples_leaf=5,
+  n_estimators=200) - highest mean CV AUC 0.7247. Its untouched-week AUC is 0.7121.
+  Previous product setting (Random Forest, n_estimators=400, max_depth=20, max_features=sqrt,
+  min_samples_leaf=5, class_weight=balanced) scored CV AUC 0.7113 in the same grid (+0.0134).
+  Caveat: only two development weeks, so each CV estimate rests on two folds; differences under
+  ~0.01 AUC between the top families are within noise.

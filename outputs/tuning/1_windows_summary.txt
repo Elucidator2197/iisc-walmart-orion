@@ -1,0 +1,29 @@
+====================================================================================================
+STUDY 1 - TELEMETRY WINDOW
+====================================================================================================
+Generated: 2026-10-05 09:42:09
+QUESTION : How many days of history should each device window use, and how many days of data must a device have to be scored?
+PROTOCOL : Device-health target. Blocked-by-week CV on the development weeks (latest week untouched). Model fixed to the pre-tuning default (Random Forest) so only the window varies.
+
+WHAT WAS COMPARED
+-----------------
+  Lookback [14, 21, 30] days x minimum coverage [3, 7, 14] days = 8 valid combinations. Longer
+  lookback sees slower degradation; higher minimum coverage keeps only well-monitored devices
+  (cleaner signal, fewer devices).
+
+LEADERBOARD (every combination)
+-------------------------------
+  Lookback    Min cov  Devices  Positives   CV AUC   ± std   CV AP
+  21d              7d    6,708        373   0.7113  0.0204  0.2532
+  21d              3d    6,808        377   0.7085  0.0230  0.2548
+  30d             14d    6,651        370   0.7075  0.0106  0.2478
+  21d             14d    6,544        368   0.7073  0.0166  0.2595
+  30d              7d    6,796        376   0.7004  0.0128  0.2392
+  30d              3d    6,912        382   0.6994  0.0148  0.2347
+  14d              7d    6,624        371   0.6965  0.0100  0.2371
+  14d              3d    6,729        376   0.6956  0.0189  0.2397
+
+DECISION
+--------
+  Chosen: lookback 21 days, minimum coverage 7 days (CV AUC 0.7113). Previous product setting 30d
+  / 7d scored 0.7004 (+0.0109).

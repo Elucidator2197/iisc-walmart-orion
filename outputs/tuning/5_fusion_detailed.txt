@@ -1,0 +1,454 @@
+====================================================================================================
+STUDY 5 - FUSION - EVERY FOLD
+====================================================================================================
+Generated: 2026-10-05 09:47:40
+QUESTION : Per-fold record of every method.
+PROTOCOL : 5x5 device-grouped CV.
+
+Text only (Signal A)
+--------------------
+  fold  1 (repeat 1)  AUC 0.9720  AP 0.9134  Brier 0.0483  P@50 94%
+  fold  2 (repeat 1)  AUC 0.9633  AP 0.9091  Brier 0.0614  P@50 96%
+  fold  3 (repeat 1)  AUC 0.9716  AP 0.9099  Brier 0.0532  P@50 96%
+  fold  4 (repeat 1)  AUC 0.9662  AP 0.9195  Brier 0.0604  P@50 92%
+  fold  5 (repeat 1)  AUC 0.9770  AP 0.9463  Brier 0.0483  P@50 98%
+  fold  6 (repeat 2)  AUC 0.9681  AP 0.9263  Brier 0.0571  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9673  AP 0.9218  Brier 0.0559  P@50 98%
+  fold  8 (repeat 2)  AUC 0.9738  AP 0.9235  Brier 0.0495  P@50 96%
+  fold  9 (repeat 2)  AUC 0.9572  AP 0.8820  Brier 0.0615  P@50 94%
+  fold 10 (repeat 2)  AUC 0.9805  AP 0.9418  Brier 0.0484  P@50 96%
+  fold 11 (repeat 3)  AUC 0.9740  AP 0.9443  Brier 0.0533  P@50 98%
+  fold 12 (repeat 3)  AUC 0.9708  AP 0.9153  Brier 0.0535  P@50 94%
+  fold 13 (repeat 3)  AUC 0.9650  AP 0.9140  Brier 0.0613  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9627  AP 0.8700  Brier 0.0565  P@50 88%
+  fold 15 (repeat 3)  AUC 0.9756  AP 0.9437  Brier 0.0465  P@50 98%
+  fold 16 (repeat 4)  AUC 0.9770  AP 0.9369  Brier 0.0481  P@50 96%
+  fold 17 (repeat 4)  AUC 0.9606  AP 0.8859  Brier 0.0618  P@50 88%
+  fold 18 (repeat 4)  AUC 0.9611  AP 0.9273  Brier 0.0556  P@50 100%
+  fold 19 (repeat 4)  AUC 0.9714  AP 0.9190  Brier 0.0533  P@50 94%
+  fold 20 (repeat 4)  AUC 0.9768  AP 0.9351  Brier 0.0536  P@50 100%
+  fold 21 (repeat 5)  AUC 0.9808  AP 0.9450  Brier 0.0418  P@50 98%
+  fold 22 (repeat 5)  AUC 0.9693  AP 0.9197  Brier 0.0544  P@50 94%
+  fold 23 (repeat 5)  AUC 0.9637  AP 0.8892  Brier 0.0635  P@50 92%
+  fold 24 (repeat 5)  AUC 0.9613  AP 0.9139  Brier 0.0618  P@50 96%
+  fold 25 (repeat 5)  AUC 0.9766  AP 0.9479  Brier 0.0499  P@50 100%
+
+Telemetry only
+--------------
+  fold  1 (repeat 1)  AUC 0.5916  AP 0.2864  Brier 0.1857  P@50 42%
+  fold  2 (repeat 1)  AUC 0.6524  AP 0.3818  Brier 0.1922  P@50 40%
+  fold  3 (repeat 1)  AUC 0.6816  AP 0.3675  Brier 0.1795  P@50 50%
+  fold  4 (repeat 1)  AUC 0.6793  AP 0.4091  Brier 0.1905  P@50 56%
+  fold  5 (repeat 1)  AUC 0.6523  AP 0.4106  Brier 0.1903  P@50 48%
+  fold  6 (repeat 2)  AUC 0.6779  AP 0.4449  Brier 0.1866  P@50 60%
+  fold  7 (repeat 2)  AUC 0.6196  AP 0.3632  Brier 0.1919  P@50 46%
+  fold  8 (repeat 2)  AUC 0.6467  AP 0.3144  Brier 0.1871  P@50 46%
+  fold  9 (repeat 2)  AUC 0.6403  AP 0.3174  Brier 0.1855  P@50 34%
+  fold 10 (repeat 2)  AUC 0.6765  AP 0.4133  Brier 0.1874  P@50 52%
+  fold 11 (repeat 3)  AUC 0.6876  AP 0.3918  Brier 0.2072  P@50 50%
+  fold 12 (repeat 3)  AUC 0.6489  AP 0.3795  Brier 0.1842  P@50 46%
+  fold 13 (repeat 3)  AUC 0.6566  AP 0.4206  Brier 0.1888  P@50 62%
+  fold 14 (repeat 3)  AUC 0.6453  AP 0.3151  Brier 0.1590  P@50 34%
+  fold 15 (repeat 3)  AUC 0.6166  AP 0.3385  Brier 0.1998  P@50 40%
+  fold 16 (repeat 4)  AUC 0.6869  AP 0.3967  Brier 0.1735  P@50 52%
+  fold 17 (repeat 4)  AUC 0.6481  AP 0.4057  Brier 0.2007  P@50 54%
+  fold 18 (repeat 4)  AUC 0.6084  AP 0.3210  Brier 0.2037  P@50 36%
+  fold 19 (repeat 4)  AUC 0.6289  AP 0.3281  Brier 0.1931  P@50 38%
+  fold 20 (repeat 4)  AUC 0.6963  AP 0.3881  Brier 0.1692  P@50 52%
+  fold 21 (repeat 5)  AUC 0.6396  AP 0.3040  Brier 0.1809  P@50 32%
+  fold 22 (repeat 5)  AUC 0.7238  AP 0.4022  Brier 0.1662  P@50 54%
+  fold 23 (repeat 5)  AUC 0.6372  AP 0.3936  Brier 0.1868  P@50 52%
+  fold 24 (repeat 5)  AUC 0.6594  AP 0.3948  Brier 0.2008  P@50 48%
+  fold 25 (repeat 5)  AUC 0.6062  AP 0.3452  Brier 0.2038  P@50 46%
+
+Equal weights (0.5 / 0.5)
+-------------------------
+  fold  1 (repeat 1)  AUC 0.9284  AP 0.7875  Brier 0.0841  P@50 86%  w_text 0.50
+  fold  2 (repeat 1)  AUC 0.9369  AP 0.8276  Brier 0.0944  P@50 88%  w_text 0.50
+  fold  3 (repeat 1)  AUC 0.9522  AP 0.8460  Brier 0.0849  P@50 90%  w_text 0.50
+  fold  4 (repeat 1)  AUC 0.9555  AP 0.8939  Brier 0.0878  P@50 96%  w_text 0.50
+  fold  5 (repeat 1)  AUC 0.9623  AP 0.9222  Brier 0.0842  P@50 96%  w_text 0.50
+  fold  6 (repeat 2)  AUC 0.9482  AP 0.8981  Brier 0.0887  P@50 96%  w_text 0.50
+  fold  7 (repeat 2)  AUC 0.9363  AP 0.8788  Brier 0.0917  P@50 94%  w_text 0.50
+  fold  8 (repeat 2)  AUC 0.9516  AP 0.8349  Brier 0.0807  P@50 88%  w_text 0.50
+  fold  9 (repeat 2)  AUC 0.9360  AP 0.7926  Brier 0.0908  P@50 84%  w_text 0.50
+  fold 10 (repeat 2)  AUC 0.9652  AP 0.8885  Brier 0.0840  P@50 92%  w_text 0.50
+  fold 11 (repeat 3)  AUC 0.9516  AP 0.8355  Brier 0.0937  P@50 92%  w_text 0.50
+  fold 12 (repeat 3)  AUC 0.9573  AP 0.8931  Brier 0.0832  P@50 94%  w_text 0.50
+  fold 13 (repeat 3)  AUC 0.9389  AP 0.8788  Brier 0.0931  P@50 92%  w_text 0.50
+  fold 14 (repeat 3)  AUC 0.9432  AP 0.8372  Brier 0.0771  P@50 84%  w_text 0.50
+  fold 15 (repeat 3)  AUC 0.9453  AP 0.8493  Brier 0.0882  P@50 90%  w_text 0.50
+  fold 16 (repeat 4)  AUC 0.9662  AP 0.9135  Brier 0.0775  P@50 96%  w_text 0.50
+  fold 17 (repeat 4)  AUC 0.9427  AP 0.8761  Brier 0.0925  P@50 90%  w_text 0.50
+  fold 18 (repeat 4)  AUC 0.9262  AP 0.8308  Brier 0.0946  P@50 88%  w_text 0.50
+  fold 19 (repeat 4)  AUC 0.9412  AP 0.8174  Brier 0.0909  P@50 88%  w_text 0.50
+  fold 20 (repeat 4)  AUC 0.9612  AP 0.8577  Brier 0.0809  P@50 96%  w_text 0.50
+  fold 21 (repeat 5)  AUC 0.9528  AP 0.8575  Brier 0.0793  P@50 86%  w_text 0.50
+  fold 22 (repeat 5)  AUC 0.9553  AP 0.8470  Brier 0.0803  P@50 92%  w_text 0.50
+  fold 23 (repeat 5)  AUC 0.9489  AP 0.8728  Brier 0.0888  P@50 88%  w_text 0.50
+  fold 24 (repeat 5)  AUC 0.9329  AP 0.8378  Brier 0.0957  P@50 92%  w_text 0.50
+  fold 25 (repeat 5)  AUC 0.9461  AP 0.8937  Brier 0.0915  P@50 94%  w_text 0.50
+
+AUC-proportional weights
+------------------------
+  fold  1 (repeat 1)  AUC 0.9633  AP 0.8990  Brier 0.0588  P@50 92%  w_text 0.74
+  fold  2 (repeat 1)  AUC 0.9539  AP 0.8832  Brier 0.0694  P@50 94%  w_text 0.76
+  fold  3 (repeat 1)  AUC 0.9657  AP 0.9029  Brier 0.0603  P@50 94%  w_text 0.76
+  fold  4 (repeat 1)  AUC 0.9629  AP 0.9091  Brier 0.0639  P@50 96%  w_text 0.77
+  fold  5 (repeat 1)  AUC 0.9728  AP 0.9425  Brier 0.0571  P@50 98%  w_text 0.75
+  fold  6 (repeat 2)  AUC 0.9632  AP 0.9185  Brier 0.0638  P@50 98%  w_text 0.76
+  fold  7 (repeat 2)  AUC 0.9552  AP 0.9150  Brier 0.0661  P@50 98%  w_text 0.75
+  fold  8 (repeat 2)  AUC 0.9671  AP 0.8887  Brier 0.0555  P@50 94%  w_text 0.75
+  fold  9 (repeat 2)  AUC 0.9522  AP 0.8747  Brier 0.0678  P@50 92%  w_text 0.75
+  fold 10 (repeat 2)  AUC 0.9776  AP 0.9323  Brier 0.0569  P@50 94%  w_text 0.76
+  fold 11 (repeat 3)  AUC 0.9695  AP 0.9204  Brier 0.0630  P@50 96%  w_text 0.77
+  fold 12 (repeat 3)  AUC 0.9685  AP 0.9143  Brier 0.0592  P@50 92%  w_text 0.75
+  fold 13 (repeat 3)  AUC 0.9567  AP 0.9060  Brier 0.0688  P@50 94%  w_text 0.76
+  fold 14 (repeat 3)  AUC 0.9574  AP 0.8707  Brier 0.0589  P@50 92%  w_text 0.76
+  fold 15 (repeat 3)  AUC 0.9643  AP 0.9194  Brier 0.0590  P@50 96%  w_text 0.74
+  fold 16 (repeat 4)  AUC 0.9753  AP 0.9334  Brier 0.0536  P@50 98%  w_text 0.77
+  fold 17 (repeat 4)  AUC 0.9553  AP 0.8929  Brier 0.0671  P@50 92%  w_text 0.76
+  fold 18 (repeat 4)  AUC 0.9466  AP 0.9038  Brier 0.0669  P@50 96%  w_text 0.74
+  fold 19 (repeat 4)  AUC 0.9639  AP 0.8905  Brier 0.0643  P@50 94%  w_text 0.75
+  fold 20 (repeat 4)  AUC 0.9728  AP 0.9116  Brier 0.0587  P@50 96%  w_text 0.77
+  fold 21 (repeat 5)  AUC 0.9708  AP 0.9277  Brier 0.0523  P@50 96%  w_text 0.75
+  fold 22 (repeat 5)  AUC 0.9649  AP 0.8961  Brier 0.0586  P@50 94%  w_text 0.78
+  fold 23 (repeat 5)  AUC 0.9627  AP 0.8921  Brier 0.0671  P@50 92%  w_text 0.75
+  fold 24 (repeat 5)  AUC 0.9516  AP 0.8909  Brier 0.0692  P@50 94%  w_text 0.76
+  fold 25 (repeat 5)  AUC 0.9658  AP 0.9386  Brier 0.0625  P@50 100%  w_text 0.74
+
+LogReg-coefficient weights
+--------------------------
+  fold  1 (repeat 1)  AUC 0.9699  AP 0.9152  Brier 0.0503  P@50 94%  w_text 0.90
+  fold  2 (repeat 1)  AUC 0.9621  AP 0.9028  Brier 0.0623  P@50 96%  w_text 0.92
+  fold  3 (repeat 1)  AUC 0.9710  AP 0.9138  Brier 0.0541  P@50 96%  w_text 0.91
+  fold  4 (repeat 1)  AUC 0.9663  AP 0.9198  Brier 0.0602  P@50 92%  w_text 0.99
+  fold  5 (repeat 1)  AUC 0.9767  AP 0.9463  Brier 0.0488  P@50 98%  w_text 0.94
+  fold  6 (repeat 2)  AUC 0.9673  AP 0.9224  Brier 0.0574  P@50 98%  w_text 0.94
+  fold  7 (repeat 2)  AUC 0.9656  AP 0.9226  Brier 0.0570  P@50 98%  w_text 0.93
+  fold  8 (repeat 2)  AUC 0.9728  AP 0.9247  Brier 0.0493  P@50 96%  w_text 0.93
+  fold  9 (repeat 2)  AUC 0.9581  AP 0.8884  Brier 0.0619  P@50 94%  w_text 0.91
+  fold 10 (repeat 2)  AUC 0.9805  AP 0.9422  Brier 0.0489  P@50 96%  w_text 0.95
+  fold 11 (repeat 3)  AUC 0.9739  AP 0.9425  Brier 0.0555  P@50 100%  w_text 0.90
+  fold 12 (repeat 3)  AUC 0.9708  AP 0.9160  Brier 0.0534  P@50 94%  w_text 0.99
+  fold 13 (repeat 3)  AUC 0.9650  AP 0.9125  Brier 0.0616  P@50 94%  w_text 0.95
+  fold 14 (repeat 3)  AUC 0.9628  AP 0.8833  Brier 0.0557  P@50 88%  w_text 0.94
+  fold 15 (repeat 3)  AUC 0.9719  AP 0.9397  Brier 0.0495  P@50 98%  w_text 0.89
+  fold 16 (repeat 4)  AUC 0.9776  AP 0.9375  Brier 0.0480  P@50 96%  w_text 0.98
+  fold 17 (repeat 4)  AUC 0.9606  AP 0.8907  Brier 0.0614  P@50 90%  w_text 0.97
+  fold 18 (repeat 4)  AUC 0.9576  AP 0.9236  Brier 0.0582  P@50 100%  w_text 0.89
+  fold 19 (repeat 4)  AUC 0.9688  AP 0.9055  Brier 0.0559  P@50 94%  w_text 0.89
+  fold 20 (repeat 4)  AUC 0.9769  AP 0.9353  Brier 0.0536  P@50 100%  w_text 0.95
+  fold 21 (repeat 5)  AUC 0.9793  AP 0.9443  Brier 0.0437  P@50 98%  w_text 0.91
+  fold 22 (repeat 5)  AUC 0.9690  AP 0.9171  Brier 0.0545  P@50 96%  w_text 0.93
+  fold 23 (repeat 5)  AUC 0.9637  AP 0.8927  Brier 0.0630  P@50 92%  w_text 0.97
+  fold 24 (repeat 5)  AUC 0.9607  AP 0.9115  Brier 0.0623  P@50 96%  w_text 0.93
+  fold 25 (repeat 5)  AUC 0.9739  AP 0.9461  Brier 0.0517  P@50 100%  w_text 0.92
+
+Plan average (A+B)/2
+--------------------
+  fold  1 (repeat 1)  AUC 0.9674  AP 0.9099  Brier 0.0537  P@50 94%  w_text 0.82
+  fold  2 (repeat 1)  AUC 0.9584  AP 0.8988  Brier 0.0650  P@50 94%  w_text 0.84
+  fold  3 (repeat 1)  AUC 0.9682  AP 0.9094  Brier 0.0565  P@50 94%  w_text 0.84
+  fold  4 (repeat 1)  AUC 0.9645  AP 0.9151  Brier 0.0601  P@50 92%  w_text 0.88
+  fold  5 (repeat 1)  AUC 0.9751  AP 0.9457  Brier 0.0517  P@50 98%  w_text 0.85
+  fold  6 (repeat 2)  AUC 0.9655  AP 0.9209  Brier 0.0596  P@50 98%  w_text 0.85
+  fold  7 (repeat 2)  AUC 0.9605  AP 0.9200  Brier 0.0605  P@50 98%  w_text 0.84
+  fold  8 (repeat 2)  AUC 0.9704  AP 0.9126  Brier 0.0512  P@50 94%  w_text 0.84
+  fold  9 (repeat 2)  AUC 0.9557  AP 0.8828  Brier 0.0640  P@50 92%  w_text 0.83
+  fold 10 (repeat 2)  AUC 0.9796  AP 0.9393  Brier 0.0517  P@50 96%  w_text 0.86
+  fold 11 (repeat 3)  AUC 0.9721  AP 0.9370  Brier 0.0586  P@50 98%  w_text 0.83
+  fold 12 (repeat 3)  AUC 0.9699  AP 0.9143  Brier 0.0543  P@50 92%  w_text 0.87
+  fold 13 (repeat 3)  AUC 0.9617  AP 0.9107  Brier 0.0639  P@50 94%  w_text 0.86
+  fold 14 (repeat 3)  AUC 0.9612  AP 0.8787  Brier 0.0563  P@50 92%  w_text 0.85
+  fold 15 (repeat 3)  AUC 0.9682  AP 0.9340  Brier 0.0535  P@50 98%  w_text 0.82
+  fold 16 (repeat 4)  AUC 0.9774  AP 0.9375  Brier 0.0492  P@50 96%  w_text 0.87
+  fold 17 (repeat 4)  AUC 0.9577  AP 0.8905  Brier 0.0626  P@50 90%  w_text 0.86
+  fold 18 (repeat 4)  AUC 0.9523  AP 0.9165  Brier 0.0618  P@50 96%  w_text 0.82
+  fold 19 (repeat 4)  AUC 0.9667  AP 0.9000  Brier 0.0594  P@50 94%  w_text 0.82
+  fold 20 (repeat 4)  AUC 0.9758  AP 0.9314  Brier 0.0551  P@50 98%  w_text 0.86
+  fold 21 (repeat 5)  AUC 0.9755  AP 0.9373  Brier 0.0472  P@50 96%  w_text 0.83
+  fold 22 (repeat 5)  AUC 0.9672  AP 0.9093  Brier 0.0558  P@50 96%  w_text 0.85
+  fold 23 (repeat 5)  AUC 0.9634  AP 0.8913  Brier 0.0632  P@50 92%  w_text 0.86
+  fold 24 (repeat 5)  AUC 0.9574  AP 0.9072  Brier 0.0647  P@50 94%  w_text 0.85
+  fold 25 (repeat 5)  AUC 0.9694  AP 0.9414  Brier 0.0560  P@50 100%  w_text 0.83
+
+Tuned weight (grid search)
+--------------------------
+  fold  1 (repeat 1)  AUC 0.9720  AP 0.9134  Brier 0.0483  P@50 94%  w_text 1.00
+  fold  2 (repeat 1)  AUC 0.9633  AP 0.9091  Brier 0.0614  P@50 96%  w_text 1.00
+  fold  3 (repeat 1)  AUC 0.9716  AP 0.9099  Brier 0.0532  P@50 96%  w_text 1.00
+  fold  4 (repeat 1)  AUC 0.9662  AP 0.9195  Brier 0.0604  P@50 92%  w_text 1.00
+  fold  5 (repeat 1)  AUC 0.9770  AP 0.9463  Brier 0.0483  P@50 98%  w_text 1.00
+  fold  6 (repeat 2)  AUC 0.9681  AP 0.9263  Brier 0.0571  P@50 98%  w_text 1.00
+  fold  7 (repeat 2)  AUC 0.9673  AP 0.9218  Brier 0.0559  P@50 98%  w_text 1.00
+  fold  8 (repeat 2)  AUC 0.9738  AP 0.9235  Brier 0.0495  P@50 96%  w_text 1.00
+  fold  9 (repeat 2)  AUC 0.9572  AP 0.8820  Brier 0.0615  P@50 94%  w_text 1.00
+  fold 10 (repeat 2)  AUC 0.9805  AP 0.9418  Brier 0.0484  P@50 96%  w_text 1.00
+  fold 11 (repeat 3)  AUC 0.9740  AP 0.9443  Brier 0.0533  P@50 98%  w_text 1.00
+  fold 12 (repeat 3)  AUC 0.9708  AP 0.9153  Brier 0.0535  P@50 94%  w_text 1.00
+  fold 13 (repeat 3)  AUC 0.9650  AP 0.9140  Brier 0.0613  P@50 94%  w_text 1.00
+  fold 14 (repeat 3)  AUC 0.9627  AP 0.8700  Brier 0.0565  P@50 88%  w_text 1.00
+  fold 15 (repeat 3)  AUC 0.9740  AP 0.9416  Brier 0.0475  P@50 98%  w_text 0.95
+  fold 16 (repeat 4)  AUC 0.9770  AP 0.9369  Brier 0.0481  P@50 96%  w_text 1.00
+  fold 17 (repeat 4)  AUC 0.9606  AP 0.8859  Brier 0.0618  P@50 88%  w_text 1.00
+  fold 18 (repeat 4)  AUC 0.9611  AP 0.9273  Brier 0.0556  P@50 100%  w_text 1.00
+  fold 19 (repeat 4)  AUC 0.9714  AP 0.9190  Brier 0.0533  P@50 94%  w_text 1.00
+  fold 20 (repeat 4)  AUC 0.9768  AP 0.9351  Brier 0.0536  P@50 100%  w_text 1.00
+  fold 21 (repeat 5)  AUC 0.9808  AP 0.9450  Brier 0.0418  P@50 98%  w_text 1.00
+  fold 22 (repeat 5)  AUC 0.9693  AP 0.9197  Brier 0.0544  P@50 94%  w_text 1.00
+  fold 23 (repeat 5)  AUC 0.9637  AP 0.8892  Brier 0.0635  P@50 92%  w_text 1.00
+  fold 24 (repeat 5)  AUC 0.9613  AP 0.9139  Brier 0.0618  P@50 96%  w_text 1.00
+  fold 25 (repeat 5)  AUC 0.9766  AP 0.9479  Brier 0.0499  P@50 100%  w_text 1.00
+
+Rank average (Borda)
+--------------------
+  fold  1 (repeat 1)  AUC 0.9721  AP 0.9127  Brier 0.1752  P@50 94%  w_text 1.00
+  fold  2 (repeat 1)  AUC 0.9634  AP 0.9082  Brier 0.1522  P@50 96%  w_text 1.00
+  fold  3 (repeat 1)  AUC 0.9716  AP 0.9096  Brier 0.1629  P@50 96%  w_text 1.00
+  fold  4 (repeat 1)  AUC 0.9662  AP 0.9186  Brier 0.1651  P@50 92%  w_text 1.00
+  fold  5 (repeat 1)  AUC 0.9770  AP 0.9462  Brier 0.1517  P@50 98%  w_text 1.00
+  fold  6 (repeat 2)  AUC 0.9681  AP 0.9263  Brier 0.1531  P@50 98%  w_text 1.00
+  fold  7 (repeat 2)  AUC 0.9673  AP 0.9214  Brier 0.1653  P@50 98%  w_text 1.00
+  fold  8 (repeat 2)  AUC 0.9738  AP 0.9232  Brier 0.1628  P@50 96%  w_text 1.00
+  fold  9 (repeat 2)  AUC 0.9573  AP 0.8806  Brier 0.1623  P@50 94%  w_text 1.00
+  fold 10 (repeat 2)  AUC 0.9804  AP 0.9411  Brier 0.1639  P@50 96%  w_text 1.00
+  fold 11 (repeat 3)  AUC 0.9741  AP 0.9436  Brier 0.1694  P@50 98%  w_text 1.00
+  fold 12 (repeat 3)  AUC 0.9707  AP 0.9150  Brier 0.1507  P@50 92%  w_text 1.00
+  fold 13 (repeat 3)  AUC 0.9651  AP 0.9138  Brier 0.1674  P@50 94%  w_text 1.00
+  fold 14 (repeat 3)  AUC 0.9626  AP 0.8691  Brier 0.1621  P@50 88%  w_text 1.00
+  fold 15 (repeat 3)  AUC 0.9755  AP 0.9435  Brier 0.1577  P@50 98%  w_text 1.00
+  fold 16 (repeat 4)  AUC 0.9770  AP 0.9367  Brier 0.1576  P@50 96%  w_text 1.00
+  fold 17 (repeat 4)  AUC 0.9606  AP 0.8854  Brier 0.1635  P@50 88%  w_text 1.00
+  fold 18 (repeat 4)  AUC 0.9580  AP 0.9194  Brier 0.1671  P@50 98%  w_text 0.95
+  fold 19 (repeat 4)  AUC 0.9713  AP 0.9179  Brier 0.1639  P@50 94%  w_text 1.00
+  fold 20 (repeat 4)  AUC 0.9769  AP 0.9350  Brier 0.1558  P@50 100%  w_text 1.00
+  fold 21 (repeat 5)  AUC 0.9807  AP 0.9441  Brier 0.1639  P@50 98%  w_text 1.00
+  fold 22 (repeat 5)  AUC 0.9693  AP 0.9185  Brier 0.1531  P@50 94%  w_text 1.00
+  fold 23 (repeat 5)  AUC 0.9636  AP 0.8879  Brier 0.1803  P@50 92%  w_text 1.00
+  fold 24 (repeat 5)  AUC 0.9614  AP 0.9136  Brier 0.1663  P@50 96%  w_text 1.00
+  fold 25 (repeat 5)  AUC 0.9765  AP 0.9474  Brier 0.1433  P@50 100%  w_text 1.00
+
+Calibrated average (Platt)
+--------------------------
+  fold  1 (repeat 1)  AUC 0.9543  AP 0.8502  Brier 0.0809  P@50 90%
+  fold  2 (repeat 1)  AUC 0.9525  AP 0.8696  Brier 0.0929  P@50 94%
+  fold  3 (repeat 1)  AUC 0.9637  AP 0.8838  Brier 0.0837  P@50 94%
+  fold  4 (repeat 1)  AUC 0.9627  AP 0.9105  Brier 0.0888  P@50 94%
+  fold  5 (repeat 1)  AUC 0.9729  AP 0.9428  Brier 0.0855  P@50 98%
+  fold  6 (repeat 2)  AUC 0.9617  AP 0.9165  Brier 0.0896  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9546  AP 0.9133  Brier 0.0914  P@50 98%
+  fold  8 (repeat 2)  AUC 0.9641  AP 0.8691  Brier 0.0782  P@50 92%
+  fold  9 (repeat 2)  AUC 0.9493  AP 0.8421  Brier 0.0870  P@50 90%
+  fold 10 (repeat 2)  AUC 0.9768  AP 0.9282  Brier 0.0861  P@50 94%
+  fold 11 (repeat 3)  AUC 0.9646  AP 0.8886  Brier 0.0908  P@50 94%
+  fold 12 (repeat 3)  AUC 0.9685  AP 0.9141  Brier 0.0834  P@50 92%
+  fold 13 (repeat 3)  AUC 0.9550  AP 0.9051  Brier 0.0947  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9575  AP 0.8721  Brier 0.0763  P@50 90%
+  fold 15 (repeat 3)  AUC 0.9618  AP 0.8915  Brier 0.0860  P@50 96%
+  fold 16 (repeat 4)  AUC 0.9749  AP 0.9326  Brier 0.0787  P@50 98%
+  fold 17 (repeat 4)  AUC 0.9542  AP 0.8934  Brier 0.0916  P@50 90%
+  fold 18 (repeat 4)  AUC 0.9439  AP 0.8772  Brier 0.0904  P@50 98%
+  fold 19 (repeat 4)  AUC 0.9611  AP 0.8809  Brier 0.0885  P@50 92%
+  fold 20 (repeat 4)  AUC 0.9718  AP 0.8981  Brier 0.0817  P@50 96%
+  fold 21 (repeat 5)  AUC 0.9683  AP 0.9047  Brier 0.0778  P@50 96%
+  fold 22 (repeat 5)  AUC 0.9626  AP 0.8771  Brier 0.0804  P@50 94%
+  fold 23 (repeat 5)  AUC 0.9628  AP 0.8921  Brier 0.0897  P@50 92%
+  fold 24 (repeat 5)  AUC 0.9496  AP 0.8799  Brier 0.0930  P@50 92%
+  fold 25 (repeat 5)  AUC 0.9624  AP 0.9316  Brier 0.0900  P@50 100%
+
+Calibrated average (isotonic)
+-----------------------------
+  fold  1 (repeat 1)  AUC 0.9349  AP 0.8676  Brier 0.0781  P@50 90%
+  fold  2 (repeat 1)  AUC 0.9458  AP 0.8731  Brier 0.0906  P@50 94%
+  fold  3 (repeat 1)  AUC 0.9595  AP 0.8935  Brier 0.0789  P@50 92%
+  fold  4 (repeat 1)  AUC 0.9604  AP 0.8964  Brier 0.0847  P@50 92%
+  fold  5 (repeat 1)  AUC 0.9701  AP 0.9359  Brier 0.0827  P@50 96%
+  fold  6 (repeat 2)  AUC 0.9476  AP 0.8978  Brier 0.0866  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9511  AP 0.9148  Brier 0.0871  P@50 98%
+  fold  8 (repeat 2)  AUC 0.9658  AP 0.8862  Brier 0.0751  P@50 90%
+  fold  9 (repeat 2)  AUC 0.9442  AP 0.8590  Brier 0.0861  P@50 90%
+  fold 10 (repeat 2)  AUC 0.9710  AP 0.9146  Brier 0.0819  P@50 94%
+  fold 11 (repeat 3)  AUC 0.9634  AP 0.8968  Brier 0.0869  P@50 92%
+  fold 12 (repeat 3)  AUC 0.9666  AP 0.9115  Brier 0.0802  P@50 94%
+  fold 13 (repeat 3)  AUC 0.9383  AP 0.8844  Brier 0.0925  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9460  AP 0.8482  Brier 0.0770  P@50 84%
+  fold 15 (repeat 3)  AUC 0.9539  AP 0.9035  Brier 0.0823  P@50 94%
+  fold 16 (repeat 4)  AUC 0.9672  AP 0.9213  Brier 0.0758  P@50 96%
+  fold 17 (repeat 4)  AUC 0.9519  AP 0.8652  Brier 0.0901  P@50 90%
+  fold 18 (repeat 4)  AUC 0.9362  AP 0.8874  Brier 0.0888  P@50 96%
+  fold 19 (repeat 4)  AUC 0.9520  AP 0.8645  Brier 0.0876  P@50 90%
+  fold 20 (repeat 4)  AUC 0.9643  AP 0.9020  Brier 0.0788  P@50 94%
+  fold 21 (repeat 5)  AUC 0.9642  AP 0.9185  Brier 0.0752  P@50 96%
+  fold 22 (repeat 5)  AUC 0.9621  AP 0.8859  Brier 0.0769  P@50 92%
+  fold 23 (repeat 5)  AUC 0.9475  AP 0.8570  Brier 0.0878  P@50 88%
+  fold 24 (repeat 5)  AUC 0.9362  AP 0.8764  Brier 0.0906  P@50 90%
+  fold 25 (repeat 5)  AUC 0.9609  AP 0.9369  Brier 0.0850  P@50 100%
+
+Stacking (logistic)
+-------------------
+  fold  1 (repeat 1)  AUC 0.9720  AP 0.9131  Brier 0.0488  P@50 94%
+  fold  2 (repeat 1)  AUC 0.9635  AP 0.9101  Brier 0.0613  P@50 96%
+  fold  3 (repeat 1)  AUC 0.9715  AP 0.9095  Brier 0.0534  P@50 94%
+  fold  4 (repeat 1)  AUC 0.9650  AP 0.9171  Brier 0.0624  P@50 92%
+  fold  5 (repeat 1)  AUC 0.9771  AP 0.9464  Brier 0.0488  P@50 98%
+  fold  6 (repeat 2)  AUC 0.9684  AP 0.9269  Brier 0.0569  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9674  AP 0.9213  Brier 0.0565  P@50 96%
+  fold  8 (repeat 2)  AUC 0.9742  AP 0.9236  Brier 0.0507  P@50 96%
+  fold  9 (repeat 2)  AUC 0.9574  AP 0.8813  Brier 0.0611  P@50 94%
+  fold 10 (repeat 2)  AUC 0.9797  AP 0.9400  Brier 0.0499  P@50 96%
+  fold 11 (repeat 3)  AUC 0.9744  AP 0.9450  Brier 0.0533  P@50 98%
+  fold 12 (repeat 3)  AUC 0.9702  AP 0.9124  Brier 0.0549  P@50 92%
+  fold 13 (repeat 3)  AUC 0.9649  AP 0.9133  Brier 0.0622  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9626  AP 0.8685  Brier 0.0577  P@50 86%
+  fold 15 (repeat 3)  AUC 0.9755  AP 0.9436  Brier 0.0470  P@50 98%
+  fold 16 (repeat 4)  AUC 0.9765  AP 0.9349  Brier 0.0490  P@50 96%
+  fold 17 (repeat 4)  AUC 0.9603  AP 0.8826  Brier 0.0627  P@50 88%
+  fold 18 (repeat 4)  AUC 0.9610  AP 0.9270  Brier 0.0562  P@50 100%
+  fold 19 (repeat 4)  AUC 0.9712  AP 0.9188  Brier 0.0539  P@50 94%
+  fold 20 (repeat 4)  AUC 0.9766  AP 0.9344  Brier 0.0530  P@50 100%
+  fold 21 (repeat 5)  AUC 0.9808  AP 0.9446  Brier 0.0428  P@50 98%
+  fold 22 (repeat 5)  AUC 0.9693  AP 0.9198  Brier 0.0546  P@50 94%
+  fold 23 (repeat 5)  AUC 0.9631  AP 0.8864  Brier 0.0648  P@50 92%
+  fold 24 (repeat 5)  AUC 0.9616  AP 0.9143  Brier 0.0620  P@50 96%
+  fold 25 (repeat 5)  AUC 0.9764  AP 0.9473  Brier 0.0506  P@50 98%
+
+Stacking (logistic + interaction)
+---------------------------------
+  fold  1 (repeat 1)  AUC 0.9733  AP 0.9165  Brier 0.0489  P@50 94%
+  fold  2 (repeat 1)  AUC 0.9637  AP 0.9090  Brier 0.0616  P@50 94%
+  fold  3 (repeat 1)  AUC 0.9719  AP 0.9129  Brier 0.0534  P@50 96%
+  fold  4 (repeat 1)  AUC 0.9650  AP 0.9176  Brier 0.0619  P@50 92%
+  fold  5 (repeat 1)  AUC 0.9771  AP 0.9463  Brier 0.0487  P@50 98%
+  fold  6 (repeat 2)  AUC 0.9695  AP 0.9284  Brier 0.0565  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9679  AP 0.9226  Brier 0.0562  P@50 98%
+  fold  8 (repeat 2)  AUC 0.9738  AP 0.9244  Brier 0.0510  P@50 96%
+  fold  9 (repeat 2)  AUC 0.9577  AP 0.8878  Brier 0.0616  P@50 92%
+  fold 10 (repeat 2)  AUC 0.9800  AP 0.9403  Brier 0.0497  P@50 96%
+  fold 11 (repeat 3)  AUC 0.9723  AP 0.9399  Brier 0.0547  P@50 98%
+  fold 12 (repeat 3)  AUC 0.9705  AP 0.9146  Brier 0.0545  P@50 94%
+  fold 13 (repeat 3)  AUC 0.9654  AP 0.9144  Brier 0.0618  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9634  AP 0.8752  Brier 0.0574  P@50 88%
+  fold 15 (repeat 3)  AUC 0.9757  AP 0.9433  Brier 0.0472  P@50 98%
+  fold 16 (repeat 4)  AUC 0.9766  AP 0.9356  Brier 0.0486  P@50 96%
+  fold 17 (repeat 4)  AUC 0.9607  AP 0.8855  Brier 0.0624  P@50 88%
+  fold 18 (repeat 4)  AUC 0.9611  AP 0.9263  Brier 0.0564  P@50 100%
+  fold 19 (repeat 4)  AUC 0.9717  AP 0.9167  Brier 0.0541  P@50 94%
+  fold 20 (repeat 4)  AUC 0.9764  AP 0.9339  Brier 0.0536  P@50 98%
+  fold 21 (repeat 5)  AUC 0.9815  AP 0.9464  Brier 0.0428  P@50 98%
+  fold 22 (repeat 5)  AUC 0.9684  AP 0.9162  Brier 0.0550  P@50 96%
+  fold 23 (repeat 5)  AUC 0.9638  AP 0.8917  Brier 0.0644  P@50 92%
+  fold 24 (repeat 5)  AUC 0.9620  AP 0.9143  Brier 0.0618  P@50 96%
+  fold 25 (repeat 5)  AUC 0.9770  AP 0.9487  Brier 0.0504  P@50 100%
+
+Stacking (gradient boosting)
+----------------------------
+  fold  1 (repeat 1)  AUC 0.9602  AP 0.9019  Brier 0.0489  P@50 94%
+  fold  2 (repeat 1)  AUC 0.9618  AP 0.9013  Brier 0.0637  P@50 96%
+  fold  3 (repeat 1)  AUC 0.9735  AP 0.9177  Brier 0.0530  P@50 94%
+  fold  4 (repeat 1)  AUC 0.9662  AP 0.8993  Brier 0.0611  P@50 92%
+  fold  5 (repeat 1)  AUC 0.9763  AP 0.9408  Brier 0.0504  P@50 98%
+  fold  6 (repeat 2)  AUC 0.9707  AP 0.9293  Brier 0.0580  P@50 98%
+  fold  7 (repeat 2)  AUC 0.9711  AP 0.9304  Brier 0.0532  P@50 96%
+  fold  8 (repeat 2)  AUC 0.9693  AP 0.9043  Brier 0.0485  P@50 94%
+  fold  9 (repeat 2)  AUC 0.9556  AP 0.8753  Brier 0.0645  P@50 92%
+  fold 10 (repeat 2)  AUC 0.9754  AP 0.9255  Brier 0.0530  P@50 96%
+  fold 11 (repeat 3)  AUC 0.9703  AP 0.9312  Brier 0.0588  P@50 98%
+  fold 12 (repeat 3)  AUC 0.9697  AP 0.9145  Brier 0.0558  P@50 92%
+  fold 13 (repeat 3)  AUC 0.9645  AP 0.9096  Brier 0.0638  P@50 94%
+  fold 14 (repeat 3)  AUC 0.9541  AP 0.8391  Brier 0.0634  P@50 86%
+  fold 15 (repeat 3)  AUC 0.9747  AP 0.9378  Brier 0.0466  P@50 98%
+  fold 16 (repeat 4)  AUC 0.9740  AP 0.9282  Brier 0.0520  P@50 96%
+  fold 17 (repeat 4)  AUC 0.9593  AP 0.8623  Brier 0.0639  P@50 88%
+  fold 18 (repeat 4)  AUC 0.9577  AP 0.9174  Brier 0.0574  P@50 98%
+  fold 19 (repeat 4)  AUC 0.9658  AP 0.8958  Brier 0.0578  P@50 94%
+  fold 20 (repeat 4)  AUC 0.9689  AP 0.9101  Brier 0.0585  P@50 96%
+  fold 21 (repeat 5)  AUC 0.9779  AP 0.9371  Brier 0.0439  P@50 94%
+  fold 22 (repeat 5)  AUC 0.9659  AP 0.9032  Brier 0.0551  P@50 96%
+  fold 23 (repeat 5)  AUC 0.9571  AP 0.8636  Brier 0.0680  P@50 88%
+  fold 24 (repeat 5)  AUC 0.9601  AP 0.9091  Brier 0.0635  P@50 96%
+  fold 25 (repeat 5)  AUC 0.9727  AP 0.9463  Brier 0.0481  P@50 98%
+
+Max (OR logic)
+--------------
+  fold  1 (repeat 1)  AUC 0.9062  AP 0.8103  Brier 0.1052  P@50 76%
+  fold  2 (repeat 1)  AUC 0.9277  AP 0.8560  Brier 0.0897  P@50 92%
+  fold  3 (repeat 1)  AUC 0.9349  AP 0.8310  Brier 0.0972  P@50 80%
+  fold  4 (repeat 1)  AUC 0.9458  AP 0.8734  Brier 0.0962  P@50 88%
+  fold  5 (repeat 1)  AUC 0.9493  AP 0.9030  Brier 0.0810  P@50 94%
+  fold  6 (repeat 2)  AUC 0.9296  AP 0.8740  Brier 0.0883  P@50 90%
+  fold  7 (repeat 2)  AUC 0.9234  AP 0.8608  Brier 0.0930  P@50 90%
+  fold  8 (repeat 2)  AUC 0.9495  AP 0.8635  Brier 0.0997  P@50 84%
+  fold  9 (repeat 2)  AUC 0.9174  AP 0.8061  Brier 0.1040  P@50 80%
+  fold 10 (repeat 2)  AUC 0.9556  AP 0.8862  Brier 0.0850  P@50 90%
+  fold 11 (repeat 3)  AUC 0.9452  AP 0.8772  Brier 0.0992  P@50 90%
+  fold 12 (repeat 3)  AUC 0.9451  AP 0.8673  Brier 0.0936  P@50 86%
+  fold 13 (repeat 3)  AUC 0.9240  AP 0.8549  Brier 0.0916  P@50 88%
+  fold 14 (repeat 3)  AUC 0.9291  AP 0.8074  Brier 0.0960  P@50 82%
+  fold 15 (repeat 3)  AUC 0.9240  AP 0.8593  Brier 0.0896  P@50 88%
+  fold 16 (repeat 4)  AUC 0.9446  AP 0.8785  Brier 0.0878  P@50 88%
+  fold 17 (repeat 4)  AUC 0.9273  AP 0.8224  Brier 0.1051  P@50 86%
+  fold 18 (repeat 4)  AUC 0.9180  AP 0.8555  Brier 0.0996  P@50 86%
+  fold 19 (repeat 4)  AUC 0.9289  AP 0.8416  Brier 0.0924  P@50 82%
+  fold 20 (repeat 4)  AUC 0.9472  AP 0.8840  Brier 0.0858  P@50 90%
+  fold 21 (repeat 5)  AUC 0.9421  AP 0.8572  Brier 0.0857  P@50 80%
+  fold 22 (repeat 5)  AUC 0.9508  AP 0.8728  Brier 0.0864  P@50 84%
+  fold 23 (repeat 5)  AUC 0.9354  AP 0.8508  Brier 0.0938  P@50 90%
+  fold 24 (repeat 5)  AUC 0.9093  AP 0.8321  Brier 0.1082  P@50 86%
+  fold 25 (repeat 5)  AUC 0.9294  AP 0.8626  Brier 0.0953  P@50 88%
+
+Geometric mean (AND logic)
+--------------------------
+  fold  1 (repeat 1)  AUC 0.9466  AP 0.7888  Brier 0.0911  P@50 78%
+  fold  2 (repeat 1)  AUC 0.9494  AP 0.8235  Brier 0.1114  P@50 86%
+  fold  3 (repeat 1)  AUC 0.9566  AP 0.8450  Brier 0.0929  P@50 84%
+  fold  4 (repeat 1)  AUC 0.9558  AP 0.8805  Brier 0.1022  P@50 90%
+  fold  5 (repeat 1)  AUC 0.9682  AP 0.9109  Brier 0.1021  P@50 90%
+  fold  6 (repeat 2)  AUC 0.9577  AP 0.8989  Brier 0.1043  P@50 94%
+  fold  7 (repeat 2)  AUC 0.9507  AP 0.8693  Brier 0.1055  P@50 86%
+  fold  8 (repeat 2)  AUC 0.9566  AP 0.8280  Brier 0.0912  P@50 82%
+  fold  9 (repeat 2)  AUC 0.9410  AP 0.7828  Brier 0.1008  P@50 82%
+  fold 10 (repeat 2)  AUC 0.9638  AP 0.8671  Brier 0.0984  P@50 86%
+  fold 11 (repeat 3)  AUC 0.9512  AP 0.8208  Brier 0.1081  P@50 88%
+  fold 12 (repeat 3)  AUC 0.9623  AP 0.8870  Brier 0.0947  P@50 92%
+  fold 13 (repeat 3)  AUC 0.9539  AP 0.8850  Brier 0.1077  P@50 90%
+  fold 14 (repeat 3)  AUC 0.9482  AP 0.8192  Brier 0.0845  P@50 78%
+  fold 15 (repeat 3)  AUC 0.9575  AP 0.8496  Brier 0.1044  P@50 88%
+  fold 16 (repeat 4)  AUC 0.9665  AP 0.9021  Brier 0.0884  P@50 86%
+  fold 17 (repeat 4)  AUC 0.9535  AP 0.8833  Brier 0.1057  P@50 90%
+  fold 18 (repeat 4)  AUC 0.9360  AP 0.8160  Brier 0.1099  P@50 84%
+  fold 19 (repeat 4)  AUC 0.9517  AP 0.8198  Brier 0.1048  P@50 84%
+  fold 20 (repeat 4)  AUC 0.9649  AP 0.8406  Brier 0.0920  P@50 90%
+  fold 21 (repeat 5)  AUC 0.9635  AP 0.8637  Brier 0.0909  P@50 88%
+  fold 22 (repeat 5)  AUC 0.9532  AP 0.8184  Brier 0.0912  P@50 86%
+  fold 23 (repeat 5)  AUC 0.9501  AP 0.8543  Brier 0.1058  P@50 84%
+  fold 24 (repeat 5)  AUC 0.9456  AP 0.8423  Brier 0.1062  P@50 88%
+  fold 25 (repeat 5)  AUC 0.9668  AP 0.9146  Brier 0.1057  P@50 94%
+
+Noisy-OR
+--------
+  fold  1 (repeat 1)  AUC 0.9253  AP 0.8190  Brier 0.1122  P@50 80%
+  fold  2 (repeat 1)  AUC 0.9378  AP 0.8618  Brier 0.0930  P@50 90%
+  fold  3 (repeat 1)  AUC 0.9481  AP 0.8486  Brier 0.1030  P@50 86%
+  fold  4 (repeat 1)  AUC 0.9502  AP 0.8856  Brier 0.1033  P@50 90%
+  fold  5 (repeat 1)  AUC 0.9603  AP 0.9173  Brier 0.0832  P@50 94%
+  fold  6 (repeat 2)  AUC 0.9445  AP 0.8902  Brier 0.0916  P@50 94%
+  fold  7 (repeat 2)  AUC 0.9339  AP 0.8727  Brier 0.0981  P@50 90%
+  fold  8 (repeat 2)  AUC 0.9526  AP 0.8701  Brier 0.1071  P@50 86%
+  fold  9 (repeat 2)  AUC 0.9344  AP 0.8225  Brier 0.1091  P@50 80%
+  fold 10 (repeat 2)  AUC 0.9626  AP 0.8954  Brier 0.0897  P@50 92%
+  fold 11 (repeat 3)  AUC 0.9517  AP 0.8790  Brier 0.1045  P@50 90%
+  fold 12 (repeat 3)  AUC 0.9531  AP 0.8827  Brier 0.0999  P@50 92%
+  fold 13 (repeat 3)  AUC 0.9343  AP 0.8655  Brier 0.0947  P@50 90%
+  fold 14 (repeat 3)  AUC 0.9405  AP 0.8357  Brier 0.1035  P@50 82%
+  fold 15 (repeat 3)  AUC 0.9416  AP 0.8718  Brier 0.0931  P@50 88%
+  fold 16 (repeat 4)  AUC 0.9615  AP 0.8996  Brier 0.0920  P@50 92%
+  fold 17 (repeat 4)  AUC 0.9343  AP 0.8440  Brier 0.1089  P@50 88%
+  fold 18 (repeat 4)  AUC 0.9269  AP 0.8623  Brier 0.1072  P@50 88%
+  fold 19 (repeat 4)  AUC 0.9397  AP 0.8488  Brier 0.0982  P@50 86%
+  fold 20 (repeat 4)  AUC 0.9602  AP 0.8886  Brier 0.0901  P@50 90%
+  fold 21 (repeat 5)  AUC 0.9505  AP 0.8681  Brier 0.0919  P@50 82%
+  fold 22 (repeat 5)  AUC 0.9539  AP 0.8713  Brier 0.0940  P@50 86%
+  fold 23 (repeat 5)  AUC 0.9460  AP 0.8656  Brier 0.1001  P@50 90%
+  fold 24 (repeat 5)  AUC 0.9290  AP 0.8544  Brier 0.1126  P@50 90%
+  fold 25 (repeat 5)  AUC 0.9417  AP 0.8794  Brier 0.0962  P@50 90%
