@@ -1,0 +1,5 @@
+# configs/labels.yaml — keyword rules that decide whether a ticket is Orion-related,
+# its issue type, and its fix class.
+# AG3 fills this from _archive/configs_old/labels.yaml.
+# Do not edit by hand: every rule is referenced in ew/cases/labels.py.
+

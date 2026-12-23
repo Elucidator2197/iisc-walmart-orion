@@ -1,0 +1,5 @@
+# configs/frame.yaml — frame R1 construction settings: window, gap, label horizon,
+# healthy sample size and reference-day rules.
+# AG3 fills this from _archive/configs_old/splits.yaml and docs/PLAN.md section 2.5.
+# Do not edit by hand: every value is referenced in ew/cases/frame.py.
+

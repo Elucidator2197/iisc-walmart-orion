@@ -1,0 +1,4 @@
+# configs/data.yaml — data sources, cleaning rules and store paths.
+# AG3 fills this from _archive/configs_old/data.yaml and _archive/configs_old/fleet.yaml.
+# Do not edit by hand: every value is referenced in ew/data/ and ew/cases/.
+

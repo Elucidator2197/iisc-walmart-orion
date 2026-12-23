@@ -1,0 +1,24 @@
+# Explanation layer: knowledge graph, root-cause memory, importance and Shapley settings.
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  graph:
+    UNKNOWN: !set ['', None, Other, Unresolved / other, null]
+  importance: {N_REPEATS: 30, TOP: 15}
+  memory:
+    UNKNOWN_CAUSE: Unresolved / other
+    MIN_CLASS: 15
+    DEVICE_SCOPE: !set [Disk cleanup, Driver / patch update, Hardware replaced / repaired, Network fix, Restart / power
+        cycle, Software fix / reinstall]
+    DEFAULT_C:
+      kind: retrieval
+      spec: {sim: rf, leaf: 5}
+      k: 20
+      weighting: similarity
+    DEFAULT_B:
+      kind: hybrid
+      alpha: 0.5
+      tel_spec: {sim: rf, leaf: 5}
+      k: 20
+      weighting: similarity
+  shapley: {N_PERM: 128, N_BACKGROUND: 200, TOP: 3}

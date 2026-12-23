@@ -1,0 +1,50 @@
+# Telemetry features: the 15 daily metrics, the window statistics, extra Orion tables and device-profile attributes.
+core:
+  METRICS: [perf_score, cpu_util, cpu_kernel, cpu_queue, mem_util, mem_pressure, disk_pct, disk_free, uptime,
+            event_total, event_netlat, event_appcrash, event_mem, event_netoutage, crash_count]
+  BAD_LOW: !set [perf_score, disk_free]   # lower is worse; every other metric: higher is worse
+  METRIC_LABELS:
+    perf_score: !tuple ["Performance score", ""]
+    cpu_util: !tuple ["CPU utilization", "%"]
+    cpu_kernel: !tuple ["CPU kernel time", "%"]
+    cpu_queue: !tuple ["CPU queue length", ""]
+    mem_util: !tuple ["Memory utilization", "%"]
+    mem_pressure: !tuple ["Memory pressure", ""]
+    disk_pct: !tuple ["Disk used", "%"]
+    disk_free: !tuple ["Disk free", "GB"]
+    uptime: !tuple ["Uptime", "days"]
+    event_total: !tuple ["Performance events", "/day"]
+    event_netlat: !tuple ["Network latency events", "/day"]
+    event_appcrash: !tuple ["App-crash events", "/day"]
+    event_mem: !tuple ["Memory events", "/day"]
+    event_netoutage: !tuple ["Network outage events", "/day"]
+    crash_count: !tuple ["Application crashes", "/day"]
+  # Extra Orion tables. Locally they exist only for incident devices, so they may only be used where every compared
+  # row comes from that pull (root cause), never to separate incident devices from controls.
+  EXTRA_GROUPS:
+    "Performance categories": [cat_boot, cat_disk_latency, cat_logon, cat_system_crash, cat_wifi, cat_app_crash,
+                               cat_net_outage, cat_net_latency]
+    "System event log": [sys_storage_err, sys_whea, sys_unexpected_shutdown, sys_update_fail, sys_pnp_warn,
+                         sys_cpu_throttle, sys_acpi_err, sys_driver_critical, sys_errors_total]
+    "Disk hygiene / SMART": [hyg_disk_errors, hyg_smart_errors, hyg_bad_block_pct, hyg_noncompliant]
+    "Battery": [bat_health_pct, bat_cycles]
+    "Driver errors": [drv_errors]
+    "Application performance": [app_crashing_apps, app_max_mem]
+    "Top processes": [proc_max_kernel]
+    "Wi-Fi": [wifi_signal]
+  EXTRA_BAD_LOW: !set [bat_health_pct, wifi_signal]
+  STATS: !tuple [mean, min, max, std, first, last, delta, slope, cusum]
+  LEVEL_STATS: !set [mean, min, max, first, last]
+  TREND_STATS: !set [std, delta, slope, cusum]
+  QUANTILES: !tuple [5, 10, 20, 50, 80, 90, 95]
+  # Device profile (static attributes), target-encoded inside the predictor; on only if study 10 adopts it.
+  PROFILE_ATTRS: {profile_model: model, profile_manufacturer: manufacturer, profile_chassis: chassis_type,
+                  profile_os: operating_system}
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  features: {ONSET_DAYS: 3}
+  logs:
+    LEVELS: !set [Critical, Error, Warning]
+    SYS: system_events_daily_log
+    DET: event_details_daily_log

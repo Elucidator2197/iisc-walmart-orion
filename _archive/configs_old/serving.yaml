@@ -1,0 +1,71 @@
+# Product rules: alert budget, known-problem window and display thresholds.
+core:
+  # P2 (decision D2): product tiers are alert budgets - the top N new early warnings a day the team can review -
+  # because probability cut-offs left Critical empty and read ~100x too high for the fleet. Cumulative ranks among
+  # devices with no open or recent ticket; budgets from the T18 capacity curve (10 a day: sample precision 0.50).
+  ALERT_CAPACITY: [!tuple [High, 10], !tuple [Elevated, 50]]
+  # 23 Oct (Prompt 12, v6): the list design chosen on the folds (reports/v6/studies/list_design.json): a WEEKLY list of
+  # 50 new PCs published on Mondays (High = its top 10, Elevated = the next 40), read against device-health tickets in
+  # the next 14 days: best precision (2.5%, lift ~31x) with a median warning of >= 3 days (6 days). A daily list of 50
+  # gave 1.7% with 49 false alarms a day. The daily scorer still scores every PC every day; tiers follow the Monday rank.
+  LIST_CADENCE: weekly
+  LIST_DAY: Monday
+  LIST_HORIZON_DAYS: 14
+  # P4: devices with an open or recent ticket are already known to the service desk; they are listed separately
+  # (when they score at least the last Elevated device) and do not use the budget.
+  KNOWN_PROBLEM: Known problem
+  KNOWN_STATES: !tuple [Open ticket, Recent ticket]
+  # V6 known-problem window: any ticket opened in this many calendar days up to and including the scoring day.
+  RECENT_TICKET_DAYS: 14
+  # Ticket states that count as open.
+  ACTIVE_STATES: !set [New, Assigned, Work in Progress, Pending, On Hold]
+  # P3: an alert is labelled "Disk / Storage" only when disk used >= this. Among device-health tickets: W35+W36
+  # precision 0.38 / recall 0.57, W37 0.54 / 0.70 (base rate 6%); the 80th-percentile disk symptom fired on 81%.
+  DISK_FULL_PCT: 90
+  # 22 Oct: which model version the dashboard and the API show (v5 = models/v5 + reports/v5; v4 = artifacts/).
+  # Env override: ORION_SERVING_VERSION. src/orion_ew/serving/version.py.
+  # 23 Oct: v5.1 (store PCs only) served: its clean fold mean 0.6535 beats the v4 settings on the same folds (0.6518); reports/v5.1/serving_decision.json.
+  # 23 Oct (later): v5.3 served: clean fold mean 0.6566 vs v5.1 0.6535; reports/v5.3/serving_decision.json.
+  # 23 Oct (Prompt 12): v6 served - the uniform-fleet model, frozen in models/v6/ (fold mean 0.7638).
+  SERVING_VERSION: v6
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  api:
+    DATE: !regex
+      pattern: |-
+        ^\d{4}-\d{2}-\d{2}$
+      flags: 0
+    KEY: !regex
+      pattern: |-
+        ^dev_[0-9a-f]{12}$
+      flags: 0
+    NUMBER: !regex
+      pattern: |-
+        ^[A-Z]{2,5}\d{5,12}$
+      flags: 0
+    TIERS: !set [Elevated, High, Known problem]
+    ALERT_COLS: [rank, device_key, tier, risk, status, likely_issue, likely_fix, action, symptoms, pattern, root_cause,
+      root_cause_conf, coverage_days, model, chassis_type, operating_system]
+  feedback:
+    VERDICTS: [Confirmed issue, False alarm, Already fixed, Needs follow-up]
+    LEARNABLE: {Confirmed issue: 1, False alarm: 0}
+    TRAINED: !set [Confirmed issue]
+  pipeline:
+    STEPS: [ingest, labels, features, model, graph, memory, predict, vectordb, triage, shapley, monitoring, card]
+  predict:
+    EVIDENCE: [disk_pct_last, disk_pct_slope, disk_free_last, mem_util_mean, cpu_util_mean, crash_count_mean, event_total_mean,
+      perf_score_last, uptime_last]
+    DEVICE_COLS: [model, manufacturer, chassis_type, operating_system, country, ram_gb]
+    ACTIONS: {Disk cleanup: 'Free disk space remotely (temp files, caches, old profiles) before the drive fills.', Restart / power cycle: Schedule
+        a remote restart; check pending updates and uptime., Hardware replaced / repaired: Run hardware diagnostics; prepare
+        a replacement or depot swap., Reimage / rebuild: Plan a reimage with the user; back up the profile first., Driver / patch update: Push
+        pending driver / BIOS / OS patches., Software fix / reinstall: Repair or reinstall the crashing application., Network fix: 'Check
+        NIC, cabling and wireless signal quality.', Auto-cleared / monitoring: Watch closely; the condition has self-cleared
+        before., Access / account fix: Check account / password / VPN credential status before dispatching., User guidance / no fault: 'Contact
+        the user first - past look-alikes needed guidance, not a fix.', Known problem / workaround: Check open problem records
+        - past look-alikes were a known issue.}
+    ISSUE_ACTIONS: {Disk / Storage: Free disk space remotely before the drive fills., Crash / Freeze: Review crash logs;
+        update or repair the failing application., Performance / Slowness: 'Check top processes, memory pressure and pending
+        restarts.', Boot / Power: Check battery / power health and schedule a restart., Hardware Fault: Run hardware diagnostics
+        and check peripherals / drivers.}

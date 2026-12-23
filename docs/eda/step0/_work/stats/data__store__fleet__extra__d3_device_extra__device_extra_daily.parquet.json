@@ -1,0 +1,194 @@
+{
+ "id": "data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet",
+ "rows": 88635583,
+ "profiled_rows": 4425374,
+ "sample": "PC sample: rows of every PC whose hashed normalised `pc_key` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 42,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "network_gateway"
+ ],
+ "date_summary": {
+  "date": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 88635583,
+   "rows_nonnull": 88635583,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 331139,
+   "median_rows_week": 2336089,
+   "max_rows_week": 2385452,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 88635583,
+   "rows_nonnull": 88635583,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 331139,
+   "median_rows_week": 2336089,
+   "max_rows_week": 2385452,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per pc_key + date (day) (all 4,425,374 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 4425374,
+   "distinct": 22414,
+   "surplus": 4402960,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 4425374,
+   "distinct": 4425374,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 4425374,
+   "distinct": 4425374,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 4425374,
+   "distinct": 28575,
+   "surplus": 4396799,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + date (day)",
+   "rows_tested": 4425374,
+   "distinct": 4425374,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + day (day)",
+   "rows_tested": 4425374,
+   "distinct": 4425374,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_gateway",
+   "rows_tested": 4425134,
+   "distinct": 53078,
+   "surplus": 4372056,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "network_gateway + date (day)",
+   "rows_tested": 4425134,
+   "distinct": 2220502,
+   "surplus": 2204632,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_gateway + day (day)",
+   "rows_tested": 4425134,
+   "distinct": 2220502,
+   "surplus": 2204632,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 88635583,
+   "files": 39,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 449060
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 88635583
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  },
+  {
+   "a": "tpm_ready",
+   "b": "tpm_activated",
+   "rows_differ": 294
+  },
+  {
+   "a": "tpm_ready",
+   "b": "tpm_enabled",
+   "rows_differ": 294
+  },
+  {
+   "a": "tpm_ready",
+   "b": "tpm_present",
+   "rows_differ": 287
+  }
+ ],
+ "odd": [
+  "`serial`: 0.0% blank strings (not null)",
+  "`cpu_total_cores`: stored as text but 100.0% of sampled values are numbers",
+  "`ram_slots_unused`: stored as text but 100.0% of sampled values are numbers",
+  "`ram_slots_used`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_speed`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_logical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`ram_max_capacity_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_physical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`date` and `day` are identical in every row",
+  "`tpm_ready` and `tpm_activated` are identical in the sample but differ in 294 rows",
+  "`tpm_ready` and `tpm_enabled` are identical in the sample but differ in 294 rows",
+  "`tpm_ready` and `tpm_present` are identical in the sample but differ in 287 rows"
+ ],
+ "notes": [
+  "file read with the fallback reader (mixed-type columns cast to text per file); first error was: ConversionException: Conversion Error: Error while reading file \"<project>/data/store/fleet/extra/d3_device_extra__device_extra_daily/2026-W06.parquet\": failed to cast column \"cpu_system_type\" from type VARCHAR to JSON: : Malformed JSON at byte 0 of input: unexpected character.  Input: \"x64-based pc\"\n\nIn file \"<project>/data/store/fleet/extra/d3_device_extra__device_extra_daily/2026-W06.parquet\" the column \"cpu_system_type\" has type VARCHAR, but we ar",
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `pc_key` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "pc_key",
+  "computer_id",
+  "serial",
+  "provisioning_method",
+  "ad_primary_user",
+  "network_gateway"
+ ],
+ "seconds": 58.5
+}

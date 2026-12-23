@@ -1,0 +1,69 @@
+# Model settings. Defaults below are overridden by artifacts/tuned_params.json (written by run_tuning.py) unless
+# ORION_IGNORE_TUNED is set, so production runs with the settings the tuning studies chose.
+core:
+  PREDICTOR:
+    algorithm: Random Forest
+    params: {clf__n_estimators: 400, clf__max_depth: 20, clf__max_features: sqrt, clf__min_samples_leaf: 5,
+             clf__class_weight: balanced}
+  # P12: more trees only average away split randomness (retrain-noise SD 0.005 -> 0.002, same mean AUC). Production
+  # only; tuning studies keep their grids (they set ORION_IGNORE_TUNED and compare like with like).
+  STABLE_TREES: 2000
+  TEXT_MODEL_CFG:
+    algorithm: Logistic Regression
+    params: {tfidf__ngram_range: [1, 2], tfidf__min_df: 1, tfidf__sublinear_tf: true, clf__C: 30,
+             clf__class_weight: balanced}
+  CALIBRATION: {method: none, tiers: cumulative}   # chosen by study 8
+  # Risk tiers set where validated precision on the unseen future week reaches these levels.
+  # Thesis studies only (calibration study Q2, backtest); the product uses serving.yaml ALERT_CAPACITY.
+  TIER_PRECISION: [!tuple [Critical, 0.80], !tuple [High, 0.60], !tuple [Elevated, 0.40]]
+  # Knowledge graph (explain layer); overridden by tuned_params.json kg.*
+  SYMPTOM_PCT: 90                 # symptom = beyond this percentile of the healthy fleet
+  MIN_PATTERN_SUPPORT: 30
+  KG_METHOD: pattern              # 'pattern' (mined rules) or 'cases' (nearest past cases)
+  PATTERN_SCORING: lift_log_support
+  KG_K: 15                        # neighbours for the case-based explainer
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  calibration:
+    EPS: 1.0e-06
+    INNER_FOLDS: 5
+    SIMPLICITY: [none, platt, logit, beta, histogram, isotonic, cv_sigmoid, cv_isotonic]
+    CUTOFF_METHODS:
+      cumulative: !tuple [Cumulative precision on training OOF (previous), Largest top-ranked set whose observed precision
+          reaches the target.]
+      wilson: !tuple [Wilson lower bound (90%), 'As above, but the precision''s 90% lower confidence bound must reach the
+          target - guards against small-sample luck at the top of the list.']
+      bootstrap: !tuple [Bootstrap median (200 resamples), Median of the cumulative-precision cut-off over 200 resamples
+          - removes the jitter of one sample.]
+      probability: !tuple [Calibrated probability >= target, Flag a device when ITS calibrated probability reaches the target
+          - each flagged device individually meets the bar.]
+      expected: !tuple [Expected precision on the scored population (label-free), 'Cut-off where the mean calibrated probability
+          of the flagged devices reaches the target, recomputed on every scoring run - adapts to the week''s risk mix without
+          labels.']
+  estimators:
+    CS: [0.03, 0.1, 0.3, 1, 3, 10, 30, 100]
+    MISSING_FAMILIES: {}
+    OPTIONAL_FAMILIES: !tuple [LightGBM, XGBoost]
+    TFIDF_GRID:
+      tfidf__ngram_range:
+      - !tuple [1, 1]
+      - !tuple [1, 2]
+      tfidf__min_df: [1, 3]
+      tfidf__sublinear_tf: [true, false]
+    HYPERPARAM_DOCS: {clf__C: 'Inverse regularisation: higher = fits training data harder.', clf__penalty: 'Regularisation
+        type (l1 = sparse, l2 = small weights).', clf__class_weight: Up-weight the rarer class., clf__loss: The error function
+        minimised., clf__alpha: Regularisation (linear) or smoothing (NB) strength., clf__n_neighbors: 'KNN: neighbours
+        that vote.', clf__weights: 'KNN: equal votes or closer-is-stronger.', clf__metric: 'KNN: distance measure.', clf__max_depth: Tree
+        depth limit (deeper = more complex)., clf__min_samples_leaf: Minimum samples per leaf (larger = smoother)., clf__criterion: Split
+        quality measure., clf__n_estimators: Number of trees., clf__max_features: Features considered per split., clf__learning_rate: Boosting
+        step size., clf__max_iter: Boosting iterations., clf__l2_regularization: Boosting leaf-value penalty., clf__num_leaves: 'LightGBM:
+        maximum leaves per tree (more = more complex).', clf__min_child_samples: 'LightGBM: minimum devices per leaf.',
+      clf__min_child_weight: 'XGBoost: minimum weight per leaf (larger = smoother).', clf__subsample: 'XGBoost: share of
+        devices sampled per tree.', clf__var_smoothing: NB variance smoothing., tfidf__ngram_range: 'Word n-grams used (1
+        = single words, 2 = adds two-word phrases).', tfidf__min_df: Ignore terms seen in fewer tickets than this., tfidf__sublinear_tf: Use
+        log term frequency so repeated words don't dominate.}
+  issue_type: {MIN_GAIN: 0.02}
+  model:
+    PRIMARY: hw
+    KS: !tuple [10, 25, 50, 100, 200]

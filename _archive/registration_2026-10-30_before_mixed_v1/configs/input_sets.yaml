@@ -1,0 +1,25 @@
+# configs/input_sets.yaml — the input sets of the DIRECT and MIXED architectures (direct_v1, 29 Oct 2026): a set is a list of input groups of the frame (frame_v3b).
+# Groups: PROFILE (type of PC, RAM, battery flag...), HISTORY (own ticket history before the alert day), CORE (13 telemetry readings x 9 summaries), EVENTS (event counts), NEW (the new reading tables and
+# change counts), PRESENCE (flags: which of the 100 most common drivers and applications are installed). Raw values only (no week standardisation) in direct_v1.
+A1: {groups: [PROFILE]}
+A2: {groups: [HISTORY]}
+A3: {groups: [CORE, EVENTS, NEW, PRESENCE, PROFILE]}
+A3r: {groups: [CORE, EVENTS, NEW, PROFILE], alias: A3_noPRES, note: "A3 without PRESENCE; the same set as the frame arm A3_noPRES"}
+A3_noNEW: {groups: [CORE, EVENTS, PRESENCE, PROFILE], note: "A3 without the NEW group; PRESENCE is kept (the issue_b2 arm of this name had no presence flags: they were inside NEW)"}
+A4: {groups: [CORE, EVENTS, NEW, PRESENCE, PROFILE, HISTORY]}
+A4_noPRES: {groups: [CORE, EVENTS, NEW, PROFILE, HISTORY], note: "A4 without PRESENCE"}
+
+# direct_daily_v1 step 0(a) (29 Oct 2026): A3r and A4 plus the profile flag "has a wireless reading in the window" (PROFILEW) and the 25 Wi-Fi inputs (WIFI), kept as an exception to the 90%-empty rule.
+# The Wi-Fi inputs keep their NaN in XGBoost (parts.classifier.params.native_missing_prefixes). Files: results/direct_daily_v1/weekly_extra/.
+A3r_wifi: {groups: [CORE, EVENTS, NEW, PROFILE, PROFILEW, WIFI], note: "A3r + wireless flag + Wi-Fi inputs"}
+A4_wifi: {groups: [CORE, EVENTS, NEW, PRESENCE, PROFILE, HISTORY, PROFILEW, WIFI], note: "A4 + wireless flag + Wi-Fi inputs"}
+
+# direct_daily_v1 (29 Oct 2026): the daily input sets. A3r and A4 are the sets above, with the same frame_v3b inputs computed for every alert day; RC = the recent-change inputs (group RC, daily only).
+# The Wi-Fi extras of step 0(a) are NOT part of them (they did not pass the decision rule).
+A3r_RC: {groups: [CORE, EVENTS, NEW, PROFILE, RC], note: "A3r + recent-change inputs (daily)"}
+A4_RC: {groups: [CORE, EVENTS, NEW, PRESENCE, PROFILE, HISTORY, RC], note: "A4 + recent-change inputs (daily)"}
+
+# mixed_v1 (30 Oct 2026): the MIXED architecture. FAMILIES = the 12 family scores of the robust z-score detectors (ew.mixed; configs/mixed_families.yaml), PROFILE and HISTORY are the frame groups.
+F1: {groups: [FAMILIES], note: "the 12 family scores"}
+F2: {groups: [FAMILIES, PROFILE], note: "F1 + PROFILE (compare A3r: the same PC-type inputs, the readings as family scores)"}
+F3: {groups: [FAMILIES, PROFILE, HISTORY], note: "F2 + HISTORY (compare A4)"}

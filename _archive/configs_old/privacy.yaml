@@ -1,0 +1,85 @@
+# Personal and identifying data in the data store (docs/DATA_CATALOG.md marks the same columns).
+#
+# For now every column is KEPT: the work runs only on this laptop. Nothing listed here may appear in a shared file
+# (docs, reports, review packs, exports): scripts/privacy_scan.py checks for the values of every column below, and
+# scripts/build_review_pack.py and scripts/export_clean_repo.py run the same check. At the end of the project one
+# cleanup step (not written yet; it must write new files, never edit raw) drops every column under `personal:` from
+# data/daily/ and data/tickets/ and re-checks.
+
+# People and contact details: dropped by the cleanup step.
+personal:
+  snow:
+    - caller_id
+    - opened_by
+    - assigned_to
+    - resolved_by
+    - closed_by
+    - reopened_by
+    - promoted_by
+    - proposed_by
+    - sys_created_by
+    - sys_updated_by
+    - u_on_behalf_of
+    - watch_list
+    - additional_assignee_list
+    - u_mi_manager
+    - u_business_sign_off_poc
+    - u_department_contact
+    - u_department_phone
+    - u_department_street
+    - u_department_zip
+    - u_department_city
+    - u_department_state
+    - u_callback_info
+    - u_conference_info
+    - comments            # journal text (who said what)
+    - work_notes          # journal text
+    - u_mim_notes
+    - user_input
+  orion:
+    device_daily_detail: [ad_primary_user, last_logged_in_user, device_ipv4_address, network_gateway,
+                          network_dns_server, fqdn, custom_tags]
+    dhcp_interface_daily_detail: [ip_address, dhcp_server]
+    wireless_network_daily_detail: [ip_address]
+    network_adapter_daily_detail: [mac_address]
+
+# Identifiers: kept for linking tickets to PCs; shown outside this laptop only as salted hashes (common/anonymise.py).
+identifiers:
+  snow: [number, sys_id, record_url, cmdb_ci, u_serial_number, parent_incident, problem_id, correlation_id,
+         correlation_display, rfc, u_request, u_requested_item, u_knowledge_id, caused_by]
+  orion: [computer_name, computer_id, host, serial_number, hardware_id]
+  derived: [host, linked_host, ci_host]      # store columns made from the identifiers above
+
+# Free text: may mention people, hostnames or ticket numbers. Kept (labels and text models read it); never quoted
+# verbatim in a shared file - only as anonymised patterns (digits and identifiers masked).
+free_text:
+  snow: [short_description, description, close_notes, u_steps_to_replicate, u_workaround, u_business_impact_statement,
+         u_possible_root_cause, cause]
+  orion: [message, event_evidence, status_message]
+
+# Files that never leave this laptop: never in an export, a review pack or a commit; the privacy scan skips them
+# (they hold cloud project / dataset names, internal URLs, the local user name, or data).
+never_share:
+  - configs/bigquery.yaml
+  - configs/servicenow.yaml
+  - configs/local.yaml
+  - .secrets/
+  - data/
+  - artifacts/
+  - models/
+  - runs/
+  - logs/
+
+# What scripts/privacy_scan.py reads by default (shared or shareable text).
+scan:
+  - README.md
+  - docs/**/*.md
+  - configs/*.yaml
+  - src/**/*.py
+  - research/**/*.py
+  - app/**/*.py
+  - scripts/*.py
+  - reports/**/*.md
+  - outputs/review_pack/*.md
+  - archive/README.md
+  - "*.md"

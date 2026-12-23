@@ -300,7 +300,7 @@ By role (`in` group):
 
 ## 4. What the sources hold that we never took
 
-269 of 380 Orion catalog columns were never pulled; 11 of 28 tables entirely. macOS logs: none in `data_oasis_orion_raw_vw` (the Windows event log holds no row for any of the 39,996 Macs). The columns with a clear use (written as exact queries into `docs/NEXT_DOWNLOADS.md`):
+269 of 380 Orion catalog columns were never pulled; 11 of 28 tables entirely. macOS logs: none in `<dataset>` (the Windows event log holds no row for any of the 39,996 Macs). The columns with a clear use (written as exact queries into `docs/NEXT_DOWNLOADS.md`):
 
 | table.column | what it holds | likely use | decision |
 |---|---|---|---|

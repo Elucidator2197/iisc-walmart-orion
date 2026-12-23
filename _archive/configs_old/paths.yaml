@@ -1,0 +1,102 @@
+# Every directory and file of the core pipeline. {NAME} is another entry; {HOME} is the project root, or $ORION_HOME
+# when set (e.g. the synthetic demo). Code, docs and the anonymisation salt always stay under the project root.
+# Module-level paths of individual modules are under `modules:` (same {NAME} rule; module sections are filled from
+# the entries above, so they see the same HOME).
+# Data layout switch: "store" = the one data store under DATA (raw/, daily/, tickets/, MANIFEST.csv; docs/DATA_CATALOG.md);
+# "legacy" = the readers' file choices and folder layout from before 14 Oct 2026 (data/monthly_pull/). Keep "store"
+# unless the store must be backed out (then also run scripts/move_raw_to_store.py --undo). Env override:
+# ORION_DATA_LAYOUT. The synthetic demo (ORION_HOME=demo) is written in the legacy layout.
+DATA_LAYOUT: store
+core:
+  DATA: "{HOME}/data"                 # THE data root: every reader finds raw pulls and data layers below it
+  RAW: "{DATA}/raw"                   # raw pulls by source/table/week, never changed (lossless gzip only)
+  DAILY: "{DATA}/daily"               # one row per PC per day: telemetry/<week>.parquet, extra/<table>/<week>.parquet
+  TICKETS_STORE: "{DATA}/tickets"     # <week>.parquet: every SNOW column, linked to PCs, labelled
+  INCOMING: "{DATA}/incoming"         # new pulls land here (old layout), then scripts/move_raw_to_store.py files them
+  DATA_MANIFEST: "{DATA}/MANIFEST.csv"
+  MONTHLY: "{DATA}/monthly_pull"      # legacy layout (DATA_LAYOUT: legacy)
+  ARTIFACTS: "{HOME}/artifacts"
+  OUTPUTS: "{HOME}/outputs"
+  TELEMETRY: "{ARTIFACTS}/telemetry.parquet"
+  TELEMETRY_EXTRA: "{ARTIFACTS}/telemetry_extra.parquet"
+  DEVICES: "{ARTIFACTS}/devices.parquet"
+  PROFILE_HISTORY: "{ARTIFACTS}/profile_history.parquet"   # V2: profile per device as of each day
+  # v4 Tier 3 (D1): fresh random devices never pulled before and with no SNOW ticket; evaluation only, never trained on.
+  FRESH_PULL: "{MONTHLY}/fresh_controls"
+  FRESH: "{ARTIFACTS}/fresh"
+  FRESH_TELEMETRY: "{FRESH}/telemetry.parquet"
+  FRESH_DEVICES: "{FRESH}/devices.parquet"
+  FRESH_PROFILE_HISTORY: "{FRESH}/profile_history.parquet"
+  FLEET_COUNT_NEW_WEEKS: "{FRESH}/fleet_count_w38_w41.json"   # D4
+  INCIDENTS: "{ARTIFACTS}/incidents.parquet"
+  TRAINING_SET: "{ARTIFACTS}/training_set.parquet"
+  MODEL: "{ARTIFACTS}/model.joblib"
+  MODEL_CARD: "{ARTIFACTS}/model_card.json"
+  TEXT_MODEL: "{ARTIFACTS}/text_model.joblib"
+  GRAPH: "{ARTIFACTS}/knowledge_graph.pkl"
+  PATTERNS: "{ARTIFACTS}/patterns.parquet"
+  KG_CASES: "{ARTIFACTS}/kg_cases.parquet"
+  KG_EDGES: "{ARTIFACTS}/kg_edges.parquet"
+  ALERTS: "{ARTIFACTS}/alerts.parquet"
+  SHAP_ALERTS: "{ARTIFACTS}/shap_alerts.parquet"
+  KG_REPLICATION: "{OUTPUTS}/thesis/results/kg_replication.csv"   # P5, from kg_eval
+  TRIAGE: "{ARTIFACTS}/triage.parquet"
+  FEEDBACK: "{ARTIFACTS}/feedback.jsonl"
+  RUN_LOG: "{ARTIFACTS}/run_log.json"
+  POPULATION: "{ARTIFACTS}/population.json"
+  TUNED: "{ARTIFACTS}/tuned_params.json"
+  FUSION: "{ARTIFACTS}/fusion.joblib"
+  MEMORY: "{ARTIFACTS}/root_cause_memory.joblib"
+  MEMORY_CASES: "{ARTIFACTS}/root_cause_cases.parquet"
+  TUNING_OUT: "{OUTPUTS}/tuning"
+  EVAL: "{ARTIFACTS}/eval"
+  THESIS_OUT: "{OUTPUTS}/thesis"
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  common.anonymise: {SALT_FILE: '{ROOT}/.secrets/anon_salt'}
+  evaluation.ablation: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.backtest: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.beyond_type: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.error_analysis: {RESULTS: '{THESIS_OUT}/results', SHEET: '{ROOT}/outputs/labelling/m8_error_review.csv'}
+  evaluation.feedback_sim: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.fleet_new_weeks: {RESULTS: '{THESIS_OUT}/results', PRED: '{EVAL}/m5_new_weeks_predictions.parquet'}
+  evaluation.frozen_eval: {RESULTS: '{THESIS_OUT}/results', FROZEN: '{ARTIFACTS}/frozen/2026-09-13', FRESH_PRED: '{EVAL}/m5_fresh_predictions.parquet',
+    FRESH_INFO: '{EVAL}/m5_fresh_info.json'}
+  evaluation.linkability: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.model_card: {RES: '{THESIS_OUT}/results', OUT_MD: '{THESIS_OUT}/model_card.md'}
+  evaluation.outcomes: {RESULTS: '{THESIS_OUT}/results', DAILY: '{EVAL}/b8_daily_scores_v4b.parquet', DAILY_FRESH: '{EVAL}/b8_daily_scores_fresh.parquet'}
+  evaluation.reports: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.retrieval_eval: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.root_cause_eval: {RESULTS: '{THESIS_OUT}/results'}
+  evaluation.text_eval: {RESULTS: '{THESIS_OUT}/results'}
+  explain.importance: {RESULTS: '{THESIS_OUT}/results'}
+  explain.memory: {RS: '{RANDOM_STATE}'}
+  explain.shapley: {RESULTS: '{THESIS_OUT}/results'}
+  features.logs: {EVENTS: '{ARTIFACTS}/log_events.parquet', TEMPLATES: '{ARTIFACTS}/log_templates.parquet', RESULTS: '{THESIS_OUT}/results'}
+  models.estimators: {RS: '{RANDOM_STATE}'}
+  models.issue_type: {RESULTS: '{THESIS_OUT}/results'}
+  monitoring.monitoring: {OUT: '{OUTPUTS}/monitoring'}
+  selection.runner: {LATEST: '{TUNING_OUT}'}
+  ticketside.duplicates: {RESULTS: '{THESIS_OUT}/results', CHOICE: '{EVAL}/b5_threshold.json'}
+  ticketside.vectordb: {RESULTS: '{THESIS_OUT}/results', EMB: '{ARTIFACTS}/ticket_embeddings.npy', META: '{ARTIFACTS}/ticket_meta.parquet',
+    QDIR: '{ARTIFACTS}/qdrant', LINKS: '{ARTIFACTS}/ticket_links.parquet'}
+  research.log_anomaly: {RESULTS: '{THESIS_OUT}/results', SCORES: '{ARTIFACTS}/log_anomaly_scores.parquet'}
+  research.log_lstm_grid: {RESULTS: '{THESIS_OUT}/results', OUT_JSON: '{EVAL}/b3_lstm_grid.json'}
+  research.log_fusion: {RESULTS: '{THESIS_OUT}/results'}
+  research.metric_anomaly: {RESULTS: '{THESIS_OUT}/results', DAYDAYS: '{EVAL}/b1_metric_anomaly_devicedays.parquet'}
+  research.kg_eval: {RESULTS: '{THESIS_OUT}/results'}
+  research.kg_examples: {RESULTS: '{THESIS_OUT}/results'}
+  research.kg_impact: {RESULTS: '{THESIS_OUT}/results', VERSIONS: '{ARTIFACTS}/device_versions.parquet'}
+  research.kg_stats: {RESULTS: '{THESIS_OUT}/results'}
+  scripts.build_review_pack: {RES: '{THESIS_OUT}/results'}
+  scripts.d10_d11_study: {OUT: '{THESIS_OUT}/results'}
+  scripts.freeze_results: {RESULTS: '{THESIS_OUT}/results', FINAL: '{THESIS_OUT}/results_final', PRE: '{THESIS_OUT}/results_pre_final',
+    S1_STAMP: '{ARTIFACTS}/s1_inputs.json'}
+  scripts.make_rating_sheet: {OUT: '{OUTPUTS}/labelling'}
+  scripts.misrouted_review: {OUT: '{ROOT}/outputs/labelling', RESULT: '{THESIS_OUT}/results/misrouted.md'}
+  scripts.regenerate_results: {RES: '{THESIS_OUT}/results', OLD: '{THESIS_OUT}/results_400trees', LOG: '{THESIS_OUT}/regenerate_log.txt'}
+  scripts.run_audits: {OUT: '{ROOT}/outputs/thesis/checks'}
+  scripts.sample_for_labelling: {OUT: '{ROOT}/outputs/labelling', GUIDE: '{ROOT}/docs/labelling_guide.md'}
+  scripts.sensitivity_fixed_settings: {OUT: '{EVAL}/sensitivity', MD: '{THESIS_OUT}/results/sensitivity_fixed_settings.md',
+    VERDICTS: '{THESIS_OUT}/results/sensitivity_fixed_settings.json'}

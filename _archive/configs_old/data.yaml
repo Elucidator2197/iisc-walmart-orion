@@ -1,0 +1,30 @@
+# Data layer: raw Orion / SNOW field maps and parsing rules (src/orion_ew/data).
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  ingest:
+    PERF_FIELDS: {perf_score: performance_overall_score, cpu_util: avg_cpu_utilization, cpu_kernel: avg_cpu_kernel_utilization,
+      cpu_queue: avg_cpu_queue_length, mem_util: avg_memory_utilization, mem_pressure: memory_pressure_avg}
+    DETAIL_FIELDS: {disk_pct: disk_used_percent, disk_free: disk_free_space_gb, uptime: device_uptime_days}
+    EVENT_CATS: {netlat: event_netlat, appcrash: event_appcrash, mem: event_mem, netoutage: event_netoutage}
+    COUNT_METRICS: [event_total, event_netlat, event_appcrash, event_mem, event_netoutage, crash_count]
+    DEVICE_ATTRS: [model, manufacturer, chassis_type, operating_system, os_version, is_virtual, country, serial_number]
+    INCIDENT_FIELDS: [number, opened_at, resolved_at, closed_at, state, priority, category, subcategory, short_description,
+      description, close_notes, close_code, assignment_group, u_ci_class_name, u_serial_number]
+    JUNK_SERIALS: !set ['', '0', '[no results]', default string, n/a, na, none, 'null', system serial number, to be filled
+        by o.e.m.]
+    _NUM: !regex
+      pattern: |-
+        \d+(?:\.\d+)?
+      flags: 0
+    _RANGE: !regex
+      pattern: |-
+        ^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*$
+      flags: 0
+    _MISSING: !set ['', '[no results]', n/a, nan, no data, none, 'null']
+    CATEGORY_KEYS: {Boot Time Score: cat_boot, Disk Latency Score: cat_disk_latency, Logon Time Score: cat_logon, System Crash Score: cat_system_crash,
+      WiFi Signal Score: cat_wifi, App Crash Score: cat_app_crash, Network Outage Score: cat_net_outage, Process Network Latency Score: cat_net_latency}
+    HEALTH: {good: 0.0, fair: 1.0, poor: 2.0, very poor: 3.0}
+    EXTRA_TABLES: [device_performance_category_daily_detail, system_events_daily_log, hygiene_checks_daily_summary, battery_daily_detail,
+      device_driver_errors_daily_detail, application_performance_daily_summary, top_process_metric_daily_detail, wireless_network_daily_detail]
+    COUNTED: !set [app_crashing_apps, drv_errors, hyg_noncompliant]

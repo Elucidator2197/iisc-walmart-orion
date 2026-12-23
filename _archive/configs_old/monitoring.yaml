@@ -1,0 +1,5 @@
+# Monitoring layer: drift-check window and tables.
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  monitoring: {DAYS: 21}

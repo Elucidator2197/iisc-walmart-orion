@@ -1,0 +1,95 @@
+# configs/algorithms.yaml — the algorithm of every part of the DIRECT and MIXED architectures (direct_v1, 29 Oct 2026).
+# One entry per part and algorithm: library, fixed parameters (never searched), grid (the search space of the generic random-search runner, ew.direct.search), default (the setting an experiment uses
+# when it names none). An experiment (configs/experiments/<name>.yaml) names an algorithm and "default" or a dict of parameters; the command line can override one parameter:
+#     python -m ew.run --experiment direct_v1_A3r --algo random_forest --params n_estimators=300 max_depth=12
+# Adding an algorithm = one class in src/ew/algos/<part>/<name>.py + one entry here (docs/build_log/PLUGIN_GUIDE.md). The record of the settings used by a step is docs/build_log/ALGORITHMS.md/.csv.
+
+classifier:
+  xgboost:
+    library: xgboost
+    # The round-2 pipeline of contest issue_b2 (results/issue_b2: resolved parameters of the stored jobs): median imputer, XGBClassifier, scale_pos_weight = healthy rows / case rows of the fit
+    # (the class balancing of every classifier of the project), hist trees, logloss, all cores. Every other parameter keeps the library default of the installed version (recorded in the run).
+    fixed: {subsample: 0.8, min_child_weight: 1, tree_method: hist, eval_metric: logloss, n_jobs: -1, balance: scale_pos_weight}
+    default: {learning_rate: 0.03, max_depth: 3, n_estimators: 200}          # the round-2 selected setting
+    grid:
+      learning_rate: [0.01, 0.03, 0.05, 0.1]
+      max_depth: [2, 3, 4, 6, 8]
+      n_estimators: [100, 200, 400, 800]
+      subsample: [0.6, 0.8, 1.0]
+      min_child_weight: [1, 5, 10, 20]
+      colsample_bytree: [0.3, 0.5, 0.8, 1.0]
+      reg_lambda: [1, 5, 10, 30]
+      gamma: [0, 1, 5]
+  logistic_regression:
+    library: scikit-learn
+    fixed: {penalty: l2, solver: lbfgs, max_iter: 3000, class_weight: balanced}      # L-BFGS as in round 2; max_iter 3000 so that it converges on the standardised inputs
+    default: {C: 1.0}                                                                # the library default C
+    grid:
+      C: [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 100.0]
+  random_forest:
+    library: scikit-learn
+    fixed: {class_weight: balanced, n_jobs: -1}
+    default: {n_estimators: 100, max_depth: null, min_samples_leaf: 1, max_features: sqrt}     # the library defaults (class weight balanced, as in every classifier of the project)
+    grid:
+      n_estimators: [100, 200, 500]
+      max_depth: [null, 8, 12, 16]
+      min_samples_leaf: [1, 5, 10, 20]
+      max_features: [sqrt, 0.1, 0.3]
+
+# Parts of the MIXED architecture and the knowledge graph: the interfaces exist (ew.algos.base.Detector, KGRanker); the algorithms are added by the later steps (one class + one entry each).
+# Detector of the MIXED architecture (mixed_v1, 30 Oct 2026): ONE algorithm, fixed settings. No tickets are used and nothing is learned (src/ew/algos/detector/robust_zscore.py).
+detector:
+  robust_zscore:
+    library: numpy + numba
+    # own_days: the PC's previous days used as its own normal; min_values: fewest values for a distance (own days, or PCs of the model); mad_floor: smallest MAD used; top_k: columns averaged into the
+    # family score. Two-sided distance, raw MAD, the larger of the own and the peer distance, peers = same hardware model on the same day (see the module docstring).
+    fixed: {own_days: 28, min_values: 7, mad_floor: 1.0e-6, top_k: 3}
+    default: {}
+    grid:
+      own_days: [14, 28, 56]
+      min_values: [5, 7, 14]
+      mad_floor: [1.0e-6, 1.0e-3, 1.0e-1]
+      top_k: [1, 3, 5]
+  # mixed_v2 (30 Oct 2026): the same robust z-score with a sane scale (src/ew/algos/detector/robust_zscore_capped.py). Count columns (configs/mixed_v2_columns.yaml) work on log(1 + value). Scale = the largest
+  # of the PC's own MAD, the peer MAD (same hardware model that day) and a column minimum (col_min_percentile-th percentile of the non-zero own MADs of the column over the training weeks, fleet-wide).
+  # A column distance is capped at `cap`; the family score is the mean of the `top_k` largest capped distances. distance: own = |x - own median|; own_and_peer = the larger of the own and the peer distance.
+  # The 8 settings of the grid were scored by 5-fold-by-week cross-validation of the F3 fusion on the training weeks (W22-W31) only; `default` is the one chosen (validation was scored once with it).
+  robust_zscore_capped:
+    library: numpy + numba
+    fixed: {own_days: 28, min_values: 7, col_min_percentile: 25, count_columns_file: configs/mixed_v2_columns.yaml}
+    default: {cap: 5, top_k: 1, distance: own_and_peer}                 # chosen on the training weeks (cross-validation rank 1 of 8, docs/build_log/MIXED_V2.md)
+    grid:
+      cap: [5, 10]
+      top_k: [1, 3]
+      distance: [own, own_and_peer]
+# kg_v1 (30 Oct 2026): the knowledge graph that ends both architectures, and the vector-database part it uses. One algorithm per part, fixed settings (src/ew/algos/embedder|vector_store|grouper|kg).
+embedder:
+  minilm:
+    library: sentence-transformers
+    # local files only (Hugging Face cache, offline); text = short description + description + close notes of a ticket; vectors normalised to length 1
+    fixed: {model: sentence-transformers/all-MiniLM-L6-v2, max_seq_length: 256, batch_size: 64}
+    default: {}
+vector_store:
+  faiss_flat:
+    library: faiss-cpu
+    fixed: {index: IndexFlatIP, metric: "inner product of normalised vectors = cosine", search: exact}
+    default: {}
+  qdrant_local:
+    library: qdrant-client
+    fixed: {mode: "local embedded (a folder path, no server)", distance: Cosine, search: exact, path: results/kg_v1/vectors/qdrant_store}
+    default: {}
+grouper:
+  agglomerative:
+    library: scikit-learn
+    fixed: {linkage: average, metric: cosine}
+    default: {distance_threshold: 0.4}              # replaced by the threshold chosen on the training weeks (docs/build_log/KG_V1.md)
+    grid:
+      distance_threshold: [0.3, 0.4, 0.5]
+kg:
+  pagerank:
+    library: numpy + scipy.sparse (own power iteration)
+    # alpha = probability of restarting at the seeds at each step; seeds = the PC, its hardware model, the named issue and the PC's 2 most unusual detector families (equal restart weight);
+    # edges are walked in both directions; the weight of an edge from a past ticket is 0.5 ** (age in days / half_life_days), age = alert day - the day the ticket was resolved; edges that do not
+    # come from a ticket (IS_MODEL, HAS_INSTALLED, SEEN_IN, the PC's own UNUSUAL_IN on the alert day) have weight 1
+    fixed: {alpha: 0.3, half_life_days: 90, max_iter: 100, tolerance: 1.0e-9, top_fixes: 3, top_tickets: 5, similar_top: 10, similar_min_cosine: 0.6, top_names: 100, vector_edges: true}
+    default: {}

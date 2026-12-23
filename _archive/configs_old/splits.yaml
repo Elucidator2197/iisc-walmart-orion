@@ -1,0 +1,122 @@
+# Weekly splits (docs/SPLITS.md). Read by src/orion_ew/selection/splits.py; the dry run is scripts/build_splits.py.
+#
+# PROTOCOL picks the split used by every tuning study: "v5" (forward folds below) or "v4" (the old W35 <-> W36 folds
+# with W37 locked; for v4 comparison only, so v4 numbers never change). Env override: ORION_PROTOCOL.
+PROTOCOL: v5
+
+v5:
+  data: store                       # v5 reads only data/daily/ and data/tickets/ through src/orion_ew/data/store.py
+  # Forward validation: each fold trains on the weeks before its validation week. Study score = mean over the
+  # 4 validation weeks (W36, W37, W38, W39).
+  folds:
+    - {train: ["2026-W35"], validate: "2026-W36"}
+    - {train: ["2026-W35", "2026-W36"], validate: "2026-W37"}
+    - {train: ["2026-W35", "2026-W36", "2026-W37"], validate: "2026-W38"}
+    - {train: ["2026-W35", "2026-W36", "2026-W37", "2026-W38"], validate: "2026-W39"}
+  final_training_weeks: ["2026-W35", "2026-W36", "2026-W37", "2026-W38", "2026-W39"]
+  # Label cut-off = freeze date: nothing opened, labelled or measured after this day reaches training or tuning.
+  label_cutoff: "2026-09-27"
+  freeze_date: "2026-09-27"
+  # Locked test: scored once, after the model is frozen, never by a tuning study (splits.open_locked_test()).
+  locked_test_weeks: ["2026-W40", "2026-W41"]
+  # Locked test, scored as the product would: unseen PCs (the test pool below) plus every PC with a training example
+  # (seen; same rule, labels only from tickets opened 28 Sep - 10 Oct); examples the alert list's known-problem rule
+  # (RECENT_TICKET_DAYS) would hide are removed. Reported for all PCs and for unseen PCs (main check on new PCs).
+  # Fresh-PC test: the same weeks; negatives = PCs of the fresh_controls pull (never pulled before, never ticketed,
+  # never used in training); positives = the unseen locked test's device-health PCs (never used in training).
+  fresh_pc_test: {weeks: ["2026-W40", "2026-W41"], negatives_pull: fresh_controls}
+  # Each training PC belongs to exactly one training week (one example). Membership is decided with data up to the freeze date only:
+  #  * a PC with a ticket opened by the cut-off -> the week of its first device-health ticket (positive) if it has one
+  #    by the cut-off, else the week of its first ticket (other-ticket negative, D11);
+  #  * a PC with no ticket by the cut-off ("clean at freeze") -> a salted hash of its PC key sends it to the test
+  #    pool with probability clean_pc_test_share, else to training. Training: a reference day drawn from the
+  #    device-health reference days up to the cut-off (as v4 drew control dates), label negative (later tickets are
+  #    ignored, as they would have been unknown at the freeze). Test pool: its first device-health ticket in the test
+  #    weeks makes it a positive on that day; else its first ticket there makes it an other-ticket negative; else a
+  #    clean negative on a day drawn uniformly from the test days.
+  clean_pc_test_share: 0.5
+  one_week_per_pc: true             # in training; a seen PC also has one locked-test example
+  # Last days: telemetry ends 9 Oct; 10 Oct is a partial ticket day and 11 Oct has no tickets. The locked test covers
+  # tickets opened 28 Sep - 10 Oct; 11 Oct is not a reference day for anyone (no positives exist; drawn negative
+  # days exclude it). With GAP 3 every window ends <= 7 Oct, inside the telemetry. W41 negatives are negative only as
+  # far as tickets up to 10 Oct show (right-censored).
+  # 22 Oct: the refreshed W40-W41 ticket pull completes 10-11 Oct, so the locked test covers 28 Sep - 11 Oct.
+  test_days: {first: "2026-09-28", last: "2026-10-11", exclude: []}
+  telemetry_end: "2026-10-21"
+  # Live check (22 Oct): W42-W43 up to 21 Oct. Never used for training or tuning; scored once, together with the
+  # locked test (splits.open_locked_test). Same membership rule as the locked test (one example per PC with labels
+  # only from tickets opened 12-21 Oct; clean negatives on a drawn live day); W43 negatives are right-censored.
+  live_check: {weeks: ["2026-W42", "2026-W43"], first: "2026-10-12", last: "2026-10-21"}
+  # Add-on rule (onset features, device profile, extra tables, optional model libraries): adopt only with a mean
+  # gain >= min_gain over the 4 validation weeks AND better on at least min_weeks_better of them.
+  addon: {min_gain: 0.02, min_weeks_better: 3}
+  # PC key: salted hash of the full computer name (lower-cased, trimmed), so it survives the final cleanup of names.
+  # A ticket is linked only when its CI name or serial matches exactly one machine.
+  pc_key: {prefix: pc, source: computer_name}
+  # Variant (23 Oct): v5.1 = v5 on store PCs only - PCs from the original uniform pulls (ticket-PC and random-PC pulls,
+  # extended by oct_extend and backfill_extra). new_pcs and text_pcs were downloaded because the PCs had tickets: never
+  # used for training, tuning, calibration or testing in v5.1 (the leak check stops a run otherwise). v5 (all PCs) stays
+  # reproducible with ORION_VARIANT=v5; every variant writes to its own folders and never touches v4's.
+  VARIANT: v5.1
+  variants:
+    v5:
+      population: all
+      outputs: {tuning: "{OUTPUTS}/tuning_v5", tuned_params: "{ARTIFACTS}/v5/tuned_params.json",
+                fusion: "{ARTIFACTS}/v5/fusion.joblib", locked_test: "{ROOT}/reports/v5/locked_test",
+                models: "{ROOT}/models/v5", reports: "{ROOT}/reports/v5", examples: "{DATA}/examples",
+                features: "{DATA}/features"}
+    v5.1:
+      population: store
+      outputs: {tuning: "{OUTPUTS}/tuning_v5.1", tuned_params: "{ARTIFACTS}/v5.1/tuned_params.json",
+                fusion: "{ARTIFACTS}/v5.1/fusion.joblib", locked_test: "{ROOT}/reports/v5.1/locked_test",
+                models: "{ROOT}/models/v5.1", reports: "{ROOT}/reports/v5.1", examples: "{DATA}/examples_v5.1",
+                features: "{DATA}/features_v5.1"}
+    # v6 (23 Oct, Prompt 11): the final modelling population - the uniform fleet download (fleet_uniform: every
+    # monitored PC; Windows desktops and laptops), labels v5 joined after the download, all device-health cases and a
+    # random sample of healthy examples (>= 50 per case per week; sample_weight = 1 / rate). data/fleet/.
+    v6:
+      population: fleet
+      healthy_per_case: 50
+      missing: donor                    # every tuning candidate: a reading missing all window counts as missing
+      windows:                          # window contest: both tree families (v5.3 lesson: RF alone missed ET)
+        lookbacks: [14, 30, 45]
+        min_coverages: [3, 7]
+        algorithms:
+          Random Forest: {clf__class_weight: balanced, clf__max_depth: 10, clf__max_features: sqrt, clf__min_samples_leaf: 5, clf__n_estimators: 400}
+          Extra Trees: {clf__class_weight: balanced, clf__max_depth: null, clf__min_samples_leaf: 5, clf__n_estimators: 400}
+      outputs: {tuning: "{OUTPUTS}/tuning_v6", tuned_params: "{ARTIFACTS}/v6/tuned_params.json",
+                fusion: "{ARTIFACTS}/v6/fusion.joblib", locked_test: "{ROOT}/reports/v6/locked_test",
+                models: "{ROOT}/models/v6", reports: "{ROOT}/reports/v6", examples: "{DATA}/examples_v6",
+                features: "{DATA}/features_v6"}
+    # v6r (23 Oct, Prompt 12 step 8): reproduction of v6 by run_all.py into new dated folders (same settings as v6;
+    # the frozen v6 outputs and its locked-test stamp are never touched)
+    v6r:
+      population: fleet
+      healthy_per_case: 50
+      missing: donor
+      windows:
+        lookbacks: [14, 30, 45]
+        min_coverages: [3, 7]
+        algorithms:
+          Random Forest: {clf__class_weight: balanced, clf__max_depth: 10, clf__max_features: sqrt, clf__min_samples_leaf: 5, clf__n_estimators: 400}
+          Extra Trees: {clf__class_weight: balanced, clf__max_depth: null, clf__min_samples_leaf: 5, clf__n_estimators: 400}
+      outputs: {tuning: "{OUTPUTS}/tuning_v6r_2026-10-23", tuned_params: "{ARTIFACTS}/v6r_2026-10-23/tuned_params.json",
+                fusion: "{ARTIFACTS}/v6r_2026-10-23/fusion.joblib", locked_test: "{ROOT}/reports/v6r_2026-10-23/locked_test",
+                models: "{ROOT}/models/v6r_2026-10-23", reports: "{ROOT}/reports/v6r_2026-10-23",
+                examples: "{DATA}/examples_v6r_2026-10-23", features: "{DATA}/features_v6r_2026-10-23"}
+    # v5.3 (23 Oct): v5.1's population, examples and input groups (read, never rewritten) + a reading missing for the
+    # whole window counts as missing, never as risk (models.estimators.MissingAsMissing); no tuning run of its own
+    # (settings from scripts/v5_3_checks.py on the forward folds).
+    v5.3:
+      population: store
+      outputs: {tuning: "{OUTPUTS}/tuning_v5.1", tuned_params: "{ARTIFACTS}/v5.3/tuned_params.json",
+                fusion: "{ARTIFACTS}/v5.1/fusion.joblib", locked_test: "{ROOT}/reports/v5.3/locked_test",
+                models: "{ROOT}/models/v5.3", reports: "{ROOT}/reports/v5.3", examples: "{DATA}/examples_v5.1",
+                features: "{DATA}/features_v5.1"}
+
+v4:
+  data: legacy_readers              # artifacts/*.parquet built by ingest (September-only extra tables), unchanged
+  selection_weeks: ["2026-W35", "2026-W36"]   # blocked folds: W35 -> W36 and W36 -> W35
+  locked_week: "2026-W37"
+  label_cutoff: "2026-09-13"
+  addon: {min_gain: 0.02, min_weeks_better: all}

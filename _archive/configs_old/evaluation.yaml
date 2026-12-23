@@ -1,0 +1,102 @@
+# Evaluation layer: bootstrap sizes, budgets, horizons and thresholds of the evaluation reports.
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  ablation:
+    N_BOOT: 2000
+    FAMILIES:
+      performance: [perf_score, cpu_util, cpu_kernel, cpu_queue, mem_util, mem_pressure, uptime]
+      disk: [disk_pct, disk_free]
+      events: [event_total, event_netlat, event_mem, event_netoutage]
+      crashes: [crash_count, event_appcrash]
+  backtest:
+    HORIZONS: !tuple [7, 14]
+    MIN_TRAIN_POS: 50
+    KS: !tuple [10, 25, 50, 100, 200]
+    CAPACITY: !tuple [5, 10, 20, 50, 100]
+    N_BOOT: 2000
+    BASELINES: {base_hw_model_rate: Hardware-model ticket rate, base_logreg: Logistic regression, base_disk_pct: 'Rule:
+        disk used %'}
+  baselines:
+    RULES:
+      disk_pct: !tuple [disk_pct_last, 1.0]
+      low_perf_score: !tuple [perf_score_last, -1.0]
+      app_crashes: !tuple [crash_count_last, 1.0]
+    SMOOTH: 20
+  beyond_type: {N_BOOT: 2000, HW: Hardware-model ticket rate}
+  error_analysis:
+    N_FP: 50
+    N_FN: 30
+    N_TP: 50
+    N_TN: 200
+    READINGS: {disk_pct_last: Disk used % (last), disk_free_last: Disk free GB (last), perf_score_mean: Performance score
+        (mean), mem_util_mean: Memory use % (mean), cpu_util_mean: CPU use % (mean), crash_count_mean: App crashes / day
+        (mean), event_total_mean: Perf events / day (mean), uptime_last: Uptime days (last), coverage_days: Telemetry days
+        in window, base_hw_model_rate: Hardware-model ticket rate}
+  evaluation:
+    DEFAULT_KS: !tuple [10, 25, 50, 100, 200]
+    DEFAULT_TIERS: {Critical: 0.8, High: 0.6, Elevated: 0.4}
+  feedback_sim:
+    REVIEWED: !tuple [0, 35, 70, 140]
+    N_BOOT: 2000
+    N_SHUFFLE: 10
+    CAP: 10
+  fleet_new_weeks: {N_DAYS: 27, N_BOOT: 2000}
+  frozen_eval:
+    PERIOD: !tuple ['2026-09-14', '2026-10-10']
+    N_BOOT: 2000
+    GROUPS: {y: device health, control: clean control, other: other ticket, fresh: 'fresh control (never pulled before,
+        no ticket)'}
+    CONTRASTS:
+      vs clean controls: !tuple [control]
+      vs other tickets: !tuple [other]
+      vs everyone: !tuple [control, other]
+    FRESH_CONTRASTS:
+      vs fresh controls: !tuple [fresh]
+      vs other tickets + fresh controls: !tuple [other, fresh]
+  linkability:
+    N_BOOT: 2000
+    HW: Hardware-model ticket rate
+    LINKED: Full model trained on linked devices only
+    GROUPS: {health: device-health ticket, other: other ticket, control: clean control}
+    CONTRASTS:
+    - !tuple [health, other, Device health vs other-ticket devices (linkability control)]
+    - !tuple [other, control, Other-ticket devices vs clean controls]
+    - !tuple [health, control, 'Device health vs clean controls (headline, reference)']
+  outcomes:
+    BUDGETS: {High (top 10 / day): 10, Elevated (top 50 / day): 50}
+    LOOKBACKS: !tuple [14, 7]
+    N_BOOT: 2000
+    NAMES: {frozen: Frozen model (13 Sep), hw_rate: 'Hardware-model rate, frozen-time (baseline)', random: Random daily
+        ranking (baseline)}
+  reports:
+    N_DAYS: 7
+    CAPACITY: !tuple [5, 10, 20, 50, 100]
+    NAMES: {base_random: Random, base_disk_pct: 'Rule: disk used % (last day)', base_low_perf_score: 'Rule: low performance
+        score (last day)', base_app_crashes: 'Rule: app crashes (last day)', base_logreg: 'Logistic regression, same 135
+        features', base_hw_model_rate: Hardware-model ticket rate}
+  retrieval_eval:
+    EMBED_MODEL: sentence-transformers/all-MiniLM-L6-v2
+    KS: !tuple [1, 3, 5]
+    TOP: 5
+    N_BOOT: 2000
+    HYBRID:
+      alpha: 0.9
+      tel_spec: {sim: rf, leaf: 5}
+    ALERT_SPEC: {sim: pca, n: 10}
+  root_cause_eval:
+    N_BOOT: 2000
+    MODES: {B: 'New ticket (text, all root causes)', Cd: 'Alert (telemetry, device root causes)'}
+  text_eval:
+    N_BOOT: 1000
+    N_ERRORS: 30
+    GENERIC: !tuple [issue, problem, help, not working, error, request, unable, please, support]
+    MIN_DF: 50
+    TOKEN: !regex
+      pattern: |-
+        [A-Za-z][A-Za-z'\-]*
+      flags: 0
+    WORD: !regex
+      pattern: |-
+        (?<![<A-Za-z])[A-Za-z][A-Za-z'\-]*
+      flags: 0

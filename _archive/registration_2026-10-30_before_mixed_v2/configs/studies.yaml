@@ -1,0 +1,169 @@
+# configs/studies.yaml — the words around the numbers of docs/STUDIES.md (python -m ew docs; src/ew/report/docs_studies.py). One entry per contest of run_order in
+# configs/project.yaml: a title, the question the study answers, what its outcome decides, and which reader of src/ew/report/docs_readers.py understands its winner file.
+# No number is typed here: every number of STUDIES.md is read from a contest YAML or a winner file and listed with its source in docs/STUDIES.keys.csv.
+
+studies:
+  issue_b:
+    title: "Issue B round one: the direct model for eight issues"
+    reader: selector
+    question: "Which of the eight issue types will open a ticket for a PC in the next days, and do models of the readings name it better than simple rules about the PC's own ticket history?"
+    decides: "whether a model of the readings is worth carrying into round two"
+  issue_b2:
+    title: "Issue B round two: type of PC, ticket history and readings"
+    reader: selector
+    question: "Do the readings add anything to the type of PC alone, and anything to the ticket history alone, when the issue of the next week is named?"
+    decides: "which arm (type of PC, history, readings, readings with history) is carried forward"
+  frame_v3:
+    title: "Frame with the no-reading markers fixed"
+    reader: selector
+    question: "Does the frame of round two keep its inputs once the stand-in values of missing readings are removed?"
+    decides: "which frame the later steps use (the next frame replaced this one)"
+  frame_v3b:
+    title: "Frame with Wi-Fi and battery fixed"
+    reader: selector
+    question: "Which inputs does the frame keep once the Wi-Fi readings come from wireless rows only and impossible battery values are missing?"
+    decides: "the frame of the direct architecture and of the later steps"
+  direct_v1:
+    title: "Direct architecture, one algorithm"
+    reader: selector
+    question: "Does one gradient-boosted model per issue on the readings name the issue of the next week better than the profile, the history and the simple rules?"
+    decides: "whether the direct architecture is carried forward and with which input set"
+  direct_daily_v1:
+    title: "Direct architecture, scored every day"
+    reader: selector
+    question: "Does scoring every PC every day, with recent-change inputs, catch more tickets than the weekly Saturday list at the same number of alerts?"
+    decides: "the alert setup (daily or weekly, which window, fleet list or split budget) used by the following steps"
+  mixed_v1:
+    title: "Mixed architecture, one detector and one fusion"
+    reader: selector
+    question: "Do robust z-score detectors per reading family, fused by one model per issue, name the issue and warn as well as the direct architecture, and do daily event triggers add early warning?"
+    decides: "whether the mixed architecture is carried forward and with which detector settings"
+  gap:
+    title: "Warning gap"
+    reader: gap
+    question: "Does a warning gap other than the one in use give a better early-warning score on the same frame design?"
+    decides: "the default warning gap (the agent never changes it; the user decides)"
+  window:
+    title: "Look-back window"
+    reader: window
+    question: "Does a longer or a shorter look-back window than the one in use give a better score?"
+    decides: "the default look-back window (the agent never changes it; the user decides)"
+  metric_detectors:
+    title: "Detectors of the metric readings"
+    reader: detector
+    question: "Which detector of the daily metric readings, fitted on healthy rows only, ranks the PCs that later get a ticket best?"
+    decides: "the metric detectors that feed the fusion and A+B (the best one and the best three)"
+  log_detectors:
+    title: "Detectors of the log events (served)"
+    reader: detector
+    question: "Which detector of the whole-fleet event counts, or which simple rule, ranks the PCs that later get a ticket best?"
+    decides: "the log detectors that feed the fusion and A+B (the best one and the best three)"
+  seq_detectors:
+    title: "Sequence detectors (restricted, matched, not served)"
+    reader: detector
+    question: "On the restricted and matched population that has raw log text, do the Markov chain and the LSTM rank PCs well?"
+    decides: "nothing that is served; the result is reported as restricted, matched, not served"
+  fusion:
+    title: "Fusion of detector scores (architecture A)"
+    reader: fusion
+    question: "Does a way of combining detector scores beat the best single detector?"
+    decides: "architecture A (the way the scores are combined)"
+  predictor:
+    title: "Predictor families (architecture B)"
+    reader: selector
+    question: "Which model family and setting predicts a ticket within the horizon best from the readings of the window?"
+    decides: "architecture B (the model that is frozen)"
+  addons:
+    title: "Add-on input groups"
+    reader: addons
+    question: "Does adding a group of extra inputs to the winning model of architecture B improve the score?"
+    decides: "which groups join B (the default stays unless a group passes the add-on rule)"
+  learning_curve:
+    title: "Learning curve"
+    reader: curve
+    question: "How does the score grow with the number of training weeks?"
+    decides: "nothing (a curve is reported; no setting changes)"
+  a_plus_b:
+    title: "A plus B"
+    reader: a_plus_b
+    question: "Does adding the detector scores as inputs to architecture B improve it?"
+    decides: "whether A+B is adopted"
+  calibration:
+    title: "Calibration"
+    reader: selector
+    question: "Which method turns the scores into probabilities with the lowest Brier score, fitted on earlier weeks only?"
+    decides: "the calibration method fitted at the freeze"
+  lists:
+    title: "List designs"
+    reader: lists
+    question: "Which list design (cadence, size and horizon) gives the best precision, and is the design in use as good?"
+    decides: "the design in use (it stays unless the user changes it)"
+  macs:
+    title: "Macs"
+    reader: macs
+    question: "Do the families that work for Windows PCs also work for Macs?"
+    decides: "nothing is changed; the Mac result is reported beside the Windows result"
+  extras:
+    title: "Extra candidates"
+    reader: selector
+    question: "Do the candidates tried before on the old frame (survival models, convolutional and recurrent networks, tsfresh summaries, one model per device group) beat architecture B on the current frame?"
+    decides: "an extra is adopted only through the add-on or the switching rule"
+  label_classifier:
+    title: "Label classifier"
+    reader: selector
+    question: "Can the text of a ticket tell a hardware fix from a software fix, as a second opinion on the keyword rules?"
+    decides: "whether a text model backs the keyword rules"
+  fix_classifier:
+    title: "Fix classifier"
+    reader: fix
+    question: "Which text model predicts the likely fix of a ticket best, compared with always giving the most common fix?"
+    decides: "the likely-fix model of the ticket side"
+  issue_type:
+    title: "Issue type"
+    reader: selector
+    question: "Which model tells the kind of problem an alerted PC has?"
+    decides: "the issue-type model"
+  vectordb:
+    title: "Vector database index"
+    reader: vectordb
+    question: "Which index settings give the best recall against exact search, then the lowest query time and size?"
+    decides: "the index settings of the ticket search"
+  retrieval:
+    title: "Similar-ticket retrieval"
+    reader: retrieval
+    question: "Do sentence embeddings find a ticket with the same fix better than word weighting?"
+    decides: "the retrieval method that is served"
+  duplicates:
+    title: "Duplicate ticket groups"
+    reader: selector
+    question: "Which clustering settings group duplicate tickets best against the links of the service tool?"
+    decides: "the settings of the duplicate groups"
+  kg:
+    title: "Knowledge graph fix suggestions"
+    reader: kg
+    question: "Does a method that uses the knowledge graph suggest the right fix better than always giving the most common fix?"
+    decides: "the fix-suggestion method of the explanation"
+  ticket_triage:
+    title: "Ticket triage fusion"
+    reader: selector
+    question: "Does fusing the ticket text score with the telemetry risk rank the hardware tickets better than the text score alone?"
+    decides: "the way the triage score is made"
+  variants:
+    title: "Served variant"
+    reader: variants
+    question: "Which of B, A+B and A is served?"
+    decides: "the variant of the serving pipeline"
+
+rule_words:                             # the rules of ew.contest.selector in words (the rule text of the winner file follows them as it is)
+  highest_mean: "the setting with the highest mean over the folds"
+  tie_kept_top: "settings within the margin of the best are tied and the simplest of them is kept"
+  only_setting: "only one setting was run, so it is the winner"
+  switching_passed: "the challenger passed the switching rule and replaces the reference"
+  switching_failed_kept_reference: "the challenger did not pass the switching rule, so the reference stays"
+
+output:
+  header: >-
+    Every study of the project: the question, the method (counts read from its contest YAML), the result and the decision (read from its winner file) and the reason (the rule
+    that was applied). Generated by `python -m ew docs`; nothing is typed by hand. Each number is listed with the file and pointer it was read from in STUDIES.keys.csv.
+  not_run: "not run at this scale ({file} does not exist)"
+  yaml_header_lines_max: 12             # lines of the comment at the top of a contest YAML quoted as its method text

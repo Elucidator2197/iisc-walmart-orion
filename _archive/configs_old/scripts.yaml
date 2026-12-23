@@ -1,0 +1,61 @@
+# One-off tools in scripts/: pull windows, sample sizes, seeds and thresholds.
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  build_review_pack:
+    TOKEN: !regex
+      pattern: |-
+        [A-Za-z0-9][A-Za-z0-9_.-]{4,}
+      flags: 0
+    EMAIL: !regex
+      pattern: |-
+        [\w.+-]+@[A-Za-z][\w-]*(?:\.[\w-]+)*\.[A-Za-z]{2,}\b
+      flags: 0
+  d10_d11_study:
+    SETTINGS:
+      current (VMs in, controls only): !tuple [false, false]
+      D10 VMs out: !tuple [true, false]
+      D11 other-ticket negatives: !tuple [false, true]
+      D10 + D11: !tuple [true, true]
+  draw_gold_sample:
+    SEED: 42
+    TARGET: {A: 100, B: 120, C: 80, D: 20}
+    N_SECOND: 50
+    DESC_CHARS: 1500
+  freeze_results: {MIN_FREE_GB: 5}
+  make_rating_sheet:
+    RATE: {useful: 'yes / no / unsure - was it worth looking at this device?', real_problem: 'yes / no / unsure - did the
+        device have a real fault?', problem_kind: disk / crash / slow / boot / hardware fault / other / none, action_taken: none
+        / cleanup / restart / driver update / reimage / hardware swap / other, minutes_spent: 'time spent checking, in minutes',
+      comment: anything else (no personal data)}
+  misrouted_review:
+    N_TOTAL: 50
+    TEXT_MIN: 0.6
+    BANDS:
+    - !tuple [0.6, 0.8]
+    - !tuple [0.8, 0.9]
+    - !tuple [0.9, 1.01]
+  pull_fresh_controls:
+    N_FRESH: 10000
+    ACTIVE: !tuple ['2026-09-14', '2026-10-09']
+    FLEET_WINDOW: !tuple ['2026-09-14', '2026-10-10']
+    SEED: orion-v4-fresh
+    MIN_FREE_GB: 5
+  pull_option_a:
+    START: '2026-07-27'
+    END: '2026-10-09'
+    CORE: [device_daily_detail, device_performance_daily_summary, device_performance_event_daily_summary, application_crash_daily_log]
+    USD_PER_TB: 6.25
+    HOST: LOWER(SPLIT(computer_name, '.')[OFFSET(0)])
+    LOG_FILTER: level IN ('Critical', 'Error', 'Warning') AND (log_name IN ('System', 'Application') OR log_name LIKE '%Storage%'
+      OR log_name LIKE '%Kernel%')
+  run_audits:
+    B: 2000
+    DAYS: [Mon, Tue, Wed, Thu, Fri, Sat, Sun]
+  sample_for_labelling: {N_AMBIGUOUS: 120, N_HW_TYPE: 36, N_OTHER_TYPE: 20, N_SECOND: 100, MAX_CHARS: 2000, HW_PROBA: 0.5}
+  score_gold:
+    N_BOOT: 2000
+    SEED: 42
+    KAPPA_MIN: 0.6
+    RULES: {old: old_device_health, v4: v4_device_health}
+  sensitivity_fixed_settings: {BARELY: result barely moves, MATTERS: matters, N_BOOT: 1000}

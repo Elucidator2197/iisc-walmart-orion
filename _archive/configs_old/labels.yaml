@@ -1,0 +1,157 @@
+# Labels: which issue types count as device-health, and the keyword rules of labels/labels.py (module section).
+core:
+  HW_ISSUE_TYPES: !set ["Disk / Storage", "Performance / Slowness", "Crash / Freeze", "Boot / Power", "Hardware Fault"]
+  # Label version the pipeline reads (docs/LABELS.md). v4 stays the default until v5 is approved; both are stored per
+  # ticket in data/tickets/labels/<week>.parquet (label_version column). Env override: ORION_LABEL_VERSION.
+  # 22 Oct: v5 decided (runs/2026-10-15_label_check/DECISION.md); set v4 here (or ORION_LABEL_VERSION=v4) to go back.
+  LABEL_VERSION: v5
+  LABEL_VERSIONS: !tuple [v4, v5]
+  # v5 adds the PC's own network hardware as a device-health issue type.
+  HW_ISSUE_TYPES_V5: !set ["Disk / Storage", "Performance / Slowness", "Crash / Freeze", "Boot / Power", "Hardware Fault",
+    "Network adapter (PC)"]
+  # Fields that may decide a label but must never be a model input (text model included): models read only
+  # MODEL_TEXT_FIELDS (labels.model_text) and telemetry.
+  MODEL_TEXT_FIELDS: !tuple [short_description, description]
+  LABEL_ONLY_FIELDS: !tuple [work_notes, close_notes, close_code, comments]
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  labels:
+    ISSUE_RULES:
+    - !tuple [Disk / Storage, [\bdisk\b, disk space, low disk, \bstorage\b, hard drive, \bhdd\b, \bssd\b, 'c:? ?drive',
+        'drive (is )?full']]
+    - !tuple [Crash / Freeze, [\bcrash, 'blue ?screen', \bbsod\b, freez, \bhang, hung, not responding, unresponsive, black
+          screen]]
+    - !tuple [Performance / Slowness, [\bslow\b, slowness, performance, sluggish, \blag, high cpu, \bcpu\b, \bmemory\b,
+        \bram\b, out of memory]]
+    - !tuple [Boot / Power, ['won''?t boot', not boot, \bboot, 'won''?t (turn|power) on', \bpower\b, '\bshut ?down', \breboot,
+        \brestart, battery]]
+    - !tuple [Hardware Fault, [hardware, overheat, \bfan\b, thermal, motherboard, \bdriver\b, device manager, keyboard,
+        \bmouse\b, \bmonitor\b, docking, \bdock\b, printer, scanner, peripheral]]
+    - !tuple [Network, [network, '\bwi-?fi\b', wireless, \blan\b, ethernet, connectivity, no internet, latency, \bdns\b,
+        \bvpn\b, \bip address\b, outage]]
+    - !tuple [Access / Account, [password, '2-?step', verification, \bmfa\b, 'log ?in', \baccount\b, unlock, locked out,
+        \baccess\b, permission, authentication, enroll]]
+    - !tuple [Software / Application, [install, license, outlook, \bemail\b, mailbox, \bteams\b, sharepoint, onedrive, application,
+        software, update, error message, \bapp\b]]
+    RESOLUTION_RULES:
+    - !tuple [Hardware replaced / repaired, [replac, \brma\b, swap, new (unit|device|drive|battery|laptop|pc), repair, reseat,
+        whole unit, depot, laptop is ready, collect the (laptop|device|pc), hardware (issue|fault|failure)]]
+    - !tuple [Reimage / rebuild, [reimag, 're-?image', rebuild, 're-?build', wipe, 'reinstall(ed)? (os|windows)']]
+    - !tuple [Disk cleanup, ['clean ?up', cleared (space|disk|temp), freed, disk space, deleted (files|temp), temp files]]
+    - !tuple [Restart / power cycle, [reboot, restart, 'power ?cycle', power cycled]]
+    - !tuple [Driver / patch update, [driver, '\bpatch(ed|es|ing)?\b', bios, firmware, windows update, 'os (was )?updated',
+        cumulative update]]
+    - !tuple [Software fix / reinstall, [reinstall, repaired (app|application|office), cleared cache, configured, \bprofile\b,
+        certificate, license, redeploy, 're-?deploy', 'vm is (in )?running', cache, connexus, cookies, browser, 'application
+          (was )?(re)?installed']]
+    - !tuple [Access / account fix, [reset password, password reset, unlock, enroll, access (granted|provided), permission,
+        \bsamp\b, \bvip\b, 2sv, two step, '2-?step', \bsso\b, appsso, credential, password, 'account (is )?expired', \bvpn\b,
+        security checks, \bmfa\b, authenticat, added .* to the .*group, sharepoint]]
+    - !tuple [Network fix, [network, '\bwi-?fi\b', cable, \bport\b, switch, \bnic\b, \bdns\b, \bdhcp\b, pc is online, back
+          online, connectivity]]
+    - !tuple [Auto-cleared / monitoring, ['auto(matically)? (resolved|closed|cleared)', alert cleared, 'self[- ]resolved',
+        no longer, cleared, recovered, task associated with alert, \balert\d+, recycler is closed]]
+    - !tuple [Known problem / workaround, [workaround, parent prb, related problem, \bprb\d+, known (issue|error)]]
+    - !tuple [User guidance / no fault, [guided, 'assisted (the )?user', no issue, working as, no fault, resolved by caller,
+        closed by caller, user confirmed, duplicate, advised the user, 'issue (got )?resolved', able to (login|connect|access)]]
+    PERIPHERAL_RE: !regex
+      pattern: |-
+        printer|scanner|signature pad|lexmark|epson|zebra|keyboard|\bmouse\b|\bmonitor\b|\bdock|headset|webcam|charging cable|peripheral|label printer
+      flags: 0
+    NOT_DEVICE_RE: !regex
+      pattern: |-
+        live caption
+      flags: 0
+    NOT_DEVICE_WORDS: !regex
+      pattern: |-
+        \bpower ?(bi|apps?|automate|platform|query|pivot|shell|point)\b|\b(re)?start(ed|ing)? (outlook|teams|the app|application|browser|chrome|edge)\b
+      flags: 0
+    HW_RES: !set [Disk cleanup, Driver / patch update, Hardware replaced / repaired, Reimage / rebuild, Restart / power
+        cycle]
+    SW_RES: !set [Access / account fix, Software fix / reinstall]
+    FIX_MARKERS: !regex
+      pattern: |-
+        (resolution notes?|resolution|action taken|root cause|fix|resolved by|solution)\s*[:\-]
+      flags: 2
+    FIX_TAIL_CHARS: 400
+  labels_v5:
+    # Rules v5 keeps (DECISION.md, 22 Oct): the store-device removal and the physical-damage flag. Every other rule
+    # is computed but undone (its candidate change is kept as candidate_rule_v5 for the record).
+    KEEP_RULES: [physical damage, "not the PC: store device"]
+    # v5 label rules (docs/LABELS.md), chosen on W35-W39 tickets only. Applied on top of the v4 label, in this order:
+    # replacement requests (rule 6) > tie rule (7) > hardware work in the fix section / work notes (c) > network
+    # fault on the PC (a). Restart-only and Windows / app updates (d) are not hardware work and change nothing.
+    # (a) network fault on the PC itself: the ticket text names the PC's network hardware or driver ...
+    NET_PC_RE: !regex
+      pattern: |-
+        network (adapter|adaptor|card|interface card|controller)|\bnic\b|ethernet (port|adapter|adaptor|controller|card)|\blan (port|card|adapter)|network port|(wi-?fi|wireless|wlan) (card|adapter|adaptor|module|chip)|(network|wi-?fi|wireless|ethernet|lan|wlan|nic) drivers?\b|(wi-?fi|wireless) (icon|option|toggle) (is )?(missing|not (showing|visible|available))|no (wi-?fi|wireless) (option|icon|adapter)
+      flags: 0
+    # ... and (b) it is not about network infrastructure or access (these win: VPN, outages, DNS, DHCP, access
+    # points, store / site network, passwords and access requests, mapping network drives). Not the "DNS: <name>"
+    # field of store ticket templates, and not "AP" (asset protection in stores).
+    NET_INFRA_RE: !regex
+      pattern: |-
+        \bvpn\b|anyconnect|globalprotect|outage|\bdns\b(?!\s*:)|dhcp|access point|wireless ap\b|(store|site|club|building|whole) (network|internet)|network (is )?down|internet (is )?down|password|access request|request(ing|ed)? access|access (denied|issue|permission)|permission|map(ping)? (a |the )?network (drive|path)|network (drive|path|share|folder)
+      flags: 0
+    # (c) hardware work done on the PC, in the fix section of the close notes or in the work notes (past tense; a
+    # sentence that only advises, requests or plans the work does not count)
+    HW_WORK:
+    - !tuple [hardware replaced / repaired, ['\b(replaced|swapped( out)?|exchanged)\b', 'replacement (laptop|machine|unit|pc|device|computer|tower|desktop|mac)( has been| was| is)? (configured|handed|provided|collected|installed|delivered|ready|issued|shipped)', 'replacement provided', '\b(installed|provided|issued) (a |the )?(new|replacement) (pc|unit|laptop|device|computer|tower|desktop|mac|hard ?drive|ssd|hdd|battery|motherboard|ram|memory|fan|power supply|psu)', '\bnew (pc|unit|laptop|computer|tower|desktop|hard ?drive|ssd|hdd|battery|motherboard|power supply) (was |has been )?(installed|set up|configured|provided)', '\brepaired (the )?(laptop|pc|unit|computer|device|machine|hinge|screen|display|motherboard|port)', 'hardware repair(ed)?', '\breseat(ed)? (the )?(ram|memory|hard ?drive|ssd|hdd|drive|cmos|battery)', 'laptop (was )?fulfilled', 'fulfilled through']]
+    - !tuple [reimaged, ['\bre-?imag(ed|ing)\b', 're-?image (was |has been )?(completed|done|initiated|performed)', '\brebuilt (the )?(pc|laptop|machine|computer|os)', 'reinstalled (the )?(os|windows|operating system|macos)', 'wiped and (reloaded|reinstalled)', 'machine (is |was )?formatted']]
+    - !tuple [BIOS / firmware updated, ['(updated|upgraded|flashed) (the )?(bios|firmware)', '(bios|firmware) (was |has been |is )?(updated|upgraded|flashed)', '(bios|firmware) update (was )?(completed|done|applied|installed|ran|run)']]
+    - !tuple [device driver updated, ['(updated|reinstalled|installed|rolled back|re-?installed) (the |all )?([a-z/-]+ ){0,3}drivers?\b', '\bdrivers? (was |were |has been |have been |got )?(updated|reinstalled|re-?installed|installed|rolled back)']]
+    - !tuple [disk cleaned up, ['disk clean ?up', 'clean(ed)? ?up (the )?(disk|hard ?drive|c:? ?drive|disk space|storage)', '(freed|cleared) (up )?(the )?(disk|c:? ?drive|storage|hard ?drive) space', 'disk space (was |has been )?(freed|cleared|cleaned)']]
+    # a sentence with these words only advises, requests, plans or fails the work
+    HW_WORK_NEG_RE: !regex
+      pattern: |-
+        request(ed)? (a |for |the )?(new |replacement)|eligib|advis|guided|please|kindly|suggest|recommend|if (the )?(issue|problem) persist|will be|to be (replaced|reimaged|updated)|need(s|ed)? (to|a)|requires?\b|arrange|link\b|portal|did ?n[o']t|not (be )?(replaced|reimaged|updated|installed)|unable to|could ?n[o']t|cancel|pending|awaiting|waiting for|order(ed)? (a |the )?(new|replacement|part)|troubleshooting steps|kb\d+|\?|\bcan (you|we|i|the|this|it)\b
+      flags: 0
+    # the hardware the work was done on is not the PC (checked 40 characters around the action): peripherals as in
+    # rule (c), plus network infrastructure and other store devices
+    HW_WORK_OBJECT_NOT_PC_RE: !regex
+      pattern: |-
+        printer|toner|\bink\b|lexmark|zebra|scanner|monitor|\bdock|keyboard|\bmouse\b|headset|webcam|charger|charging|power (adapter|cord|brick)|ac adapter|signature pad|cable|patch|jack|\bswitch|router|access point|\bnvr\b|camera|phone|handheld|\bsco\b|recycler|pin ?pad|\bregisters?\b|vpn|citrix|\bteams\b|outlook|ms office|microsoft office|office (365|app|suite)|chrome|\bedge\b|browser|\bapps?\b|application|software|license|certificate|password
+      flags: 0
+    # (c) exception and rule 6 / 7 guard: the ticket is about a peripheral or another store device, not the PC
+    PERIPHERAL_V5_RE: !regex
+      pattern: |-
+        printer|scanner|signature pad|lexmark|epson|zebra|keyboard|\bmouse\b|\bmonitor\b|\bdock|headset|webcam|charging cable|charger|peripheral|label printer|\bsco\b|self[- ]?check ?out|recycler|handheld|\bnvr\b|\bi ?phone|mobile phone|cell ?phone|phone replacement|downpos|\bpos\b|card reader|icc slot|pin ?pad
+      flags: 0
+    # (b, decision 2026-10-15) devices that are not the PC: v4's device-health tickets about them are not device health
+    # in v5 (chargers, self-checkout, cash recyclers, POS card readers, phones, security cameras, video recorders)
+    NOT_PC_DEVICE_RE: !regex
+      pattern: |-
+        charger|\bsco\b|self[- ]?check ?out|recycler|card reader|debit reader|icc slot|pin ?pad|\bi ?phone|mobile phone|cell ?phone|phone replacement|security camera|cctv|\bnvr\b|video recorder
+      flags: 0
+    # (decision 2026-10-15) physical damage to the PC: its own flag, neither device health nor healthy for the
+    # prediction model (the PC is left out of any example whose label window holds the ticket); hardware for the ticket
+    # side (text model, likely fix)
+    PHYSICAL_DAMAGE_RE: !regex
+      pattern: |-
+        liquid|spill|water damage|coffee|(cracked|broken|shattered|smashed|damaged) (lcd|screen|display|panel)|(screen|display|lcd|panel) (is |was |got )?(cracked|broken|shattered|smashed|damaged)|display damage|screen damage|physical(ly)? damage|dropped (the |my |his |her |their |a )?(laptop|device|pc|mac|macbook|machine|computer|unit)|(laptop|device|mac|macbook|machine|computer|unit) (was |got |had been )?dropped|fell (on|to|off) the (floor|ground)|(was |got )?drop(ped)? on the (floor|ground)
+      flags: 0
+    # (6) replacement / request patterns: whole-unit replacement, hardware replacement, loaner, new-device set-up
+    REPLACEMENT_RE: !regex
+      pattern: |-
+        whole unit replacement|hardware replacement|loaner replacement|replacement (laptop|pc|device|machine|unit|computer)|(laptop|pc|computer|device|machine|mac) replacement|new (pc|laptop|device|mac)( setup| set up| request)|new hire (mac |windows )?setup|hardware refresh|tech refresh|(laptop|pc) refresh
+      flags: 0
+    # ... whose description shows it is about a printer although the title does not say so
+    REPLACEMENT_NOT_PC_RE: !regex
+      pattern: |-
+        toner|printing|print jobs?|paper jam|imaging kit|fuser
+      flags: 0
+    # routine refresh, new-starter or asset request: never device health, whatever the fix (strong) ...
+    ROUTINE_STRONG_RE: !regex
+      pattern: |-
+        new (hire|starter|joiner|associate|employee|user)\b|onboard|additional (pc|laptop|unit|device|computer|machine)|extra (pc|laptop)|asset (request|transfer|tag request)|relocat|new location|remodel|(new|newly assigned) (device|laptop|pc|mac) (setup|set up|enrol)|device setup|setup of a newly|new (laptop|pc|mac) (setup|set up)
+      flags: 0
+    # ... or (weak: only when no failure symptom is named) an age / spec / refresh reason
+    ROUTINE_WEAK_RE: !regex
+      pattern: |-
+        refresh|end[- ]of[- ]life|\beol\b|life ?cycle|out of warranty|warranty (has )?expir|under(-| )?spec|(below|not meet(ing)?|does ?n[o']t meet) (the )?(minimum |required )?(spec|requirement)|too old|old (model|device|unit|pc|laptop)|\baging\b|upgrade (request|to)|hardware upgrade|(no longer|not) supported|unsupported|windows ?11 (upgrade|migration|compat)|workload is too much|standard device
+      flags: 0
+    FAILURE_RE: !regex
+      pattern: |-
+        not (turn|power|boot|start)(ing)?( on| up)?|won'?t (turn|power|boot|start)|does ?n[o']t (turn|power|boot|start)|no power|\bdead\b|no (video|display|signal)|black screen|blue ?screen|bsod|critical process|crash|freez|\bhang|not responding|unresponsive|\bslow|overheat|heating|burning|smell|noise|\bfan\b|hardware fail|failing|failed (to (boot|start|post|power)|hard ?drive|drive|disk|ssd|hdd|battery|fan|motherboard)|(drive|disk|ssd|hdd|battery|fan|motherboard) fail|faulty|defective|broken|damage|crack|spill|liquid|dropp|not working|stopped working|power(s|ed)? off|shut(s|ting)? (down|off)|restart(s|ing)? (randomly|on its own)|random(ly)? (reboot|restart|shut)|reboot(s|ing)? randomly|repair screen|recovery screen|automatic repair|hard ?drive|\bdisk\b|\bssd\b|storage|\bsmart\b|beep|no post|ports? (not working|damaged|pushed)|screen (is )?(flicker|blank|dark|black)|display (issue|flicker|blank)|keys? not working|\bfailure\b|stop code|power state|battery|swollen|hinge|motherboard|out of memory|stuck on|boot ?loop|reset(ting|s)? (on )?(it|its )?self|lightning|power surge|touch ?screen|(keyboard|touchpad|trackpad|screen|display|speaker|mic|webcam|usb) (failure|failed|issue|problem|malfunction)
+      flags: 0

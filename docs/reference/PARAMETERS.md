@@ -259,8 +259,8 @@ Counts: rule 254, design 172, report setting 119, not used by v6 / v7 113, value
 
 | where | name | value | kind | status | note | used in |
 |---|---|---|---|---|---|---|
-| `configs/bigquery.yaml:4` | QUERY_PROJECT | wmt-ebs-ade-sandbox | text | not used by v6 / v7 | old downloader |  |
-| `configs/bigquery.yaml:5` | SOURCE_DATASET | wmt-ebs-ade-prod.data_oasis_orion_raw_vw | text | not used by v6 / v7 | old downloader |  |
+| `configs/bigquery.yaml:4` | QUERY_PROJECT | <project> | text | not used by v6 / v7 | old downloader |  |
+| `configs/bigquery.yaml:5` | SOURCE_DATASET | <dataset> | text | not used by v6 / v7 | old downloader |  |
 | `configs/bigquery.yaml:6` | START_DATE | 2026-01-01 | date | not used by v6 / v7 | old downloader |  |
 | `configs/bigquery.yaml:7` | END_DATE_EXCLUSIVE | 2026-08-01 | date | not used by v6 / v7 | old downloader |  |
 | `configs/bigquery.yaml:8` | DEFAULT_BATCH_DAYS | 7 | number | not used by v6 / v7 | old downloader |  |
@@ -759,7 +759,7 @@ Counts: rule 254, design 172, report setting 119, not used by v6 / v7 113, value
 | `configs/selection.yaml:58` | modules.text.TUNE_SAMPLE | 15000 | number | judgement | text model tuned on 15,000 tickets (time); not varied | src/orion_ew/selection/text.py |
 | `configs/selection.yaml:60` | modules.windows.LOOKBACKS | [14, 21, 30] | list | values tried (grid) | values a tuning study tried |  |
 | `configs/selection.yaml:61` | modules.windows.MIN_COVERAGES | [3, 7, 14] | list | values tried (grid) | values a tuning study tried |  |
-| `configs/servicenow.yaml:4` | LIST_URL | https://sm.prod.us.walmart.net/api/wms/incident/list | text | rule | pattern, text or label of a rule (no number) |  |
+| `configs/servicenow.yaml:4` | LIST_URL | <servicenow-list-url> | text | rule | pattern, text or label of a rule (no number) |  |
 | `configs/servicenow.yaml:5` | PAGE_SIZE | 250 | number | design | API page size (technical) | scripts/pull/snow_pull.py, scripts/pull/step2_tickets.py, scripts/pull_snow_weeks.py |
 | `configs/servicenow.yaml:6` | HEADERS_ENV | ORION_SNOW_HEADERS | text | rule | pattern, text or label of a rule (no number) |  |
 | `configs/servicenow.yaml:7` | HEADERS_SECRET_FILE | .secrets/snow_headers.json | text | rule | pattern, text or label of a rule (no number) |  |

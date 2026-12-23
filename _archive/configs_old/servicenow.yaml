@@ -1,0 +1,13 @@
+# ServiceNow incident list API (moved from pipeline/snow_orion_bulk_analysis.py, now archived).
+# Request headers (credentials) are NOT here: they are read from $ORION_SNOW_HEADERS (JSON) or the git-ignored
+# .secrets/snow_headers.json by common.config.snow_headers().
+LIST_URL: "https://sm.prod.us.walmart.net/api/wms/incident/list"
+PAGE_SIZE: 250
+HEADERS_ENV: ORION_SNOW_HEADERS
+HEADERS_SECRET_FILE: .secrets/snow_headers.json
+# scripts/pull_snow_weeks.py request settings
+DATE_FILTER: "Last 365 days"   # Prompt D3: "Last 60 days" silently cuts days older than ~60 days off (probe 23 Oct, 11b)
+TIMEOUT_SECONDS: 120
+RETRIES: 5
+VERIFY_TLS: false
+PROGRESS_EVERY: 25000

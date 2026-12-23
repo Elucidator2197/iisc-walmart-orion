@@ -1,0 +1,64 @@
+# Research modules (research/rq1-rq3): windows, grids, bootstrap sizes and thresholds.
+
+# Module-level settings, one section per module (keys are the constant names in the code; docs/CONFIG_CONSTANTS.md lists the old file and line of each).
+modules:
+  log_anomaly:
+    UNSEEN: <template first seen after the fit days>
+    WIN: 7
+    SEQ_CAP: 200
+    CTX: 10
+    TOPG: 5
+    N_BOOT: 1000
+    SPLITS:
+      critical: !tuple [!tuple ['2026-08-07', '2026-08-31'], !tuple ['2026-09-01', '2026-09-10'], !tuple [1, 3]]
+      ticket: !tuple [!tuple ['2026-08-21', '2026-08-28'], !tuple ['2026-08-29', '2026-09-04'], !tuple [3, 9]]
+    THRESHOLD_DAYS:
+      critical: !tuple [!tuple ['2026-08-24', '2026-09-03'], !tuple ['2026-09-04', '2026-09-10']]
+      ticket: !tuple [!tuple ['2026-08-21', '2026-08-28'], !tuple ['2026-08-29', '2026-09-04']]
+    METHOD_NAMES: {pca: PCA reconstruction error (counts), iforest: Isolation Forest (counts), lof: Local Outlier Factor
+        (counts), markov: Markov chain surprise (sequence), lstm_nll: LSTM next-event surprise (sequence), lstm_miss: LSTM
+        share outside top-5 (sequence), volume: 'Baseline: event volume', any_critical: 'Baseline: any Critical event in
+        window'}
+  log_lstm_grid:
+    MARKER: <!-- B3 sections -->
+    DOM: Microsoft-Windows-StorDiag:507:1
+    GRID:
+      emb: !tuple [16, 32]
+      hidden: !tuple [32, 64, 128]
+      ctx: !tuple [10, 20, 50]
+      epochs: !tuple [3, 10]
+    DEFAULT: {emb: 16, hidden: 64, ctx: 10, epochs: 3}
+    FOLDS:
+      W35 -> W36: !tuple [null, '2026-08-30', '2026-08-31', '2026-09-03']
+      W36 -> W35: !tuple ['2026-08-31', '2026-09-06', '2026-08-24', '2026-08-30']
+    REPORT:
+      W37 (locked, report only): !tuple [null, '2026-09-06', '2026-09-07', '2026-09-13']
+      W38-W41 (prospective): !tuple [null, '2026-09-13', '2026-09-14', '2026-10-06']
+    SCORES: !tuple [lstm_nll, lstm_miss]
+    SCORE_NAMES: {lstm_nll: mean next-event surprise, lstm_miss: share outside top 5}
+  log_fusion: {MIN_TEMPLATE_DEVICES: 20}
+  metric_anomaly:
+    BASE_DAYS: 7
+    K_CUSUM: 0.5
+    H_CUSUM: 4.0
+    DETECTORS: {iforest: Isolation Forest (135 features), pca: PCA reconstruction error (135 features), symptoms: 'Unusual
+        readings (symptom count, p80)', cusum: CUSUM change detector (per device)}
+    N_BOOT: 1000
+    CRIT_SELECT: !tuple ['2026-08-24', '2026-09-03']
+    CRIT_REPORT:
+      4-10 Sep (W36 end + W37): !tuple ['2026-09-04', '2026-09-10']
+      W38-W41: !tuple ['2026-09-14', '2026-10-06']
+    OPS: {max-F1 threshold: f1, top-5% threshold: top5}
+    FUSION_HEAD: '## Optional part: log + metric anomaly fusion (unsupervised)'
+    LOG_SCORES: !tuple [pca, markov]
+    MET: iforest
+  kg_examples:
+    TOP: 20
+    FAMILY: {model: Hardware model, os: Operating system, driver: Driver version, app: App version, log: Log template}
+  kg_impact:
+    MIN_SUPPORT: 20
+    FAMILIES: [model, os, driver, app, log]
+    FAMILY_NAMES: {model: Hardware model, os: Operating system, driver: Driver version, app: Application version, log: Log
+        template}
+  kg_stats: {FDR: 0.05, JACCARD: 0.9, LINK_DAYS: 3, TOP_SHARE: 0.05, B4_HEAD: '## Multiple testing, device-type adjustment
+      and why-chain accuracy (B4)'}

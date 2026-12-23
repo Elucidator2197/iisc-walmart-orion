@@ -1,0 +1,53 @@
+# configs/algorithms.yaml — the algorithm of every part of the DIRECT and MIXED architectures (direct_v1, 29 Oct 2026).
+# One entry per part and algorithm: library, fixed parameters (never searched), grid (the search space of the generic random-search runner, ew.direct.search), default (the setting an experiment uses
+# when it names none). An experiment (configs/experiments/<name>.yaml) names an algorithm and "default" or a dict of parameters; the command line can override one parameter:
+#     python -m ew.run --experiment direct_v1_A3r --algo random_forest --params n_estimators=300 max_depth=12
+# Adding an algorithm = one class in src/ew/algos/<part>/<name>.py + one entry here (docs/build_log/PLUGIN_GUIDE.md). The record of the settings used by a step is docs/build_log/ALGORITHMS.md/.csv.
+
+classifier:
+  xgboost:
+    library: xgboost
+    # The round-2 pipeline of contest issue_b2 (results/issue_b2: resolved parameters of the stored jobs): median imputer, XGBClassifier, scale_pos_weight = healthy rows / case rows of the fit
+    # (the class balancing of every classifier of the project), hist trees, logloss, all cores. Every other parameter keeps the library default of the installed version (recorded in the run).
+    fixed: {subsample: 0.8, min_child_weight: 1, tree_method: hist, eval_metric: logloss, n_jobs: -1, balance: scale_pos_weight}
+    default: {learning_rate: 0.03, max_depth: 3, n_estimators: 200}          # the round-2 selected setting
+    grid:
+      learning_rate: [0.01, 0.03, 0.05, 0.1]
+      max_depth: [2, 3, 4, 6, 8]
+      n_estimators: [100, 200, 400, 800]
+      subsample: [0.6, 0.8, 1.0]
+      min_child_weight: [1, 5, 10, 20]
+      colsample_bytree: [0.3, 0.5, 0.8, 1.0]
+      reg_lambda: [1, 5, 10, 30]
+      gamma: [0, 1, 5]
+  logistic_regression:
+    library: scikit-learn
+    fixed: {penalty: l2, solver: lbfgs, max_iter: 3000, class_weight: balanced}      # L-BFGS as in round 2; max_iter 3000 so that it converges on the standardised inputs
+    default: {C: 1.0}                                                                # the library default C
+    grid:
+      C: [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 100.0]
+  random_forest:
+    library: scikit-learn
+    fixed: {class_weight: balanced, n_jobs: -1}
+    default: {n_estimators: 100, max_depth: null, min_samples_leaf: 1, max_features: sqrt}     # the library defaults (class weight balanced, as in every classifier of the project)
+    grid:
+      n_estimators: [100, 200, 500]
+      max_depth: [null, 8, 12, 16]
+      min_samples_leaf: [1, 5, 10, 20]
+      max_features: [sqrt, 0.1, 0.3]
+
+# Parts of the MIXED architecture and the knowledge graph: the interfaces exist (ew.algos.base.Detector, KGRanker); the algorithms are added by the later steps (one class + one entry each).
+# Detector of the MIXED architecture (mixed_v1, 30 Oct 2026): ONE algorithm, fixed settings. No tickets are used and nothing is learned (src/ew/algos/detector/robust_zscore.py).
+detector:
+  robust_zscore:
+    library: numpy + numba
+    # own_days: the PC's previous days used as its own normal; min_values: fewest values for a distance (own days, or PCs of the model); mad_floor: smallest MAD used; top_k: columns averaged into the
+    # family score. Two-sided distance, raw MAD, the larger of the own and the peer distance, peers = same hardware model on the same day (see the module docstring).
+    fixed: {own_days: 28, min_values: 7, mad_floor: 1.0e-6, top_k: 3}
+    default: {}
+    grid:
+      own_days: [14, 28, 56]
+      min_values: [5, 7, 14]
+      mad_floor: [1.0e-6, 1.0e-3, 1.0e-1]
+      top_k: [1, 3, 5]
+kg: {}

@@ -1,0 +1,67 @@
+# configs/vpn_pull.yaml: settings of the VPN session pulls (src/ew/vpn). 28 Oct 2026. Every value the pull code uses is here.
+# The ServiceNow API settings (LIST_URL, PAGE_SIZE, TIMEOUT_SECONDS, RETRIES, VERIFY_TLS, header source) and the BigQuery project and dataset are NOT copied here: the code reads
+# configs/servicenow.yaml and configs/bigquery.yaml, and when they are not in configs/ the copies in _archive/configs_old/ (the files of the 22-25 Oct pulls). Credentials are
+# loaded by name only: ServiceNow headers from $ORION_SNOW_HEADERS or the git-ignored secret file named in servicenow.yaml; BigQuery through the Google application default credentials.
+
+vpn1:
+  disk_floor_gb: 15.5            # the project's disk guard (configs/project.yaml disk_floor_gb); a pull stops before free disk falls under it
+  spare_gb: 25.0                 # C and D run only if their size estimate + this much stays free
+  log_dir: logs/vpn1
+  status_file: logs/vpn1/status.json
+
+  tickets:                       # job A
+    out_root: data/raw/snow
+    tag: refresh_vpn1            # output folder data/raw/snow/<tag>/ ; the top-up uses another tag and start day
+    start: "2026-08-22"          # first day (sys_created_on, as every earlier pull); the last day is pulled up to the moment of the pull and marked partial
+    topup_start: "2026-10-12"    # `tickets --topup` (about 8 Nov): Monday of W42, the tickets whose resolution came after the first pull
+    topup_tag: refresh_vpn2_topup
+    workers: 6                   # as the 22 Oct pull (the D3 pull used 7)
+    date_filter: "Last 365 days"
+    order: "^ORDERBYsys_created_on^ORDERBYnumber"
+    retries: 12                  # per page, back-off min(90, 3 * 2**attempt) seconds (snow_pull.py of 22 Oct)
+
+  bigquery:
+    usd_per_tb: 6.25
+    per_query_cap_gb: 200        # a query whose dry run scans more is refused (as bq.py of 22 Oct) unless its name is in `approved_large`
+    session_cap_gb: 3500         # all jobs together (about $22); the dry run of every query is checked against it before the query starts
+    approved_large: ["D:device_drivers_daily_detail", "D:installed_application_daily_detail"]   # the two 0.5 and 1.8 TB scans of the 22-24 Oct pulls, approved by name for this session
+    host: "LOWER(SPLIT(computer_name, '.')[OFFSET(0)])"
+    location: null
+
+  checks:                        # job B (counts only)
+    from_day: "2026-04-01"
+    to_day: "2026-10-25"
+    perf_category_table: device_performance_category_daily_detail
+    fleet_table: device_daily_detail
+    delay_tables: [device_performance_daily_summary, device_daily_detail]
+    delay_days: 14
+    delay_column_pattern: "(load|ingest|insert|etl|created|updated|modified|process|receiv|arriv|batch|_ts$|timestamp)"
+    user_column_pattern: "(user|assigned|owner|primary|logged|upn|email|login|account)"
+    b_cap_gb: 400                # job B stops asking BigQuery beyond this
+    b3_min_pcs_share_whole_fleet: 0.8     # a table covers the whole fleet in a week if its PCs are at least this share of the fleet table's PCs
+    user_window_days: 90
+    max_user_tables: 8
+
+  backfill:                      # job C and D
+    from_day: "2026-04-11"
+    to_day: "2026-07-26"         # one day after the user's 25 Jul so that the whole-fleet local copies (they start 27 Jul; 25 and 26 Jul exist only for subsets) join without a gap
+    local_start: "2026-07-25"
+    c_tables: [battery_daily_detail, hygiene_checks_daily_summary, device_performance_daily_summary]   # battery health, disk SMART (hygiene checks carry the SMART counts), device performance daily summary
+    c_priority_if_short_of_disk: [battery_daily_detail, hygiene_checks_daily_summary]
+    c_local_copy: fleet_uniform  # the local pull whose columns are copied (all PCs, 27 Jul - 21 Oct)
+    c_min_weeks_with_rows: 0.9   # B3 must show rows in at least this share of the weeks 2026-04-13 .. 2026-07-20 for the table to be pulled
+    d_tables:
+      device_drivers_daily_detail: {name: driver_name, version: driver_version, label: drivers}
+      installed_application_daily_detail: {name: application_name, version: application_version, label: apps}
+    d_top_n: 100
+    d_pop_min_pcs: 100
+    d_snapshot_dates_priority: ["2026-05-25", "2026-07-20", "2026-06-22", "2026-04-13", "2026-06-08", "2026-07-06", "2026-05-11", "2026-04-27", "2026-06-15", "2026-07-13", "2026-05-18", "2026-06-29", "2026-05-04", "2026-06-01", "2026-04-20"]   # the 15 Mondays W16-W30 (weekly snapshots); as many as the disk allows, in this order (W22 start of training first, then the last week, then spread)
+    d_snapshot_bytes_per_row: null   # measured on the local fleet_names snapshots by the dry run when null
+    d_weeks_with_rows: 0.9
+
+  estimates:                     # used by the dry run only (no network): earlier pull logs and local files
+    snow_rows_per_second: [145, 222]       # 22 Oct pull: 395k rows in 46 min with 6 workers; D3 W22: 100k rows in 7.5 min with 7 workers
+    bq_stream_rows_per_second: [110000, 135000]   # fleet_uniform 23 Oct: 29.5M rows in 4.4 min (battery), 78.7M in 9.9 min (hygiene)
+    bq_query_minutes: [1, 10]              # dry run to "reading result" in the 22-23 Oct logs (0.4 to 10 min)
+    bq_big_query_minutes: [20, 60]         # the 0.5 and 1.8 TB scans (22 Oct log: scan, then 0.7 to 4 min of reading)
+    b_seconds_per_query: [20, 120]

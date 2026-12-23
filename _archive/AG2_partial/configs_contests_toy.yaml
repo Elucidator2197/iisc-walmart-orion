@@ -1,0 +1,55 @@
+# configs/contests/toy.yaml — Toy contest configuration for unit, smoke, and gate G5 tests.
+contest: toy
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching:
+    min_gain: 0.008
+    folds_better: 3
+  addon:
+    min_gain: 0.02
+    folds_better: 3
+
+candidates:
+  - name: toy_lr
+    family: linear
+    simplicity_rank: 1
+    settings:
+      - params: {C: 0.1, penalty: l2, solver: lbfgs}
+        tier: 1
+        reference: true
+      - params: {C: 1.0, penalty: l2, solver: lbfgs}
+        tier: 1
+      - params: {C: 10.0, penalty: l2, solver: lbfgs}
+        tier: 1
+      - params: {C: 0.01, penalty: l2, solver: lbfgs}
+        tier: 2
+      - params: {C: 100.0, penalty: l2, solver: lbfgs}
+        tier: 2
+
+  - name: toy_rf
+    family: forest
+    simplicity_rank: 2
+    settings:
+      - params: {n_estimators: 10, max_depth: 3}
+        tier: 1
+      - params: {n_estimators: 20, max_depth: 3}
+        tier: 1
+      - params: {n_estimators: 10, max_depth: 5}
+        tier: 1
+      - params: {n_estimators: 20, max_depth: 5}
+        tier: 2
+      - params: {n_estimators: 30, max_depth: 5}
+        tier: 2
+
+  - name: toy_failing
+    family: broken
+    simplicity_rank: 3
+    settings:
+      - params: {error_mode: runtime}
+        tier: 1
+      - params: {error_mode: value}
+        tier: 2
+

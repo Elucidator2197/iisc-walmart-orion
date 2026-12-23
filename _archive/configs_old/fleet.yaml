@@ -1,0 +1,4 @@
+# Fleet scale (T10): scripts/fleet_count.sql, run 2026-10-09 (4.11 GB) - distinct Orion devices 27 Jul-13 Sep 2026.
+N_CONTROLS: 10000
+FLEET_ORION_DEVICES: 367084
+FLEET_TICKET_DEVICES: 2781    # ticket devices found in Orion = the incident download

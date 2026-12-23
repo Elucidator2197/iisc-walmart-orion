@@ -1,0 +1,62 @@
+# configs/freeze.yaml — settings of `python -m ew freeze` and `python -m ew score-locked` (AG8; PLAN 7.7 and 4.1).
+# Every value these two commands use is here; none is typed in the code. Contest settings stay in configs/contests/<contest>.yaml.
+
+freeze:
+  train_first_week: "2026-W05"       # A, B and A+B are fitted on all R1 rows of W05 to W39 (PLAN 7.7)
+  train_last_week: "2026-W39"
+  first_unread_week: "2026-W40"      # the first locked week: a Saturday row whose label window reaches its Monday would be purged (none exists: the last Saturday row is W34)
+  seed: 0                            # seed of every fitted setting (PLAN 4.1: seed 0)
+  production:                        # "the final served model uses 2,000 trees if a forest wins" (PLAN 4.1)
+    forest_families: [random_forest, extra_trees]
+    tree_parameter: n_estimators
+    trees: 2000
+  models:                            # variant -> the contest whose winner is fitted
+    B: predictor
+    A+B: a_plus_b
+    A: fusion
+  detector_contests: [metric_detectors, log_detectors]    # the contests whose detectors feed A and A+B (the sequence detectors are never served)
+  calibration:
+    contest: calibration             # its winner names the method; each variant's calibrator is fitted on that variant's own saved validation predictions
+    seed: 0                          # the seed whose saved predictions are used (one row per PC and day)
+  variants_contest: variants         # its winner.json names the served variant (decision 9)
+  marker_file: freeze.marker         # in data/cases/ (ew.core.paths.get_freeze_marker)
+  exit_code_refused: 4               # CLI exit code of a refused freeze (gate G6) or a refused second score-locked call
+  g6:                                # gate G6 (PLAN 12): the freeze starts only if every winner is final
+    contests_from: run_order         # every contest named in run_order of configs/project.yaml needs a winner file at the scale of the freeze
+    score_tolerance: 1.0e-9          # a per-fold score a winner file states must equal the one recomputed from the counted rows (absolute difference)
+    not_measured: "not measured"     # `status` of a winner file that records a study that could not be measured (the vector index study): it needs no counted row
+    not_judged_prefix: "not judged"  # below the full scale a contest whose rows of the current hashes are all skips starting with this text passes as "not judged" (e.g. no Mac case in the 1% slice)
+    csv_prefix: g6_check             # results/freeze/<prefix>_<UTC time>.csv: the check of every freeze attempt, refused or not (never overwritten)
+  files:                             # what the freeze writes (paths come from ew.core.paths)
+    joblib_compress: 3               # compression level of model.joblib (a forest of 2,000 trees is large)
+    marker_fields: [frozen_at, scale, manifest_sha256, served_variant, variants_fitted, variants_not_fitted]
+  statement: >-
+    A, B and A+B were fitted on all R1 rows of W05 to W39 with the settings of the winner files; the detector scores of the training rows are out-of-fold.
+    The freeze marker unlocks W40 to W43; nothing in this project was chosen on those weeks.
+
+locked:
+  seed: 0                            # the `seed` column of the stored rows (the frozen models are fitted; scoring has no random part)
+  thresholds_from: predictor         # the `thresholds` block of this contest gives the measures' settings (top fraction, list size 50, Recall@50), as the validation rows had
+  test:
+    label: "locked test"
+    weeks: [2026-W40, 2026-W41]
+    first_day: "2026-09-28"          # test days (ported from the v5 design: configs/frame.yaml splits_v5.test_days)
+    last_day: "2026-10-11"
+    salt_day: "v5-test-day"          # salted-hash purpose that draws the reference day of a PC with no ticket in the test days
+    stage: 1                         # the `stage` column of the stored rows: 1 = locked test, 2 = live check
+  live:
+    label: "live check"
+    weeks: [2026-W42, 2026-W43]
+    first_day: "2026-10-12"
+    last_day: "2026-10-21"
+    salt_day: "v5-live-day"
+    stage: 2
+  telemetry_end: "2026-10-21"        # no reading after this day is loaded (configs/frame.yaml splits_v5.telemetry_end)
+  ticket_first_week: "2026-W35"      # tickets read for the known-problem rule and the labels of the locked rows
+  ticket_last_week: "2026-W43"
+  sampling:                          # the locked rows are sampled like the validation rows of W35 to W39 (same rule, same rate, weight 1 / rate), so every measure is comparable
+    like: frame_v6_sampling
+  statement: >-
+    The v6 model was scored on these weeks once, on 23 Oct 2026, so W40 to W43 are not untouched. No choice in this project was made on them: A, B and A+B
+    were chosen and fitted on W05 to W39 only, and each is scored once on W40 to W41 and once on W42 to W43. A second call of `score-locked` is refused.
+  marker_state: {started: started, finished: finished}

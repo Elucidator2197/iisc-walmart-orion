@@ -1,0 +1,4 @@
+.venv/bin/python -m ew snapshot --name PREPLAN_done
+Snapshot written: <project>/_snapshots/2026-10-26_2128_PREPLAN_done
+Files: 366  manifest: MANIFEST.sha256
+exit code: 0

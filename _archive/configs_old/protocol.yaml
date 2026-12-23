@@ -1,0 +1,22 @@
+# Evaluation protocol: seed, telemetry window, label cut-off and the weeks used to select and to test.
+RANDOM_STATE: 42
+LOOKBACK: 30                 # days of telemetry history per window (overridden by tuned_params.json window.lookback)
+GAP: 3                       # window ends this many days before the reference date
+LEAD_TIME_GAPS: [1, 3, 7, 14]
+LEAD_TIME_WIDTH: 14
+MIN_COVERAGE: 7              # min days of telemetry in a window; density is a quality gate, not a feature
+                             # (overridden by tuned_params.json window.min_coverage)
+# Tickets after this day are not used as labels. SNOW W38-W41 were pulled later (10 Oct); telemetry and tickets after
+# 13 Sep are used only for scoring and for testing the frozen model on new weeks (M5).
+LABEL_END: "2026-09-13"
+# Protocol weeks: settings are chosen on the selection weeks only; the locked week is scored once.
+SELECTION_WEEKS: !tuple ["2026-W35", "2026-W36"]
+SELECTION_END: "2026-09-06"  # last day of the selection weeks; label-free vocabularies are fitted up to here
+LOCKED_WEEK: "2026-W37"
+# D10: virtual machines (devices.is_virtual == "Yes", ~7% of the fleet sample) have no physical hardware to fail;
+# they are dropped from the telemetry store, so they are never trained on, scored or alerted.
+EXCLUDE_VIRTUAL: true
+# D11: devices whose ticket is not device-health are negatives of the device-health model (with the clean controls),
+# so it learns "device-health vs other ticket" too. A device that ever has a device-health ticket is referenced at its
+# first device-health ticket. In fleet weighting they stand for themselves (all are included).
+OTHER_TICKETS_AS_NEGATIVES: true

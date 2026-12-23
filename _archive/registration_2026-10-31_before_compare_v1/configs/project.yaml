@@ -1,0 +1,164 @@
+# configs/project.yaml — project-wide paths, folds, seeds, tiers and scales.
+# All values come from docs/PLAN.md.  No value is typed by hand in code.
+# AG1 wrote this file.  AG3 checks the week labels against data/store/.
+
+paths:
+  raw:       data/raw
+  store:     data/store
+  cases:     data/cases
+  features:  data/features
+  results:   results
+  models:    models
+  reports:   reports
+  snapshots: _snapshots
+  archive:   _archive
+  ticket_store: tickets_refresh_vpn1   # 28 Oct 2026: the active ticket store under data/store/ (the refreshed version of 28 Oct). Back to the 25 Oct version: `tickets` (kept on disk). Config backup: _archive/configs_before_ticket_switch_2026-10-28/project.yaml
+
+weeks:
+  # First training week (R1 uses W05 to W39 for training)
+  first_training: "2026-W05"
+  # Four forward folds (validation weeks)
+  forward_folds:
+    - "2026-W36"
+    - "2026-W37"
+    - "2026-W38"
+    - "2026-W39"
+  # Locked test (scored once, after freeze). 28 Oct 2026 (housekeeping): W37-W41, the test block of the current plan (Issue B); was W40-W41.
+  locked_test:
+    - "2026-W37"
+    - "2026-W38"
+    - "2026-W39"
+    - "2026-W40"
+    - "2026-W41"
+  # Live check (scored once, after freeze)
+  live_check:
+    - "2026-W42"
+    - "2026-W43"
+
+seeds: [0, 1, 2]
+seed_noise: 0.006
+
+rules:
+  switching:
+    min_gain:    0.008
+    folds_better: 3   # of 4
+  addon:
+    min_gain:    0.02
+    folds_better: 3   # of 4
+
+tiers: [1, 2]
+
+# AG8: the config hash stored in every row (and in its job key) covers this file without the keys below and the contest YAML without its Tier flags. These keys
+# decide when jobs run, how rows are chosen and where files go; none of them changes what a stored row holds, so editing them leaves the stored rows current.
+config_hash_ignore: [paths, rules, tiers, finalists, seed_noise, time_budget_hours, disk_floor_gb, heavy_jobs_at_a_time, caffeinate, trim_order, run_order, plan]
+
+scales:
+  smoke:
+    pc_share:  0.01
+    folds:     1
+    seeds:     1
+    fold_list: ["2026-W39"]   # AG7: the 1% slice has no case in W36 and W37 (no ROC-AUC); W38 and W39 have one each, so the smoke chain scores W39
+  dev:
+    healthy_per_case: 20
+    folds:     4
+    seeds:     1
+  full:
+    healthy_per_case:      50
+    folds:                 4
+    seeds:                 1
+    final_candidate_seeds: 3
+
+finalists:
+  per_family:        2
+  within_noise:      0.006
+  max_per_family:    4
+  include_reference: true
+  top_for_seeds:     3
+
+time_budget_hours:
+  stage1: 8    # dev scale, all Tier 1 settings
+  stage2: 6    # finalists at full scale
+
+disk_floor_gb: 15.5
+heavy_jobs_at_a_time: 1
+caffeinate: true
+
+# Trim order applied when make plan shows Tier 1 is over budget.
+# Items are cut in this sequence until the estimate fits.
+trim_order:
+  - windows_180_days
+  - windows_90_days
+  - linear_svm_sgd_knn_tree_second_third_settings
+  - lstm_8_to_4
+  - random_forest_max_features_0_3
+  - qdrant_duplicate_sweeps_to_defaults_and_0_80
+
+
+# AG7: the order `make run` and `make smoke` follow. Studies that can change the frame run first, then the contests in layer order; `variants` comes last
+# (built in AG8). tier_min 2 = only with TIER=2. `dev` = the contest has a dev scale (stage 1 at dev, finalists and stage 2 at full); otherwise it runs at full
+# scale only. `kind` picks the recipe in ew/orchestrate/steps.py.
+run_order:
+  - {contest: issue_b, kind: issue_b}                       # 28 Oct 2026: Issue B round 1, the current plan, first; recipe kind issue_b (checks the stored round-1 jobs, runs none; python -m ew.issue_b run is its own runner)
+  - {contest: issue_b2, kind: issue_b2}                     # 28 Oct 2026: Issue B round 2 (fixes, new readings, four arms); recipe kind issue_b2 (python -m ew.issue_b2)
+  - {contest: frame_v3, kind: frame_v3}                     # 29 Oct 2026: the issue_b2 frame with the "no reading" markers fixed (python -m ew.frame_v3; no engine job)
+  - {contest: frame_v3b, kind: frame_v3b}                   # 29 Oct 2026: frame_v3 with Wi-Fi from wireless rows only and the battery limits (python -m ew.frame_v3b; no engine job)
+  - {contest: direct_v1, kind: direct_v1}                   # 29 Oct 2026: the DIRECT architecture, weekly, one algorithm (python -m ew.run --experiment direct_v1_<arm>)
+  - {contest: direct_daily_v1, kind: direct_daily_v1}      # 30 Oct 2026: daily scoring of the direct architecture, three windows, recent-change inputs (python -m ew.run --experiment direct_daily_v1_daily_<family>; no engine job)
+  - {contest: mixed_v1, kind: mixed_v1}                      # 30 Oct 2026: the MIXED architecture, one detector algorithm (robust z-score per family) and one fusion algorithm, event triggers (python -m ew.run --experiment mixed_v1_<set>; python -m ew.mixed; no engine job)
+  - {contest: mixed_v2, kind: mixed_v2}                      # 30 Oct 2026: the MIXED architecture again, detector with a sane scale (log counts, scale floor, capped distances; python -m ew.run --experiment mixed_v2_<set>; EW_MIXED_CONTEST=mixed_v2 python -m ew.mixed; no engine job)
+  - {contest: kg_v1, kind: kg_v1}                            # 30 Oct 2026: the knowledge graph at the end of both architectures: vector database part, incident groups, typed graph, personalised PageRank (python -m ew.kg; python -m ew.run --experiment kg_v1_<architecture>; no engine job)
+  - {contest: explain_v1, kind: explain_v1}                  # 30 Oct 2026: per-issue results against base rates and a TreeSHAP 'why' for every direct alert (python -m ew.explain_v1; python -m ew.run --experiment explain_v1_<part>; no engine job)
+  - {contest: tiers_v1, kind: tiers_v1}                      # 30 Oct 2026: alert tiers by action (technician, automatic, rare-issue watchlists) and the fleet risk report by hardware model (python -m ew.tiers_v1; python -m ew.run --experiment tiers_v1_<part>; no engine job)
+  - {contest: kg_v2, kind: kg_v2}                            # 31 Oct 2026: improve and compare the knowledge graph (fix types from the close notes, support-team target, baselines, node2vec, SHAP-seeded PageRank, edge ablation; python -m ew.kg_v2; python -m ew.run --experiment kg_v2_<arch>_<method>; no engine job)
+  - {contest: seq_v1, kind: seq_v1}                          # 30 Oct 2026: event-sequence models (GRU, temporal CNN) on the daily Windows event, Orion event, crash, driver-error and change tables; stacking with A4 (python -m ew.seq_v1; python -m ew.run --experiment seq_v1_<arm>; no engine job)
+  - {contest: gap, kind: study, dev: true}
+  - {contest: window, kind: study, dev: true}
+  - {contest: metric_detectors, kind: detectors}
+  - {contest: log_detectors, kind: detectors}
+  - {contest: seq_detectors, kind: detectors, tier_min: 2}
+  - {contest: fusion, kind: fusion, dev: true}
+  - {contest: predictor, kind: predictor, dev: true}
+  - {contest: addons, kind: addons, dev: true}
+  - {contest: learning_curve, kind: study, dev: false}
+  - {contest: a_plus_b, kind: a_plus_b, dev: true}      # PLAN 12: the contests with a dev scale are the predictor, B, A+B and fusion (PREPLAN step 1)
+  - {contest: calibration, kind: calibration}
+  - {contest: lists, kind: lists}
+  - {contest: macs, kind: macs}
+  - {contest: extras, kind: extras, tier_min: 2}
+  - {contest: label_classifier, kind: generic}
+  - {contest: fix_classifier, kind: generic}
+  - {contest: issue_type, kind: generic}
+  - {contest: vectordb, kind: generic}
+  - {contest: retrieval, kind: generic}
+  - {contest: duplicates, kind: generic}
+  - {contest: kg, kind: kg}
+  - {contest: ticket_triage, kind: generic, tier_min: 2}     # STEP 3B: the 16 ways of fusing ticket text with telemetry risk (PLAN 8.6, Tier 2); reads the label_classifier and predictor winners
+  - {contest: variants, kind: variants}
+
+# AG7: `make plan` (ew/orchestrate/plan.py). Time of a setting inside a family is modelled as linear in `units`: the parameter listed here (trees, iterations or
+# epochs); for forests the units are the trees times the features tried per split (sqrt for "sqrt", the fraction times the number of inputs otherwise), measured
+# on the first and the most expensive Tier-1 setting. Every other family is taken as constant inside the family (the mean of the probes).
+plan:
+  probe_fold: "2026-W36"
+  n_inputs: 135
+  units:
+    random_forest: {trees: n_estimators, features: max_features}
+    extra_trees: {trees: n_estimators, features: max_features}
+    hist_gradient_boosting: {iterations: max_iter}
+    lightgbm: {iterations: n_estimators}
+    xgboost: {iterations: n_estimators}
+    lstm: {iterations: epochs}
+    autoencoder: {iterations: epochs}
+    iforest: {iterations: n_estimators}
+    gap_forest: {trees: n_estimators}
+    catboost: {iterations: iterations}                                   # EXTENDED_GRIDS: units of the added families
+    adaboost: {iterations: n_estimators}
+    bagging: {trees: n_estimators}
+    balanced_random_forest: {trees: n_estimators, features: max_features}
+    easy_ensemble: {iterations: n_estimators}
+    half_space_trees: {trees: n_trees}
+    deep_svdd: {iterations: epochs}
+    count_tfidf_iforest: {trees: n_estimators}
+    count_iforest: {trees: n_estimators}
+  stage2_finalist_share: 3      # settings per family run again at full scale (2 best + the reference or one within the noise)
+  best_for_seeds: 3             # candidates that get the extra seeds
