@@ -1,0 +1,17 @@
+# configs/mixed_v2_columns.yaml — the COUNT columns of the MIXED architecture (mixed_v2, 30 Oct 2026): columns that count events, crashes, log entries, driver/app errors or changes.
+# The detector works on log(1 + value) for these columns (detector parameter `count_columns_file`); every other column of configs/mixed_families.yaml is used as it is.
+# Not counts (used as they are): perf_score, cpu_util, cpu_kernel, mem_util, disk_pct, disk_free, uptime, battery health and cycles, hyg_bad_block_pct, network adapters / DHCP / graphics-card counts
+# (configuration counts, not events), the top-process columns and the application CPU / memory levels. Table names are those of configs/mixed_families.yaml.
+counts:
+  telemetry: [event_total, event_netlat, event_appcrash, event_mem, event_netoutage, crash_count]
+  events: [ev_process_network_latency, ev_app_crash, ev_memory, ev_wifi_signal, ev_network_outage, ev_cpu, ev_disk_capacity, ev_disk_latency, ev_boot_time, ev_logon_time, ev_system_crash,
+           ev_no_results, ev_other_text, ev_rows]
+  system_events: [all_critical, all_error, all_warning, all_information, all_other_level, system_error, system_information, sys_rows, logs, evid_507, evid_1010, evid_19, evid_17, evid_20, evid_219,
+                  evid_37, evid_500, evid_505, evid_502, evid_7026, evid_20003, evid_0, evid_41, evid_504, evid_503, evid_13, evid_506, evid_10111, evid_501, evid_4101, evid_510, evid_10110,
+                  evid_86, evid_none, evid_no_results]
+  hygiene: [hyg_disk_errors, hyg_smart_errors, hyg_noncompliant]
+  crash: [cr_rows, cr_total, cr_max, cr_processes]
+  appperf: [app_crashes_rows, app_crashes_max, app_crashes_mean, app_crashes_sum, app_cpu_rows, app_mem_rows]
+  drverr: [de_rows, de_error_rows, de_drivers, de_code_10, de_code_14, de_code_22, de_code_24, de_code_28, de_code_43, de_code_other]
+  perfevent: [pe_rows, pe_netlat, pe_appcrash, pe_netoutage, pe_wifisignal, pe_mem, pe_cpu, pe_boottime, pe_diskcap, pe_logontime, pe_disklat, pe_syscrash]
+  changes: [app_changes, driver_changes]

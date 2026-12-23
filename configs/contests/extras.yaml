@@ -1,0 +1,63 @@
+# configs/contests/extras.yaml — contest "extras" (Tier 2): the candidates tried before on the 11e frame, rerun on R1 (PLAN 4.5).
+# Survival models (Cox, penalizer 2.0; random survival forest, 200 trees, leaf 20), CNN (channels 16/32/64 x kernel 3/7) and GRU
+# (hidden 16/32/64 x layers 1/2) on the raw daily values, tsfresh summaries (false-discovery rate 0.01/0.05/0.10) added to the 135
+# inputs, and one model per device group (chassis, maker, role, country). Reported against B's winning setting; adopted only
+# through the add-on or switching rule. Values not in the plan (epochs, batch size, learning rate, training samples for the slow
+# candidates) are in the extras block and listed in docs/OPEN_QUESTIONS.md (OQ-31).
+contest: extras
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+study:
+  models:
+    reference: {family: random_forest, params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}}
+  frame_variant: []
+
+extras:
+  span: 42                          # daily values per row: days end-42 .. end (43 days)
+  horizon_days: 14                  # censoring time of rows without a ticket (survival)
+  deep: {epochs: 6, batch_size: 1024, learning_rate: 0.001, weight_decay: 0.0}
+  per_group: {min_rows: 2000, min_cases: 20}
+  tsfresh_jobs: 0
+
+candidates:
+  - name: extras
+    family: extras
+    simplicity_rank: 1
+    settings:
+      - {params: {kind: survival_cox, penalizer: 2.0, model: reference}, tier: 2}
+      - {params: {kind: survival_rsf, n_estimators: 200, min_samples_leaf: 20, train_sample: 50000, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 16, kernel: 3, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 16, kernel: 7, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 32, kernel: 3, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 32, kernel: 7, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 64, kernel: 3, model: reference}, tier: 2}
+      - {params: {kind: cnn, channels: 64, kernel: 7, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 16, layers: 1, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 16, layers: 2, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 32, layers: 1, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 32, layers: 2, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 64, layers: 1, model: reference}, tier: 2}
+      - {params: {kind: gru, hidden: 64, layers: 2, model: reference}, tier: 2}
+      - {params: {kind: tsfresh, fdr_level: 0.01, feature_set: efficient, train_sample: 20000, model: reference}, tier: 2}
+      - {params: {kind: tsfresh, fdr_level: 0.05, feature_set: efficient, train_sample: 20000, model: reference}, tier: 2}
+      - {params: {kind: tsfresh, fdr_level: 0.1, feature_set: efficient, train_sample: 20000, model: reference}, tier: 2}
+      - {params: {kind: per_group, by: chassis_type, model: reference}, tier: 2}
+      - {params: {kind: per_group, by: manufacturer, model: reference}, tier: 2}
+      - {params: {kind: per_group, by: device_role_type, model: reference}, tier: 2}
+      - {params: {kind: per_group, by: country, model: reference}, tier: 2}

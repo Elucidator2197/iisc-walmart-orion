@@ -1,0 +1,22 @@
+# configs/experiments/kg_v1_mixed.yaml — the knowledge graph on top of the MIXED architecture (kg_v1): the base model is the registered run mixed_v2_F3; alert setup = weekly Saturday, one fleet list,
+# 7-day window, calibration on W28-W31. python -m ew.run --experiment kg_v1_mixed  (after python -m ew.kg evaluate; the mixed side needs EW_MIXED_CONTEST=mixed_v2)
+experiment: kg_v1_mixed
+architecture: mixed
+frame: frame_v3b
+gap: 1
+input_set: F3
+scaling: raw
+seed: 0
+fit_weights: false
+base_run: mixed_v2_F3
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+parts:
+  detector: {algo: robust_zscore_capped, setting: default}
+  classifier: {algo: xgboost, setting: default, params: {native_missing_prefixes: [fs_]}}
+  kg: {algo: pagerank, setting: default}

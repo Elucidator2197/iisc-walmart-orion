@@ -1,0 +1,10 @@
+experiment: improve_v1_s3_healthy_double
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  healthy_per_case: 40
+  description: twice the healthy rows per case in the training weeks (40 per case)
+input_set: A4

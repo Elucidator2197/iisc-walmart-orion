@@ -1,0 +1,26 @@
+# configs/contests/direct_daily_v1.yaml — contest direct_daily_v1 (30 Oct 2026): DAILY scoring of the DIRECT architecture: every PC every day, three label windows (1, 3 and 7 days), recent-change inputs, one algorithm
+# (XGBoost, the step-16 setting). Registers the contest; the runs are `python -m ew.run --experiment direct_daily_v1_daily_<family>` (src/ew/direct_daily/), the scoring and the tables
+# `python -m ew.direct_daily score|report`. Frame: frame_v3b (gap 1). Train W22-W31 (25 May - 2 Aug), validation W32-W36 (3 Aug - 6 Sep); test and live weeks are never read.
+contest: direct_daily_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # train W22-W31, validation W32-W36 (test W37-W41 and live W42-W43 are never scored)
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+# The registry entry of the one setting (the round-2 selected XGBoost setting; the full parameter list is in configs/algorithms.yaml and docs/build_log/ALGORITHMS.md).
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

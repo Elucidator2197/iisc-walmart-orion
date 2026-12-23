@@ -1,0 +1,11 @@
+experiment: improve_v1_s4_drop_3
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  dropped_group: build-up of bad days (cusum)
+  dropped_inputs: 13
+  description: 'drop the summary group: build-up of bad days (cusum) (13 inputs)'
+input_set: A4

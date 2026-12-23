@@ -1,0 +1,94 @@
+# configs/contests/calibration.yaml — contest "calibration": 8 calibration methods on SAVED predictions (no training).
+# PLAN 7.1: fitted on earlier weeks only, measure Brier score, the simpler method wins within 0.01. Method code:
+# src/ew/predictor/calibration.py (ported from _archive/old_src/orion_ew/models/calibration.py).
+contest: calibration
+metric: neg_brier            # the engine ranks by a metric where higher is better: neg_brier = -Brier score
+
+selection:
+  metric: neg_brier
+  margin: 0.01               # the simpler method wins within 0.01 of the best Brier score
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+calibration:
+  source_contest: predictor        # the winner and its saved predictions are read from results/predictor/
+  eps: 1.0e-06
+  inner_folds: 5                   # folds of the CV-ensemble methods
+  seed: 42
+  bins: 10                         # histogram binning: 10 equal-mass bins
+  tier_precision: {Critical: 0.80, High: 0.60, Elevated: 0.40}   # tier cut-off targets (old product tiers)
+  cutoff_methods: [cumulative, wilson, bootstrap, probability, expected]
+  bootstrap_resamples: 200
+  wilson_z: 1.2816                 # one-sided 90%
+  min_flagged: 10
+
+candidates:
+  - {name: none, family: none, simplicity_rank: 1, settings: [{params: {method: none}, tier: 1, reference: true}]}
+  - name: platt
+    family: platt
+    simplicity_rank: 2
+    settings:
+      - {params: {method: platt}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "platt"}, "params": {"C": [0.001, 0.01, 0.1, 1, 10, 100]}}
+  - name: logit
+    family: logit
+    simplicity_rank: 3
+    settings:
+      - {params: {method: logit}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "logit"}, "params": {"C": [0.001, 0.01, 0.1, 1, 10, 100]}}
+  - name: beta
+    family: beta
+    simplicity_rank: 4
+    settings:
+      - {params: {method: beta}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "beta"}, "params": {"C": [0.001, 0.01, 0.1, 1, 10, 100]}}
+  - name: histogram
+    family: histogram
+    simplicity_rank: 5
+    settings:
+      - {params: {method: histogram}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "histogram"}, "params": {"bins": [5, 8, 15, 20, 30, 50]}}
+  - {name: isotonic, family: isotonic, simplicity_rank: 6, settings: [{params: {method: isotonic}, tier: 1}]}
+  - name: cv_sigmoid
+    family: cv_sigmoid
+    simplicity_rank: 7
+    settings:
+      - {params: {method: cv_sigmoid}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "cv_sigmoid"}, "params": {"inner_folds": [3, 10]}}
+  - name: cv_isotonic
+    family: cv_isotonic
+    simplicity_rank: 8
+    settings:
+      - {params: {method: cv_isotonic}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "cv_isotonic"}, "params": {"inner_folds": [3, 10]}}
+
+  - name: temperature
+    family: temperature
+    simplicity_rank: 9
+    settings:
+      - {"params": {"method": "temperature", "bounds": [0.05, 20.0]}, "tier": 1}
+      - {"params": {"method": "temperature", "bounds": [0.2, 5.0]}, "tier": 1}
+      - {"params": {"method": "temperature", "bounds": [0.5, 2.0]}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"method": "temperature"}, "params": {"bounds": [[0.01, 50.0], [0.1, 10.0]]}}
+
+scales:                          # the first fold has no earlier predictions to learn from, so W37 to W39 are scored
+  smoke: {fold_list: [2026-W39], seeds: 1}
+  dev:   {fold_list: [2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full:  {fold_list: [2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 1}

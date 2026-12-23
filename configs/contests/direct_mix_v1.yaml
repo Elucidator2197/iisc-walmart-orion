@@ -1,0 +1,28 @@
+# configs/contests/direct_mix_v1.yaml — contest direct_mix_v1 (31 Oct 2026): MIXES of the Saturday list and the daily list in the DIRECT architecture (A4 inputs, XGBoost step-16 setting, 7-day window), at the
+# SAME total number of alerts as the weekly list: M1 per-issue cadence, M2 Saturday list + daily top-up, M3 Saturday list + daily jumps. No model is trained for the validation run: the daily and weekly models are
+# those of direct_daily_v1 (regenerated scores); the choices (cadence per issue, budget shares, X) are made on the out-of-fold scores of W28-W31 with models refitted by fold. Runs are registered by
+# `python -m ew.direct_mix finalize`; stages `python -m ew.direct_mix val-scores|choice-fit|choice-score|choose|validate` (src/ew/direct_mix/). Frame: frame_v3b (gap 1). Train W22-W31, validation W32-W36;
+# test W37-W41 and live W42-W43 are never read or scored.
+contest: direct_mix_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # choices on W28-W31 (out of fold), validation W32-W36 scored once per mix
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+# The registry entry of the one setting (the round-2 selected XGBoost setting; the full parameter list is in configs/algorithms.yaml and docs/build_log/ALGORITHMS.md).
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

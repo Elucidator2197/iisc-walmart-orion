@@ -1,0 +1,19 @@
+# configs/experiments/tiers_v1_direct.yaml — tiers_v1: alert tiers T, A, R of the direct architecture (weekly A4 fleet list). python -m ew.run --experiment tiers_v1_direct (after python -m ew.tiers_v1 tiers); the base model is the registered run direct_v1_A4.
+experiment: tiers_v1_direct
+architecture: direct
+frame: frame_v3b
+gap: 1
+input_set: A4
+scaling: raw
+seed: 0
+fit_weights: false
+base_run: direct_v1_A4
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  tiers_config: configs/alert_tiers.yaml
+parts:
+  classifier: {algo: xgboost, setting: default}
+  tier_policy: {algo: issue_tiers, setting: default}

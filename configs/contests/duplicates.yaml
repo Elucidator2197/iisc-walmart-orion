@@ -1,0 +1,403 @@
+# configs/contests/duplicates.yaml: contest "duplicates": duplicate ticket groups (PLAN 8.5).
+# Leader clustering in time order: a ticket joins the most similar open group opened inside the window if the cosine similarity of the embeddings reaches
+# the threshold, otherwise it starts a new group. Tier 1 = every combination of threshold (0.60 ... 0.975) x window (1, 3, 7 days) x templated-text cut
+# (10, 20, 50 tickets of the same title on one day) x same assignment group (on/off) x same CI class (on/off) = 324 settings (machine-expanded).
+# Tier 2: average-link clustering inside a 3-day window (9 thresholds) and connected components over a k-nearest-neighbour graph (k 5, 10 x 9 thresholds).
+# Truth = ServiceNow parent and problem links. Decided by pair F1 against those links (a choice of the plan); reported: pair precision and recall, root-cause purity
+# against chance, share of tickets grouped, group size (median and 95th percentile), steps saved. A fold is a week of tickets (no training).
+contest: duplicates
+metric: pair_f1
+
+selection:
+  metric: pair_f1
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds: {top_fraction: 0.05, list_size: 50, high_size: 10, elevated_size: 40, recall_ks: [50], fleet_share: 0.005, nab_train_sample: 0, known_problem_days: 14}
+
+duplicates:
+  first_week: 35
+  last_week: 39
+  batch: 256                          # tickets compared with the open leaders at a time
+  chunk: 2000                         # block size of the k-nearest-neighbour and average-link methods
+  smoke: {max_tickets: 4000}          # smoke scale: the first tickets of the week by opening time
+  seed: 42
+  unknown_fix: ["Unresolved / other"]
+
+scales:
+  smoke: {fold_list: [2026-W37], seeds: 1}
+  dev: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 1}
+
+candidates:
+  - name: leader
+    family: leader
+    simplicity_rank: 1
+    settings:
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.6, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.65, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.7, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.75, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1, reference: true}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.8, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.85, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.9, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.95, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 1, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 10, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 10, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 10, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 10, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 20, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 20, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 20, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 20, same_group: false, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 50, same_group: true, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 50, same_group: true, same_ci: false}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 50, same_group: false, same_ci: true}, tier: 1}
+      - {params: {threshold: 0.975, window_days: 7, template_cut: 50, same_group: false, same_ci: false}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"threshold": [0.5, 0.55], "window_days": [1, 3, 7], "template_cut": [10, 20, 50], "same_group": [true, false], "same_ci": [true, false]}}
+  - name: average_link
+    family: average_link
+    simplicity_rank: 2
+    settings:
+      - {params: {threshold: 0.6, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.65, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.7, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.75, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.85, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.9, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.95, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {threshold: 0.975, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"window_days": 3, "template_cut": 20, "same_group": true, "same_ci": true}, "params": {"threshold": [0.5, 0.55]}}
+  - name: knn_graph
+    family: knn_graph
+    simplicity_rank: 3
+    settings:
+      - {params: {k: 5, threshold: 0.6, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.65, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.7, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.75, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.85, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.9, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.95, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 5, threshold: 0.975, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.6, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.65, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.7, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.75, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.85, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.9, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.95, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+      - {params: {k: 10, threshold: 0.975, window_days: 3, template_cut: 20, same_group: true, same_ci: true}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"window_days": 3, "template_cut": 20, "same_group": true, "same_ci": true}, "params": {"k": [3, 7, 15, 20, 30, 50], "threshold": [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.975]}}
+      - {"tier": 2, "fixed": {"window_days": 3, "template_cut": 20, "same_group": true, "same_ci": true}, "params": {"k": [5, 10], "threshold": [0.5, 0.55]}}

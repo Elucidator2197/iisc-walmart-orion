@@ -1,0 +1,20 @@
+# configs/experiments/seq_v1_step0_refit.yaml — seq_v1: step 0, direct A4 refitted without the PCs of the two hardware models with about 38 times the fleet ticket rate (one refit, same settings). python -m ew.run --experiment seq_v1_step0_refit (after python -m ew.seq_v1 auto_check). Frame frame_v3b, train W22-W31, validation W32-W36; alert setup: weekly Saturday,
+# one fleet list, 7-day window, calibration on W28-W31.
+experiment: seq_v1_step0_refit
+architecture: direct
+frame: frame_v3b
+gap: 1
+input_set: A4
+scaling: raw
+seed: 0
+fit_weights: false
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+arm: step0
+parts:
+  classifier: {algo: xgboost, setting: default}

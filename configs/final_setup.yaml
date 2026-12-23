@@ -1,0 +1,61 @@
+# configs/final_setup.yaml: the frozen setup of step 22-W (contest final_v1), written 5 Nov 2026 BEFORE any test row is read.
+# Source: docs/build_log/FROZEN_SETUP_ALGO_WIDE_V1.md (21-W) + docs/build_log/FROZEN_SETUP_KG_H_V1.md (21-L) + the list rule decided on validation in Part 0(c).
+# Nothing in this file is changed after the test numbers are seen. Test W37-W41 is scored once; live W42-W43 is not scored.
+
+contest: final_v1
+weeks:
+  validation: [W32, W33, W34, W35, W36]     # reference; Saturdays 8, 15, 22, 29 Aug and 5 Sep
+  test: [W37, W38, W39, W40, W41]           # Saturdays 12, 19, 26 Sep and 3, 10 Oct; labels = tickets opened day 1-7 after each Saturday
+  live_not_scored: [W42, W43]
+  train: [W22, W23, W24, W25, W26, W27, W28, W29, W30, W31]
+
+population: first-round PCs, every eligible PC every Saturday (7 or more days with readings in the 43 days ending the day before the Saturday)
+window_days: 43
+gap_days: 1
+label_days: 7
+healthy_rows_per_case: 20
+
+early_warning:
+  architecture: direct
+  input_set: A4                              # 924 inputs, frame_v3b (readings, profile, history, presence)
+  model: XGBoost, one per issue (8 issues): learning_rate 0.03, max_depth 3, n_estimators 200, subsample 0.8, min_child_weight 1, colsample 1, lambda 1; positive weight = healthy rows / case rows
+  fitted_on: W22-W31
+  refit: false                               # the saved boosters are loaded: results/direct_daily_v1/models/weekly_A4/ (i0..i7.ubj, medians.npy, columns.json)
+  calibration:
+    method: isotonic per issue
+    weeks: [W28, W29, W30, W31]              # out-of-fold scores, file results/direct_daily_v1/models/weekly_A4/isotonic.json variant last4
+    refit: false
+  comparison:
+    architecture: mixed
+    input_set: F3                            # mixed_v2 F3: 12 reading-family scores (robust z-score own 28 days + peers, cap 5, largest column score) + profile + history; XGBoost step-16 setting
+    registered_run: mixed_v2_F3_20261030_145545
+
+alert_list:
+  rule: one_fleet_list                       # Part 0(c): decided on whole-fleet validation (reports/final_v1/part0_list_rule/list_rule_choice.json)
+  ranking: each PC by its highest calibrated chance over the issues it does not already have open (ties by the order of the PC universe)
+  sizes_pct_of_scored_pcs: [0.1, 0.25, 1.0, 5.0]
+  top_issues_per_alert: 3
+  per_issue_shares: not_used                 # (ii) per-issue shares by training yield lost on validation at every size (1%: -22 tickets [-35, -11])
+  tiers: none
+
+definition:                                  # RECONCILE_V1 (reproduced exactly in Part 0(b))
+  base: scorable tickets of the 8 issues (the PC was scored that Saturday)
+  predicted: the PC is on the list, one of the ticket's issues is in the PC's top 3, and the ticket opened day 1 to day 7 after the Saturday
+  hours: resolved minus opened, no cap; a ticket with no resolved time counts as a ticket with no hours (their count is reported)
+  intervals: 95%, 1,000 resamples of PCs (Poisson(1) weights, seed 7), paired for differences
+
+fix_and_team:
+  ranker: LTRH (LightGBM LambdaRank, GraphH = history-only graph), load results/kgh_v1/alerts_w15/LTRH_models.json + LTRH_fixtype_model.txt + LTRH_team_model.txt; no refit
+  graph: rebuilt on every test Saturday from the tickets resolved before it; a PC with no history is added at query time (as in 21-D4)
+  references: [B1 (issue popularity), B3 (the PC's own last fix / team)]
+  knowledge_graph_line: from 21-L (docs/build_log/FROZEN_SETUP_KG_H_V1.md), copied in docs/build_log/FROZEN_SETUP_ALGO_WIDE_V1.md
+
+triage:
+  switch: I1                                 # team and fix type from what is known when the ticket opens; compared with the alert-time ranker
+
+simple_rules_for_comparison:
+  - most tickets of the 8 issues in the last 90 days (own naming rule b: the PC's last 3 issues)
+  - lowest free disk share
+  - random PCs naming 3 random issues
+
+not_in_the_frozen_setup: [wide-search Parts 2, 4, 7, 8 (not run; validation-only or moved to resume)]

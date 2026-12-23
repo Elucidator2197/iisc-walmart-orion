@@ -1,0 +1,20 @@
+# configs/experiments/seq_v1_S2_TCN.yaml — seq_v1: arm S2, direct A4 + the temporal CNN's out-of-fold and validation scores (stacking). python -m ew.run --experiment seq_v1_S2_TCN (after python -m ew.seq_v1 build, train). Frame frame_v3b, train W22-W31, validation W32-W36; alert setup: weekly Saturday,
+# one fleet list, 7-day window, calibration on W28-W31.
+experiment: seq_v1_S2_TCN
+architecture: direct
+frame: frame_v3b
+gap: 1
+input_set: A4_SEQ
+scaling: raw
+seed: 0
+fit_weights: false
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+arm: S2
+parts:
+  classifier: {algo: xgboost, setting: default}

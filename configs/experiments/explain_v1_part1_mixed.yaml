@@ -1,0 +1,20 @@
+# configs/experiments/explain_v1_part1_mixed.yaml — explain_v1: per-issue results of the mixed architecture (mixed_v2 F3 list) against the base-rate rules. python -m ew.run --experiment explain_v1_part1_mixed (after python -m ew.explain_v1 part1); the base model is the registered run mixed_v2_F3.
+experiment: explain_v1_part1_mixed
+architecture: mixed
+frame: frame_v3b
+gap: 1
+input_set: F3
+scaling: raw
+seed: 0
+fit_weights: false
+base_run: mixed_v2_F3
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+parts:
+  detector: {algo: robust_zscore_capped, setting: default}
+  classifier: {algo: xgboost, setting: default, params: {native_missing_prefixes: [fs_]}}

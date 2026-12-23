@@ -1,0 +1,23 @@
+# configs/experiments/direct_mix_v1_M2.yaml — M2, Saturday fleet list with X% of the weekly budget (X in 60, 70, 80, 90 chosen on W28-W31), the rest spent Monday to Friday on the highest daily scores of PCs not already alerted. Registered by python -m ew.direct_mix finalize (no model is fitted for the run itself: the models are those of direct_daily_v1, A4_base daily 7-day and weekly A4).
+experiment: direct_mix_v1_M2
+architecture: direct
+frame: frame_v3b
+gap: 1
+input_set: A4
+scaling: raw
+seed: 0
+fit_weights: false
+recent_change_inputs: false
+alert:
+  cadence: mix
+  mix: M2
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  open_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+parts:
+  classifier: {algo: xgboost, setting: default, params: {native_missing_prefixes: []}}
+  kg: null
+calibration: {method: isotonic, folds: "5 by week (two weeks each)", weights: whole-fleet rate, fitted_on: "last four training weeks (W28-W31)"}

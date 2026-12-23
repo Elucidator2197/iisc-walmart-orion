@@ -1,0 +1,1 @@
+"""Contest seq_v1 (30 Oct 2026): an event-sequence model (GRU, temporal CNN) on the daily Windows event, Orion event, crash, driver-error and change tables (proposal RQ1), and a check for automatic tickets."""

@@ -1,0 +1,10 @@
+experiment: improve_v1_l2_rank_pairwise
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost_improve
+variant:
+  objective: rank:pairwise
+  description: XGBoost rank:pairwise objective
+input_set: A4

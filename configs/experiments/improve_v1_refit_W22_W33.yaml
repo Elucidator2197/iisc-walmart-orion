@@ -1,0 +1,9 @@
+experiment: improve_v1_refit_W22_W33
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  training_weeks: W22-W33
+  scored: W34-W36

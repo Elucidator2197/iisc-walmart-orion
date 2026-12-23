@@ -1,0 +1,63 @@
+# configs/contests/issue_b.yaml — Issue B, round 1: the direct model (one-versus-rest) for 8 issues. NEW contest; no other contest file or stored result is touched.
+# A job = one setting x one issue (params.issue). The frame variants (input_set x scaling) are passed to the engine as the frame variant: 4 passes.
+contest: issue_b
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+  excluded_hardware_issues: ["Windows OS issue", "Component failure", "PC offline", "Network connectivity", "PC whole-unit / hardware replacement", "Monitor / display / screen", "Memory (RAM)"]
+  rules_file: docs/eda/issues/scripts/issue_rules.py
+  eda_population_tickets: 129987
+
+frame_variant:
+  window_days: 45               # features read the 43 days [end - 42, end]; the eligibility and matching days are counted in the same 43 days
+  gap_days: 3                   # the input window ends this many days before the reference day (as the current frame)
+  horizon_days: 14              # label window: reference day .. reference day + 13 (as the current frame)
+  min_days: 7                   # at least 7 days with readings in the window (as the current frame)
+  reference_weekday: saturday
+  first_week: 22
+  last_week: 41
+  blocks: {train: [22, 31], validation: [32, 36], test: [37, 41]}
+  healthy_per_case: {train: 20, validation: 50, test: 50}     # dev scale thins training rows only (frame.yaml scales.dev); validation and test keep 50
+  match_healthy_on: days_with_readings
+  sample_salt: "issue-b-sample"
+  reference_seed: 7
+  bootstrap_resamples: 1000
+  min_positives: 30
+  input_sets:
+    core: {tables: [telemetry]}
+    core_events: {tables: [telemetry, events, system_events]}
+  scalings: [raw, week]         # raw = readings as they are; week = each daily value standardised within its own ISO week
+  window_summaries: {core: [mean, min, max, std, first, last, delta, slope, cusum], events: [mean, max, last]}
+  keep_file: docs/eda/orion/INPUT_COLUMNS.csv
+  bad_low: [disk_free, perf_score]
+
+# 3 algorithms are run in this study: the closest implementation of each (docs/build_log/ISSUE_B_INVENTORY.md).
+# Grids of the brief; every setting also carries class_weight balanced (the current frame's class weights); xgboost gets scale_pos_weight = healthy / cases of the issue.
+candidates:
+  - name: logistic_regression
+    family: logistic_regression
+    simplicity_rank: 3
+    grids:
+      - {"tier": 1, "fixed": {"penalty": "l2", "class_weight": "balanced"}, "params": {"C": [0.01, 0.1, 1, 10], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}
+  - name: random_forest
+    family: random_forest
+    simplicity_rank: 8
+    grids:
+      - {"tier": 1, "fixed": {"max_features": "sqrt", "class_weight": "balanced"}, "params": {"n_estimators": [200, 500], "max_depth": [8, 16, null], "min_samples_leaf": [5, 20], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03, 0.1], "max_depth": [3, 6], "n_estimators": [200, 500], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}
+
+# NOT RUN in this study (all other algorithms of the direct-model contest `predictor`; their settings stay in configs/contests/predictor.yaml):
+#   dummy_prior, gaussian_nb, linear_svm, sgd, knn, decision_tree, extra_trees, hist_gradient_boosting, lightgbm, rbf_svm, lda, qda, bernoulli_nb, complement_nb,
+#   ridge_classifier, adaboost, bagging, balanced_random_forest, easy_ensemble, catboost, mlp, voting_ensemble, stacking_ensemble

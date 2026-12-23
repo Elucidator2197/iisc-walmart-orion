@@ -1,0 +1,27 @@
+# configs/contests/direct_v1.yaml — contest direct_v1 (29 Oct 2026): the DIRECT architecture (one classifier per issue on the inputs), weekly, ONE algorithm (XGBoost, the round-2 selected setting),
+# on the frame of contest frame_v3b (gap 1). This file registers the contest (registry, run order, docs). The runs are made by `python -m ew.run --experiment direct_v1_<input set>` (src/ew/direct/,
+# src/ew/algos/, configs/algorithms.yaml, configs/experiments/*.yaml); every run writes results/runs/<run_id>/ and one row in results/runs/index.parquet. No engine job is stored under this contest.
+# The BUILD step uses one algorithm with fixed settings (docs/build_log/ALGORITHMS.md); the five-algorithm comparison is a separate later step that only adds entries to configs/algorithms.yaml.
+contest: direct_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # train W22-W31, validation W32-W36 (test W37-W41 and live W42-W43 are never scored)
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+# The registry entry of the one setting (the round-2 selected XGBoost setting; the full parameter list is in configs/algorithms.yaml and docs/build_log/ALGORITHMS.md).
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

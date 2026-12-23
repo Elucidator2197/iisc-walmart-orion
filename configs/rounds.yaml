@@ -1,0 +1,50 @@
+# configs/rounds.yaml — the round design (docs/PLAN.md section 12, "Rounds"): which data and which settings each round uses, and who moves on.
+# One pool: the Tier 1 / Tier 2 labels of the contest YAMLs are ignored by the round targets. No time limit anywhere. A value changed here changes what a round runs;
+# it is not part of the code hash or the config hash of a stored row (those cover project.yaml and the contest YAML), so a rounds change never makes a row stale.
+rounds:
+  R0:                                       # frame studies, learning curve and the reference reproduction; screening (never selected)
+    contests: [gap, window, learning_curve]
+    folds: all
+    train_weeks: all
+    scale: dev                              # dev for every setting; the finalists and the setting in use (the reference) then run again at full scale
+    full_for: [finalists, reference]
+  R1:
+    settings: all
+    folds: ["2026-W38"]
+    train_weeks: K                          # the K most recent weeks before the fold
+    scale: dev                              # contests without a dev scale run at full (their only scale)
+    keep_fraction: 0.20                     # per family: the top share of the settings that were run ...
+    margin: 0.01                            # ... plus every setting within this of the family's best
+  R2:
+    settings: survivors
+    folds: ["2026-W37", "2026-W39"]
+    train_weeks: 2K                         # all weeks when 2K covers every week before the fold
+    scale: dev
+    keep_fraction: 0.30
+    margin: 0.008
+  R3:
+    settings: survivors
+    folds: all
+    train_weeks: all
+    scale: dev                              # selection of the finalists with the plan's finalist rule (project.yaml finalists)
+  R4:
+    settings: finalists
+    folds: all
+    train_weeks: all
+    scale: full                             # winner by the plan's selection rules
+screening_rounds: [R0, R1, R2]              # their results are kept and reported, never selected
+selectable_rounds: [R3, R4]
+learning_curve:
+  rule: "K = the smallest number of training weeks whose mean ROC-AUC is within `within` of the mean ROC-AUC with all weeks"
+  within: 0.006
+first_week: "2026-W05"                      # the first training week: the number of weeks before a fold is its week number minus 5
+# Contests that run in R3 and R4 only. Each reason is read from the code (file:line in docs/build_log/ROUNDS_BUILD.md); none is added for any other reason.
+r3_r4_only:
+  calibration: "reads the saved predictions of the predictor winner at the same scale (ew.predictor.saved.SavedPredictions, contests.py PROVIDERS['calibration']); it trains nothing, and there is no winner before R3"
+  lists: "reads the saved predictions of the predictor winner at the same scale (ew.predictor.saved.SavedPredictions, contests.py PROVIDERS['lists']); it trains nothing"
+  variants: "scores the saved predictions of the winners of the predictor, A+B and fusion contests (ew.predictor.variant_candidates.VariantsProvider); it trains nothing"
+  a_plus_b: "needs the predictor winner (a_plus_b.winner_setting) and the saved detector scores and their ranking (a_plus_b.ranking), which exist only once the predictor and the detector contests have R3 results"
+  ticket_triage: "its text score and telemetry risk are made with the winning settings of the label_classifier and predictor contests at the same scale (ew.triage.data.read_winner, contests.py PROVIDERS['ticket_triage']); those winners exist only after R4, so it runs in R4 only"
+  macs: "its settings are the best Windows setting of each family (ew.predictor.macs.windows_chosen_settings), which exists only once the predictor contest has R3 results"
+no_training_weeks:                          # K does not apply: the provider holds no training rows (duplicates) — the contest still runs in every round
+  duplicates: "ew.explain.duplicates.DuplicatesProvider returns no training data (the tickets of the fold's week only)"

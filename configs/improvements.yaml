@@ -1,0 +1,53 @@
+# configs/improvements.yaml — the switchable improvements of improve_v2 (step 22b). One entry per improvement: enabled true/false and its settings. ALL false by default.
+# Override for one run:  python -m ew.run --experiment improve_v2_base --improve I2=on,I5=on
+# Removing an improvement later: set enabled: false (or delete its module src/ew/improve/<module>.py and this entry); nothing else changes. See docs/build_log/IMPROVEMENTS.md.
+# kind: model = changes the scores, calibration or lists of the alert pipeline; stage = a separate stage after the alerts (does not change the alert lists); report = a measure only.
+I1:
+  enabled: true
+  kind: stage
+  module: i1_triage
+  title: triage at ticket time (team and fix type from what is known at opening)
+  settings: {model: auto}            # auto = the model chosen on the training weeks among text_tfidf_lr, text_minilm_lr, stack_lgbm
+I2:
+  enabled: false
+  kind: model
+  module: i2_clean_healthy
+  title: cleaner healthy examples (drop healthy training PC-weeks whose caller-matched user raised an unlinked 8-issue ticket)
+  settings: {rule: last_user_unique_pc}
+I3:
+  enabled: false
+  kind: model
+  module: i3_any_then_issue
+  title: any-ticket first, then the issue
+  settings: {issue_model: auto}      # auto = renormalised BASE chances or a multiclass XGBoost, chosen on the training weeks
+I4:
+  enabled: false
+  kind: model
+  module: i4_low_reading
+  title: low-reading PCs (fewer than 7 days of readings) get a profile + history model and compete for list places
+  settings: {groups: [PROFILE, HISTORY], healthy_per_case_train: 20}
+I5:
+  enabled: false
+  kind: model
+  module: i5_calibration
+  title: calibration weeks per issue
+  settings: {mode: per_issue_cv}     # per_issue_cv = chosen on the training weeks; driver_w26_31 = Driver only on W26-W31
+  variants: {driver_w26_31: {mode: driver_w26_31}}   # python -m ew.run ... --improve I5@driver_w26_31=on
+I6:
+  enabled: false
+  kind: model
+  module: i6_seed_average
+  title: average the scores of 5 XGBoost seeds per issue
+  settings: {seeds: [0, 1, 2, 3, 4]}
+I7:
+  enabled: true
+  kind: report
+  module: i7_fixed_measure
+  title: problems-fixed measure (PCs with a confirmed current problem in the 7 days after the Saturday, whether or not a ticket followed)
+  settings: {window_days: 7, disk_free_pct_under: 5.0}
+I8:
+  enabled: false                     # step 20-C (3 Nov 2026): OFF so every run uses the first-round population (the all-PC round was removed, see docs/build_log/archive_allpc/). Before that, step 22d (allpc_v1), decided 1 Nov 2026: ON, mode all_pcs, variant P2. ONE model per issue and ONE weekly list for all PCs (Windows, Macs, virtual machines); the Windows tickets inside it stay inside the seed spread of BASE. See docs/build_log/ALLPC_V1.md. (Step 22c, mac_v1, found no gain from a separate Mac model or a platform split; that mode is mac_combined.)
+  kind: model
+  module: i8_mac.improvement
+  title: ONE early-warning model and ONE weekly list for all PCs (one input builder, PC type is an input, inputs a PC type does not report are missing)
+  settings: {mode: all_pcs, variant: P2, arm: auto, pooled: false}      # variant P1 = Windows + Macs, P2 = + virtual machines; mode mac_combined = the step-22c combined list with a Mac model (arm: auto = chosen on the training weeks)

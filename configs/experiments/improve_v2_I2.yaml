@@ -1,0 +1,20 @@
+experiment: improve_v2_I2
+contest: improve_v2
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+  list: per-issue budgets (main), fleet list (reference)
+improve:
+  I2: 'on'
+variant:
+  improvements:
+  - I2
+input_set: A4
+alert:
+  cadence: weekly
+  budget_pct:
+  - 0.25
+  - 1.0
+  - 5.0
+  list: per-issue budgets

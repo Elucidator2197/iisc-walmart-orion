@@ -1,0 +1,11 @@
+experiment: improve_v1_window28_extra_weeks
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  input_window_days: 28
+  first_training_week: 20
+  description: reading summaries over 28 days, trained on W20-W31 (12 weeks)
+input_set: A4

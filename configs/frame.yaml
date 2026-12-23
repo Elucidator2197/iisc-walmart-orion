@@ -1,0 +1,114 @@
+# configs/frame.yaml — frame R1 construction settings.
+# Sections protocol, recent_ticket_days, splits_v5 and splits_v6 are MACHINE-COPIED (AG3) from
+# _archive/configs_old/{protocol,serving,splits}.yaml. The section "r1" is typed from the R1 dictionary and the
+# constants of _archive/scripts/p11g_frame.py (the script that built frame R1 on 25 Oct) and PLAN.md 2.5/2.6.
+protocol: {RANDOM_STATE: 42, GAP: 3, MIN_COVERAGE: 7, LOOKBACK: 30, LABEL_END: '2026-09-13'}
+recent_ticket_days: 14
+splits_v5:
+  label_cutoff: '2026-09-27'
+  freeze_date: '2026-09-27'
+  locked_test_weeks: [2026-W40, 2026-W41]
+  clean_pc_test_share: 0.5
+  test_days:
+    first: '2026-09-28'
+    last: '2026-10-11'
+    exclude: []
+  telemetry_end: '2026-10-21'
+  live_check:
+    weeks: [2026-W42, 2026-W43]
+    first: '2026-10-12'
+    last: '2026-10-21'
+  addon: {min_gain: 0.02, min_weeks_better: 3}
+splits_v6: {population: fleet, healthy_per_case: 50, missing: donor}
+
+r1:                              # defaults of every variant; a variant overrides any of these
+  window_days: 45                # features read days [end - (window_days - gap_days), end]; eligibility counts days [end - window_days, end]
+  min_days: 7                    # at least this many days with readings in the feature window
+  gap_days: 3                    # warning gap: the window ends this many days before the reference day
+  horizon_days: 14               # label = a device-health ticket opened in the horizon days from the reference day
+  reference_weekday: saturday    # Saturday design (ISO weekday 6)
+  healthy_per_case: 50
+  design: r1                     # r1 = Saturday W05-W34 + v6 design W35-W39; all_saturday = Saturday W05-W39
+  sat_first_week: 5
+  sat_last_week: 34
+  v6_weeks: [2026-W35, 2026-W36, 2026-W37, 2026-W38, 2026-W39]
+  v6_from: "2026-08-23 23:00"    # tickets from this time are used by the v6 part
+  v6_clean_share: 0.5            # share of clean PCs held out of the v6 training part (splits_v5.clean_pc_test_share)
+  tickets_cutoff: "2026-09-28"   # tickets opened on/after this day are never read (W40-W43 stay unread)
+  label_version: v5
+  links: [full name, short name, serial, text name]
+  physical_damage_left_out: true
+  population_saturday: in_population   # registry flag
+  population_v6: in                    # registry exclusion value
+  salt_sample: "v6-sample"       # salted-hash purposes (hash of the PC key + this text)
+  salt_test_pool: "v5-test-pool"
+  salt_train_day: "v5-train-day"
+  salt_smoke: "smoke-slice"
+  min_viable_name_length: 6      # text-name link: shortest PC name taken from ticket text
+  text_token: "[a-z0-9][a-z0-9-]{4,}[a-z0-9]"
+  purge: true
+folds:
+  validation_weeks: [2026-W36, 2026-W37, 2026-W38, 2026-W39]
+  locked_test_weeks: [2026-W37, 2026-W38, 2026-W39, 2026-W40, 2026-W41]   # 28 Oct 2026 (housekeeping): the test block of the current plan; was [2026-W40, 2026-W41]. This is the list the guard (ew.cases.folds) reads.
+  live_check_weeks: [2026-W42, 2026-W43]
+  freeze_marker: "freeze.marker"      # file in data/cases/; the loader refuses locked/live weeks without it
+scales:
+  smoke: {pc_share: 0.01}             # fixed 1% of PCs by salted hash (project.yaml scales.smoke)
+  dev: {healthy_per_case: 20}         # thinned training rows; validation weeks keep healthy_per_case of r1
+  full: {}
+features:
+  readings: 15
+  summaries: 9
+  donor_draws: 5                      # rule C6
+  donor_seed: 42                      # protocol RANDOM_STATE, seed of the donor draws
+  presence_flags_top: 100
+frame_check:                          # PLAN 2.5 / 2.6 (gate G2)
+  rows: 485056
+  cases: 9636
+  folds:
+    2026-W36: {train_rows: 439995, train_cases: 8721, valid_rows: 7527, valid_cases: 155}
+    2026-W37: {train_rows: 464587, train_cases: 9214, valid_rows: 7544, valid_cases: 159}
+    2026-W38: {train_rows: 472131, train_cases: 9373, valid_rows: 6928, valid_cases: 142}
+    2026-W39: {train_rows: 479059, train_cases: 9515, valid_rows: 5997, valid_cases: 121}
+  purged_w34_rows_in_w36_fold: 17065
+reproduction:                         # gate G3 (PLAN 12 Gates)
+  mean_roc_auc: 0.7832
+  tolerance: 0.006
+  folds: [0.7736, 0.7670, 0.7961, 0.7960]
+old_frame:                            # the frame the old code built on 25 Oct (read only); AG3 compares against it
+  dir: "_archive/runs/2026-10-25_11g/cache"
+  rows: rows_R1.parquet
+  inputs: features_span42.parquet
+  span: 42
+addons:                               # add-on input groups of PLAN 2.7 (C5); ported from scripts/p11g_step6_addons.py + p11g_addons_lib.py
+  last_week: "2026-W39"               # extra-table week files after this week are never read
+  presence_dir: "data/incoming/fleet_names"
+  presence_top: 100
+  ordinal_words: {low: 1, medium: 2, moderate: 2, high: 3, critical: 4, none: 0, pass: 1, fail: 0, "true": 1, "false": 0}
+  id_text_columns: [serial, computer_id, ad_primary_user, network_gateway, custom_tags, hardware_model, model, error,
+                    precondition_detail, tag_1, gpu_name, action_version, model_version]
+  skip_columns: [pc_key, date, day, week, wk, host, computer_id, serial, computer_name]
+  category_gap_where: "NOT (t.date BETWEEN DATE '2026-05-02' AND DATE '2026-09-20')"   # Windows PCs have no category rows then
+  top_tags: 30
+  top_driver_classes: 20
+  groups:
+    orion_storage_predictions: {kind: table, pull: d3_predictions, table: storage_predictions}
+    orion_stability_predictions: {kind: table, pull: d3_predictions, table: stability_predictions}
+    orion_slowness_predictions: {kind: table, pull: d3_predictions, table: slowness_predictions}
+    remediation: {kind: table, pull: d3_remediation, table: remediation_actions,
+                  cols: [retry_count, disk_free_gb_before, disk_free_gb_after, freed_mb, cleanup_error_count, user_profile_resolved,
+                         duration_s, action, status, remediation_tag]}
+    disk_latency: {kind: table, pull: d3_gpu_disk, table: disk_latency_daily}
+    gpu: {kind: table, pull: d3_gpu_disk, table: gpu_daily}
+    category_scores: {kind: table, pull: d3_perf_category, table: perf_category_daily, where: category_gap_where}
+    ledger_app_perf: {kind: table, pull: d3_app_perf, table: app_perf_daily}
+    ledger_app_perf_by_app: {kind: table, pull: d3_app_perf_by_app, table: app_perf_by_app_daily, aggs: [mean, max]}
+    ledger_events: {kind: table, pull: d3_events, table: events_daily, aggs: [mean, max]}
+    ledger_netadapter: {kind: table, pull: d3_netadapter, table: netadapter_daily, aggs: [max, last]}
+    ledger_perf_extra: {kind: table, pull: d3_perf_extra, table: perf_extra_daily}
+    ledger_system_events: {kind: table, pull: d3_system_events, table: system_events_daily, aggs: [mean, max]}
+    device_detail: {kind: device_detail, pull: d3_device_extra, table: device_extra_daily}
+    driver_classes: {kind: drivers, pull: d3_drivers, table: driver_class_daily}
+    ledger_users_all: {kind: users, pull: d3_users_all, table: device_user_all_weekly}
+    ledger_targets: {kind: targets, pull: d3_targets, tables: [tanium_targets, slowness_tanium_targets, stability_tanium_targets]}
+    driver_app_presence: {kind: presence}

@@ -1,0 +1,12 @@
+experiment: improve_v1_s4_drop_1
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  dropped_group: level (average, lowest, highest, spread)
+  dropped_inputs: 243
+  description: 'drop the summary group: level (average, lowest, highest, spread) (243
+    inputs)'
+input_set: A4

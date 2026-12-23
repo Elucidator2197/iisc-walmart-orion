@@ -1,0 +1,10 @@
+experiment: improve_v1_l2_pos_weight_x10
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost_improve
+variant:
+  positive_weight_multiplier: 10
+  description: positives weigh x10 more (focal-style weighting)
+input_set: A4

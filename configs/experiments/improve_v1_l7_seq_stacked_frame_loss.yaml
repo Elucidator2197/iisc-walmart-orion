@@ -1,0 +1,16 @@
+experiment: improve_v1_l7_seq_stacked_frame_loss
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: tcn_seq2 + xgboost
+variant:
+  seq_setting:
+    hidden: 32
+    dropout: 0.3
+    lr: 0.001
+    loss: frame
+  source: compare_v1 direct SEQ
+  description: 'BASE + 8 TCN scores (step 21 setting {''hidden'': 32, ''dropout'':
+    0.3, ''lr'': 0.001, ''loss'': ''frame''}), not refitted'
+input_set: A4

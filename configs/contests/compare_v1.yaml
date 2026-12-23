@@ -1,0 +1,26 @@
+# configs/contests/compare_v1.yaml — contest compare_v1 (31 Oct 2026): the algorithms of every part compared with the same tuning budget on the final pipelines. Parts: classifiers (direct 924 inputs, mixed fusion
+# F3), detectors of the mixed architecture, knowledge-graph methods (fix types and support team). Random search of 8 settings per algorithm (the brief's 16, cut to 8 for every algorithm alike because the estimate is
+# over 12 hours), 5-fold-by-week cross-validation on the training weeks only, validation scored once with the chosen setting. Commands: `python -m ew.compare_v1 kg|detectors|classifiers|tables` (resumable).
+# Frame: frame_v3b (gap 1). Train W22-W31, validation W32-W36; test and live weeks are never read.
+contest: compare_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

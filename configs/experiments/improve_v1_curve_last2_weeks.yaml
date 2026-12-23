@@ -1,0 +1,10 @@
+experiment: improve_v1_curve_last2_weeks
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  training_weeks: 2
+  description: BASE fitted on the last 2 training weeks (W30-W31)
+input_set: A4

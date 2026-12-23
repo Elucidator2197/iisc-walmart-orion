@@ -1,0 +1,9 @@
+experiment: improve_v1_graph_credit_team
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  kg: lambdarank without the PageRank score
+variant:
+  target: team
+  ranker: LTR - PageRank feature

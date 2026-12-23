@@ -1,32 +1,46 @@
-# Environments and caches
+# Allowlist: only code, configs, tests and the data schema / definition docs are published.
+# Everything else (data, scores, models, reports, logs, archives, snapshots) stays on the laptop.
+/*
+!/.gitignore
+!/README.md
+!/Makefile
+!/requirements.txt
+!/requirements.lock.txt
+!/.streamlit/
+!/src/
+!/tests/
+!/configs/
+!/app/
+!/docs/
+
+# docs: top-level markdown, the data catalogue (schema) and the data description (definitions) only
+/docs/*
+!/docs/*.md
+!/docs/data_catalog_tables.csv
+!/docs/data_catalog_columns.csv
+!/docs/reference/
+/docs/reference/*
+!/docs/reference/*.md
+!/docs/build_log/
+/docs/build_log/*
+!/docs/build_log/DATA_DESCRIPTION_V1.md
+
+# Never published, wherever they sit
+configs/local.yaml
+.secrets/
 .venv/
 __pycache__/
 *.pyc
 .DS_Store
 .vscode/
+.pytest_cache/
 
-# Private data, secrets and logs - never committed (THESIS_GAPS rule 6)
-data/
-data_synthetic/
-.secrets/
-logs/
-*.log
-*.partial
-orion_downloads_*/
-orion_eda_outputs/
-
-# Pipeline artifacts (models, telemetry, alerts, feedback contain device identifiers)
-artifacts/
+# Data and pipeline artifacts (rows carry device identifiers and ticket text)
 *.parquet
 *.joblib
 *.pkl
+*.npy
+*.npz
 *.jsonl
-
-# Research outputs contain raw hostnames, serials and incident numbers.
-# Only identifier-free evidence is tracked; outputs/thesis/ is added after anonymisation (T41).
-outputs/*
-!outputs/tuning/
-!outputs/RESULTS_CHANGELOG.md
-
-# Separate repository owned by another team
-tickets-subgraph/
+*.log
+*.partial

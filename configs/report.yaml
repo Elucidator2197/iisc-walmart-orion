@@ -1,0 +1,190 @@
+# configs/report.yaml — what `make report` builds (AG8, PLAN 12 "Reports", gate G7). Every table and figure is built from the stored rows of results/ and nothing else;
+# no number is typed here or in the code. This file holds the lists (which tables and figures, in which order, from which layers and contests), the names of the
+# measures shown, and the settings of the drawings. `thesis` names the item of the thesis plan the entry fills: the 15 figures (T42) and the 12 tables (T43) of
+# _archive/old_root/THESIS_GAPS.md (docs/reference/THESIS_BUILD_GAPS.md does not exist: OQ-58). An entry with `builder: not_built` is listed in the manifest with its
+# reason and is never filled by hand. Only rows of status ok and the current code, config and frame hashes are counted; a smoke row is never shown.
+
+report:
+  decimals: 4                  # decimals of every number that is not a whole number
+  small_value_digits: 2        # a number smaller than the last decimal (a p-value of 7e-9) is written in scientific form with this many digits after the point
+  count_decimals: 1            # decimals of a mean of counts (cases, rows, alerts)
+  count_metrics: [cases, rows, alerts, tp, fp, tn, fn, true_positives, lists, queries, tickets, groups_of_2plus, linked_pairs, within_group_pairs, n_valid_tickets,
+                  n_train_tickets, group_size_max, group_size_median, group_size_p95, tickets_grouped_input, tickets_templated_out, merged_triage_steps, rows_scored,
+                  rows_missing, known_problem_rows_removed, lead_time_n, memory_tickets, n_classes, cases_scored, n_valid_templates, n_train_templates, calibration_rows,
+                  size, horizon, rows_with_data, group_inputs, n_train, n_train_cases, n_valid, n_valid_cases, index_points]
+  key_chars: 16                # a citation names a stored row by the first 16 characters of its key
+  dpi: 110
+  curve_points: 101            # points of a ROC curve (false-positive rate grid) and of a precision-recall curve (recall grid)
+  reliability_bins: 10
+  max_rows_in_results_md: 40   # longer tables are cut in docs/RESULTS.md; the whole table is in reports/tables/
+  days_per_week: 7             # a weekly list is read once a week: alerts per day = alerts per week / days per week
+  metric: roc_auc              # the measure the layers are ranked and compared by (PLAN 7.4)
+  curve_seed: 0                # the seed whose saved predictions draw the curves and give the intervals (the lowest seed present when it has no row)
+  figure_size: [9.0, 5.0]
+  results_md_scope: >-
+    Every number below comes from stored result rows of results/. A row counts only when its status is ok and its code, config and frame hashes are the current ones.
+    Failed, skipped, trimmed and stale rows are listed in the table status_counts and never enter a number. Rows of the smoke scale only show that the code runs: they are
+    never shown in a results table. Each table has a sidecar file, reports/tables/<table>.keys.csv, naming the stored rows behind every number (gate G7).
+  scale_notes:                 # a line under "Scale of this report" for the scales whose numbers are not results (only a temporary root can build them)
+    smoke: >-
+      This is a smoke report, built on a temporary root to test the report chain. The smoke slice holds one fold (W39): its numbers only show that the code runs and are not results.
+    dev: >-
+      This is a dev report, built on a temporary root. The dev scale only screens settings: its numbers are not results.
+  thesis: {figures: 15, tables: 12, figure_prefix: "T42 figure", table_prefix: "T43 table"}    # the deferred items of the thesis plan: each must be an entry below (built or not built with a reason)
+  sequence_note: restricted, matched, not served
+  index_study_note: The index library study (hnswlib first, faiss-cpu second) is "not measured" when neither library is installed; the table vector_database says which case holds.
+
+# The layers of the architecture. `contest` names the contest whose winner file names the setting; the rows of that setting at the report's scale are the layer.
+layers:
+  - {id: metric_detectors, label: "Metric detectors (A, layer 1)", contest: metric_detectors}
+  - {id: log_detectors, label: "Log detectors (A, layer 1)", contest: log_detectors}
+  - {id: seq_detectors, label: "Sequence detectors (matched population)", contest: seq_detectors, note: "restricted, matched, not served"}
+  - {id: fusion, label: "Fusion (A)", contest: fusion}
+  - {id: predictor, label: "Direct model (B)", contest: predictor}
+  - {id: a_plus_b, label: "A+B", contest: a_plus_b}
+
+# Simple rules and references the layers are set beside.
+references:
+  - {id: simple_rule_any_critical, label: "Simple rule: any critical event", contest: log_detectors, candidate: simple_rule_any_critical}
+  - {id: simple_rule_volume, label: "Simple rule: event volume", contest: log_detectors, candidate: simple_rule_volume}
+  - {id: prior_rate, label: "Reference: prior rate only", contest: predictor, candidate: dummy_prior}
+  - {id: reference_forest, label: "Reference: R1 forest", contest: predictor, reference: true}
+
+# Paired comparisons of the significance table: a and b are layer or reference ids (a is the one expected to be better).
+pairs:
+  - {id: a_vs_b, a: fusion, b: predictor, label: "A against B"}
+  - {id: a_plus_b_vs_b, a: a_plus_b, b: predictor, label: "A+B against B"}
+  - {id: b_vs_prior, a: predictor, b: prior_rate, label: "B against the prior rate"}
+  - {id: b_vs_reference, a: predictor, b: reference_forest, label: "B against the R1 forest"}
+  - {id: log_vs_simple_rule, a: log_detectors, b: simple_rule_any_critical, label: "Log detectors against the simple rule"}
+  - {id: metric_vs_log, a: metric_detectors, b: log_detectors, label: "Metric detectors against log detectors"}
+
+tables:
+  # ---- the tables the task names
+  - {id: edge_winners, title: "Winners at the edge of the values tried", builder: edge_winners, thesis: "",
+     note: "For every contest and every numeric parameter of the winning setting: the winning value, the smallest and largest value tried (counted rows) and in the grid, and whether the winner sits at an edge. A winner at an edge means the grid may stop too early: extend it and run again (EXTENDED_GRIDS)."}
+  - {id: status_counts, title: "Stored rows by status", builder: status_counts, thesis: "",
+     note: "How many stored rows each contest has at this scale, how many count as results, and why the others do not."}
+  - {id: measures_per_layer, title: "Measures of the winner of every layer", builder: measures_per_layer, thesis: "",
+     measures: [roc_auc, pr_auc, precision_at_top_fraction, precision_at_50, recall_at_50, f1_best, brier, lead_time_median_days],
+     note: "Mean over the forward folds of the mean over seeds. The simple rules and references are set beside the layers. Half-Space Trees, where it appears, is a project implementation (written in this project, no outside reference)."}
+  - {id: dev_to_full, title: "Dev order next to full order", builder: dev_to_full, thesis: "",
+     contests: [gap, window, fusion, predictor, addons], dev_only_per_family: 1,
+     note: "The dev screen runs every Tier 1 setting on fewer healthy rows; a family whose full-scale first place was not its dev first place is marked not trusted (PLAN 12)."}
+  - {id: fusion_populations, title: "Fusion on the population it is scored on", builder: fusion_populations, thesis: "", contest: fusion,
+     population: "all R1 rows (no split by the availability of log data: AG6 decision 2)", single_path: single_auc_all_rows,
+     note: "Every fusion setting beside the best single detector on the same rows; a fusion beats the best single detector only with the gain and fold count of its rule."}
+  - {id: calibration, title: "Calibration methods", builder: calibration, thesis: "", contest: calibration,
+     measures: [ece, ece_mass, brier, brier_weighted, log_loss, slope, intercept, raw_brier],
+     note: "Scored on the weeks after the first forward fold, each learned from the earlier weeks' saved predictions. Lower is better for ece, brier and log_loss; slope and intercept are those of a logistic fit of the outcome on the probability."}
+  - {id: list_designs, title: "Weekly and daily list designs", builder: list_designs, thesis: "", contest: lists, design_numbers: [size, horizon],
+     measures: [precision, recall, lift, alerts, false_alarms_per_1000_pc_days, median_warning_days, share_of_cases_with_lead_over_horizon],
+     note: "Designs that differ only in the horizon give the same lists; the contest claims no winner between them."}
+  - {id: kg_methods, title: "Knowledge graph methods for the fix of a ticket", builder: kg_methods, thesis: "", contest: kg,
+     measures: [top1, top3, mrr, f1_macro, precision_at_3_cases, recall_at_5_cases], from_winner: [mcnemar_p, beats_reference],
+     note: "Top-1 and top-3 accuracy of the fix class; the test against the reference is the exact McNemar test of the winner file."}
+  - {id: vector_database, title: "Vector database and ticket retrieval", builder: vector_database, thesis: "", contest: vectordb, retrieval: retrieval,
+     measures: [recall_at_1, recall_at_3, recall_at_5, recall_at_10, p95_query_ms, mean_query_ms, build_seconds, index_points],
+     retrieval_measures: [mrr, recall_at_1, recall_at_3, recall_at_5, precision_at_3], library_check: vectordb/tables/index_library.csv,
+     note: "The index study runs with the first installed library of the list; with none installed it is not measured and the rows say so."}
+  - {id: duplicate_groups, title: "Duplicate ticket groups", builder: duplicate_groups, thesis: "", contest: duplicates, top: 25,
+     measures: [pair_f1, pair_precision, pair_recall, purity, chance_purity, share_grouped, groups_of_2plus, group_size_median, group_size_p95, group_size_max],
+     note: "The best settings by pair F1; purity is set beside the purity of random groups of the same sizes."}
+  - {id: nab, title: "NAB score of the winner of every layer", builder: nab, thesis: "",
+     measures: [nab_standard, nab_reward_low_fp_rate, nab_reward_low_fn_rate],
+     note: "Numenta Anomaly Benchmark score under the three weight profiles; the weights are labelled verified (otsad GetDetectorScore table), the sigmoid is the package form, the normalisation is recalled and unverified, and the 14-day window is this project's adaptation, not NAB's rule (OQ-27)."}
+  - {id: false_alarms, title: "False alarms of the winner of every layer", builder: false_alarms, thesis: "",
+     measures: [false_alarms_per_1000_pc_days_top_fraction, false_alarms_per_1000_pc_days_best_f1, false_alarms_per_1000_pc_days_list, precision_at_top_fraction, fleet_precision_top_share],
+     note: "False alarms per 1,000 PC-days at three operating points (the top fraction, the best F1 threshold, the weekly list); the rows are weighted to the fleet."}
+  - {id: significance, title: "Paired comparisons of the layers", builder: significance, thesis: "",
+     note: "ROC-AUC difference of two layers on the same rows, per fold with the DeLong test, and over the folds with the bootstrap interval of the mean gain."}
+  - {id: variants, title: "Which variant is served", builder: variants, thesis: "", contest: variants,
+     measures: [roc_auc, pr_auc, recall_at_50, precision_at_50],
+     note: "B is served unless A+B passes the add-on rule or A passes the switching rule (PLAN 7.6); the measures beside ROC-AUC never change the rule."}
+  - {id: locked_test, title: "Locked test and live check", builder: locked_test, thesis: "",
+     measures: [roc_auc, pr_auc, precision_at_50, recall_at_50, seen.roc_auc, unseen.roc_auc, calibrated.brier, rows_scored, cases],
+     note: "Each variant scored once on the weeks of the set after the freeze; nothing was chosen on these rows. seen and unseen: the PCs the model had or had not seen in training."}
+  # ---- the 12 tables of the thesis plan (T43)
+  - {id: dataset_summary, title: "Rows and cases of each fold", builder: dataset_summary, thesis: "T43 table 1", layer: predictor,
+     columns: [n_train, n_train_cases, n_valid, n_valid_cases],
+     note: "Training and validation rows and cases of each forward fold, as stored with the rows of the direct model."}
+  - id: data_problems
+    title: "Data problems the checks found"
+    builder: data_problems
+    thesis: "T43 table 2"
+    checks:
+      - {file: eda/log_availability_by_label.csv, label: "Log counts and text: share of rows with log data, by label", flag: exceeds, gap: [gap_counts, gap_text], limit: max_gap_allowed}
+      - {file: eda/log_counts_matched.csv, label: "Log counts after matching on telemetry coverage", flag: exceeds, gap: [gap_unmatched, gap_matched], limit: max_gap_allowed}
+      - {file: eda/log_text_restricted_checks.csv, label: "Share of window days with text, restricted population", flag: exceeds, gap: [gap_1_minus_0], limit: max_gap_allowed}
+      - {file: eda/probe_rows_audit.csv, label: "Rows of the accidental timing probe (OQ-57), by status", count_by: status}
+    note: "The checks of the log data (AG6 decisions 2 to 4) and the rows the accidental probe left in results/. The leak and data-problem catalogue itself is in docs/reference/."
+  - {id: feature_list, title: "The inputs of the direct model", builder: not_built, thesis: "T43 table 3",
+     reason: "the list of the inputs is a property of the frame (configs/frame.yaml and data/cases), not a result stored in results/; the report reads results/ only"}
+  - {id: search_space, title: "Search space of each study", builder: search_space, thesis: "T43 table 4",
+     note: "Settings and jobs stored for each contest at this scale, by status; trimmed and skipped jobs are rows too."}
+  - {id: main_results, title: "Main results with intervals against simple rules", builder: main_results, thesis: "T43 table 5",
+     beside: [pr_auc, precision_at_top_fraction, recall_at_50],
+     note: "Mean ROC-AUC over the forward folds with the 95 percent interval of the mean (bootstrap of every fold, resampled together), from the saved predictions of one seed."}
+  - {id: backtest, title: "Backtest: every forward fold", builder: backtest, thesis: "T43 table 6",
+     measures: [roc_auc, pr_auc, recall_at_50, precision_at_50],
+     note: "One line per layer and forward fold, with the 95 percent interval of the fold's ROC-AUC from the bootstrap of the saved predictions."}
+  - {id: ablation, title: "Ablation: what each part adds", builder: ablation, thesis: "T43 table 7",
+     note: "The add-on groups, the score sets of A+B and the input sets of the fusion, each with and without, on the same folds."}
+  - {id: label_validation, title: "Label classifier on unseen ticket templates", builder: label_validation, thesis: "T43 table 8", contest: label_classifier, top: 12,
+     measures: [roc_auc, pr_auc, f1_macro, f1_micro, accuracy],
+     note: "The best settings by ROC-AUC on templates the model has not seen (PLAN 8.1)."}
+  - id: ticket_side
+    title: "Root cause and issue type against the simple rule"
+    builder: ticket_side
+    thesis: "T43 table 9"
+    tasks:
+      - {contest: fix_classifier, label: "Fix class of a ticket", simple_rule: most_common_fix}
+      - {contest: issue_type, label: "Issue type of an alert"}
+    measures: [top1, top3, mrr, f1_macro]
+    rule_measures: {top1: reference_top1, top3: reference_top3}
+    note: "Top-1 and top-3 accuracy of the winner beside the simple rule (the most common class). The exact McNemar test compares the top-1 answers of a method and of the simple rule on the same tickets, where the simple rule's answers are saved; when the winner is the simple rule itself, the best other method is tested against it."
+  - {id: fleet_alerts, title: "Fleet-adjusted precision and alerts", builder: fleet_alerts, thesis: "T43 table 10",
+     precision: fleet_precision_top_share, alerts: "tier_high.tp + tier_high.fp + tier_elevated.tp + tier_elevated.fp",
+     note: "Precision in the top share of the fleet (rows weighted to the fleet) and the alerts of the weekly list, per week and per day."}
+  - {id: runtime_cost, title: "Time and memory of each study", builder: runtime_cost, thesis: "T43 table 11",
+     note: "Seconds and peak memory over every stored job of the contest at this scale (the rows of the current code)."}
+  - {id: week_pair_stability, title: "Stability of the comparison between pairs of weeks", builder: week_pair_stability, thesis: "T43 table 12",
+     contests: [predictor, metric_detectors, log_detectors, fusion], min_settings: 3,
+     note: "Spearman rank correlation of the settings' ROC-AUC in two forward folds, and whether the two folds agree on the best setting."}
+
+figures:
+  - {id: linking_funnel, title: "Linking funnel", builder: not_built, thesis: "T42 figure 1",
+     reason: "the counts of the linking steps are saved by the data steps beside data/cases and in reports/eda, outside results/; the report reads results/ only (OQ-58)"}
+  - {id: feature_construction, title: "How the inputs are built", builder: not_built, thesis: "T42 figure 2",
+     reason: "a drawing of the window arithmetic; its numbers are settings of configs/frame.yaml, not results, so there is nothing in results/ to build it from"}
+  - {id: roc_pr_curves, title: "ROC and precision-recall curves of the layer winners", builder: roc_pr_curves, thesis: "T42 figure 3",
+     groups: [metric_detectors, log_detectors, fusion, predictor, a_plus_b, prior_rate]}
+  - {id: reliability, title: "Reliability before and after calibration", builder: reliability, thesis: "T42 figure 4", contest: calibration,
+     before: {method: none, label: "before calibration"}, after: {method: platt, label: "after Platt scaling"},
+     note: "validation rows, not weighted to the fleet (the saved predictions carry no weights)"}
+  - {id: lead_time, title: "Lead time of the alerts", builder: lead_time, thesis: "T42 figure 5",
+     note: "median and mean days from the alert to the ticket, over the cases alerted at the top-fraction threshold; the days of each case are not saved, only these summaries"}
+  - {id: tiers, title: "Precision and alert volume by tier", builder: tiers, thesis: "T42 figure 6", groups: [predictor, fusion, a_plus_b]}
+  - {id: capacity, title: "Capacity: what a list of a given size catches", builder: capacity, thesis: "T42 figure 7", contest: lists}
+  - {id: permutation_importance, title: "Permutation importance of the inputs", builder: not_built, thesis: "T42 figure 8",
+     reason: "no importance result is stored in results/: the explanation module computes Shapley values for single alerts at serving time, and the add-on contest only ranks columns inside a job"}
+  - {id: fusion_methods, title: "Fusion methods beside the best single detector", builder: fusion_methods, thesis: "T42 figure 9", contest: fusion}
+  - id: confusion
+    title: "Fix class and issue type: confusion matrices of the winners"
+    builder: confusion
+    thesis: "T42 figure 10"
+    tasks:
+      - {contest: fix_classifier, label: "Fix class of a ticket"}
+      - {contest: issue_type, label: "Issue type of an alert"}
+  - id: kg_schema
+    title: "Knowledge graph schema"
+    builder: kg_schema
+    thesis: "T42 figure 11"
+    counts_file: graph_counts.json
+    relations: {HAD: [pc, ticket], IS_MODEL: [pc, hardware_model], RUNS: [pc, operating_system], HAS_DRIVER: [pc, driver], HAS_APP: [pc, app], IS_TYPE: [ticket, issue_type], RESOLVED_BY: [ticket, fix], PRECEDED_BY: [ticket, symptom], SHOWED: [pc, symptom], INDICATES: [symptom, issue_type]}
+    positions: {pc: [0.0, 0.5], ticket: [0.45, 0.5], issue_type: [0.95, 0.8], fix: [0.95, 0.5], symptom: [0.45, 0.05], hardware_model: [0.0, 1.0], operating_system: [0.25, 1.0], driver: [0.5, 1.0], app: [0.75, 1.0]}
+  - {id: feature_drift, title: "Drift of the inputs between weeks", builder: not_built, thesis: "T42 figure 12",
+     reason: "the population stability index needs the input values of every week (the frame and the feature store), which are not stored in results/"}
+  - {id: learning_curve, title: "Learning curve", builder: learning_curve, thesis: "T42 figure 13", contest: learning_curve}
+  - {id: ablation_bars, title: "Ablation: gain of each part", builder: ablation_bars, thesis: "T42 figure 14"}
+  - {id: backtest_lines, title: "Backtest: ROC-AUC of every layer in every forward fold", builder: backtest_lines, thesis: "T42 figure 15"}

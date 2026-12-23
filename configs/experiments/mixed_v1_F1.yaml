@@ -1,0 +1,21 @@
+# configs/experiments/mixed_v1_F1.yaml — MIXED architecture, fusion input set F1 (python -m ew.run --experiment mixed_v1_F1). Detector: robust z-score per family (no tickets); fusion: XGBoost, the step-16 setting.
+experiment: mixed_v1_F1
+architecture: mixed
+frame: frame_v3b
+gap: 1
+input_set: F1
+scaling: raw
+seed: 0
+fit_weights: false
+alert:                            # the recommended setup of direct_daily_v1: weekly Saturday scoring, one fleet list, 7-day horizon, calibration on the last four training weeks (W28-W31)
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0, split]
+  ranking: probability
+parts:
+  detector: {algo: robust_zscore, setting: default}
+  classifier: {algo: xgboost, setting: default, params: {native_missing_prefixes: [fs_]}}
+  kg: null
+calibration: {method: isotonic, folds: "5 by week (two weeks each)", weights: whole-fleet rate, fitted_on: "last four training weeks (W28-W31)"}

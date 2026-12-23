@@ -1,0 +1,1 @@
+"""I8: Mac early warning as a switchable plug-in (step 22c, contest mac_v1). Code of the Mac frame, the Mac and pooled models, the combined list and the reports; the improvement class is in improvement.py."""

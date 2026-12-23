@@ -1,0 +1,260 @@
+# configs/contests/metric_detectors.yaml — contest "metric_detectors": 9 detectors of the metric readings (PLAN 5.1).
+# EXTENDED_GRIDS: the first plan's 9 detectors are widened and 7 detectors added through `grids:` blocks (docs/PLAN.md 5.1a).
+# Each detector is fitted on the HEALTHY rows (label 0) of the fold's training weeks and gives one score per row, higher = more unusual;
+# a missing reading follows rule C6. Row-based detectors read the 135 inputs, day-by-day detectors the 43 daily values of the window.
+# No detector reads profile codes or add-on groups. Decided by mean ROC-AUC over the 4 forward folds on the R1 label (ties within 0.006
+# go to the simpler setting). Tier 1 as in the plan table; for the Isolation Forest the Tier 1 settings keep max_features 1.0
+# (the plan names 300 trees and max_samples 256 and auto; max_features is not named, so 0.5 is left to Tier 2: OPEN_QUESTIONS OQ-38).
+contest: metric_detectors
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+detectors:
+  oof_top_n: 5                 # EXTENDED_GRIDS: settings of this contest that get out-of-fold scores (3 before; the fusion contest takes the top 5)
+  span: 42                     # window = days end-42 .. end (43 daily values); end = 3 days before the reference day
+  sample_rows: 20000           # healthy rows used to fit LOF and the one-class SVM
+  seed: 0
+  autoencoder: {learning_rate: 0.001, batch_size: 512, threads: 1}
+  deep_svdd: {batch_size: 512, learning_rate: 0.001, validation_size: 0.1, threads: 1}     # EXTENDED_GRIDS: PyOD Deep SVDD options not in the grid
+
+candidates:
+  - name: iforest
+    family: isolation_forest
+    simplicity_rank: 1
+    reads: "135 inputs"
+    settings:
+      - {params: {n_estimators: 100, max_samples: 256, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 100, max_samples: 256, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 100, max_samples: 0.5, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 100, max_samples: 0.5, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 100, max_samples: auto, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 100, max_samples: auto, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 300, max_samples: 256, max_features: 1.0}, tier: 1}
+      - {params: {n_estimators: 300, max_samples: 256, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 300, max_samples: 0.5, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 300, max_samples: 0.5, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 300, max_samples: auto, max_features: 1.0}, tier: 1}
+      - {params: {n_estimators: 300, max_samples: auto, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: 256, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: 256, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: 0.5, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: 0.5, max_features: 0.5}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: auto, max_features: 1.0}, tier: 2}
+      - {params: {n_estimators: 500, max_samples: auto, max_features: 0.5}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_samples": 256, "max_features": 1.0}, "params": {"n_estimators": [50, 200, 750, 1000]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300, "max_features": 1.0}, "params": {"max_samples": [64, 128, 512, 1024, 0.25, 0.75, 1.0]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300}, "params": {"max_features": [0.1, 0.25, 0.75, 0.9], "max_samples": [256, "auto"]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300, "max_features": 1.0}, "params": {"bootstrap": [true], "max_samples": [256, 1024]}}
+      - {"tier": 2, "fixed": {"max_features": 1.0}, "params": {"n_estimators": [50, 200, 750, 1000], "max_samples": [512, 1024, "auto"]}}
+
+  - name: pca
+    family: pca
+    simplicity_rank: 2
+    reads: "135 inputs, scaled"
+    settings:
+      - {params: {mode: n_components, value: 5}, tier: 2}
+      - {params: {mode: n_components, value: 10}, tier: 1}
+      - {params: {mode: n_components, value: 20}, tier: 2}
+      - {params: {mode: variance, value: 0.8}, tier: 2}
+      - {params: {mode: variance, value: 0.9}, tier: 1}
+      - {params: {mode: variance, value: 0.95}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"mode": "n_components"}, "params": {"value": [2, 3, 15, 30, 40, 60, 80]}}
+      - {"tier": 2, "fixed": {"mode": "variance"}, "params": {"value": [0.5, 0.6, 0.7, 0.99]}}
+
+  - name: unusual_count
+    family: percentile_count
+    simplicity_rank: 3
+    reads: "135 inputs"
+    settings:
+      - {params: {percentile: 80}, tier: 1}
+      - {params: {percentile: 90}, tier: 1}
+      - {params: {percentile: 95}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"percentile": [50, 60, 70, 75, 85, 97.5, 99]}}
+
+  - name: cusum
+    family: cusum
+    simplicity_rank: 4
+    reads: "43 daily values"
+    settings:
+      - {params: {base_days: 7, k: 0.25, h: 3}, tier: 2}
+      - {params: {base_days: 7, k: 0.25, h: 4}, tier: 2}
+      - {params: {base_days: 7, k: 0.25, h: 5}, tier: 2}
+      - {params: {base_days: 7, k: 0.5, h: 3}, tier: 1}
+      - {params: {base_days: 7, k: 0.5, h: 4}, tier: 1}
+      - {params: {base_days: 7, k: 0.5, h: 5}, tier: 1}
+      - {params: {base_days: 7, k: 1.0, h: 3}, tier: 2}
+      - {params: {base_days: 7, k: 1.0, h: 4}, tier: 2}
+      - {params: {base_days: 7, k: 1.0, h: 5}, tier: 2}
+      - {params: {base_days: 14, k: 0.25, h: 3}, tier: 2}
+      - {params: {base_days: 14, k: 0.25, h: 4}, tier: 2}
+      - {params: {base_days: 14, k: 0.25, h: 5}, tier: 2}
+      - {params: {base_days: 14, k: 0.5, h: 3}, tier: 2}
+      - {params: {base_days: 14, k: 0.5, h: 4}, tier: 2}
+      - {params: {base_days: 14, k: 0.5, h: 5}, tier: 2}
+      - {params: {base_days: 14, k: 1.0, h: 3}, tier: 2}
+      - {params: {base_days: 14, k: 1.0, h: 4}, tier: 2}
+      - {params: {base_days: 14, k: 1.0, h: 5}, tier: 2}
+    grids:
+      - {"tier": 2, "params": {"base_days": [5, 7, 10, 14, 21, 28], "k": [0.1, 0.25, 0.5, 0.75, 1.0, 1.5], "h": [2, 3, 4, 5, 6, 8]}}
+
+  - name: zscore
+    family: robust_z
+    simplicity_rank: 5
+    reads: "43 daily values"
+    settings:
+      - {params: {k: 2, combine: max}, tier: 1}
+      - {params: {k: 2, combine: mean_top3}, tier: 1}
+      - {params: {k: 3, combine: max}, tier: 1}
+      - {params: {k: 3, combine: mean_top3}, tier: 1}
+      - {params: {k: 4, combine: max}, tier: 1}
+      - {params: {k: 4, combine: mean_top3}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"k": [1.5, 2, 2.5, 3, 3.5, 4, 5], "combine": ["max", "mean_top3", "mean_top5", "mean", "median"]}}
+
+  - name: ewma
+    family: ewma
+    simplicity_rank: 6
+    reads: "43 daily values"
+    settings:
+      - {params: {lambda: 0.1, limit: 2.5}, tier: 1}
+      - {params: {lambda: 0.1, limit: 3.0}, tier: 1}
+      - {params: {lambda: 0.2, limit: 2.5}, tier: 1}
+      - {params: {lambda: 0.2, limit: 3.0}, tier: 1}
+      - {params: {lambda: 0.3, limit: 2.5}, tier: 1}
+      - {params: {lambda: 0.3, limit: 3.0}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"lambda": [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5], "limit": [2.0, 2.5, 3.0, 3.5, 4.0]}}
+      - {"tier": 2, "params": {"base_days": [5, 10, 14, 21], "lambda": [0.1, 0.2, 0.3], "limit": [2.5, 3.0]}}
+
+  - name: lof
+    family: lof
+    simplicity_rank: 7
+    reads: "135 inputs"
+    settings:
+      - {params: {n_neighbors: 20}, tier: 2}
+      - {params: {n_neighbors: 35}, tier: 2}
+      - {params: {n_neighbors: 50}, tier: 2}
+    grids:
+      - {"tier": 2, "params": {"n_neighbors": [5, 10, 15, 75, 100]}}
+      - {"tier": 2, "params": {"n_neighbors": [10, 20, 35, 50, 100], "metric": ["manhattan", "cosine", "chebyshev"]}}
+
+  - name: ocsvm
+    family: one_class_svm
+    simplicity_rank: 8
+    reads: "135 inputs, 20,000-row healthy sample"
+    settings:
+      - {params: {nu: 0.01, gamma: scale}, tier: 2}
+      - {params: {nu: 0.01, gamma: 0.01}, tier: 2}
+      - {params: {nu: 0.05, gamma: scale}, tier: 2}
+      - {params: {nu: 0.05, gamma: 0.01}, tier: 2}
+    grids:
+      - {"tier": 2, "params": {"nu": [0.001, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5], "gamma": ["scale", "auto", 0.0001, 0.001, 0.01, 0.03, 0.1]}}
+
+  - name: autoencoder
+    family: autoencoder
+    simplicity_rank: 9
+    reads: "135 inputs, scaled"
+    settings:
+      - {params: {bottleneck: 4, hidden: 64, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 4, hidden: 64, epochs: 50}, tier: 2}
+      - {params: {bottleneck: 4, hidden: 32, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 4, hidden: 32, epochs: 50}, tier: 2}
+      - {params: {bottleneck: 8, hidden: 64, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 8, hidden: 64, epochs: 50}, tier: 2}
+      - {params: {bottleneck: 8, hidden: 32, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 8, hidden: 32, epochs: 50}, tier: 2}
+      - {params: {bottleneck: 16, hidden: 64, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 16, hidden: 64, epochs: 50}, tier: 2}
+      - {params: {bottleneck: 16, hidden: 32, epochs: 20}, tier: 2}
+      - {params: {bottleneck: 16, hidden: 32, epochs: 50}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"epochs": 20}, "params": {"bottleneck": [2, 4, 8, 16, 32], "hidden": [16, 32, 64, 128, 256]}}
+      - {"tier": 2, "fixed": {"bottleneck": 8, "hidden": 64}, "params": {"epochs": [5, 10, 100]}}
+      - {"tier": 2, "fixed": {"bottleneck": 8, "epochs": 20}, "params": {"depth": [2, 3, 4, 5], "hidden": [64, 128]}}
+      - {"tier": 2, "fixed": {"bottleneck": 8, "hidden": 64, "epochs": 20}, "params": {"dropout": [0.05, 0.1, 0.2, 0.3, 0.5]}}
+
+  - name: elliptic_envelope
+    family: elliptic_envelope
+    simplicity_rank: 10
+    reads: "135 inputs"
+    settings:
+      - {"params": {"support_fraction": null}, "tier": 1}
+      - {"params": {"support_fraction": 0.8}, "tier": 1}
+      - {"params": {"support_fraction": 0.95}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"support_fraction": [null, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]}}
+  - name: knn_distance
+    family: knn_distance
+    simplicity_rank: 11
+    reads: "135 inputs"
+    settings:
+      - {"params": {"n_neighbors": 5, "aggregate": "kth", "metric": "euclidean"}, "tier": 1}
+      - {"params": {"n_neighbors": 20, "aggregate": "kth", "metric": "euclidean"}, "tier": 1}
+      - {"params": {"n_neighbors": 20, "aggregate": "mean", "metric": "euclidean"}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"metric": "euclidean"}, "params": {"n_neighbors": [3, 5, 10, 20, 35, 50, 100], "aggregate": ["kth", "mean"]}}
+      - {"tier": 2, "fixed": {"aggregate": "kth"}, "params": {"n_neighbors": [5, 20, 50], "metric": ["manhattan", "cosine", "chebyshev"]}}
+  - name: hbos
+    family: hbos
+    simplicity_rank: 12
+    reads: "135 inputs"
+    settings:
+      - {"params": {"n_bins": 10, "alpha": 0.1, "tol": 0.5}, "tier": 1}
+      - {"params": {"n_bins": 20, "alpha": 0.1, "tol": 0.5}, "tier": 1}
+      - {"params": {"n_bins": 50, "alpha": 0.1, "tol": 0.5}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"n_bins": [5, 10, 20, 30, 50, 100], "alpha": [0.01, 0.05, 0.1, 0.2, 0.3, 0.5], "tol": [0.5]}}
+      - {"tier": 2, "fixed": {"alpha": 0.1}, "params": {"tol": [0.05, 0.1, 0.25, 0.75, 0.9], "n_bins": [10, 30]}}
+  - name: copod
+    family: copod
+    simplicity_rank: 13
+    reads: "135 inputs"
+    settings:
+      - {"params": {}, "tier": 1}
+  - name: ecod
+    family: ecod
+    simplicity_rank: 14
+    reads: "135 inputs"
+    settings:
+      - {"params": {}, "tier": 1}
+  - name: half_space_trees
+    family: half_space_trees
+    simplicity_rank: 15
+    reads: "135 inputs"
+    settings:
+      - {"params": {"n_trees": 25, "height": 15, "window": 250, "size_limit": 0.1}, "tier": 1}
+      - {"params": {"n_trees": 50, "height": 8, "window": 5000, "size_limit": 0.1}, "tier": 1}
+      - {"params": {"n_trees": 100, "height": 10, "window": 5000, "size_limit": 0.1}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"size_limit": 0.1}, "params": {"n_trees": [10, 25, 50, 100, 250, 500], "height": [5, 8, 10, 12, 15], "window": [250, 1000, 5000, 10000, 20000]}}
+      - {"tier": 2, "fixed": {"n_trees": 100, "height": 10, "window": 5000}, "params": {"size_limit": [0.02, 0.05, 0.2, 0.3, 0.5]}}
+  - name: deep_svdd
+    family: deep_svdd
+    simplicity_rank: 16
+    reads: "135 inputs"
+    settings:
+      - {"params": {"hidden": [64, 32], "epochs": 20, "dropout": 0.2, "use_ae": false}, "tier": 1}
+      - {"params": {"hidden": [128, 64], "epochs": 20, "dropout": 0.2, "use_ae": false}, "tier": 1}
+      - {"params": {"hidden": [64, 32], "epochs": 20, "dropout": 0.2, "use_ae": true}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"dropout": 0.2, "use_ae": false}, "params": {"hidden": [[32, 16], [64, 32], [128, 64], [64, 32, 16], [128, 64, 32]], "epochs": [5, 10, 20, 50, 100]}}
+      - {"tier": 2, "fixed": {"hidden": [64, 32], "epochs": 20, "use_ae": false}, "params": {"dropout": [0.0, 0.05, 0.1, 0.3, 0.5]}}
+      - {"tier": 2, "fixed": {"hidden": [64, 32], "epochs": 20, "dropout": 0.2}, "params": {"use_ae": [true]}}

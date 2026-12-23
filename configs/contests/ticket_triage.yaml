@@ -1,0 +1,75 @@
+# configs/contests/ticket_triage.yaml: contest "ticket_triage": the earlier 16 ways of fusing the ticket text score with the telemetry risk for triage (PLAN 8.6, Tier 2).
+# The 16 ways are the library of the earlier ticket-side study (Study 5, _archive/old_src/orion_ew/ticketside/fusion.py, candidates()); each is one setting, grouped in six families:
+# single signal (text only = the reference, telemetry only), weighted average (equal weights, AUC-proportional, logistic-coefficient, plan average, grid search), Borda rank average,
+# calibrated average (Platt, isotonic), stacking (logistic, logistic with interaction, gradient boosting) and the rules (maximum, geometric mean, noisy-OR). Population: the tickets of
+# frame R1 that carry a hardware or software fix (the label: hardware fix = 1). Inputs per ticket: the text score of the winner of the label_classifier contest and the telemetry risk
+# of the winner of the predictor contest, both out of fold (ew.triage.data); the contest therefore runs after both have a winner at the same scale. Decided by ROC-AUC; the plan says
+# text alone tied for first, so text only is the reference and a way replaces it only with +0.008 mean ROC-AUC and better on 3 of 4 folds (the project's switching rule). Tier 2: all 16.
+contest: ticket_triage
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+tickets:
+  first_week: 5                        # the ticket weeks read for the labels (the frame starts in W05)
+  last_week: 39
+  text_contest: label_classifier       # whose winner makes the text score
+  telemetry_contest: predictor         # whose winner makes the telemetry risk
+  n_groups: 5                          # out-of-fold groups of the text score (the telemetry risk uses the detector groups, ew.detectors.base.OOF_GROUPS)
+  group_salt: triage-text-group
+  seed: 42
+  list_size: 50                        # precision in the top list_size tickets of a week
+  smoke_max_valid_tickets: 60          # smoke: the validation tickets are a hash-chosen handful of the dev frame's
+
+scales:
+  smoke: {fold_list: [2026-W39], seeds: 1}
+  dev: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 3}
+
+thresholds: {top_fraction: 0.05, list_size: 50, high_size: 10, elevated_size: 40, recall_ks: [50], fleet_share: 0.005, nab_train_sample: 0, known_problem_days: 14}
+
+candidates:
+  - name: single_signal
+    family: single_signal
+    simplicity_rank: 1
+    settings:
+      - {params: {method: text_only}, tier: 2, reference: true}
+      - {params: {method: telemetry_only}, tier: 2}
+  - name: rule
+    family: rule
+    simplicity_rank: 2
+    settings:
+      - {params: {rule: maximum}, tier: 2}
+      - {params: {rule: geometric_mean}, tier: 2}
+      - {params: {rule: noisy_or}, tier: 2}
+  - name: weighted_average
+    family: weighted_average
+    simplicity_rank: 3
+    settings:
+      - {params: {weights: equal_weights}, tier: 2}
+      - {params: {weights: auc_proportional}, tier: 2}
+      - {params: {weights: logreg_coefficient}, tier: 2}
+      - {params: {weights: plan_average}, tier: 2}
+      - {params: {weights: grid_search}, tier: 2}
+  - name: rank_average
+    family: rank_average
+    simplicity_rank: 4
+    settings:
+      - {params: {ranks: borda}, tier: 2}
+  - name: calibrated_average
+    family: calibrated_average
+    simplicity_rank: 5
+    settings:
+      - {params: {calibrator: platt}, tier: 2}
+      - {params: {calibrator: isotonic}, tier: 2}
+  - name: stacking
+    family: stacking
+    simplicity_rank: 6
+    settings:
+      - {params: {meta: logistic}, tier: 2}
+      - {params: {meta: logistic_interaction}, tier: 2}
+      - {params: {meta: gradient_boosting}, tier: 2}

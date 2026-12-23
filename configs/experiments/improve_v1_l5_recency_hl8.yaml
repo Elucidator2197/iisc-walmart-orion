@@ -1,0 +1,10 @@
+experiment: improve_v1_l5_recency_hl8
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  half_life_weeks: 8
+  description: training weeks weighted with half-life 8 weeks
+input_set: A4

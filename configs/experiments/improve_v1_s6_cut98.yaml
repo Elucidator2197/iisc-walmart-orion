@@ -1,0 +1,11 @@
+experiment: improve_v1_s6_cut98
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  empty_cut: 0.98
+  added_inputs: 37
+  description: '90%-empty cut raised to 98%: 37 more inputs'
+input_set: A4

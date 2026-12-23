@@ -1,0 +1,20 @@
+# configs/experiments/kg_v2_direct_B4.yaml — kg_v2: vote of the 5 nearest past tickets (FAISS) (B4) on top of the DIRECT architecture; the base model is the registered run direct_v1_A4; alert setup = weekly Saturday, one fleet list, 7-day window, calibration W28-W31. python -m ew.run --experiment kg_v2_direct_B4  (after python -m ew.kg_v2 evaluate)
+experiment: kg_v2_direct_B4
+architecture: direct
+frame: frame_v3b
+gap: 1
+input_set: A4
+scaling: raw
+seed: 0
+fit_weights: false
+base_run: direct_v1_A4
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+parts:
+  classifier: {algo: xgboost, setting: default}
+  kg: {algo: vote_knn, setting: default}

@@ -1,0 +1,83 @@
+# configs/labels.yaml — keyword rules for issue type, fix class and the v5 device-health label.
+# MACHINE-COPIED (AG3) from _archive/configs_old/labels.yaml (core, modules.labels, modules.labels_v5).
+# Tags were turned into plain YAML: !tuple -> list, !set -> sorted list, !regex -> {pattern, flags}.
+core:
+  HW_ISSUE_TYPES: [Boot / Power, Crash / Freeze, Disk / Storage, Hardware Fault, Performance / Slowness]
+  LABEL_VERSION: v5
+  LABEL_VERSIONS: [v4, v5]
+  HW_ISSUE_TYPES_V5: [Boot / Power, Crash / Freeze, Disk / Storage, Hardware Fault, Network adapter (PC), Performance / Slowness]
+  MODEL_TEXT_FIELDS: [short_description, description]
+  LABEL_ONLY_FIELDS: [work_notes, close_notes, close_code, comments]
+labels:
+  ISSUE_RULES:
+  - - Disk / Storage
+    - [\bdisk\b, disk space, low disk, \bstorage\b, hard drive, \bhdd\b, \bssd\b, 'c:? ?drive', 'drive (is )?full']
+  - - Crash / Freeze
+    - [\bcrash, 'blue ?screen', \bbsod\b, freez, \bhang, hung, not responding, unresponsive, black screen]
+  - - Performance / Slowness
+    - [\bslow\b, slowness, performance, sluggish, \blag, high cpu, \bcpu\b, \bmemory\b, \bram\b, out of memory]
+  - - Boot / Power
+    - ['won''?t boot', not boot, \bboot, 'won''?t (turn|power) on', \bpower\b, '\bshut ?down', \breboot, \brestart, battery]
+  - - Hardware Fault
+    - [hardware, overheat, \bfan\b, thermal, motherboard, \bdriver\b, device manager, keyboard, \bmouse\b, \bmonitor\b, docking, \bdock\b, printer, scanner, peripheral]
+  - - Network
+    - [network, '\bwi-?fi\b', wireless, \blan\b, ethernet, connectivity, no internet, latency, \bdns\b, \bvpn\b, \bip address\b, outage]
+  - - Access / Account
+    - [password, '2-?step', verification, \bmfa\b, 'log ?in', \baccount\b, unlock, locked out, \baccess\b, permission, authentication, enroll]
+  - - Software / Application
+    - [install, license, outlook, \bemail\b, mailbox, \bteams\b, sharepoint, onedrive, application, software, update, error message, \bapp\b]
+  RESOLUTION_RULES:
+  - - Hardware replaced / repaired
+    - [replac, \brma\b, swap, new (unit|device|drive|battery|laptop|pc), repair, reseat, whole unit, depot, laptop is ready, collect the (laptop|device|pc), hardware (issue|fault|failure)]
+  - - Reimage / rebuild
+    - [reimag, 're-?image', rebuild, 're-?build', wipe, 'reinstall(ed)? (os|windows)']
+  - - Disk cleanup
+    - ['clean ?up', cleared (space|disk|temp), freed, disk space, deleted (files|temp), temp files]
+  - - Restart / power cycle
+    - [reboot, restart, 'power ?cycle', power cycled]
+  - - Driver / patch update
+    - [driver, '\bpatch(ed|es|ing)?\b', bios, firmware, windows update, 'os (was )?updated', cumulative update]
+  - - Software fix / reinstall
+    - [reinstall, repaired (app|application|office), cleared cache, configured, \bprofile\b, certificate, license, redeploy, 're-?deploy', 'vm is (in )?running', cache, connexus, cookies, browser, 'application (was )?(re)?installed']
+  - - Access / account fix
+    - [reset password, password reset, unlock, enroll, access (granted|provided), permission, \bsamp\b, \bvip\b, 2sv, two step, '2-?step', \bsso\b, appsso, credential, password, 'account (is )?expired', \bvpn\b, security checks, \bmfa\b, authenticat, added .* to the .*group, sharepoint]
+  - - Network fix
+    - [network, '\bwi-?fi\b', cable, \bport\b, switch, \bnic\b, \bdns\b, \bdhcp\b, pc is online, back online, connectivity]
+  - - Auto-cleared / monitoring
+    - ['auto(matically)? (resolved|closed|cleared)', alert cleared, 'self[- ]resolved', no longer, cleared, recovered, task associated with alert, \balert\d+, recycler is closed]
+  - - Known problem / workaround
+    - [workaround, parent prb, related problem, \bprb\d+, known (issue|error)]
+  - - User guidance / no fault
+    - [guided, 'assisted (the )?user', no issue, working as, no fault, resolved by caller, closed by caller, user confirmed, duplicate, advised the user, 'issue (got )?resolved', able to (login|connect|access)]
+  PERIPHERAL_RE: {pattern: printer|scanner|signature pad|lexmark|epson|zebra|keyboard|\bmouse\b|\bmonitor\b|\bdock|headset|webcam|charging cable|peripheral|label printer, flags: 0}
+  NOT_DEVICE_RE: {pattern: live caption, flags: 0}
+  NOT_DEVICE_WORDS: {pattern: '\bpower ?(bi|apps?|automate|platform|query|pivot|shell|point)\b|\b(re)?start(ed|ing)? (outlook|teams|the app|application|browser|chrome|edge)\b', flags: 0}
+  HW_RES: [Disk cleanup, Driver / patch update, Hardware replaced / repaired, Reimage / rebuild, Restart / power cycle]
+  SW_RES: [Access / account fix, Software fix / reinstall]
+  FIX_MARKERS: {pattern: '(resolution notes?|resolution|action taken|root cause|fix|resolved by|solution)\s*[:\-]', flags: 2}
+  FIX_TAIL_CHARS: 400
+labels_v5:
+  KEEP_RULES: [physical damage, 'not the PC: store device']
+  NET_PC_RE: {pattern: 'network (adapter|adaptor|card|interface card|controller)|\bnic\b|ethernet (port|adapter|adaptor|controller|card)|\blan (port|card|adapter)|network port|(wi-?fi|wireless|wlan) (card|adapter|adaptor|module|chip)|(network|wi-?fi|wireless|ethernet|lan|wlan|nic) drivers?\b|(wi-?fi|wireless) (icon|option|toggle) (is )?(missing|not (showing|visible|available))|no (wi-?fi|wireless) (option|icon|adapter)', flags: 0}
+  NET_INFRA_RE: {pattern: '\bvpn\b|anyconnect|globalprotect|outage|\bdns\b(?!\s*:)|dhcp|access point|wireless ap\b|(store|site|club|building|whole) (network|internet)|network (is )?down|internet (is )?down|password|access request|request(ing|ed)? access|access (denied|issue|permission)|permission|map(ping)? (a |the )?network (drive|path)|network (drive|path|share|folder)', flags: 0}
+  HW_WORK:
+  - - hardware replaced / repaired
+    - ['\b(replaced|swapped( out)?|exchanged)\b', 'replacement (laptop|machine|unit|pc|device|computer|tower|desktop|mac)( has been| was| is)? (configured|handed|provided|collected|installed|delivered|ready|issued|shipped)', replacement provided, '\b(installed|provided|issued) (a |the )?(new|replacement) (pc|unit|laptop|device|computer|tower|desktop|mac|hard ?drive|ssd|hdd|battery|motherboard|ram|memory|fan|power supply|psu)', '\bnew (pc|unit|laptop|computer|tower|desktop|hard ?drive|ssd|hdd|battery|motherboard|power supply) (was |has been )?(installed|set up|configured|provided)', '\brepaired (the )?(laptop|pc|unit|computer|device|machine|hinge|screen|display|motherboard|port)', 'hardware repair(ed)?', '\breseat(ed)? (the )?(ram|memory|hard ?drive|ssd|hdd|drive|cmos|battery)', 'laptop (was )?fulfilled', fulfilled through]
+  - - reimaged
+    - ['\bre-?imag(ed|ing)\b', 're-?image (was |has been )?(completed|done|initiated|performed)', '\brebuilt (the )?(pc|laptop|machine|computer|os)', 'reinstalled (the )?(os|windows|operating system|macos)', wiped and (reloaded|reinstalled), 'machine (is |was )?formatted']
+  - - BIOS / firmware updated
+    - ['(updated|upgraded|flashed) (the )?(bios|firmware)', '(bios|firmware) (was |has been |is )?(updated|upgraded|flashed)', '(bios|firmware) update (was )?(completed|done|applied|installed|ran|run)']
+  - - device driver updated
+    - ['(updated|reinstalled|installed|rolled back|re-?installed) (the |all )?([a-z/-]+ ){0,3}drivers?\b', '\bdrivers? (was |were |has been |have been |got )?(updated|reinstalled|re-?installed|installed|rolled back)']
+  - - disk cleaned up
+    - ['disk clean ?up', 'clean(ed)? ?up (the )?(disk|hard ?drive|c:? ?drive|disk space|storage)', '(freed|cleared) (up )?(the )?(disk|c:? ?drive|storage|hard ?drive) space', 'disk space (was |has been )?(freed|cleared|cleaned)']
+  HW_WORK_NEG_RE: {pattern: 'request(ed)? (a |for |the )?(new |replacement)|eligib|advis|guided|please|kindly|suggest|recommend|if (the )?(issue|problem) persist|will be|to be (replaced|reimaged|updated)|need(s|ed)? (to|a)|requires?\b|arrange|link\b|portal|did ?n[o'']t|not (be )?(replaced|reimaged|updated|installed)|unable to|could ?n[o'']t|cancel|pending|awaiting|waiting for|order(ed)? (a |the )?(new|replacement|part)|troubleshooting steps|kb\d+|\?|\bcan (you|we|i|the|this|it)\b', flags: 0}
+  HW_WORK_OBJECT_NOT_PC_RE: {pattern: 'printer|toner|\bink\b|lexmark|zebra|scanner|monitor|\bdock|keyboard|\bmouse\b|headset|webcam|charger|charging|power (adapter|cord|brick)|ac adapter|signature pad|cable|patch|jack|\bswitch|router|access point|\bnvr\b|camera|phone|handheld|\bsco\b|recycler|pin ?pad|\bregisters?\b|vpn|citrix|\bteams\b|outlook|ms office|microsoft office|office (365|app|suite)|chrome|\bedge\b|browser|\bapps?\b|application|software|license|certificate|password', flags: 0}
+  PERIPHERAL_V5_RE: {pattern: 'printer|scanner|signature pad|lexmark|epson|zebra|keyboard|\bmouse\b|\bmonitor\b|\bdock|headset|webcam|charging cable|charger|peripheral|label printer|\bsco\b|self[- ]?check ?out|recycler|handheld|\bnvr\b|\bi ?phone|mobile phone|cell ?phone|phone replacement|downpos|\bpos\b|card reader|icc slot|pin ?pad', flags: 0}
+  NOT_PC_DEVICE_RE: {pattern: 'charger|\bsco\b|self[- ]?check ?out|recycler|card reader|debit reader|icc slot|pin ?pad|\bi ?phone|mobile phone|cell ?phone|phone replacement|security camera|cctv|\bnvr\b|video recorder', flags: 0}
+  PHYSICAL_DAMAGE_RE: {pattern: 'liquid|spill|water damage|coffee|(cracked|broken|shattered|smashed|damaged) (lcd|screen|display|panel)|(screen|display|lcd|panel) (is |was |got )?(cracked|broken|shattered|smashed|damaged)|display damage|screen damage|physical(ly)? damage|dropped (the |my |his |her |their |a )?(laptop|device|pc|mac|macbook|machine|computer|unit)|(laptop|device|mac|macbook|machine|computer|unit) (was |got |had been )?dropped|fell (on|to|off) the (floor|ground)|(was |got )?drop(ped)? on the (floor|ground)', flags: 0}
+  REPLACEMENT_RE: {pattern: 'whole unit replacement|hardware replacement|loaner replacement|replacement (laptop|pc|device|machine|unit|computer)|(laptop|pc|computer|device|machine|mac) replacement|new (pc|laptop|device|mac)( setup| set up| request)|new hire (mac |windows )?setup|hardware refresh|tech refresh|(laptop|pc) refresh', flags: 0}
+  REPLACEMENT_NOT_PC_RE: {pattern: 'toner|printing|print jobs?|paper jam|imaging kit|fuser', flags: 0}
+  ROUTINE_STRONG_RE: {pattern: new (hire|starter|joiner|associate|employee|user)\b|onboard|additional (pc|laptop|unit|device|computer|machine)|extra (pc|laptop)|asset (request|transfer|tag request)|relocat|new location|remodel|(new|newly assigned) (device|laptop|pc|mac) (setup|set up|enrol)|device setup|setup of a newly|new (laptop|pc|mac) (setup|set up), flags: 0}
+  ROUTINE_WEAK_RE: {pattern: 'refresh|end[- ]of[- ]life|\beol\b|life ?cycle|out of warranty|warranty (has )?expir|under(-| )?spec|(below|not meet(ing)?|does ?n[o'']t meet) (the )?(minimum |required )?(spec|requirement)|too old|old (model|device|unit|pc|laptop)|\baging\b|upgrade (request|to)|hardware upgrade|(no longer|not) supported|unsupported|windows ?11 (upgrade|migration|compat)|workload is too much|standard device', flags: 0}
+  FAILURE_RE: {pattern: 'not (turn|power|boot|start)(ing)?( on| up)?|won''?t (turn|power|boot|start)|does ?n[o'']t (turn|power|boot|start)|no power|\bdead\b|no (video|display|signal)|black screen|blue ?screen|bsod|critical process|crash|freez|\bhang|not responding|unresponsive|\bslow|overheat|heating|burning|smell|noise|\bfan\b|hardware fail|failing|failed (to (boot|start|post|power)|hard ?drive|drive|disk|ssd|hdd|battery|fan|motherboard)|(drive|disk|ssd|hdd|battery|fan|motherboard) fail|faulty|defective|broken|damage|crack|spill|liquid|dropp|not working|stopped working|power(s|ed)? off|shut(s|ting)? (down|off)|restart(s|ing)? (randomly|on its own)|random(ly)? (reboot|restart|shut)|reboot(s|ing)? randomly|repair screen|recovery screen|automatic repair|hard ?drive|\bdisk\b|\bssd\b|storage|\bsmart\b|beep|no post|ports? (not working|damaged|pushed)|screen (is )?(flicker|blank|dark|black)|display (issue|flicker|blank)|keys? not working|\bfailure\b|stop code|power state|battery|swollen|hinge|motherboard|out of memory|stuck on|boot ?loop|reset(ting|s)? (on )?(it|its )?self|lightning|power surge|touch ?screen|(keyboard|touchpad|trackpad|screen|display|speaker|mic|webcam|usb) (failure|failed|issue|problem|malfunction)', flags: 0}

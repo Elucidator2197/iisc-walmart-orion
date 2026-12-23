@@ -1,0 +1,531 @@
+table,column,type,files_with_column,files_in_table,rows,rows_with_statistics,filled,share_filled,statistics
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,pc_key,string,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,date,date32[day],32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,day,date32[day],32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_crashes_rows,int64,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_crashes_max,double,32,32,73012454,73012454,69520175,0.9522,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_crashes_mean,double,32,32,73012454,73012454,69520175,0.9522,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_cpu_rows,int64,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_cpu_max,double,32,32,73012454,73012454,66912350,0.9165,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_cpu_mean,double,32,32,73012454,73012454,66912350,0.9165,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_mem_rows,int64,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_mem_max,double,32,32,73012454,73012454,67012644,0.9178,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_mem_mean,double,32,32,73012454,73012454,67012644,0.9178,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_crashes_sum,double,32,32,73012454,73012454,69520175,0.9522,all files
+fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet,app_other_rows,int64,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,pc_key,string,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,date,date32[day],32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,day,date32[day],32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_defender_crash,double,32,32,73012454,73012454,69520054,0.9522,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_defender_cpu,double,32,32,73012454,73012454,62050661,0.8499,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_defender_mem,double,32,32,73012454,73012454,62105934,0.8506,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_trellix_crash,double,32,32,73012454,73012454,69520109,0.9522,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_trellix_cpu,double,32,32,73012454,73012454,43644822,0.5978,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_trellix_mem,double,32,32,73012454,73012454,46448640,0.6362,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onedrive_crash,string / double,32,32,73012454,73012454,49936353,0.6839,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onedrive_cpu,string / double,32,32,73012454,73012454,36288938,0.4970,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onedrive_mem,string / double,32,32,73012454,73012454,37066260,0.5077,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_edge_crash,string / double,32,32,73012454,73012454,49936391,0.6839,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_edge_cpu,string / double,32,32,73012454,73012454,35318042,0.4837,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_edge_mem,string / double,32,32,73012454,73012454,36032447,0.4935,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_google_chrome_crash,string / double,32,32,73012454,73012454,49936392,0.6839,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_google_chrome_cpu,string / double,32,32,73012454,73012454,26307455,0.3603,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_google_chrome_mem,string / double,32,32,73012454,73012454,29369096,0.4022,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_teams_crash,string / double,32,32,73012454,73012454,49936396,0.6839,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_teams_cpu,string / double,32,32,73012454,73012454,24102933,0.3301,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_teams_mem,string / double,32,32,73012454,73012454,24874059,0.3407,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_cisco_secure_client_crash,string / double,32,32,73012454,73012454,49936397,0.6839,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_cisco_secure_client_cpu,string / double,32,32,73012454,73012454,20110159,0.2754,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_cisco_secure_client_mem,string / double,32,32,73012454,73012454,20457436,0.2802,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_excel_crash,string / double,32,32,73012454,73012454,49929490,0.6838,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_excel_cpu,string / double,32,32,73012454,73012454,17327971,0.2373,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_excel_mem,string / double,32,32,73012454,73012454,18883773,0.2586,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_outlook_crash,string / double,32,32,73012454,73012454,49929487,0.6838,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_outlook_cpu,string / double,32,32,73012454,73012454,16498952,0.2260,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_outlook_mem,string / double,32,32,73012454,73012454,17217284,0.2358,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_zoom_crash,string / double,32,32,73012454,73012454,49929490,0.6838,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_zoom_cpu,string / double,32,32,73012454,73012454,11753305,0.1610,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_zoom_mem,string / double,32,32,73012454,73012454,12876036,0.1764,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_word_crash,string / double,32,32,73012454,73012454,49929492,0.6838,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_word_cpu,string / double,32,32,73012454,73012454,8654097,0.1185,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_word_mem,string / double,32,32,73012454,73012454,10011597,0.1371,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onenote_crash,string / double,32,32,73012454,73012454,49929490,0.6838,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onenote_cpu,string / double,32,32,73012454,73012454,7292583,0.0999,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,app_microsoft_onenote_mem,string / double,32,32,73012454,73012454,9559247,0.1309,all files
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet,apps_listed,int64,32,32,73012454,73012454,73012454,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,pc_key,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,date,date32[day],32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,day,date32[day],32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,computer_id,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,serial,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_architecture,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,provisioning_method,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,provisioning_role,string,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,win11_tpm_compatible,string,32,32,73012036,73012036,15429427,0.2113,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,win11_secure_boot_compatible,string,32,32,73012036,73012036,15429427,0.2113,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,win11_processor_compatible,string,32,32,73012036,73012036,15429427,0.2113,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,win11_memory_compatible,string,32,32,73012036,73012036,15429427,0.2113,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_system_type,string,32,32,73012036,73012036,71681010,0.9818,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,action_lock_status,string,32,32,73012036,73012036,71675047,0.9817,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,hardware_model,string,32,32,73012036,73012036,18301623,0.2507,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,managed_by,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_ready,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_activated,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,secure_boot_certificate_status,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_enabled,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_owned,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_version,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,tpm_present,string,32,32,73012036,73012036,0,0.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,ad_primary_user,string,32,32,73012036,73012036,73007242,0.9999,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,custom_tags,string,32,32,73012036,73012036,73010009,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,network_gateway,string,32,32,73012036,73012036,73010517,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,primary_disk_total_space_gb,double,32,32,73012036,73012036,72975428,0.9995,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,primary_disk_free_space_gb,double,32,32,73012036,73012036,72979329,0.9996,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,os_available_ram_gb,double,32,32,73012036,73012036,72987505,0.9997,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_total_cores,string / double,32,32,73012036,73012036,71322353,0.9769,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,ram_slots_unused,string / double,32,32,73012036,73012036,63679823,0.8722,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,ram_slots_used,string / double,32,32,73012036,73012036,63679823,0.8722,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_speed,string / double,32,32,73012036,73012036,71322353,0.9769,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_logical_processors,string / double,32,32,73012036,73012036,71322352,0.9769,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,ram_max_capacity_gb,string / double,32,32,73012036,73012036,61513575,0.8425,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,cpu_physical_processors,string / double,32,32,73012036,73012036,71322353,0.9769,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,last_online_days_ago,int64,32,32,73012036,73012036,73010517,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,last_reboot_days_ago,int64,32,32,73012036,73012036,52297192,0.7163,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,os_install_days_ago,int64,32,32,73012036,73012036,65157432,0.8924,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,first_seen_days_ago,int64,32,32,73012036,73012036,73012036,1.0000,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,bios_release_days_ago,int64,32,32,73012036,73012036,65162008,0.8925,all files
+fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet,managed_reboot_days_ago,string,32,32,73012036,73012036,3500843,0.0479,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,pc_key,string,32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,date,date32[day],32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,day,date32[day],32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,kind,string,32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,driver_class,string,32,32,14480668,14480668,14480601,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,driver_provider,string,32,32,14480668,14480668,14480601,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,n_versions,int64,32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,n_drivers,int64,32,32,14480668,14480668,14480668,1.0000,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,driver_age_days_min,int64 / double,32,32,14480668,14480668,13655348,0.9430,all files
+fleet/extra/d3_drivers__driver_class_daily/<week>.parquet,driver_age_days_max,int64 / double,32,32,14480668,14480668,13655348,0.9430,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,pc_key,string,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,date,date32[day],31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,day,date32[day],31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_process_network_latency,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_app_crash,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_memory,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_wifi_signal,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_network_outage,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_cpu,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_disk_capacity,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_disk_latency,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_boot_time,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_logon_time,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_system_crash,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_no_results,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_other_text,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_events__events_daily/<week>.parquet,ev_rows,int64,31,31,71697551,71697551,71697551,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,pc_key,string,4,4,8809006,8809006,8809006,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,date,date32[day],4,4,8809006,8809006,8809006,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,day,date32[day],4,4,8809006,8809006,8809006,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,latency_rows,int64,4,4,8809006,8809006,8809006,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,disks,int64,4,4,8809006,8809006,8809006,1.0000,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_read_latency_avg_max,double,4,4,8809006,8809006,8436072,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_read_latency_avg_mean,double,4,4,8809006,8809006,8436072,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_read_latency_max_max,double,4,4,8809006,8809006,8436581,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_read_latency_max_mean,double,4,4,8809006,8809006,8436581,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_write_latency_max_max,double,4,4,8809006,8809006,8436271,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_write_latency_max_mean,double,4,4,8809006,8809006,8436271,0.9577,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_write_latency_avg_max,double,4,4,8809006,8809006,8435836,0.9576,all files
+fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet,lat_write_latency_avg_mean,double,4,4,8809006,8809006,8435836,0.9576,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,pc_key,string,21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,date,date32[day],21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,day,date32[day],21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,gpu_rows,int64,21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,gpus,int64,21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,gpu_names,int64,21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,gpu_name,string,21,21,43097837,43097837,42279558,0.9810,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,avg_utilization_max,double,21,21,43097837,43097837,39547998,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,avg_utilization_mean,double,21,21,43097837,43097837,39547998,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,min_utilization_max,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,min_utilization_mean,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,max_utilization_max,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,max_utilization_mean,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,sample_count_sum,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,sample_count_max,double,21,21,43097837,43097837,39547995,0.9176,all files
+fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet,periods,int64,21,21,43097837,43097837,43097837,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,pc_key,string,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,date,date32[day],32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,day,date32[day],32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,adapters,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_microsoft,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_intel,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_realtek,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_cisco,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_broadcom,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_vmware,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_mellanox,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_asix,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_nutanix,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_fortinet,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_displaylink,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_mediatek,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_qualcomm,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_wwan,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_dell,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_hp,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_marvell,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_other,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet,man_missing,int64,32,32,73020114,73020114,73020114,1.0000,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,pc_key,string,32,32,34681939,34681939,34681939,1.0000,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,date,date32[day],32,32,34681939,34681939,34681939,1.0000,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,day,date32[day],32,32,34681939,34681939,34681939,1.0000,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_boot_time_score,double,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_boot_time_status,int64,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_boot_time_weight,double,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_cpu_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_cpu_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_cpu_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_app_crash_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_app_crash_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_app_crash_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_capacity_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_capacity_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_capacity_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_latency_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_latency_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_disk_latency_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_logon_time_score,double,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_logon_time_status,int64,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_logon_time_weight,double,32,32,34681939,34681939,33384537,0.9626,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_memory_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_memory_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_memory_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_network_outage_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_network_outage_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_network_outage_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_wifi_signal_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_wifi_signal_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_wifi_signal_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_system_crash_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_system_crash_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_system_crash_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_process_network_latency_score,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_process_network_latency_status,int64,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_process_network_latency_weight,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet,cat_lookback_seconds,double,32,32,34681939,34681939,33388210,0.9627,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,pc_key,string,32,32,73020949,73020949,73020949,1.0000,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,date,date32[day],32,32,73020949,73020949,73020949,1.0000,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,day,date32[day],32,32,73020949,73020949,73020949,1.0000,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,memory_pressure_sample_count,string / double,32,32,73020949,73020949,5104532,0.0699,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,memory_pressure_min,string / double,32,32,73020949,73020949,5104532,0.0699,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,memory_pressure_max,string / double,32,32,73020949,73020949,5104532,0.0699,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,memory_pressure_lookback_hours,string / double,32,32,73020949,73020949,5104532,0.0699,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,max_cpu_queue_length,string / double,32,32,73020949,73020949,7528213,0.1031,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,max_cpu_kernel_utilization,string / double,32,32,73020949,73020949,8463685,0.1159,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,avg_cpu_interrupt,string / double,32,32,73020949,73020949,7485139,0.1025,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,max_cpu_interrupt,string / double,32,32,73020949,73020949,7486530,0.1025,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,avg_cpu_dpc,string / double,32,32,73020949,73020949,7553553,0.1034,all files
+fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet,max_cpu_utilization,string / double,32,32,73020949,73020949,8462884,0.1159,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,pc_key,string,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,date,date32[day],6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,serial,string,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,computer_id,string,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,day,date32[day],6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,storage_risk_level,string,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,overall_severity,string,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,disk_severity,string,6,6,1659764,1659764,661648,0.3986,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,smart_severity,string,6,6,1659764,1659764,293898,0.1771,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,days_in_current_state,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,disk_free_gb,double,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,disk_delta_7d,double,6,6,1659764,1659764,1622170,0.9773,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,smart_days_in_window,int64,6,6,1659764,1659764,1527576,0.9204,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,diskcap_event_count_7d,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,disklat_event_count_7d,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,slow_boot_count_7d,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,days_since_first_flagged,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,days_since_smart_first_seen,int64,6,6,1659764,1659764,293898,0.1771,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,days_since_disk_last_seen,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,source_lag_days,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,load_lag_days,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,is_newly_flagged,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_disk_low,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_smart_failure,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_disk_capacity_event,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_disk_latency,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_slow_boot,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,flag_disk_decline,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,disk_low_worsening,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,cross_stability_signal,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,data_is_stale,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_slow_boot,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_disk_low,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_disk_cap_event,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_smart_failure,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_cross_stability,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_disk_latency,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_predictions__storage_predictions/<week>.parquet,reason_n_codes,int64,6,6,1659764,1659764,1659764,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,pc_key,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,date,date32[day],6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,serial,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,computer_id,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,day,date32[day],6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,action,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,action_version,string,6,6,1152,1152,1140,0.9896,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,model_version,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,os,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,remediation_tag,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,status,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,retry_count,int64,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,disk_total_gb_before,double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,disk_free_gb_before,double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,disk_total_gb_after,double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,disk_free_gb_after,double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,freed_mb,double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,cleanup_error_count,int64,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,user_profile_resolved,int64,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,duration_s,int64,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,load_lag_days,int64 / double,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,precondition_detail,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_remediation__remediation_actions/<week>.parquet,error,string,6,6,1152,1152,1152,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,pc_key,string,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,date,date32[day],24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,day,date32[day],24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_critical,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_error,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_warning,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_information,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_verbose,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,all_other_level,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,system_critical,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,system_error,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,system_warning,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,system_information,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,system_verbose,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,storage_critical,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,storage_error,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,storage_warning,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,storage_information,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,storage_verbose,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,sys_rows,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,logs,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_507,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_1010,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_19,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_17,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_20,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_219,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_37,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_500,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_505,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_502,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_7026,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_20003,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_0,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_41,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_504,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_503,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_13,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_506,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_10111,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_501,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_4101,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_510,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_10110,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_86,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_18,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_none,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_no_results,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_system_events__system_events_daily/<week>.parquet,evid_other,int64,24,24,50251218,50251218,50251218,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,pc_key,string,5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,date,date32[day],5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,serial,string,5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,day,date32[day],5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,tag_1,string,5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_targets__tanium_targets/<week>.parquet,tag_count,int64,5,5,79723,79723,79723,1.0000,all files
+fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet,pc_key,string,32,32,16084406,16084406,16084406,1.0000,all files
+fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet,week,string,32,32,16084406,16084406,16084406,1.0000,all files
+fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet,wk,string,32,32,16084406,16084406,16084406,1.0000,all files
+fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet,user,string,32,32,16084406,16084406,16084406,1.0000,all files
+fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet,days,int64,32,32,16084406,16084406,16084406,1.0000,all files
+fleet/pcs.parquet,pc_key,string,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,host,string,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,case_variants,int64,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,ambiguous,bool,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,serials,list<element: string>,1,1,439223,0,0,n/a,no statistics
+fleet/pcs.parquet,first_day,string,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,last_day,string,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,is_virtual,string,1,1,439223,439223,438304,0.9979,all files
+fleet/pcs.parquet,model,string,1,1,439223,439223,385644,0.8780,all files
+fleet/pcs.parquet,manufacturer,string,1,1,439223,439223,385644,0.8780,all files
+fleet/pcs.parquet,chassis_type,string,1,1,439223,439223,438304,0.9979,all files
+fleet/pcs.parquet,operating_system,string,1,1,439223,439223,438304,0.9979,all files
+fleet/pcs.parquet,names_for_short_host,int64,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,exclusion,string,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,in_population,bool,1,1,439223,439223,439223,1.0000,all files
+fleet/pcs.parquet,country,string,1,1,439223,439223,64507,0.1469,all files
+fleet/pcs.parquet,device_role_type,string,1,1,439223,439223,385644,0.8780,all files
+fleet/pcs_base.parquet,pc_key,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,host,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,case_variants,int64,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,ambiguous,bool,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,serials,list<element: string>,1,1,385644,0,0,n/a,no statistics
+fleet/pcs_base.parquet,first_day,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,last_day,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,is_virtual,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,model,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,manufacturer,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,chassis_type,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,operating_system,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,names_for_short_host,int64,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,exclusion,string,1,1,385644,385644,385644,1.0000,all files
+fleet/pcs_base.parquet,in_population,bool,1,1,385644,385644,385644,1.0000,all files
+fleet/profile_history.parquet,model,string,1,1,402226,402226,402226,1.0000,all files
+fleet/profile_history.parquet,manufacturer,string,1,1,402226,402226,402226,1.0000,all files
+fleet/profile_history.parquet,chassis_type,string,1,1,402226,402226,402226,1.0000,all files
+fleet/profile_history.parquet,operating_system,string,1,1,402226,402226,402226,1.0000,all files
+fleet/profile_history.parquet,day,timestamp[ns],1,1,402226,402226,402226,1.0000,all files
+fleet/profile_history.parquet,host,string,1,1,402226,402226,402226,1.0000,all files
+fleet/telemetry/<week>.parquet,pc_key,string,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,host,string,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,date,timestamp[us],52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,perf_score,float,52,52,110755521,110755521,107143093,0.9674,all files
+fleet/telemetry/<week>.parquet,cpu_util,float,52,52,110755521,110755521,68088263,0.6148,all files
+fleet/telemetry/<week>.parquet,cpu_kernel,float,52,52,110755521,110755521,68077711,0.6147,all files
+fleet/telemetry/<week>.parquet,cpu_queue,float,52,52,110755521,110755521,7492851,0.0677,all files
+fleet/telemetry/<week>.parquet,mem_util,float,52,52,110755521,110755521,67899629,0.6131,all files
+fleet/telemetry/<week>.parquet,mem_pressure,float,52,52,110755521,110755521,5104505,0.0461,all files
+fleet/telemetry/<week>.parquet,disk_pct,float,52,52,110755521,110755521,110696633,0.9995,all files
+fleet/telemetry/<week>.parquet,disk_free,float,52,52,110755521,110755521,110701586,0.9995,all files
+fleet/telemetry/<week>.parquet,uptime,float,52,52,110755521,110755521,110703899,0.9995,all files
+fleet/telemetry/<week>.parquet,event_total,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,event_netlat,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,event_appcrash,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,event_mem,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,event_netoutage,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,crash_count,float,52,52,110755521,110755521,110755521,1.0000,all files
+fleet/telemetry/<week>.parquet,pulls,string,52,52,110755521,110755521,110755521,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,number,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,short_description,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,description,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,state,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,contact_type,string,33,33,3286446,3286446,3286279,0.9999,all files
+tickets_refresh_vpn1/<week>.parquet,impact,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,urgency,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,priority,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,caller_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_on_behalf_of,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,assignment_group,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,assigned_to,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,category,string,33,33,3286446,3286446,3285966,0.9999,all files
+tickets_refresh_vpn1/<week>.parquet,subcategory,string,33,33,3286446,3286446,2125450,0.6467,all files
+tickets_refresh_vpn1/<week>.parquet,cmdb_ci,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_ci_class_name,string,33,33,3286446,3286446,3285811,0.9998,all files
+tickets_refresh_vpn1/<week>.parquet,affected_application,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,sys_updated_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,sys_updated_on,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,sys_created_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,sys_created_on,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,opened_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_knowledge_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_major_incident,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_street,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_state,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_zip,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_city,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_contact,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_department_phone,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_serial_number,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,rfc,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,caused_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,parent_incident,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,problem_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,close_notes,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,cause,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,work_notes,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,comments,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,record_url,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,correlation_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_issue_start,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_mitigation_time,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,opened_at,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,major_incident_state,string,33,33,3286446,3286446,557,0.0002,all files
+tickets_refresh_vpn1/<week>.parquet,business_impact,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,business_service,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,close_code,string,33,33,3286446,3286446,3131332,0.9528,all files
+tickets_refresh_vpn1/<week>.parquet,closed_at,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,closed_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,cmdb_ci_business_app,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,company,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,hold_reason,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,promoted_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,promoted_on,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,proposed_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,proposed_on,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,reopened_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,reopened_time,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,resolved_at,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,resolved_by,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_business_impact_statement,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_callback_info,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_conference_info,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_create_kb_article,string,33,33,3286446,3286446,3286116,0.9999,all files
+tickets_refresh_vpn1/<week>.parquet,u_ext_supplier,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_ext_supplier_rltd,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_function_last_worked,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_mi_manager,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_mi_manager_group,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_mim_notes,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_pending_reason,string,33,33,3286446,3286446,1,3.04e-07,all files
+tickets_refresh_vpn1/<week>.parquet,u_possible_root_cause,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_record_producer,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_request,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_requested_item,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_resolution_type,string,33,33,3286446,3286446,3053298,0.9291,all files
+tickets_refresh_vpn1/<week>.parquet,watch_list,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_reconvene_start,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_reconvene_approved,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_service_restored_time,string,33,33,3286446,3286446,3286445,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_to_engage,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_to_alert,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_to_confirm,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_to_mitigate,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,correlation_display,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_reconvene_requested,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_business_sign_off_poc,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_major_incident_completion_time,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_to_escalate,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_opened_from,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_time_resolution_team_assembled,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_workaround_provided_ind,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_workaround_provided_dtm,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_workaround,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_steps_to_replicate,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_corporate_impacting_incident,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,attached_knowledge,string,33,33,3286446,3286446,0,0.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_confidential,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,additional_assignee_list,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,group_list,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,user_input,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,u_function_impact_type,string,33,33,3286446,3286446,486,0.0001,all files
+tickets_refresh_vpn1/<week>.parquet,sys_id,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,source_week,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,opened_at_ts,timestamp[ns],33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,linked_host,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,ci_host,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,link_match,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,linked,bool,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,issue_type,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,resolution,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,is_device_health,bool,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/<week>.parquet,pc_key_v4,string,33,33,3286446,3286446,24878,0.0076,all files
+tickets_refresh_vpn1/<week>.parquet,pc_key_v5,string,33,33,3286446,3286446,116220,0.0354,all files
+tickets_refresh_vpn1/<week>.parquet,link_v5,string,33,33,3286446,3286446,3286446,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,number,string,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,label_version,string,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,issue_type,string,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,is_device_health,bool,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,label_rule,string,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,physical_damage,bool,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/labels/<week>.parquet,ticket_side_hardware,bool,33,33,6572892,6572892,6572892,1.0000,all files
+tickets_refresh_vpn1/ticket_links.parquet,number,string,1,1,3998450,3998450,3998450,1.0000,all files
+tickets_refresh_vpn1/ticket_links.parquet,pc_key_fleet,string,1,1,3998450,3998450,141739,0.0354,all files
+tickets_refresh_vpn1/ticket_links.parquet,link_fleet,string,1,1,3998450,3998450,3998450,1.0000,all files

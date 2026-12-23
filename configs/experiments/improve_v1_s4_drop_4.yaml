@@ -1,0 +1,11 @@
+experiment: improve_v1_s4_drop_4
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  dropped_group: days with a value
+  dropped_inputs: 31
+  description: 'drop the summary group: days with a value (31 inputs)'
+input_set: A4

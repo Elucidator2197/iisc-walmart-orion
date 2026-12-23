@@ -1,0 +1,9 @@
+experiment: improve_v1_part1_why_missed
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  analysis: why tickets are missed (no model fitted)
+variant:
+  base: direct_v1_A4
+  list: weekly Saturday fleet list

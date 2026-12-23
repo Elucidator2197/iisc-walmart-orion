@@ -1,0 +1,29 @@
+# configs/explain.yaml: settings of the alert reasons and the ticket helper (PLAN 7.3, 8.6). Not a contest.
+shapley:
+  permutations: 32            # sampled permutations per alert (Strumbelj and Kononenko); the sampling error is reported
+  background_rows: 200        # healthy training rows that stand in for a reading group that is "absent"
+  top: 3                      # reasons shown per alert
+  seed: 42
+  group_by: reading           # players = the 15 readings (each with its 9 summaries); detector scores of A+B are one player each
+reasons:
+  a_variant:
+    healthy_percentile: 80    # readings beyond this percentile of healthy PCs are listed (the symptom rule of the knowledge graph)
+    top: 3
+helper:
+  similar_tickets: 3          # the most similar past tickets shown
+  vote_k: 10                  # past tickets that vote for the likely issue and fix when no telemetry row is given
+  duplicates: {threshold: 0.8, window_days: 3, template_cut: 20, same_group: true, same_ci: true}     # the plan's default row; replaced by the duplicates winner when one is saved
+  unknown_fix: ["Unresolved / other"]
+  actions:                    # suggested action per fix class (text for the desk)
+    Hardware replaced / repaired: Check the warranty and book a hardware repair or a replacement unit.
+    Reimage / rebuild: Back up the user's data and reimage the device.
+    Disk cleanup: Free disk space (temp files, old profiles, caches) and check the disk health.
+    Restart / power cycle: Ask the user for a full restart; check the uptime and pending updates.
+    Driver / patch update: Update the driver or BIOS or install the pending patch, then re-check.
+    Software fix / reinstall: Repair or reinstall the application and clear its cache.
+    Access / account fix: Reset or unlock the account and check the group membership.
+    Network fix: Check the cable or Wi-Fi, the port and the DHCP lease.
+    Auto-cleared / monitoring: Watch the alert; close it if it stays clear.
+    Known problem / workaround: Apply the known workaround and link the ticket to the problem record.
+    User guidance / no fault: Guide the user; no fault is expected.
+    Other fix: No single usual fix; use the similar tickets below.

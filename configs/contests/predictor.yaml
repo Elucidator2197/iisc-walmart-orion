@@ -1,0 +1,680 @@
+# configs/contests/predictor.yaml — architecture B: 12 families, 393 settings (docs/PLAN.md 4.1).
+# EXTENDED_GRIDS: the 393 settings below are the first plan (87 in Tier 1). `grids:` blocks and the families after xgboost were added (docs/PLAN.md 4.1a); they are appended after the first plan's settings.
+# MACHINE-EXPANDED (AG4) from the grids and the Tier 1 subsets of the plan table; counts per family are checked by
+# tests/unit/test_predictor_families.py (393 settings, 87 of them Tier 1). Every setting carries profile_codes: false
+# (decision AG4-3: the reference stays "no"; the add-on contest tries "yes"). The reference setting (random forest,
+# 400 trees, depth none, leaf 5, max features sqrt, balanced) is marked reference: true.
+contest: predictor
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05        # precision at the top 5%, false alarms at the top 5%
+  list_size: 50             # weekly list of 50 PCs
+  high_size: 10             # High = top 10 of the weekly list
+  elevated_size: 40         # Elevated = the next 40
+  recall_ks: [50]           # Recall@k and Precision@k on the weekly list
+  fleet_share: 0.005        # weighted precision in the top share of the fleet
+  nab_train_sample: 20000   # training rows scored to set the NAB threshold (training weeks only)
+  known_problem_days: 14    # PCs with a ticket in the last 14 days are known problems and leave the list
+
+# AG7: the smoke chain scores two folds (W38, W39) of the predictor, because the calibration and list contests learn from the EARLIER weeks' saved predictions
+# (calibration scores W39 from W38). The other smoke contests run one fold (W39: the 1% slice has a case there). Dev and full use the four forward folds of project.yaml.
+scales:
+  smoke: {fold_list: [2026-W38, 2026-W39], seeds: 1}
+
+candidates:
+  - name: dummy_prior
+    family: most_frequent
+    simplicity_rank: 1
+    settings:
+      - {params: {strategy: prior, profile_codes: false}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"strategy": ["most_frequent", "stratified", "uniform"]}}
+  - name: gaussian_nb
+    family: gaussian_nb
+    simplicity_rank: 2
+    settings:
+      - {params: {var_smoothing: 1.0e-09, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-08, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-07, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-06, profile_codes: false}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"var_smoothing": [1.0e-12, 1.0e-11, 1.0e-10, 1.0e-05, 0.0001, 0.001, 0.01]}}
+  - name: logistic_regression
+    family: logistic_regression
+    simplicity_rank: 3
+    settings:
+      - {params: {C: 0.03, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.1, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l1, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l2, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 0.3, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 1, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 1, penalty: l1, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 1, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 1, penalty: l2, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 3, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 3, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 3, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 3, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 10, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 10, penalty: l1, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 10, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 10, penalty: l2, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 30, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 30, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 30, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 30, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 100, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 100, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 100, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 100, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"C": [0.001, 0.003, 0.01, 300, 1000], "penalty": ["l1", "l2"], "class_weight": ["balanced", null]}}
+      - {"tier": 2, "fixed": {"penalty": "elasticnet", "profile_codes": false}, "params": {"C": [0.01, 0.1, 1, 10], "l1_ratio": [0.1, 0.3, 0.5, 0.7, 0.9], "class_weight": ["balanced", null]}}
+  - name: linear_svm
+    family: linear_svm
+    simplicity_rank: 4
+    settings:
+      - {params: {C: 0.03, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.03, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.3, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 3, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 10, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 10, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 30, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 30, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 100, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 100, class_weight: null, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"C": [0.001, 0.003, 0.01, 300, 1000], "class_weight": ["balanced", null]}}
+      - {"tier": 2, "fixed": {"class_weight": "balanced", "profile_codes": false}, "params": {"loss": ["hinge", "squared_hinge"], "C": [0.1, 1, 10]}}
+      - {"tier": 2, "fixed": {"penalty": "l1", "loss": "squared_hinge", "class_weight": "balanced", "profile_codes": false}, "params": {"C": [0.01, 0.1, 1, 10]}}
+  - name: sgd
+    family: sgd
+    simplicity_rank: 5
+    settings:
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 1.0e-05, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 1.0e-04, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 0.001, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {loss: log_loss, alpha: 0.01, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-05, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 1.0e-04, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.001, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: hinge, alpha: 0.01, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-05, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 1.0e-04, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.001, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: elasticnet, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {loss: modified_huber, alpha: 0.01, penalty: elasticnet, class_weight: null, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"class_weight": "balanced", "profile_codes": false}, "params": {"loss": ["log_loss", "hinge", "modified_huber"], "alpha": [1.0e-06, 3.0e-06, 3.0e-05, 0.0003, 0.003, 0.03, 0.1], "penalty": ["l2", "l1", "elasticnet"]}}
+      - {"tier": 2, "fixed": {"penalty": "l2", "class_weight": "balanced", "profile_codes": false}, "params": {"loss": ["squared_hinge", "perceptron", "squared_error"], "alpha": [1.0e-05, 0.0001, 0.001, 0.01]}}
+      - {"tier": 2, "fixed": {"loss": "log_loss", "penalty": "elasticnet", "class_weight": "balanced", "profile_codes": false}, "params": {"l1_ratio": [0.05, 0.15, 0.3, 0.5, 0.7, 0.85, 0.95], "alpha": [0.0001, 0.001]}}
+      - {"tier": 2, "fixed": {"penalty": "l2", "profile_codes": false}, "params": {"class_weight": [null], "alpha": [1.0e-06, 0.0001, 0.01, 0.1], "loss": ["log_loss", "hinge"]}}
+  - name: knn
+    family: knn
+    simplicity_rank: 6
+    settings:
+      - {params: {n_neighbors: 5, weights: uniform, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 5, weights: uniform, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 5, weights: distance, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 5, weights: distance, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 15, weights: uniform, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 15, weights: uniform, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 15, weights: distance, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 1}
+      - {params: {n_neighbors: 15, weights: distance, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 1}
+      - {params: {n_neighbors: 25, weights: uniform, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 25, weights: uniform, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 25, weights: distance, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 25, weights: distance, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 45, weights: uniform, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 45, weights: uniform, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 2}
+      - {params: {n_neighbors: 45, weights: distance, metric: euclidean, profile_codes: false, train_sample: 50000}, tier: 1}
+      - {params: {n_neighbors: 45, weights: distance, metric: manhattan, profile_codes: false, train_sample: 50000}, tier: 1}
+    grids:
+      - {"tier": 2, "fixed": {"train_sample": 50000, "profile_codes": false}, "params": {"n_neighbors": [3, 7, 9, 11, 21, 31, 61, 81, 101, 5, 15, 25, 45], "weights": ["uniform", "distance"], "metric": ["euclidean", "manhattan"]}}
+      - {"tier": 2, "fixed": {"metric": "cosine", "train_sample": 50000, "profile_codes": false}, "params": {"n_neighbors": [5, 15, 25, 45, 101], "weights": ["uniform", "distance"]}}
+      - {"tier": 2, "fixed": {"weights": "distance", "metric": "minkowski", "train_sample": 50000, "profile_codes": false}, "params": {"n_neighbors": [15, 45], "p": [1.5, 2, 3, 4, 5]}}
+  - name: decision_tree
+    family: decision_tree
+    simplicity_rank: 7
+    settings:
+      - {params: {max_depth: 5, min_samples_leaf: 1, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 1, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 1, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 1, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 5, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 5, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 5, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 5, min_samples_leaf: 5, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 20, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 20, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 5, min_samples_leaf: 20, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 5, min_samples_leaf: 20, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 1, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 1, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 1, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 1, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 5, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 5, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 5, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 10, min_samples_leaf: 5, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 20, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 20, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 10, min_samples_leaf: 20, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 10, min_samples_leaf: 20, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 1, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 1, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 1, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 1, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 5, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 5, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 5, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 20, min_samples_leaf: 5, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 20, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 20, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: 20, min_samples_leaf: 20, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {max_depth: 20, min_samples_leaf: 20, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 1, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 1, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 1, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 1, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 5, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 5, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 5, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 5, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 20, criterion: gini, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 20, criterion: gini, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 20, criterion: entropy, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {max_depth: null, min_samples_leaf: 20, criterion: entropy, class_weight: null, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"max_depth": [3, 4, 6, 8, 15, 30], "min_samples_leaf": [1, 5, 20], "criterion": ["gini", "entropy"], "class_weight": ["balanced", null]}}
+      - {"tier": 2, "fixed": {"max_depth": 10, "class_weight": "balanced", "profile_codes": false}, "params": {"min_samples_leaf": [2, 3, 10, 30, 50], "criterion": ["gini", "entropy"]}}
+      - {"tier": 2, "fixed": {"criterion": "log_loss", "class_weight": "balanced", "profile_codes": false}, "params": {"max_depth": [5, 10, 20, null], "min_samples_leaf": [5, 20]}}
+      - {"tier": 2, "fixed": {"min_samples_leaf": 5, "criterion": "entropy", "class_weight": "balanced", "profile_codes": false}, "params": {"max_features": ["sqrt", "log2", 0.3], "max_depth": [10, 20]}}
+      - {"tier": 2, "fixed": {"max_depth": null, "min_samples_leaf": 5, "criterion": "entropy", "class_weight": "balanced", "profile_codes": false}, "params": {"ccp_alpha": [1.0e-06, 1.0e-05, 0.0001, 0.001, 0.01, 0.03]}}
+  - name: random_forest
+    family: random_forest
+    simplicity_rank: 8
+    settings:
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}, tier: 1, reference: true}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: 0.3, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced", "profile_codes": false}, "params": {"n_estimators": [100, 300, 600, 800, 1000]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced", "profile_codes": false}, "params": {"max_depth": [3, 5, 8, 12, 15, 30]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "max_features": "sqrt", "class_weight": "balanced", "profile_codes": false}, "params": {"min_samples_leaf": [2, 3, 10, 20, 30, 50]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"max_features": ["log2", 0.1, 0.2, 0.4, 0.5]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced", "profile_codes": false}, "params": {"criterion": ["entropy", "log_loss"]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "class_weight": "balanced", "profile_codes": false}, "params": {"max_depth": [3, 5, 8, 12, 15, 30, null], "min_samples_leaf": [1, 5, 20, 50], "max_features": ["sqrt", "log2", 0.1]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced", "profile_codes": false}, "params": {"max_samples": [0.2, 0.3, 0.5, 0.7, 0.9]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "max_features": "sqrt", "profile_codes": false}, "params": {"class_weight": [null], "min_samples_leaf": [1, 5, 20]}}
+  - name: extra_trees
+    family: extra_trees
+    simplicity_rank: 9
+    settings:
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 10, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: 20, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 200, max_depth: null, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 10, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: 20, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 1, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, class_weight: balanced_subsample, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"n_estimators": [100, 300, 600, 800, 1000]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"max_depth": [3, 5, 8, 12, 15, 30]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "class_weight": "balanced", "profile_codes": false}, "params": {"min_samples_leaf": [2, 3, 10, 20, 30, 50]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"max_features": ["sqrt", "log2", 0.1, 0.2, 0.3, 0.5]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"criterion": ["entropy", "log_loss"]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "class_weight": "balanced", "profile_codes": false}, "params": {"max_depth": [3, 5, 8, 12, 15, 30, null], "min_samples_leaf": [1, 5, 20, 50], "max_features": ["sqrt", "log2", 0.3]}}
+      - {"tier": 2, "fixed": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced", "profile_codes": false}, "params": {"bootstrap": [true], "max_samples": [0.2, 0.3, 0.5, 0.7, 0.9]}}
+  - name: hist_gradient_boosting
+    family: hist_gradient_boosting
+    simplicity_rank: 10
+    settings:
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, max_iter: 200, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, max_iter: 400, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.1, max_iter: 200, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, max_iter: 400, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 200, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: null, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: null, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: 6, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: 6, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: 12, l2_regularization: 0.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.3, max_iter: 400, max_depth: 12, l2_regularization: 1.0, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_depth": 6, "l2_regularization": 1.0, "profile_codes": false}, "params": {"learning_rate": [0.01, 0.02, 0.05, 0.2, 0.3], "max_iter": [100, 300, 600, 1000, 1500]}}
+      - {"tier": 2, "fixed": {"l2_regularization": 1.0, "profile_codes": false}, "params": {"max_depth": [3, 4, 8, 10, null], "learning_rate": [0.03, 0.1], "max_iter": [200, 400]}}
+      - {"tier": 2, "fixed": {"max_iter": 200, "max_depth": 6, "profile_codes": false}, "params": {"l2_regularization": [0.1, 10.0, 100.0], "learning_rate": [0.03, 0.1]}}
+      - {"tier": 2, "fixed": {"max_iter": 200, "max_depth": null, "l2_regularization": 1.0, "profile_codes": false}, "params": {"max_leaf_nodes": [15, 31, 63, 127, 255], "learning_rate": [0.03, 0.1]}}
+      - {"tier": 2, "fixed": {"max_iter": 200, "max_depth": 6, "l2_regularization": 1.0, "profile_codes": false}, "params": {"min_samples_leaf": [5, 10, 20, 50, 100, 200], "learning_rate": [0.03, 0.1]}}
+      - {"tier": 2, "fixed": {"l2_regularization": 1.0, "profile_codes": false}, "params": {"class_weight": ["balanced"], "learning_rate": [0.03, 0.1], "max_iter": [200, 400], "max_depth": [6, 12]}}
+  - name: lightgbm
+    family: lightgbm
+    simplicity_rank: 11
+    settings:
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 15, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 15, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 15, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 15, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 31, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 31, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 31, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 31, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 63, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 63, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 63, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, num_leaves: 63, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 15, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 15, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 15, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 15, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 31, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 31, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 31, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 31, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 63, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 63, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 63, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, num_leaves: 63, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 15, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 15, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 15, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 15, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 31, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 31, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 31, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 31, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 63, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 63, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 63, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, num_leaves: 63, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 15, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 15, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 15, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 15, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 31, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 31, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 31, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 31, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 63, min_child_samples: 20, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 63, min_child_samples: 20, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 63, min_child_samples: 50, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, num_leaves: 63, min_child_samples: 50, class_weight: null, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"num_leaves": 15, "min_child_samples": 20, "class_weight": null, "profile_codes": false}, "params": {"learning_rate": [0.01, 0.02, 0.05, 0.2, 0.3], "n_estimators": [100, 300, 600, 1000, 1500]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "class_weight": null, "profile_codes": false}, "params": {"num_leaves": [7, 127, 255, 15, 31, 63], "min_child_samples": [5, 10, 20, 50, 100, 200]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20, "subsample_freq": 1, "class_weight": null, "profile_codes": false}, "params": {"subsample": [0.5, 0.6, 0.7, 0.8, 0.9, 1.0], "colsample_bytree": [0.3, 0.5, 0.7, 0.9, 1.0]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20, "class_weight": null, "profile_codes": false}, "params": {"reg_alpha": [0.0, 0.01, 0.1, 1.0, 10.0, 100.0], "reg_lambda": [0.0, 0.1, 1.0, 10.0, 100.0]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20, "class_weight": null, "profile_codes": false}, "params": {"scale_pos_weight": [1, 2, 5, 10, 20, 50]}}
+      - {"tier": 2, "fixed": {"num_leaves": 15, "min_child_samples": 20, "profile_codes": false}, "params": {"class_weight": ["balanced"], "learning_rate": [0.01, 0.03, 0.1], "n_estimators": [200, 600]}}
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    settings:
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 3, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 3, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 3, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 3, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 6, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 6, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 6, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 6, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 9, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 9, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 9, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 200, max_depth: 9, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 3, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 3, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 3, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 3, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 6, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 6, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 6, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 6, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 1}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 9, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 9, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 9, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.03, n_estimators: 400, max_depth: 9, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 3, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 3, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 3, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 3, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 6, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 6, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 6, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 6, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 9, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 9, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 9, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 200, max_depth: 9, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 3, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 3, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 3, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 3, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 6, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 6, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 6, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 6, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 9, min_child_weight: 1, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 9, min_child_weight: 1, subsample: 1.0, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 9, min_child_weight: 5, subsample: 0.8, profile_codes: false}, tier: 2}
+      - {params: {learning_rate: 0.1, n_estimators: 400, max_depth: 9, min_child_weight: 5, subsample: 1.0, profile_codes: false}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_depth": 3, "min_child_weight": 1, "subsample": 0.8, "profile_codes": false}, "params": {"learning_rate": [0.01, 0.02, 0.05, 0.2, 0.3], "n_estimators": [100, 300, 600, 1000, 1500]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "subsample": 0.8, "profile_codes": false}, "params": {"max_depth": [4, 5, 8, 10, 12], "min_child_weight": [1, 2, 3, 5, 10]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "profile_codes": false}, "params": {"subsample": [0.5, 0.6, 0.7, 0.9], "colsample_bytree": [0.3, 0.5, 0.7, 0.9, 1.0]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8, "profile_codes": false}, "params": {"reg_alpha": [0.0, 0.01, 0.1, 1.0, 10.0, 100.0], "reg_lambda": [0.0, 1.0, 5.0, 10.0, 50.0]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8, "profile_codes": false}, "params": {"gamma": [0.01, 0.1, 0.5, 1.0, 2.0, 5.0, 10.0]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8, "profile_codes": false}, "params": {"scale_pos_weight": [1, 2, 5, 10, 20, 50]}}
+
+  - name: rbf_svm
+    family: rbf_svm
+    simplicity_rank: 13
+    settings:
+      - {"params": {"C": 0.1, "gamma": "scale", "class_weight": "balanced", "train_sample": 20000, "profile_codes": false}, "tier": 1}
+      - {"params": {"C": 1, "gamma": "scale", "class_weight": "balanced", "train_sample": 20000, "profile_codes": false}, "tier": 1}
+      - {"params": {"C": 10, "gamma": "scale", "class_weight": "balanced", "train_sample": 20000, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"train_sample": 20000, "profile_codes": false}, "params": {"C": [0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30, 100], "gamma": ["scale", "auto", 0.0001, 0.001, 0.01], "class_weight": ["balanced", null]}}
+      - {"tier": 2, "fixed": {"C": 1, "gamma": "scale", "class_weight": "balanced", "profile_codes": false}, "params": {"train_sample": [5000, 10000, 50000]}}
+  - name: lda
+    family: lda
+    simplicity_rank: 14
+    settings:
+      - {"params": {"solver": "svd", "shrinkage": null, "profile_codes": false}, "tier": 1}
+      - {"params": {"solver": "lsqr", "shrinkage": "auto", "profile_codes": false}, "tier": 1}
+      - {"params": {"solver": "lsqr", "shrinkage": 0.5, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"solver": "lsqr", "profile_codes": false}, "params": {"shrinkage": [null, "auto", 0.05, 0.1, 0.2, 0.3, 0.5, 0.7, 0.9]}}
+      - {"tier": 2, "fixed": {"solver": "eigen", "profile_codes": false}, "params": {"shrinkage": ["auto", 0.1, 0.5]}}
+      - {"tier": 2, "fixed": {"solver": "svd", "shrinkage": null, "profile_codes": false}, "params": {"tol": [1.0e-06, 1.0e-05, 0.001, 0.01]}}
+  - name: qda
+    family: qda
+    simplicity_rank: 15
+    settings:
+      - {"params": {"reg_param": 0.0, "profile_codes": false}, "tier": 1}
+      - {"params": {"reg_param": 0.1, "profile_codes": false}, "tier": 1}
+      - {"params": {"reg_param": 0.5, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"reg_param": [0.01, 0.02, 0.05, 0.2, 0.3, 0.7, 0.9, 1.0]}}
+  - name: bernoulli_nb
+    family: bernoulli_nb
+    simplicity_rank: 16
+    settings:
+      - {"params": {"alpha": 1.0, "binarize": 0.0, "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 0.1, "binarize": 0.0, "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 1.0, "binarize": 0.5, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"alpha": [0.001, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0], "binarize": [0.0, 0.1, 0.25, 0.5, 1.0, 1.5]}}
+  - name: complement_nb
+    family: complement_nb
+    simplicity_rank: 17
+    settings:
+      - {"params": {"alpha": 1.0, "norm": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 0.1, "norm": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 1.0, "norm": true, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"alpha": [0.001, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0], "norm": [false, true]}}
+  - name: ridge_classifier
+    family: ridge_classifier
+    simplicity_rank: 18
+    settings:
+      - {"params": {"alpha": 1.0, "class_weight": "balanced", "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 10.0, "class_weight": "balanced", "profile_codes": false}, "tier": 1}
+      - {"params": {"alpha": 100.0, "class_weight": "balanced", "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"alpha": [0.001, 0.01, 0.1, 0.3, 3, 30, 300, 1000, 10000], "class_weight": ["balanced", null]}}
+  - name: adaboost
+    family: adaboost
+    simplicity_rank: 19
+    settings:
+      - {"params": {"n_estimators": 100, "learning_rate": 1.0, "base_depth": 1, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 200, "learning_rate": 0.5, "base_depth": 2, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 100, "learning_rate": 0.3, "base_depth": 3, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"n_estimators": [25, 50, 100, 200, 400, 800, 1000], "learning_rate": [0.01, 0.03, 0.1, 0.3, 1.0], "base_depth": [1, 2, 3, 4, 5, 8]}}
+  - name: bagging
+    family: bagging
+    simplicity_rank: 20
+    settings:
+      - {"params": {"n_estimators": 100, "base_depth": null, "max_samples": 1.0, "max_features": 1.0, "bootstrap": true, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 100, "base_depth": 10, "max_samples": 0.5, "max_features": 0.5, "bootstrap": true, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 200, "base_depth": 20, "max_samples": 0.7, "max_features": 0.3, "bootstrap": true, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"max_samples": 0.7, "max_features": 0.5, "bootstrap": true, "profile_codes": false}, "params": {"n_estimators": [50, 100, 200, 400, 800], "base_depth": [3, 5, 10, 15, 20, null]}}
+      - {"tier": 2, "fixed": {"n_estimators": 200, "base_depth": 10, "max_features": 0.5, "bootstrap": true, "profile_codes": false}, "params": {"max_samples": [0.3, 0.5, 0.7, 0.9, 1.0]}}
+      - {"tier": 2, "fixed": {"n_estimators": 200, "base_depth": 10, "max_samples": 0.7, "bootstrap": true, "profile_codes": false}, "params": {"max_features": [0.1, 0.3, 0.5, 0.7, 1.0]}}
+  - name: balanced_random_forest
+    family: balanced_random_forest
+    simplicity_rank: 21
+    settings:
+      - {"params": {"n_estimators": 300, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 400, "max_depth": 20, "min_samples_leaf": 1, "max_features": "sqrt", "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 400, "max_depth": 10, "min_samples_leaf": 5, "max_features": 0.3, "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "params": {"n_estimators": [100, 200, 400, 800, 1000], "max_depth": [3, 5, 10, 15, 20, null], "min_samples_leaf": [1, 2, 5, 10, 20, 50], "max_features": ["sqrt", 0.3]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "replacement": false, "profile_codes": false}, "params": {"sampling_strategy": [0.1, 0.25, 0.5, 0.75, 1.0]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "sampling_strategy": "auto", "profile_codes": false}, "params": {"replacement": [true]}}
+  - name: easy_ensemble
+    family: easy_ensemble
+    simplicity_rank: 22
+    settings:
+      - {"params": {"n_estimators": 10, "ada_estimators": 50, "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 20, "ada_estimators": 50, "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+      - {"params": {"n_estimators": 10, "ada_estimators": 100, "sampling_strategy": "auto", "replacement": false, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"replacement": false, "profile_codes": false}, "params": {"n_estimators": [5, 10, 20, 40, 80], "ada_estimators": [10, 25, 50, 100, 200, 400], "sampling_strategy": ["auto", 0.5, 1.0]}}
+  - name: catboost
+    family: catboost
+    simplicity_rank: 23
+    settings:
+      - {"params": {"learning_rate": 0.05, "iterations": 500, "depth": 6, "l2_leaf_reg": 3, "profile_codes": false}, "tier": 1}
+      - {"params": {"learning_rate": 0.05, "iterations": 500, "depth": 6, "l2_leaf_reg": 3, "auto_class_weights": "Balanced", "profile_codes": false}, "tier": 1}
+      - {"params": {"learning_rate": 0.1, "iterations": 300, "depth": 4, "l2_leaf_reg": 3, "profile_codes": false}, "tier": 1}
+      - {"params": {"learning_rate": 0.03, "iterations": 1000, "depth": 8, "l2_leaf_reg": 3, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"l2_leaf_reg": 3, "profile_codes": false}, "params": {"learning_rate": [0.01, 0.02, 0.03, 0.05, 0.1, 0.2, 0.3], "iterations": [100, 300, 600, 1000, 1500], "depth": [4, 6, 8]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.05, "iterations": 500, "l2_leaf_reg": 3, "profile_codes": false}, "params": {"depth": [3, 5, 7, 9, 10, 12]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.05, "iterations": 500, "depth": 6, "profile_codes": false}, "params": {"l2_leaf_reg": [1, 10, 30, 100]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.05, "iterations": 500, "depth": 6, "l2_leaf_reg": 3, "profile_codes": false}, "params": {"auto_class_weights": ["Balanced", "SqrtBalanced"]}}
+      - {"tier": 2, "fixed": {"learning_rate": 0.05, "iterations": 500, "depth": 6, "l2_leaf_reg": 3, "profile_codes": false}, "params": {"rsm": [0.1, 0.3, 0.5, 0.7, 0.9, 1.0]}}
+      - {"tier": 2, "fixed": {"bootstrap_type": "Bernoulli", "learning_rate": 0.05, "iterations": 500, "depth": 6, "l2_leaf_reg": 3, "profile_codes": false}, "params": {"subsample": [0.3, 0.5, 0.7, 0.8, 0.9, 1.0]}}
+  - name: mlp
+    family: mlp
+    simplicity_rank: 24
+    settings:
+      - {"params": {"hidden": [64], "alpha": 0.0001, "learning_rate_init": 0.001, "profile_codes": false}, "tier": 1}
+      - {"params": {"hidden": [128, 64], "alpha": 0.0001, "learning_rate_init": 0.001, "profile_codes": false}, "tier": 1}
+      - {"params": {"hidden": [128, 64, 32], "alpha": 0.0001, "learning_rate_init": 0.001, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"learning_rate_init": 0.001, "profile_codes": false}, "params": {"hidden": [[32], [64], [128], [256], [32, 32], [64, 32], [128, 64], [256, 128], [64, 64, 32], [128, 64, 32], [256, 128, 64]], "alpha": [1.0e-06, 1.0e-05, 0.0001, 0.001, 0.01, 0.1]}}
+      - {"tier": 2, "fixed": {"hidden": [128, 64], "alpha": 0.0001, "profile_codes": false}, "params": {"learning_rate_init": [0.0001, 0.0003, 0.003, 0.01, 0.03]}}
+      - {"tier": 2, "fixed": {"hidden": [128, 64], "learning_rate_init": 0.001, "profile_codes": false}, "params": {"activation": ["tanh"], "alpha": [0.0001, 0.01]}}
+      - {"tier": 2, "fixed": {"hidden": [128, 64], "alpha": 0.0001, "learning_rate_init": 0.001, "profile_codes": false}, "params": {"batch_size": [64, 128, 256, 512, 1024, 2048]}}
+  - name: voting_ensemble
+    family: voting_ensemble
+    simplicity_rank: 25
+    settings:
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}], "weights": null, "profile_codes": false}, "tier": 1}
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}], "weights": null, "profile_codes": false}, "tier": 1}
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}], "weights": null, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"weights": null, "profile_codes": false}, "params": {"members": [[{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}, {"family": "hist_gradient_boosting", "params": {"learning_rate": 0.1, "max_iter": 200, "max_depth": 6, "l2_regularization": 1.0}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}], [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}], [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}]]}}
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"members": [[{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}]], "weights": [[2, 1, 1, 1], [1, 1, 2, 1], [1, 1, 1, 2]]}}
+  - name: stacking_ensemble
+    family: stacking_ensemble
+    simplicity_rank: 26
+    settings:
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}], "final_C": 1.0, "profile_codes": false}, "tier": 1}
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}], "final_C": 1.0, "profile_codes": false}, "tier": 1}
+      - {"params": {"members": [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}], "final_C": 1.0, "profile_codes": false}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"profile_codes": false}, "params": {"members": [[{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}], [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}], [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}], [{"family": "random_forest", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "max_features": "sqrt", "class_weight": "balanced"}}, {"family": "extra_trees", "params": {"n_estimators": 400, "max_depth": null, "min_samples_leaf": 5, "class_weight": "balanced"}}, {"family": "xgboost", "params": {"learning_rate": 0.03, "n_estimators": 200, "max_depth": 3, "min_child_weight": 1, "subsample": 0.8}}, {"family": "lightgbm", "params": {"learning_rate": 0.03, "n_estimators": 200, "num_leaves": 15, "min_child_samples": 20}}, {"family": "hist_gradient_boosting", "params": {"learning_rate": 0.1, "max_iter": 200, "max_depth": 6, "l2_regularization": 1.0}}, {"family": "logistic_regression", "params": {"C": 1, "penalty": "l2", "class_weight": "balanced"}}]], "final_C": [0.01, 0.1, 10.0]}}

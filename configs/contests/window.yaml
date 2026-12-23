@@ -1,0 +1,58 @@
+# configs/contests/window.yaml — contest "window": look-back of 30, 45, 60, 90 days at 7 minimum days (PLAN 4.3); 180 and longer are not testable (see the note above "candidates").
+# window_days is the look-back (the window runs from window_days before the reference day to 3 days before it).
+# Tier 1: random forest, seed 0. Tier 2: look-back 120, minimum days 14, and extra trees. Selection: the switching rule against
+# look-back 45 / 7 days (the setting in use); the agent never changes the default.
+contest: window
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+study:
+  models:
+    reference: {family: random_forest, params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}}
+    extra_trees: {family: extra_trees, params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, class_weight: balanced, profile_codes: false}}
+  frame_variant: [window_days, min_days]
+
+# ROUNDS step 0 (docs/build_log/WINDOW_LIMIT.md): the readings start on 2025-09-08 and the earliest reference day of frame R1 is 2026-01-31, so with the 3-day gap the
+# longest testable window is 142 days. The settings below were in the grid and are moved out of it (not deleted):
+# not testable: readings start on 2025-09-08
+#   window_days 180, model reference, min_days 7   (was Tier 1)
+#   window_days 180, model extra_trees, min_days 7 (was Tier 2)
+#   window_days 150, 270, 365 with model reference, min_days 7 (was Tier 2, the first "grids:" line)
+#   window_days 150, 270, 365 with model extra_trees, min_days 7 (was Tier 2, the third "grids:" line)
+
+candidates:
+  - name: window_forest
+    family: forest
+    simplicity_rank: 1
+    settings:
+      - {params: {window_days: 30, min_days: 7, model: reference}, tier: 1}
+      - {params: {window_days: 45, min_days: 7, model: reference}, tier: 1, reference: true}
+      - {params: {window_days: 60, min_days: 7, model: reference}, tier: 1}
+      - {params: {window_days: 90, min_days: 7, model: reference}, tier: 1}
+      - {params: {window_days: 120, min_days: 7, model: reference}, tier: 2}
+      - {params: {window_days: 45, min_days: 14, model: reference}, tier: 2}
+      - {params: {window_days: 30, min_days: 7, model: extra_trees}, tier: 2}
+      - {params: {window_days: 45, min_days: 7, model: extra_trees}, tier: 2}
+      - {params: {window_days: 60, min_days: 7, model: extra_trees}, tier: 2}
+      - {params: {window_days: 90, min_days: 7, model: extra_trees}, tier: 2}
+      - {params: {window_days: 120, min_days: 7, model: extra_trees}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"min_days": 7, "model": "reference"}, "params": {"window_days": [14, 21]}}
+      - {"tier": 2, "fixed": {"window_days": 45, "model": "reference"}, "params": {"min_days": [3, 5, 10, 21]}}
+      - {"tier": 2, "fixed": {"min_days": 7, "model": "extra_trees"}, "params": {"window_days": [14, 21]}}
+      - {"tier": 2, "fixed": {"model": "reference"}, "params": {"min_days": [3, 5, 10, 14, 21], "window_days": [30, 60, 90]}}

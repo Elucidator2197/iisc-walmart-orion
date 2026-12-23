@@ -1,0 +1,11 @@
+experiment: improve_v1_s4_drop_2
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  dropped_group: shape (first, last, change, trend)
+  dropped_inputs: 227
+  description: 'drop the summary group: shape (first, last, change, trend) (227 inputs)'
+input_set: A4

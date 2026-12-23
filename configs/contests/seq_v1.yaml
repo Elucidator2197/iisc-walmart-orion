@@ -1,0 +1,26 @@
+# configs/contests/seq_v1.yaml — contest seq_v1 (30 Oct 2026): event-sequence models (GRU, temporal CNN) on the 43 days before each Saturday of the Windows event logs, Orion event categories, application crashes, driver
+# errors and change counts (proposal RQ1). Arms: S1 sequence alone, S0 XGBoost on the 43-day summaries, S2 direct A4 + the sequence scores; references direct A4 and mixed_v2 F3. Step 0: the two hardware models with about
+# 38 times the fleet ticket rate (automatic tickets?). Commands: `python -m ew.seq_v1 build|train|auto_check|arms|tables`; `python -m ew.run --experiment seq_v1_S1_GRU seq_v1_S1_TCN seq_v1_S0 seq_v1_S2_GRU seq_v1_S2_TCN seq_v1_step0_refit`.
+# Frame: frame_v3b (gap 1). Train W22-W31, validation W32-W36; test and live weeks are never read.
+contest: seq_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

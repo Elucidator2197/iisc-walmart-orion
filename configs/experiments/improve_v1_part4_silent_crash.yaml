@@ -1,0 +1,9 @@
+experiment: improve_v1_part4_silent_crash
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  label: hard failure (event 41 or Orion system crash) in S..S+6
+  list: weekly 1.0%

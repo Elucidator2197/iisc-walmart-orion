@@ -1,0 +1,11 @@
+experiment: improve_v1_cal_platt_w26_31
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  calibration: platt
+  weeks: W26-W31
+  description: BASE scores, calibration platt on W26-W31
+input_set: A4

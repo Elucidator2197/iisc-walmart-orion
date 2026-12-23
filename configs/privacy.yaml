@@ -1,0 +1,59 @@
+# configs/privacy.yaml — settings of the privacy scan (src/ew/evaluation/privacy_scan.py), ported in AG8 from _archive/scripts/privacy_scan.py,
+# _archive/old_src/orion_ew/common/privacy.py and _archive/configs_old/privacy.yaml. The scan counts, per kind, what must not appear in a shared file
+# (device names, serial numbers, ticket numbers, values of the personal columns, e-mail / IP / MAC addresses, tokens, the login name, absolute paths).
+# It never prints or saves a value: only counts per kind and per file. The identifiers are read from the stores into memory only, and only from weeks
+# that may be read: the files of the locked weeks are not opened before the freeze marker exists (ew.cases.folds.locked_weeks).
+# Values here are the old project's, with one change: the old scan dropped plain words with the system dictionary (/usr/share/dict/words); that file is
+# outside the project root (rule 1), so a value made of letters only is not an identifier unless `alphabetic_needs_digit` is false (OQ-60).
+
+scan:
+  targets: [reports, docs]                    # folders under the project root that `python -m ew privacy-scan` reads
+  text_suffixes: [".md", ".csv", ".txt", ".json", ".yaml", ".yml", ".py"]      # other files (figures, parquet) are listed as skipped
+  max_file_mb: 50                             # a larger file is listed as skipped
+  never_share: [".secrets", "configs/local.yaml", "data", "models", "_snapshots", "_archive"]   # never scanned, never opened (a --path under one of them is refused)
+
+identifiers:
+  min_chars: {hosts: 5, serials: 6, personal: 6}
+  max_personal_chars: 80                      # a longer value is a text, not a name or an address
+  alphabetic_needs_digit: true                # a value without any digit (letters, underscore, hyphen) is an ordinary word, not an identifier
+  ignore_words: [alert, application, graphql, macos, orion, scales, simulation, unknown, access, device, duplicate, multiple, offline, testing, windows,
+                 computer, connexus, email, outlook, printer, reach, server, tanium, cancel, deployment, internal, internet, invalid, laptop, others,
+                 resolved, atlas, localhost, logging, salesforce, slack, citrix, submitted, p3425we]
+  safe_ips: ["127.0.0.1", "0.0.0.0", "255.255.255.255"]
+  ticket_pattern: '\b(?:INC|PRB|RITM|CHG|TASK|SCTASK|REQ|KB)\d{5,}\b'        # a ticket number of the service tool
+  ticket_examples: [inc0001234]               # the format example of an API error message
+  token_patterns:                             # the start of a token or a key
+    - 'gh[pousr]_[A-Za-z0-9]{20,}'
+    - 'xox[baprs]-[A-Za-z0-9-]{10,}'
+    - 'AKIA[0-9A-Z]{16}'
+    - '(?i)bearer\s+[A-Za-z0-9._~+/=-]{20,}'
+    - '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+  cloud_terms: []                             # project or dataset names of the cloud warehouse, when the user lists them here (never a default)
+  path_pattern: '/Users/\S+|/private/tmp\S*|/home/\S+'
+  path_skip_marks: ['\', '[', '...']          # a match with one of these is a pattern or a placeholder, not a path
+
+# Where the identifiers come from. `path` is under data/store/; `weekly: true` = a folder of weekly files (the locked weeks are skipped before the freeze).
+# kind -> columns: hosts (device names), serials (serial numbers and device ids), numbers (ticket numbers), personal (people and contact details).
+sources:
+  - {path: fleet/pcs.parquet, hosts: [host], serials: [serials]}
+  - {path: fleet/profile_history.parquet, hosts: [host]}
+  - path: tickets
+    weekly: true
+    hosts: [linked_host, ci_host, cmdb_ci]
+    serials: [u_serial_number]
+    numbers: [number]
+    personal: [caller_id, opened_by, assigned_to, resolved_by, closed_by, reopened_by, promoted_by, proposed_by, sys_created_by, sys_updated_by, u_on_behalf_of,
+               watch_list, additional_assignee_list, u_mi_manager, u_business_sign_off_poc, u_department_contact, u_department_phone, u_department_street,
+               u_department_zip, u_department_city, u_department_state]
+  - {path: fleet/extra/d3_device_extra__device_extra_daily, weekly: true, serials: [serial, computer_id], personal: [ad_primary_user, custom_tags, network_gateway]}
+  - {path: fleet/extra/d3_users_all__device_user_all_weekly, weekly: true, personal: [user]}
+  - {path: fleet/extra/d3_predictions__slowness_predictions, weekly: true, serials: [serial, computer_id]}
+  - {path: fleet/extra/d3_predictions__stability_predictions, weekly: true, serials: [serial, computer_id]}
+  - {path: fleet/extra/d3_predictions__storage_predictions, weekly: true, serials: [serial, computer_id]}
+  - {path: fleet/extra/d3_remediation__remediation_actions, weekly: true, serials: [serial, computer_id]}
+  - {path: fleet/extra/d3_targets__tanium_targets, weekly: true, serials: [serial]}
+  - {path: fleet/extra/d3_targets__slowness_tanium_targets, weekly: true, serials: [serial]}
+  - {path: fleet/extra/d3_targets__stability_tanium_targets, weekly: true, serials: [serial]}
+
+output:
+  summary_sections: [identifiers, scanned, findings]     # the sections of reports/privacy_scan.csv, in this order

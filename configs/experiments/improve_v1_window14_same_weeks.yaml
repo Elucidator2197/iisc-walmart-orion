@@ -1,0 +1,10 @@
+experiment: improve_v1_window14_same_weeks
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  input_window_days: 14
+  description: reading summaries over 14 days instead of 43, same rows and weeks
+input_set: A4

@@ -1,0 +1,6 @@
+# configs/experiments/direct_v1_report.yaml — which registered experiments the direct_v1 report (python -m ew.direct.report) reads (the newest ok run of each name in results/runs/index.parquet).
+# This file is read by the report, not run as an experiment.
+primary: [direct_v1_A1, direct_v1_A2, direct_v1_A3, direct_v1_A3r, direct_v1_A3_noNEW, direct_v1_A4]
+quick_check: [direct_v1_quick_lr_A3r, direct_v1_quick_rf_A3r, direct_v1_quick_lr_A4, direct_v1_quick_rf_A4]
+contrasts: [[A3, A1], [A3r, A1], [A4, A2], [A3, A3_noNEW]]
+scores_saved_for_later_steps: [A3r, A4]

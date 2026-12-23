@@ -1,0 +1,15 @@
+# configs/experiments/mixed_v1_quick_lr_F2.yaml — quick check: logistic regression at its default setting on fusion input set F2, beside XGBoost.
+experiment: mixed_v1_quick_lr_F2
+architecture: mixed
+frame: frame_v3b
+gap: 1
+input_set: F2
+scaling: raw
+seed: 0
+fit_weights: false
+alert: {cadence: weekly, window_days: 43, gap_days: 1, horizon_days: 7, budget_pct: [1.0, 5.0], ranking: probability}
+parts:
+  detector: {algo: robust_zscore, setting: default}
+  classifier: {algo: logistic_regression, setting: default}
+  kg: null
+calibration: {method: isotonic, folds: "5 by week (two weeks each)", weights: whole-fleet rate, fitted_on: "last four training weeks (W28-W31)"}

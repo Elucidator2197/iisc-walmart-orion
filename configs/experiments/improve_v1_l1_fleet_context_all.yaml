@@ -1,0 +1,11 @@
+experiment: improve_v1_l1_fleet_context_all
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  added_inputs: 41
+  kind: l1_fleet_context_all
+  description: BASE + fleet-context inputs (41)
+input_set: A4

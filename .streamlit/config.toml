@@ -1,17 +1,19 @@
-[theme]
-base = "light"
-primaryColor = "#2563EB"
-backgroundColor = "#F5F7FB"
-secondaryBackgroundColor = "#EEF2F7"
-textColor = "#0F172A"
-font = "sans serif"
-
-[client]
-toolbarMode = "minimal"
-
-[browser]
-gatherUsageStats = false
-
+# Orion Early Warning dashboard: local only (this Mac), view only.
 [server]
 address = "localhost"
 headless = true
+enableCORS = true
+enableXsrfProtection = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[theme]
+base = "light"
+primaryColor = "#0E7490"
+backgroundColor = "#F3F4F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111827"
+font = "sans serif"

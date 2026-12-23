@@ -1,0 +1,117 @@
+# configs/contests/vectordb.yaml: contest "vectordb": the Qdrant index of the ticket embeddings (PLAN 8.4).
+# The collection `tickets` of the app is embedded Qdrant (no server), cosine distance; the INDEX STUDY runs in process with hnswlib (AG7: embedded Qdrant ignores the
+# index settings, OQ-48; the Qdrant server entry is "not measured"; hnswlib is pinned but not installed, OQ-51, so the study rows are skipped). Embeddings: all-MiniLM-L6-v2 (384 numbers, CPU, normalised, stored as float16);
+# text = short description + ". " + the first 300 characters of the description. The 669,597 saved embeddings (26 Aug to 10 Oct) are looked up by
+# ticket number; only the missing tickets are embedded (ew.explain.embed). Decided by Recall@10 against exact cosine search first, then p95 query time
+# and size on disk (a choice of the plan, section 13). Tier 1 = m 16 and 32 x construction ef 128 and 256 x no quantization, plus the defaults;
+# the rest (m 8, ef 64, scalar int8) is Tier 2. Search ef 32, 64, 128 is a query-time setting of every index (each is a setting of its own).
+contest: vectordb
+metric: recall_at_10
+
+selection:
+  metric: recall_at_10
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds: {top_fraction: 0.05, list_size: 50, high_size: 10, elevated_size: 40, recall_ks: [50], fleet_share: 0.005, nab_train_sample: 0, known_problem_days: 14}
+
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  offline: true                                    # never download (rule 4)
+  saved_file: _archive/artifacts/ticket_embeddings.npy      # float16 [669597, 384]; row i belongs to ticket i of saved_meta
+  saved_meta: _archive/artifacts/ticket_meta.parquet        # number, opened_at, ..., week; same row order as the saved file
+  description_chars: 300
+  text_joiner: ". "
+  batch_size: 256
+  speed_sample: 1000
+  dtype: float16
+
+vector:
+  collection: tickets
+  distance: cosine
+  top_k: 10
+  queries: 1000                       # query tickets per fold (a sample of the validation week); exact search is the truth
+  index_pool: first_weeks             # the index holds the tickets of the training weeks of the fold (weeks before the validation week)
+  query_repeat: 1
+  index_first_week: 35                # the index of a fold holds the saved-embedding tickets from this week up to the week before the fold's week
+  smoke: {index_max: 5000, queries: 50}     # smoke scale: a seeded sample of the index and of the queries
+  seed: 42
+  hnswlib_default_search_ef: 10                    # hnswlib's own default ef when a setting leaves it open
+  # AG8 decision 5: the index study uses the first of these libraries that is installed and has a study branch (`study_coded`); none installed = "not measured".
+  # faiss-cpu is acceptable when hnswlib is missing, but its branch is not written: neither library is installed here, so nothing could test it (rule 4).
+  index_libraries:
+    - {name: hnswlib, package: hnswlib, module: hnswlib, study_coded: true}
+    - {name: faiss-cpu, package: faiss-cpu, module: faiss, study_coded: false}
+  defaults: {m: 16, ef_construct: 200, quantization: none, search_ef: null}       # hnswlib's own defaults (M 16, ef_construction 200, ef 10)
+
+scales:
+  smoke: {fold_list: [2026-W37], seeds: 1}
+  dev: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 1}
+
+candidates:
+  - name: hnsw
+    family: hnsw
+    simplicity_rank: 1
+    settings:
+      - {params: {m: 8, ef_construct: 64, quantization: none, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 64, quantization: none, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 64, quantization: none, search_ef: 128}, tier: 2}
+      - {params: {m: 8, ef_construct: 64, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 64, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 64, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: none, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: none, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: none, search_ef: 128}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 128, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: none, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: none, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: none, search_ef: 128}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 8, ef_construct: 256, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: none, search_ef: 32}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: none, search_ef: 64}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: none, search_ef: 128}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 16, ef_construct: 64, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 16, ef_construct: 128, quantization: none, search_ef: 32}, tier: 1}
+      - {params: {m: 16, ef_construct: 128, quantization: none, search_ef: 64}, tier: 1}
+      - {params: {m: 16, ef_construct: 128, quantization: none, search_ef: 128}, tier: 1}
+      - {params: {m: 16, ef_construct: 128, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 16, ef_construct: 128, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 16, ef_construct: 128, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 16, ef_construct: 256, quantization: none, search_ef: 32}, tier: 1}
+      - {params: {m: 16, ef_construct: 256, quantization: none, search_ef: 64}, tier: 1}
+      - {params: {m: 16, ef_construct: 256, quantization: none, search_ef: 128}, tier: 1}
+      - {params: {m: 16, ef_construct: 256, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 16, ef_construct: 256, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 16, ef_construct: 256, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: none, search_ef: 32}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: none, search_ef: 64}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: none, search_ef: 128}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 32, ef_construct: 64, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 32, ef_construct: 128, quantization: none, search_ef: 32}, tier: 1}
+      - {params: {m: 32, ef_construct: 128, quantization: none, search_ef: 64}, tier: 1}
+      - {params: {m: 32, ef_construct: 128, quantization: none, search_ef: 128}, tier: 1}
+      - {params: {m: 32, ef_construct: 128, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 32, ef_construct: 128, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 32, ef_construct: 128, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 32, ef_construct: 256, quantization: none, search_ef: 32}, tier: 1}
+      - {params: {m: 32, ef_construct: 256, quantization: none, search_ef: 64}, tier: 1}
+      - {params: {m: 32, ef_construct: 256, quantization: none, search_ef: 128}, tier: 1}
+      - {params: {m: 32, ef_construct: 256, quantization: scalar_int8, search_ef: 32}, tier: 2}
+      - {params: {m: 32, ef_construct: 256, quantization: scalar_int8, search_ef: 64}, tier: 2}
+      - {params: {m: 32, ef_construct: 256, quantization: scalar_int8, search_ef: 128}, tier: 2}
+      - {params: {m: 16, ef_construct: 200, quantization: none, search_ef: null}, tier: 1, reference: true}   # hnswlib's own defaults
+  - name: qdrant_server
+    family: qdrant_server
+    simplicity_rank: 2
+    settings:
+      - {params: {server: qdrant, m: 16, ef_construct: 128, quantization: none, search_ef: 64}, tier: 1}   # never measured here: stored as skipped (not measured)

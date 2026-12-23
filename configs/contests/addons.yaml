@@ -1,0 +1,107 @@
+# configs/contests/addons.yaml — contest "addons": each add-on group added to B's winning setting, one group at a time (PLAN 4.4, 2.7).
+# Add-on rule: +0.02 mean ROC-AUC and better on 3 of 4 folds. Every group is tested on the rows where it has data
+# (training and validation alike), as the setting pair with_group false / true on the SAME rows.
+# Tier 1: event-ID counts (ledger_system_events), drivers and apps (driver_app_presence), the top 25 of the pool of extra inputs,
+# performance categories, and the profile codes. The plan also names disk and SMART and battery groups: no such table is in the
+# 25 Oct store (OQ-30); STEP 3C check 10e built them from the raw pulls (health_smart, health_battery, Tier 1 as the plan says). Tier 2: the other groups. The model is the reference forest until the
+# predictor contest has a winner (the run function substitutes the winner of results/predictor/winner.json).
+contest: addons
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+study:
+  smoke_group: ledger_system_events      # the group the smoke chain tests (whole-fleet event counts: it has validation data on the 1% slice)
+  models:
+    reference: {family: random_forest, params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}}
+  frame_variant: []
+
+addons:
+  span: 42                       # window span of the default frame (window_days - gap_days)
+  min_training_rows: 200         # a group with fewer training rows with data cannot be judged
+  pool_rank_model: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced}
+  pool_excluded_groups: []
+  # STEP 3C check 10e: the disk-health (SMART) and battery groups of the plan (4.4). The 25 Oct store has no table for them; the raw Orion pulls do, from 2026-07-25 (W30) on. They are
+  # built by ew.data.addon_tables into data/features/addon_tables/ (the store is read only) and read like any table group. They are not in the frame.yaml groups, so the pool of
+  # the 1,033 extra inputs (pool_top*) is unchanged. docs/build_log/STEP3C_10e_notes.md.
+  extra_groups:
+    health_smart: {kind: table, pull: orion_raw, table: hygiene_daily}
+    health_battery: {kind: table, pull: orion_raw, table: battery_daily}
+  availability: {max_gap: 0.02}   # label neutrality of the rows with data (ew.cases.addon_availability): share with data may differ by label by at most 2 points in any week
+  not_served:                     # report only: the group is judged and reported but never kept (label-neutrality check, results/eda/addons_<group>_availability_by_label.csv)
+    health_smart: "label gap in the share of rows with data: 3.4, 3.7 and 2.6 points in W31 to W33, and 2.1 points in W31 after matching on telemetry coverage (limit 2); the data start on 27 Jul 2026"
+    health_battery: "same early-week gap as health_smart (2.1 points in W31 after matching); and the share of rows with a battery reading is 10.9 to 23.1 points higher for label 1 in every week W31 to W39 (9.8 to 22.5 after matching on coverage) (laptops are ticketed more often)"
+  raw_tables:
+    pull: orion_raw
+    pulls: [fleet_uniform, option_a, backfill_extra, oct_extend]    # not selected by tickets (L0); sep_incident_pull, new_pcs and text_pcs are never read
+    first_week: "2026-W30"
+    cutoff_day: "2026-09-27"                                        # the frame cut-off: no later day is read
+
+candidates:
+  - name: addon_forest
+    family: forest
+    simplicity_rank: 1
+    settings:
+      - {params: {group: orion_storage_predictions, with_group: false, model: reference}, tier: 2}
+      - {params: {group: orion_storage_predictions, with_group: true, model: reference}, tier: 2}
+      - {params: {group: orion_stability_predictions, with_group: false, model: reference}, tier: 2}
+      - {params: {group: orion_stability_predictions, with_group: true, model: reference}, tier: 2}
+      - {params: {group: orion_slowness_predictions, with_group: false, model: reference}, tier: 2}
+      - {params: {group: orion_slowness_predictions, with_group: true, model: reference}, tier: 2}
+      - {params: {group: remediation, with_group: false, model: reference}, tier: 2}
+      - {params: {group: remediation, with_group: true, model: reference}, tier: 2}
+      - {params: {group: disk_latency, with_group: false, model: reference}, tier: 2}
+      - {params: {group: disk_latency, with_group: true, model: reference}, tier: 2}
+      - {params: {group: gpu, with_group: false, model: reference}, tier: 2}
+      - {params: {group: gpu, with_group: true, model: reference}, tier: 2}
+      - {params: {group: category_scores, with_group: false, model: reference}, tier: 1}
+      - {params: {group: category_scores, with_group: true, model: reference}, tier: 1}
+      - {params: {group: ledger_app_perf, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_app_perf, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_app_perf_by_app, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_app_perf_by_app, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_events, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_events, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_netadapter, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_netadapter, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_perf_extra, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_perf_extra, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_system_events, with_group: false, model: reference}, tier: 1}
+      - {params: {group: ledger_system_events, with_group: true, model: reference}, tier: 1}
+      - {params: {group: device_detail, with_group: false, model: reference}, tier: 2}
+      - {params: {group: device_detail, with_group: true, model: reference}, tier: 2}
+      - {params: {group: driver_classes, with_group: false, model: reference}, tier: 2}
+      - {params: {group: driver_classes, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_users_all, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_users_all, with_group: true, model: reference}, tier: 2}
+      - {params: {group: ledger_targets, with_group: false, model: reference}, tier: 2}
+      - {params: {group: ledger_targets, with_group: true, model: reference}, tier: 2}
+      - {params: {group: driver_app_presence, with_group: false, model: reference}, tier: 1}
+      - {params: {group: driver_app_presence, with_group: true, model: reference}, tier: 1}
+      - {params: {group: profile_codes, with_group: false, model: reference}, tier: 1}
+      - {params: {group: profile_codes, with_group: true, model: reference}, tier: 1}
+      - {params: {group: pool_top25, with_group: false, model: reference}, tier: 1}
+      - {params: {group: pool_top25, with_group: true, model: reference}, tier: 1}
+      - {params: {group: pool_top50, with_group: false, model: reference}, tier: 2}
+      - {params: {group: pool_top50, with_group: true, model: reference}, tier: 2}
+      - {params: {group: pool_top100, with_group: false, model: reference}, tier: 2}
+      - {params: {group: pool_top100, with_group: true, model: reference}, tier: 2}
+      - {params: {group: pool_top200, with_group: false, model: reference}, tier: 2}
+      - {params: {group: pool_top200, with_group: true, model: reference}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"model": "reference"}, "params": {"group": ["pool_top10", "pool_top15", "pool_top300", "pool_top500"], "with_group": [false, true]}}
+      - {"tier": 1, "fixed": {"model": "reference"}, "params": {"group": ["health_smart", "health_battery"], "with_group": [false, true]}}      # STEP 3C 10e: the plan (4.4) names these Tier 1; after the earlier grids so no earlier setting changes its id

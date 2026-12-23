@@ -1,0 +1,59 @@
+# configs/contests/toy.yaml — toy contest used by tests only (synthetic data, no real PCs).
+# 3 candidates (two scikit-learn models and one that always fails), 12 settings, 4 folds, 2 seeds,
+# tiny smoke, dev and full scales. Every value the toy code uses is here (rule 8).
+contest: toy
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching:
+    min_gain: 0.008
+    folds_better: 3
+  addon:
+    min_gain: 0.02
+    folds_better: 3
+
+thresholds:
+  decision: 0.5          # score cut-off for the confusion matrix
+
+provider:
+  features: 4
+  label_noise: 1.5
+  rows:                  # training rows per scale; validation rows are half
+    smoke: 40
+    dev: 120
+    full: 300
+
+scales:
+  smoke: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 2}      # AG7: the project smoke scale names one fold (W39); the toy contest keeps its four
+  dev:   {folds: 4, seeds: 1}
+  full:  {folds: 4, seeds: 1, final_candidate_seeds: 3}
+
+candidates:
+  - name: toy_lr
+    family: linear
+    simplicity_rank: 1
+    settings:
+      - {params: {C: 0.1, solver: lbfgs}, tier: 1, reference: true}
+      - {params: {C: 1.0, solver: lbfgs}, tier: 1}
+      - {params: {C: 10.0, solver: lbfgs}, tier: 1}
+      - {params: {C: 0.01, solver: lbfgs}, tier: 2}
+      - {params: {C: 100.0, solver: lbfgs}, tier: 2}
+
+  - name: toy_rf
+    family: forest
+    simplicity_rank: 2
+    settings:
+      - {params: {n_estimators: 10, max_depth: 3}, tier: 1}
+      - {params: {n_estimators: 20, max_depth: 3}, tier: 1}
+      - {params: {n_estimators: 10, max_depth: 5}, tier: 1}
+      - {params: {n_estimators: 20, max_depth: 5}, tier: 2}
+      - {params: {n_estimators: 30, max_depth: 5}, tier: 2}
+
+  - name: toy_failing
+    family: broken
+    simplicity_rank: 3
+    settings:
+      - {params: {error_mode: runtime}, tier: 1}
+      - {params: {error_mode: value}, tier: 2}

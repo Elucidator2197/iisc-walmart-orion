@@ -1,0 +1,135 @@
+# configs/contests/kg.yaml: contest "kg": the knowledge graph (RQ3) and its fix-suggestion methods (PLAN 9).
+# One graph per fold, built from the R1 case tickets of the fold's training weeks only (no later ticket or symptom is in it). Node types and the
+# relations of plan 9.2; LOGGED (PC -> log template) is NOT built and there are no log-template nodes (AG6 decision 2). Symptoms: level (the window's mean)
+# and trend (the window's slope) of each of the 15 readings beyond the healthy `percentile`th percentile (below the (100 - percentile)th for perf_score and
+# disk_free), cut-offs from healthy training rows only. Methods (plan 9.7): always the most common fix (reference); random fix by class frequency (seeds 0 to 4);
+# nearest cases by Jaccard on shared factors (k 5, 15, 30; each factor type switched off in turn); mined patterns (percentile 80, 90, 95 x minimum support
+# 15, 30, 60 x ranking by lift, lift x log support, Wilson bound); TF-IDF nearest cases without the graph; the fix-classifier winner; text plus graph (Tier 2).
+# Scored on the case tickets of the validation week that have a known fix; decided by top-1 accuracy; a method beats the reference only with McNemar p < 0.05
+# (pooled over the folds). Output files: results/kg/ (9.9).
+contest: kg
+metric: top1
+
+selection:
+  metric: top1
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds: {top_fraction: 0.05, list_size: 50, high_size: 10, elevated_size: 40, recall_ks: [50], fleet_share: 0.005, nab_train_sample: 0, known_problem_days: 14}
+
+kg:
+  window_span: 42                      # the window is the days [end - 42, end] of the case row (43 days)
+  names_dir: data/incoming/fleet_names # whole-fleet weekly snapshots of drivers and apps (name, version); salted at once, never printed
+  nodes: [pc, hardware_model, operating_system, driver, app, ticket, issue_type, fix, symptom]
+  relations: [IS_MODEL, RUNS, HAS_DRIVER, HAS_APP, HAD, IS_TYPE, RESOLVED_BY, PRECEDED_BY, INDICATES, SHOWED]      # LOGGED is not built (decision 2)
+  not_built: [LOGGED, log_template]
+  factor_types: [model, os, drv, app, sym]
+  title_chars: 140
+  symptom_percentile: 80               # the graph's own symptoms; methods set their own percentile
+  indicates_min_lift: 1.0              # a single-symptom pattern becomes an INDICATES edge when its lift is above this
+  min_class_cases: 15
+  merged_class: Other fix
+  unknown_fix: ["Unresolved / other"]
+  min_factor_pcs: 30                   # blast radius: factors on at least this many PCs of the training weeks
+  bh_alpha: 0.05
+  seed: 42
+  top_k: 3
+  text_classifier: {candidate: text_ridge, params: {alpha: 1.0}, winner_file_contest: fix_classifier}   # used when no fix_classifier winner is saved
+  smoke: {max_valid_tickets: 20, max_train_rows: 30000}
+  export: {graphml: true, json: true}
+
+scales:
+  smoke: {fold_list: [2026-W37], seeds: 1}
+  dev: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full: {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 1}
+
+candidates:
+  - {name: most_common_fix, family: reference, simplicity_rank: 1, settings: [{params: {}, tier: 1, reference: true}]}
+  - name: random_fix
+    family: reference
+    simplicity_rank: 2
+    settings:
+      - {params: {draw_seed: 0}, tier: 1}
+      - {params: {draw_seed: 1}, tier: 1}
+      - {params: {draw_seed: 2}, tier: 1}
+      - {params: {draw_seed: 3}, tier: 1}
+      - {params: {draw_seed: 4}, tier: 1}
+  - name: graph_nearest_cases
+    family: graph
+    simplicity_rank: 4
+    settings:
+      - {params: {k: 5, drop_factor: none}, tier: 1}
+      - {params: {k: 5, drop_factor: model}, tier: 1}
+      - {params: {k: 5, drop_factor: os}, tier: 1}
+      - {params: {k: 5, drop_factor: drv}, tier: 1}
+      - {params: {k: 5, drop_factor: app}, tier: 1}
+      - {params: {k: 5, drop_factor: sym}, tier: 1}
+      - {params: {k: 15, drop_factor: none}, tier: 1}
+      - {params: {k: 15, drop_factor: model}, tier: 1}
+      - {params: {k: 15, drop_factor: os}, tier: 1}
+      - {params: {k: 15, drop_factor: drv}, tier: 1}
+      - {params: {k: 15, drop_factor: app}, tier: 1}
+      - {params: {k: 15, drop_factor: sym}, tier: 1}
+      - {params: {k: 30, drop_factor: none}, tier: 1}
+      - {params: {k: 30, drop_factor: model}, tier: 1}
+      - {params: {k: 30, drop_factor: os}, tier: 1}
+      - {params: {k: 30, drop_factor: drv}, tier: 1}
+      - {params: {k: 30, drop_factor: app}, tier: 1}
+      - {params: {k: 30, drop_factor: sym}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"k": [3, 7, 10, 20, 50], "drop_factor": ["none", "model", "os", "drv", "app", "sym"]}}
+  - name: graph_patterns
+    family: graph
+    simplicity_rank: 5
+    settings:
+      - {params: {percentile: 80, min_support: 15, scoring: lift}, tier: 1}
+      - {params: {percentile: 80, min_support: 15, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 80, min_support: 15, scoring: wilson}, tier: 1}
+      - {params: {percentile: 80, min_support: 30, scoring: lift}, tier: 1}
+      - {params: {percentile: 80, min_support: 30, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 80, min_support: 30, scoring: wilson}, tier: 1}
+      - {params: {percentile: 80, min_support: 60, scoring: lift}, tier: 1}
+      - {params: {percentile: 80, min_support: 60, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 80, min_support: 60, scoring: wilson}, tier: 1}
+      - {params: {percentile: 90, min_support: 15, scoring: lift}, tier: 1}
+      - {params: {percentile: 90, min_support: 15, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 90, min_support: 15, scoring: wilson}, tier: 1}
+      - {params: {percentile: 90, min_support: 30, scoring: lift}, tier: 1}
+      - {params: {percentile: 90, min_support: 30, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 90, min_support: 30, scoring: wilson}, tier: 1}
+      - {params: {percentile: 90, min_support: 60, scoring: lift}, tier: 1}
+      - {params: {percentile: 90, min_support: 60, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 90, min_support: 60, scoring: wilson}, tier: 1}
+      - {params: {percentile: 95, min_support: 15, scoring: lift}, tier: 1}
+      - {params: {percentile: 95, min_support: 15, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 95, min_support: 15, scoring: wilson}, tier: 1}
+      - {params: {percentile: 95, min_support: 30, scoring: lift}, tier: 1}
+      - {params: {percentile: 95, min_support: 30, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 95, min_support: 30, scoring: wilson}, tier: 1}
+      - {params: {percentile: 95, min_support: 60, scoring: lift}, tier: 1}
+      - {params: {percentile: 95, min_support: 60, scoring: lift_log_support}, tier: 1}
+      - {params: {percentile: 95, min_support: 60, scoring: wilson}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"percentile": [70, 75, 85, 97.5], "min_support": [15, 30, 60], "scoring": ["lift", "lift_log_support", "wilson"]}}
+      - {"tier": 2, "params": {"min_support": [5, 10, 20, 45, 100], "percentile": [80, 90, 95], "scoring": ["lift", "lift_log_support", "wilson"]}}
+  - name: tfidf_nearest_cases
+    family: text
+    simplicity_rank: 3
+    settings:
+      - {params: {k: 5}, tier: 1}
+      - {params: {k: 15}, tier: 1}
+      - {params: {k: 30}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"k": [3, 7, 10, 20, 50]}}
+  - {name: text_classifier, family: text, simplicity_rank: 6, settings: [{params: {}, tier: 1}]}
+  - name: text_plus_graph
+    family: graph
+    simplicity_rank: 7
+    settings:
+      - {params: {graph_weight: 0.3, k: 15}, tier: 2}
+      - {params: {graph_weight: 0.5, k: 15}, tier: 2}
+      - {params: {graph_weight: 0.7, k: 15}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"k": 15}, "params": {"graph_weight": [0.1, 0.2, 0.4, 0.6, 0.8, 0.9]}}
+      - {"tier": 2, "params": {"k": [5, 30], "graph_weight": [0.3, 0.5, 0.7]}}

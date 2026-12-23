@@ -1,0 +1,11 @@
+experiment: improve_v1_cal_isotonic_w26_31
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  calibration: isotonic
+  weeks: W26-W31
+  description: BASE scores, calibration isotonic on W26-W31
+input_set: A4

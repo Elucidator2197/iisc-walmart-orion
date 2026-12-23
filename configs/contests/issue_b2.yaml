@@ -1,0 +1,91 @@
+# configs/contests/issue_b2.yaml — Issue B, round 2: fixes, new readings, four arms. NEW contest; no other contest file or stored result is touched.
+# A job = one setting x one issue (params.issue) x one frame variant. A frame variant = {arm, scaling, gap}: arm A1 profile only, A2 history only, A3 core + events + new + profile,
+# A4 = A3 + history, A3_noNEW = A3 without the NEW group; scaling raw | week (week-standardised with fleet statistics of the days on or before the window end);
+# gap 1 (the input window ends the day before the Saturday: the headline) or 3 (the comparison: run for the best setting of each arm only).
+contest: issue_b2
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # train W22-W31, validation W32-W36. The 5 out-of-fold calibration folds are run with `folds=` (names oof1 .. oof5): two training weeks each.
+
+population:
+  path: results/issue_b_refresh/population/P.parquet    # the refreshed population (resolved times before 2026-10-29); results/issue_b/population is the old one (read only)
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+  excluded_hardware_issues: ["Windows OS issue", "Component failure", "PC offline", "Network connectivity", "PC whole-unit / hardware replacement", "Monitor / display / screen", "Memory (RAM)"]
+  rules_file: docs/eda/issues/scripts/issue_rules.py
+  bulk_closed: {assignment_group: "OPS - PS - Learning", opened_from: "2026-08-14", opened_to: "2026-08-26", resolved_from: "2026-10-06", resolved_to: "2026-10-08", issue: "Freezing / hanging"}
+
+frame_variant:
+  span_days: 43                 # the input window: 43 days
+  gap_days: 1                   # headline: the window ends the day before the Saturday (the source check showed the readings arrive the same day)
+  comparison_gap_days: 3        # comparison: the window ends 3 days before the Saturday (round 1)
+  horizon_days: 7               # label window: [S, S+7)
+  min_days: 7                   # at least 7 days with readings in the window
+  reference_weekday: saturday
+  first_week: 22
+  last_week: 41
+  blocks: {train: [22, 31], validation: [32, 36], test: [37, 41]}       # test rows are built (labels, days with readings) and never scored; no reading value of W37 or later is read
+  healthy_per_case: {train: 20, validation: 50, test: 50}
+  match_healthy_on: days_with_readings
+  sample_salt: "issue-b2-sample"
+  reference_seed: 7
+  bootstrap_resamples: 1000
+  min_positives: 30
+  oof_folds: {oof1: [22, 23], oof2: [24, 25], oof3: [26, 27], oof4: [28, 29], oof5: [30, 31]}
+  scalings: [raw, week]
+  bad_low: [disk_free, perf_score]
+  presence_top: 100
+  arms:
+    A1: {groups: [PROFILE], scalings: [raw]}
+    A2: {groups: [HISTORY], scalings: [raw]}
+    A3: {groups: [CORE, EVENTS, NEW, PROFILE], scalings: [raw, week]}
+    A4: {groups: [CORE, EVENTS, NEW, PROFILE, HISTORY], scalings: [raw, week]}
+    A3_noNEW: {groups: [CORE, EVENTS, PROFILE], scalings: [raw, week]}
+  input_rules: {max_share_empty: 0.9, weeks_with_values: [16, 36]}
+  disk_floor_gb: 20             # the round-2 brief: stop if free disk falls under 20 GB
+  # The daily tables of the reading groups (paths from the project root). Only week files up to W36 and days up to 6 Sep 2026 are ever opened.
+  sources:
+    telemetry: ["data/store/fleet/telemetry/2026-W*.parquet"]
+    events: ["data/store/fleet/extra/d3_events__events_daily/2026-W*.parquet"]
+    system_events: ["data/store/fleet/extra/d3_system_events__system_events_daily/2026-W*.parquet"]
+    new:
+      battery:       {label: "battery health", globs: ["data/features/addon_tables/backfill_vpn1__battery_daily/2026-W*.parquet", "data/features/addon_tables/orion_raw__battery_daily/2026-W*.parquet"]}
+      hygiene:       {label: "disk health / hygiene checks", globs: ["data/features/addon_tables/backfill_vpn1__hygiene_daily/2026-W*.parquet", "data/features/addon_tables/orion_raw__hygiene_daily/2026-W*.parquet"]}
+      perf_summary:  {label: "performance summary", globs: ["data/features/backfill_vpn1_tables/device_performance_daily/2026-W*.parquet", "data/features/backfill_vpn2_tables/device_performance_daily/2026-W*.parquet"]}
+      wifi:          {label: "Wi-Fi", globs: ["data/features/backfill_vpn2_tables/wireless_daily/2026-W*.parquet"]}
+      netadapter:    {label: "network adapter (D3 aggregate)", globs: ["data/store/fleet/extra/d3_netadapter__netadapter_daily/2026-W*.parquet"]}
+      dhcp:          {label: "DHCP", globs: ["data/features/backfill_vpn2_tables/dhcp_daily/2026-W*.parquet"]}
+      crash:         {label: "application crashes", globs: ["data/features/backfill_vpn2_tables/crash_daily/2026-W*.parquet"]}
+      topproc:       {label: "top processes", globs: ["data/features/backfill_vpn2_tables/top_process_metric_daily_detail/2026-W*.parquet"], clip: true}
+      appperf:       {label: "application performance (D3 aggregate)", globs: ["data/store/fleet/extra/d3_app_perf__app_perf_daily/2026-W*.parquet"]}
+      drverr:        {label: "driver errors", globs: ["data/features/backfill_vpn2_tables/driver_errors_daily/2026-W*.parquet"]}
+      gpu:           {label: "GPU (D3 aggregate, from 16 Apr)", globs: ["data/store/fleet/extra/d3_gpu_disk__gpu_daily/2026-W*.parquet"]}
+      perfevent:     {label: "performance events", globs: ["data/features/backfill_vpn2_tables/perf_event_daily/2026-W*.parquet"], nan_days: ["2026-06-07"]}
+
+
+# Settings: for each algorithm the 4 best round-1 settings, ranked by the validation top-3 tickets named correctly in the saved round-1 rows (reports/issue_b/settings_ranked_with_reference_rules.csv):
+# a setting is scored by its best count over the 4 round-1 frame variants; ties would go to the simpler setting (none occurred). Logistic regression: all 4 of its settings. Random forest: depth 8 with
+# 200 or 500 trees and leaf 5 or 20 (1,131 / 1,129 / 1,129 / 1,126 of 1,345 tickets named). XGBoost: learning rate 0.03, depth 3 or 6, 200 or 500 trees (1,125 / 1,123 / 1,123 / 1,122).
+# Every setting also carries class_weight balanced (XGBoost: scale_pos_weight = healthy rows / case rows of the issue), the round-1 choice.
+candidates:
+  - name: logistic_regression
+    family: logistic_regression
+    simplicity_rank: 3
+    grids:
+      - {"tier": 1, "fixed": {"penalty": "l2", "class_weight": "balanced"}, "params": {"C": [0.01, 0.1, 1, 10], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}
+  - name: random_forest
+    family: random_forest
+    simplicity_rank: 8
+    grids:
+      - {"tier": 1, "fixed": {"max_features": "sqrt", "class_weight": "balanced"}, "params": {"n_estimators": [200, 500], "max_depth": [8], "min_samples_leaf": [5, 20], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3, 6], "n_estimators": [200, 500], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

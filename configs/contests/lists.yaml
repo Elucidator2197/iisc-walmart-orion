@@ -1,0 +1,177 @@
+# configs/contests/lists.yaml — contest "lists": 18 list designs on SAVED predictions (no training).
+# PLAN 7.2: daily or weekly x 50, 100 or 500 PCs x 7, 14 or 30 days, scored with Recall@k and Precision@k.
+# The design in use (weekly list of 50 on Mondays, 14-day horizon, High = top 10, Elevated = next 40) stays unless the user changes it.
+contest: lists
+metric: precision
+
+selection:
+  metric: precision
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+lists:
+  source_contest: predictor
+  design_in_use: {cadence: weekly, size: 50, horizon: 14, weekday: Monday, high: 10, elevated: 40}
+  known_problem_days: 14          # PCs with a ticket in the last 14 days leave the list
+  tie_reason: >-
+    Validation rows are one row per PC and reference day, and in the v6 design every case is referenced on its ticket day, so every case
+    has a lead time of 0 days. Horizons of 7 and 14 days therefore give the same cases, and a horizon above 14 gives the same cases as 14
+    because rows carry only the 14-day label. Designs that differ only in the horizon give the same lists and the same metrics, so the
+    contest cannot tell them apart and claims no winner between them. The frame and the label are unchanged (OQ-29).
+
+scales:
+  smoke: {fold_list: [2026-W39], seeds: 1}
+  dev:   {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1}
+  full:  {fold_list: [2026-W36, 2026-W37, 2026-W38, 2026-W39], seeds: 1, final_candidate_seeds: 1}
+
+candidates:
+  - {name: list_daily_50_7d, family: list, simplicity_rank: 1, settings: [{params: {cadence: daily, size: 50, horizon: 7}, tier: 1}]}
+  - {name: list_daily_50_14d, family: list, simplicity_rank: 2, settings: [{params: {cadence: daily, size: 50, horizon: 14}, tier: 1}]}
+  - {name: list_daily_50_30d, family: list, simplicity_rank: 3, settings: [{params: {cadence: daily, size: 50, horizon: 30}, tier: 1}]}
+  - {name: list_daily_100_7d, family: list, simplicity_rank: 4, settings: [{params: {cadence: daily, size: 100, horizon: 7}, tier: 1}]}
+  - {name: list_daily_100_14d, family: list, simplicity_rank: 5, settings: [{params: {cadence: daily, size: 100, horizon: 14}, tier: 1}]}
+  - {name: list_daily_100_30d, family: list, simplicity_rank: 6, settings: [{params: {cadence: daily, size: 100, horizon: 30}, tier: 1}]}
+  - {name: list_daily_500_7d, family: list, simplicity_rank: 7, settings: [{params: {cadence: daily, size: 500, horizon: 7}, tier: 1}]}
+  - {name: list_daily_500_14d, family: list, simplicity_rank: 8, settings: [{params: {cadence: daily, size: 500, horizon: 14}, tier: 1}]}
+  - {name: list_daily_500_30d, family: list, simplicity_rank: 9, settings: [{params: {cadence: daily, size: 500, horizon: 30}, tier: 1}]}
+  - {name: list_weekly_50_7d, family: list, simplicity_rank: 10, settings: [{params: {cadence: weekly, size: 50, horizon: 7}, tier: 1}]}
+  - {name: list_weekly_50_14d, family: list, simplicity_rank: 11, settings: [{params: {cadence: weekly, size: 50, horizon: 14}, tier: 1, reference: true}]}
+  - {name: list_weekly_50_30d, family: list, simplicity_rank: 12, settings: [{params: {cadence: weekly, size: 50, horizon: 30}, tier: 1}]}
+  - {name: list_weekly_100_7d, family: list, simplicity_rank: 13, settings: [{params: {cadence: weekly, size: 100, horizon: 7}, tier: 1}]}
+  - {name: list_weekly_100_14d, family: list, simplicity_rank: 14, settings: [{params: {cadence: weekly, size: 100, horizon: 14}, tier: 1}]}
+  - {name: list_weekly_100_30d, family: list, simplicity_rank: 15, settings: [{params: {cadence: weekly, size: 100, horizon: 30}, tier: 1}]}
+  - {name: list_weekly_500_7d, family: list, simplicity_rank: 16, settings: [{params: {cadence: weekly, size: 500, horizon: 7}, tier: 1}]}
+  - {name: list_weekly_500_14d, family: list, simplicity_rank: 17, settings: [{params: {cadence: weekly, size: 500, horizon: 14}, tier: 1}]}
+  - {name: list_weekly_500_30d, family: list, simplicity_rank: 18, settings: [{params: {cadence: weekly, size: 500, horizon: 30}, tier: 1}]}
+
+  - name: list_daily_10_7d
+    family: list
+    simplicity_rank: 19
+    settings:
+      - {"params": {"cadence": "daily", "size": 10, "horizon": 7}, "tier": 2}
+  - name: list_daily_10_14d
+    family: list
+    simplicity_rank: 20
+    settings:
+      - {"params": {"cadence": "daily", "size": 10, "horizon": 14}, "tier": 2}
+  - name: list_daily_10_30d
+    family: list
+    simplicity_rank: 21
+    settings:
+      - {"params": {"cadence": "daily", "size": 10, "horizon": 30}, "tier": 2}
+  - name: list_daily_25_7d
+    family: list
+    simplicity_rank: 22
+    settings:
+      - {"params": {"cadence": "daily", "size": 25, "horizon": 7}, "tier": 2}
+  - name: list_daily_25_14d
+    family: list
+    simplicity_rank: 23
+    settings:
+      - {"params": {"cadence": "daily", "size": 25, "horizon": 14}, "tier": 2}
+  - name: list_daily_25_30d
+    family: list
+    simplicity_rank: 24
+    settings:
+      - {"params": {"cadence": "daily", "size": 25, "horizon": 30}, "tier": 2}
+  - name: list_daily_200_7d
+    family: list
+    simplicity_rank: 25
+    settings:
+      - {"params": {"cadence": "daily", "size": 200, "horizon": 7}, "tier": 2}
+  - name: list_daily_200_14d
+    family: list
+    simplicity_rank: 26
+    settings:
+      - {"params": {"cadence": "daily", "size": 200, "horizon": 14}, "tier": 2}
+  - name: list_daily_200_30d
+    family: list
+    simplicity_rank: 27
+    settings:
+      - {"params": {"cadence": "daily", "size": 200, "horizon": 30}, "tier": 2}
+  - name: list_daily_1000_7d
+    family: list
+    simplicity_rank: 28
+    settings:
+      - {"params": {"cadence": "daily", "size": 1000, "horizon": 7}, "tier": 2}
+  - name: list_daily_1000_14d
+    family: list
+    simplicity_rank: 29
+    settings:
+      - {"params": {"cadence": "daily", "size": 1000, "horizon": 14}, "tier": 2}
+  - name: list_daily_1000_30d
+    family: list
+    simplicity_rank: 30
+    settings:
+      - {"params": {"cadence": "daily", "size": 1000, "horizon": 30}, "tier": 2}
+  - name: list_weekly_10_7d
+    family: list
+    simplicity_rank: 31
+    settings:
+      - {"params": {"cadence": "weekly", "size": 10, "horizon": 7}, "tier": 2}
+  - name: list_weekly_10_14d
+    family: list
+    simplicity_rank: 32
+    settings:
+      - {"params": {"cadence": "weekly", "size": 10, "horizon": 14}, "tier": 2}
+  - name: list_weekly_10_30d
+    family: list
+    simplicity_rank: 33
+    settings:
+      - {"params": {"cadence": "weekly", "size": 10, "horizon": 30}, "tier": 2}
+  - name: list_weekly_25_7d
+    family: list
+    simplicity_rank: 34
+    settings:
+      - {"params": {"cadence": "weekly", "size": 25, "horizon": 7}, "tier": 2}
+  - name: list_weekly_25_14d
+    family: list
+    simplicity_rank: 35
+    settings:
+      - {"params": {"cadence": "weekly", "size": 25, "horizon": 14}, "tier": 2}
+  - name: list_weekly_25_30d
+    family: list
+    simplicity_rank: 36
+    settings:
+      - {"params": {"cadence": "weekly", "size": 25, "horizon": 30}, "tier": 2}
+  - name: list_weekly_200_7d
+    family: list
+    simplicity_rank: 37
+    settings:
+      - {"params": {"cadence": "weekly", "size": 200, "horizon": 7}, "tier": 2}
+  - name: list_weekly_200_14d
+    family: list
+    simplicity_rank: 38
+    settings:
+      - {"params": {"cadence": "weekly", "size": 200, "horizon": 14}, "tier": 2}
+  - name: list_weekly_200_30d
+    family: list
+    simplicity_rank: 39
+    settings:
+      - {"params": {"cadence": "weekly", "size": 200, "horizon": 30}, "tier": 2}
+  - name: list_weekly_1000_7d
+    family: list
+    simplicity_rank: 40
+    settings:
+      - {"params": {"cadence": "weekly", "size": 1000, "horizon": 7}, "tier": 2}
+  - name: list_weekly_1000_14d
+    family: list
+    simplicity_rank: 41
+    settings:
+      - {"params": {"cadence": "weekly", "size": 1000, "horizon": 14}, "tier": 2}
+  - name: list_weekly_1000_30d
+    family: list
+    simplicity_rank: 42
+    settings:
+      - {"params": {"cadence": "weekly", "size": 1000, "horizon": 30}, "tier": 2}

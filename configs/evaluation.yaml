@@ -1,0 +1,17 @@
+# configs/evaluation.yaml — constants of the evaluation module (AG4).
+# nab: the Numenta Anomaly Benchmark scoring constants, written from the published method (Lavin and Ahmad, 2015)
+# without network access. The sigmoid slope 5 and the three weight profiles are stated in src/ew/evaluation/nab.py;
+# the weights are labelled verified (otsad GetDetectorScore table); the normalisation is recalled and unverified; the 14-day window is this project's adaptation, not NAB's rule:
+# see results/nab_constants.json and docs/OPEN_QUESTIONS.md (OQ-27).
+nab:
+  sigmoid_slope: 5          # scaled sigmoid 2 / (1 + exp(slope * y)) - 1
+  window_days: 14           # anomaly window: the 14 days ending on the day of a linked Orion-related ticket
+  profiles:
+    standard:            {a_tp: 1.0, a_fp: 0.11, a_fn: 1.0}
+    reward_low_fp_rate:  {a_tp: 1.0, a_fp: 0.22, a_fn: 1.0}
+    reward_low_fn_rate:  {a_tp: 1.0, a_fp: 0.11, a_fn: 2.0}
+  threshold_fraction: 0.05  # alert threshold = the score above which the top 5% of the fleet (weighted) lies in the training weeks
+significance:
+  bootstrap_resamples: 500  # per fold (PLAN 7.5)
+  seed: 0
+  alpha: 0.05

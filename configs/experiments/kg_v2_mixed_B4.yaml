@@ -1,0 +1,21 @@
+# configs/experiments/kg_v2_mixed_B4.yaml — kg_v2: vote of the 5 nearest past tickets (FAISS) (B4) on top of the MIXED architecture; the base model is the registered run mixed_v2_F3; alert setup = weekly Saturday, one fleet list, 7-day window, calibration W28-W31. python -m ew.run --experiment kg_v2_mixed_B4  (after python -m ew.kg_v2 evaluate)
+experiment: kg_v2_mixed_B4
+architecture: mixed
+frame: frame_v3b
+gap: 1
+input_set: F3
+scaling: raw
+seed: 0
+fit_weights: false
+base_run: mixed_v2_F3
+alert:
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]
+  ranking: probability
+parts:
+  detector: {algo: robust_zscore_capped, setting: default}
+  classifier: {algo: xgboost, setting: default, params: {native_missing_prefixes: [fs_]}}
+  kg: {algo: vote_knn, setting: default}

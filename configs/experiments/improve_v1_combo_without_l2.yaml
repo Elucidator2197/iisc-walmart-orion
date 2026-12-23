@@ -1,0 +1,12 @@
+experiment: improve_v1_combo_without_l2
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  levers:
+  - l5_recency_hl4
+  - s4_drop_1
+  description: 'combination: l5_recency_hl4 + s4_drop_1'
+input_set: A4

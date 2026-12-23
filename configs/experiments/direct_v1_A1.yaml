@@ -1,0 +1,20 @@
+# configs/experiments/direct_v1_A1.yaml — one experiment of the plug-in pipeline (python -m ew.run --experiment direct_v1_A1). XGBoost, the round-2 selected setting.
+experiment: direct_v1_A1
+architecture: direct              # direct = one classifier per issue on the inputs; mixed = detectors, then a fusion classifier (built in a later step)
+frame: frame_v3b                  # the frame (results/frame_v3b/frame/gap1); train W22-W31, validation W32-W36; test W37-W41 and live W42-W43 are never read
+gap: 1                            # the input window ends the day before the alert Saturday
+input_set: A1                 # configs/input_sets.yaml
+scaling: raw                      # raw values (no week standardisation)
+seed: 0
+fit_weights: false                # rows are fitted without their weights, as in round 1 and 2 (the weights are used by the calibration and the measures)
+alert:                            # the alert setup the run is measured under (weekly: one flag list each Saturday)
+  cadence: weekly
+  window_days: 43
+  gap_days: 1
+  horizon_days: 7
+  budget_pct: [1.0, 5.0]          # share of the eligible PCs flagged each Saturday for the headline alerts
+  ranking: probability
+parts:
+  classifier: {algo: xgboost, setting: default}      # configs/algorithms.yaml
+  kg: null                                         # the knowledge graph (both architectures end with it): built in a later step
+calibration: {method: isotonic, folds: "5 by week (two weeks each)", weights: whole-fleet rate}

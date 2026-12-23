@@ -1,0 +1,1 @@
+"""compare_v1: the algorithms of every part (classifiers, detectors, knowledge-graph methods) compared with the same tuning budget, on the final pipelines. Only plug-in entries are added; no pipeline is changed."""

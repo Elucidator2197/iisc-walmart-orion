@@ -1,0 +1,14 @@
+# configs/alert_tiers.yaml — alert tiers by action (tiers_v1, 30 Oct 2026). Change the issues or budgets here; no code change is needed (python -m ew.tiers_v1 tiers re-reads this file).
+# Issue names are those of configs/contests/*.yaml `tickets.target_issues`. A budget is a share of the scorable PCs each Saturday (the weekly Saturday fleet list; one issue per PC; open 7 days).
+default:
+  technician:                               # tier T: a technician looks at the PC: the top x% of the fleet list, any issue
+    issues: all
+    budgets_pct: [0.1, 0.25, 0.5]
+  automatic:                                # tier A: a cheap remote or scripted action on a wide list: PCs in the top `list_pct`% whose named issue is an AUTO issue and that are not in tier T
+    issues: ["Disk space / storage", "Driver reinstall"]
+    list_pct: 5.0
+  rare:                                     # tier R: a small watchlist per rare, costly issue (the fleet list never names them): the top x% of PCs by that issue's score, PCs not in T or A
+    issues: ["Crash / blue screen / restart", "Boot / power", "Freezing / hanging", "Wi-Fi"]
+    budgets_pct: [0.1, 0.25]
+sensitivity:
+  automatic_plus: ["Slow / unresponsive"]   # Slow added to the AUTO issues (a cleanup or restart action)

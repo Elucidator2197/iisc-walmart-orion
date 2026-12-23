@@ -1,0 +1,28 @@
+# configs/contests/mixed_v2.yaml — contest mixed_v2 (30 Oct 2026): the MIXED architecture again with the detector scaling fixed (robust z-score on log(1 + count) columns, scale = the largest of the PC's own MAD,
+# the peer MAD and a column minimum, distances capped, family score = mean of the top K capped distances; detector `robust_zscore_capped`, grid of 8 settings chosen on the training weeks by 5-fold-by-week
+# cross-validation of F3) and the same fusion (XGBoost, the step-16 setting) on the 12 family scores (F1), + PROFILE (F2), + HISTORY (F3); daily event triggers. The runs are
+# `python -m ew.run --experiment mixed_v2_<set>`; the pass, the grid and the tables `EW_MIXED_CONTEST=mixed_v2 python -m ew.mixed scores_v2|grid_v2|chosen_v2|saturday|report_frame|report_fleet` (src/ew/mixed/).
+# Frame: frame_v3b (gap 1). Train W22-W31 (25 May - 2 Aug), validation W32-W36 (3 Aug - 6 Sep); test and live weeks are never read.
+contest: mixed_v2
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # train W22-W31, validation W32-W36 (test W37-W41 and live W42-W43 are never scored)
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+# The registry entry of the one fusion setting (the step-16 XGBoost setting; the full parameter list is in configs/algorithms.yaml and docs/build_log/ALGORITHMS.md).
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

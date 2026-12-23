@@ -1,0 +1,45 @@
+# configs/contests/issue_type.yaml — contest "issue_type": which kind of device-health problem an alerted PC has (PLAN 8.3, 10).
+# Random forest and logistic regression on the 135 inputs, 5 classes (Disk / Storage, Performance / Slowness, Crash / Freeze,
+# Boot / Power, Hardware Fault), trained on the cases only; decided by macro-F1 (a choice of the plan, section 13).
+# The frame holds no issue-type column: the loader (ew.predictor.issue_type) joins it from the ticket store by the salted
+# ticket key; see docs/OPEN_QUESTIONS.md OQ-32. Ported from _archive/old_src/orion_ew/models/issue_type.py.
+contest: issue_type
+metric: f1_macro
+
+selection:
+  metric: f1_macro
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+study:
+  classes: [Disk / Storage, Performance / Slowness, Crash / Freeze, Boot / Power, Hardware Fault]
+  models:
+    random_forest: {family: random_forest, params: {n_estimators: 400, min_samples_leaf: 5, class_weight: balanced}}
+    logistic_regression: {family: logistic_regression, params: {C: 1.0, class_weight: balanced}}
+    logistic_regression_c0_1: {family: logistic_regression, params: {C: 0.1, class_weight: balanced}}      # PLAN 8.3: logistic regression at C 0.1, 1, 10 (PREPLAN step 1)
+    logistic_regression_c10: {family: logistic_regression, params: {C: 10.0, class_weight: balanced}}
+
+candidates:
+  - name: issue_forest
+    family: forest
+    simplicity_rank: 2
+    settings:
+      - {params: {model: random_forest}, tier: 1}
+  - name: issue_logistic
+    family: linear
+    simplicity_rank: 1
+    settings:
+      - {params: {model: logistic_regression}, tier: 1, reference: true}
+      - {params: {model: logistic_regression_c0_1}, tier: 1}
+      - {params: {model: logistic_regression_c10}, tier: 1}

@@ -1,0 +1,61 @@
+# configs/contests/a_plus_b.yaml — contest "a_plus_b": B plus the detector scores as extra inputs (PLAN 6).
+# Part 1 (stage 1, "test"): B's winning setting with and without each score set, 4 forward folds, full scale; add-on rule
+# (+0.02 mean ROC-AUC, better on 3 of 4 folds). Part 2 (stage 2, "finalists"): only if a set passed, B's finalists rerun with that set
+# (the better one if both passed), the best 3 get seeds 1 and 2, and the setting is chosen by the tie and switching rules.
+# Settings are produced at run time from the predictor contest (winner and finalists): the entries below only name the 12 families
+# (B's grids are in predictor.yaml). Score sets: none; top1 = the best detector of each of the metric and log contests (2 columns);
+# top3 = the best three of each (6 columns). No availability flag (AG6 decision 2); a missing score is median-filled. The log contest here is
+# the served one (event-ID counts and simple rules); the sequence detectors are not served.
+# Scores are read from data/features/detector_scores/ (written by AG5): see the schema in src/ew/predictor/a_plus_b.py.
+contest: a_plus_b
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+a_plus_b:
+  source_contest: predictor
+  detector_contests: [metric_detectors, log_detectors]      # the "top 1 of each" refers to these two
+  score_sets: {none: 0, top1: 1, top3: 3}                  # detectors taken from each contest
+  ranking_file: ranking.json                                # in data/features/detector_scores/: {contest: [detector ids, best first]}
+
+candidates:
+  - {name: dummy_prior, family: dummy_prior, simplicity_rank: 1, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: gaussian_nb, family: gaussian_nb, simplicity_rank: 2, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: logistic_regression, family: logistic_regression, simplicity_rank: 3, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: linear_svm, family: linear_svm, simplicity_rank: 4, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: sgd, family: sgd, simplicity_rank: 5, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: knn, family: knn, simplicity_rank: 6, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: decision_tree, family: decision_tree, simplicity_rank: 7, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: random_forest, family: random_forest, simplicity_rank: 8, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: extra_trees, family: extra_trees, simplicity_rank: 9, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: hist_gradient_boosting, family: hist_gradient_boosting, simplicity_rank: 10, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: lightgbm, family: lightgbm, simplicity_rank: 11, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: xgboost, family: xgboost, simplicity_rank: 12, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: rbf_svm, family: rbf_svm, simplicity_rank: 13, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: lda, family: lda, simplicity_rank: 14, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: qda, family: qda, simplicity_rank: 15, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: bernoulli_nb, family: bernoulli_nb, simplicity_rank: 16, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: complement_nb, family: complement_nb, simplicity_rank: 17, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: ridge_classifier, family: ridge_classifier, simplicity_rank: 18, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: adaboost, family: adaboost, simplicity_rank: 19, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: bagging, family: bagging, simplicity_rank: 20, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: balanced_random_forest, family: balanced_random_forest, simplicity_rank: 21, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: easy_ensemble, family: easy_ensemble, simplicity_rank: 22, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: catboost, family: catboost, simplicity_rank: 23, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: mlp, family: mlp, simplicity_rank: 24, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: voting_ensemble, family: voting_ensemble, simplicity_rank: 25, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: stacking_ensemble, family: stacking_ensemble, simplicity_rank: 26, settings: [{params: {score_set: none, part: test}, tier: 2}]}

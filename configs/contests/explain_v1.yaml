@@ -1,0 +1,26 @@
+# configs/contests/explain_v1.yaml — contest explain_v1 (30 Oct 2026): per-issue results of the direct (XGBoost A4) and mixed (mixed_v2 F3 list) architectures against the base-rate rules a, b, c, with
+# watchlists per issue, ROC-AUC and average precision, and a "why" (TreeSHAP of the weekly A4 models, grouped in 12 reading families + PROFILE, PRESENCE, HISTORY) for every alert of the direct fleet lists.
+# Commands: `python -m ew.explain_v1 part1|why|tables`; `python -m ew.run --experiment explain_v1_part1_direct explain_v1_part1_mixed explain_v1_why_direct`. Frame: frame_v3b (gap 1). Train W22-W31, validation
+# W32-W36; test and live weeks are never read.
+contest: explain_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

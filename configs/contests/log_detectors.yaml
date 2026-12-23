@@ -1,0 +1,267 @@
+# configs/contests/log_detectors.yaml — contest "log_detectors": 5 kinds of log detector plus two simple rules (PLAN 5.3).
+# EXTENDED_GRIDS: widened count detectors, TF-IDF, rarity and event-rate detectors added through `grids:` blocks (docs/PLAN.md 5.3a).
+# AG6 decision 2: only whole-fleet sources are served. The Markov chain and the LSTM (raw text) moved to configs/contests/seq_detectors.yaml.
+# The `source` field of each candidate is the choice of step L0 (docs/build_log/L0.md): count-based detectors and the simple rules
+# read the event-ID counts of the whole fleet (d3_system_events); Drain3 templates, the Markov chain and the LSTM read the raw message
+# text, only for the PCs that have it (pulls not selected by tickets); Macs use event details, performance events and crashes
+# (source_mac; Tier 2, not run on real Mac data in AG5). Decided by the R1 label (mean ROC-AUC over the 4 forward folds, ties within
+# 0.006 go to the simpler setting); the Critical-event label (1 to 3 days later) and the ticket label (3 to 9 days later) are reported beside it.
+# STEP 3B: every count-based detector (count_pca, count_iforest, count_lof, the three count_tfidf_*, count_rarity) has extra settings `groups: true` (the event-ID meaning groups of
+# data/_build/event_id_lookup.csv added as input columns), `events_source: true` (the d3_events category counts added as a second source) and both; a setting without these keys is the
+# setting without them. The scored rows are the same in every case (rows with event-ID counts). docs/build_log/EVENT_LOOKUP.md.
+# Tier 1 = the plan table: count PCA all, count IF 300 trees, count LOF all, Markov (Drain similarity 0.5, depth 4) all four, LSTM
+# embedding 16 x hidden 32, 64 x context 10, 20 x 3 epochs x both scores = 8, both simple rules. Never run the full 72-setting LSTM grid in a smoke or dev run.
+contest: log_detectors
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+detectors:
+  group: windows                       # device group of this run; Macs use the events source (Tier 2, not run on real Mac data in AG5)
+  count_window_days: 7                 # 7-day counts up to the window end (3 days before the reference day)
+  count_sources:
+    windows: {pull: d3_system_events, table: system_events_daily, prefix: evid_, extra_columns: [all_critical, all_error, all_warning]}
+    mac: {pull: d3_events, table: events_daily, prefix: ev_, extra_columns: []}
+  count_extra_sources:                 # STEP 3B item 4: a second count source the count-based detectors can add (setting `events_source: true`); L0 approved d3_events (docs/build_log/L0.md, DECISIONS 3B-4)
+    windows: {pull: d3_events, table: events_daily, prefix: ev_, extra_columns: []}   # event-category counts per PC and day, 359,280 Windows PCs
+    mac: null                          # Macs already read d3_events as their only source
+  volume_columns:                      # the simple rule "event volume" sums these 7-day counts
+    windows: [all_critical, all_error, all_warning, all_information, all_verbose, all_other_level]
+    mac: [ev_rows]
+  critical_column: all_critical
+  report_only_params: [events_source]   # STEP 3C 10d: d3_events counts failed the label-neutrality check (10 weeks over 2 points after matching): such settings are scored and reported, never served
+  oof_top_n: 5                 # EXTENDED_GRIDS: settings of this contest that get out-of-fold scores (3 before; the fusion contest takes the top 5)
+  span: 42
+  rate_span: 42                        # EXTENDED_GRIDS: days before the window end read by the event-rate detectors (rate_zscore, rate_cusum)
+  sample_rows: 20000                   # healthy rows used to fit LOF (as the old code)
+  seed: 42
+  availability: {max_gap: 0.02, chunk_rows: 60000}   # AG6 decisions 2 to 4: share of rows with log data may differ by label by at most 2 points in any week
+  text_window_days: 43                 # the days [end - 42, end] of the frame window; restricted-population text check (decision 3)
+  min_text_days_tries: [1, 2, 3, 5, 7, 10, 14, 21]   # same minimum number of text days for both labels, tried in this order if the check fails
+  lstm: {optimiser: adam, learning_rate: 0.003, batch_size: 1024, windows: 300000, history_cap: 5000, top_guesses: 5, seed: 42, threads: 1, device: cpu}
+  events_tag: full                     # which template-event files the sequence detectors read in a real run (full = all text PCs); a smoke run (make smoke) always reads the tag smoke, the PCs of the 1% slice
+  drain:
+    masks:
+      - {regex: "\\{?[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}\\}?", mask: GUID}
+      - {regex: "\\b(?:[A-Z]+\\\\)+\\S+", mask: DEVPATH}
+      - {regex: "0x[0-9A-Fa-f]+", mask: HEX}
+      - {regex: "\\b\\d+(?:[.:]\\d+)*\\b", mask: NUM}
+  labels:
+    critical: {from_day: 1, to_day: 3, column: all_critical}      # a Critical event 1 to 3 days after the window end
+    ticket_3_9: {from_day: 3, to_day: 9}                          # a device-health ticket 3 to 9 days after the window end
+
+l0:                                # step L0: where each log detector's input comes from (see docs/build_log/L0.md)
+  store_tables:                    # the two whole-fleet event tables in data/store/fleet/extra
+    system_events: d3_system_events__system_events_daily
+    events: d3_events__events_daily
+  pull_provenance:                 # how each raw pull was chosen (from _archive/old_src/orion_ew/data/store.py, pc_pulls and its docstring)
+    option_a: "S0 pull: every monitored PC of the original uniform pulls (not selected by tickets)"
+    backfill_extra: "backfill of missing runs for the same store PCs (not selected by tickets)"
+    oct_extend: "October extension of the store PCs (not selected by tickets); its days are after the frame cut-off"
+    sep_incident_pull: "September pull per TICKET week: PCs chosen because they had tickets (selected by tickets)"
+    new_pcs: "PCs downloaded because they had tickets (selected by tickets; never used for training or testing in the old work)"
+    text_pcs: "PCs downloaded because they had tickets (selected by tickets; never used for training or testing in the old work)"
+    fleet_agg: "aggregated counts per host and day, no message text"
+    fleet_uniform: "uniform fleet pull: event categories per PC-day"
+  unselected_text_pulls: [option_a, backfill_extra, oct_extend]   # the raw text the sequence detectors may use
+  raw_tables:
+    system_events_daily_log:       # raw Windows event-log rows with the message text
+      text_pulls: [option_a, sep_incident_pull, new_pcs, text_pcs, backfill_extra, oct_extend]
+      aggregate_pulls: [fleet_agg] # per PC-day counts without message text
+      columns: {name: computer_name, day: load_date, message: message}
+    event_details_daily_log:       # Orion event details: categories and evidence (app crashes, network, memory, ...)
+      text_pulls: [option_a, sep_incident_pull, new_pcs, text_pcs, backfill_extra, oct_extend]
+      aggregate_pulls: [fleet_uniform]
+      columns: {name: computer_name, day: load_date, message: event_evidence}
+  frame_cutoff_day: "2026-09-27"   # events dated after this day are never used (W40 and later stay unread)
+  expected_text_pcs: 16078         # PLAN 5.2: raw messages exist for this many PCs, 27 Jul to 9 Oct
+  expected_text_first_day: "2026-07-27"
+  expected_text_last_day: "2026-10-09"
+  event_lookup:                      # STEP 3B item 3: data/_build/event_id_lookup.csv, built once from the raw message files by ew.detectors.log.event_lookup (docs/build_log/EVENT_LOOKUP.md)
+    primary_pulls: [option_a, backfill_extra, oct_extend]            # pulls not selected by tickets (L0)
+    fallback_pulls: [sep_incident_pull, new_pcs, text_pcs]           # used only for an event ID that has no message in the primary pulls; the file says so in `basis`
+    aggregate_pulls: [fleet_agg]                                     # counts without text: gives the level of an ID that has no message anywhere
+    min_coverage: 0.9                                                # an ID whose raw rows are less than this share of the store count of the same ID on the same PC-days (W35 to W37) is in no group
+    min_pcs: 20                                                      # a template counts as "the most common" only if at least this many PCs wrote it (when none does, the most common is taken and `basis` says so)
+    groups:                                                          # meaning groups: event IDs read from the lookup (docs/build_log/EVENT_LOOKUP.md has the reason for each ID); an ID in no group is `other`
+      storage_errors: [500, 501, 502, 503, 504, 505, 506, 507, 510]  # StorDiag: a failed read, write, SCSI or power request
+      unclean_reboots: [41]                                          # Kernel-Power: the system rebooted without a clean shutdown
+      driver_failures: [219, 7026, 10110, 10111, 4101]               # driver failed to load or did not load, user-mode driver crash, display driver stopped responding
+      update_failures: [20]                                          # Windows Update: installation failure
+      hardware_errors: [13, 17, 19]                                  # corrected hardware errors (WHEA: 17 and 19 are left out by min_coverage, see the lookup) and an embedded-controller timeout (ACPI)
+      power_throttling: [37]                                         # processor speed limited by system firmware
+      device_changes: [1010, 20003]                                  # device surprise-removed; driver management added a service (information events)
+
+candidates:
+  - name: simple_rule_volume
+    family: simple_rule
+    simplicity_rank: 1
+    source: store:system_events
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {params: {rule: volume}, tier: 1}
+
+  - name: simple_rule_any_critical
+    family: simple_rule
+    simplicity_rank: 2
+    source: store:system_events
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {params: {rule: any_critical}, tier: 1}
+
+  - name: count_pca
+    family: count
+    simplicity_rank: 3
+    source: store:system_events
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {params: {n_components: 5}, tier: 1}
+      - {params: {n_components: 10}, tier: 1}
+      - {params: {n_components: 20}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"n_components": [2, 3, 8, 15, 30, 50]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"groups": true}, "params": {"n_components": [2, 3, 5, 8, 10, 15, 20, 30, 50]}}
+      - {"tier": 2, "fixed": {"events_source": true}, "params": {"n_components": [2, 3, 5, 8, 10, 15, 20, 30, 50]}}
+      - {"tier": 2, "fixed": {"groups": true, "events_source": true}, "params": {"n_components": [2, 3, 5, 8, 10, 15, 20, 30, 50]}}
+
+  - name: count_iforest
+    family: count
+    simplicity_rank: 4
+    source: store:system_events
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {params: {n_estimators: 100}, tier: 2}
+      - {params: {n_estimators: 300}, tier: 1}
+      - {params: {n_estimators: 500}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"max_samples": "auto"}, "params": {"n_estimators": [50, 200, 750, 1000]}}
+      - {"tier": 2, "fixed": {"n_estimators": 300}, "params": {"max_samples": [64, 128, 256, 512], "max_features": [0.5, 1.0]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"groups": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 750, 1000]}}
+      - {"tier": 2, "fixed": {"events_source": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 750, 1000]}}
+      - {"tier": 2, "fixed": {"groups": true, "events_source": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 750, 1000]}}
+
+  - name: count_lof
+    family: count
+    simplicity_rank: 5
+    source: store:system_events
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {params: {n_neighbors: 20}, tier: 1}
+      - {params: {n_neighbors: 35}, tier: 1}
+      - {params: {n_neighbors: 50}, tier: 1}
+    grids:
+      - {"tier": 2, "params": {"n_neighbors": [5, 10, 15, 75, 100]}}
+      - {"tier": 2, "params": {"n_neighbors": [10, 20, 35, 50], "metric": ["manhattan", "cosine", "chebyshev"]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"groups": true}, "params": {"n_neighbors": [5, 10, 15, 20, 35, 50, 75, 100]}}
+      - {"tier": 2, "fixed": {"events_source": true}, "params": {"n_neighbors": [5, 10, 15, 20, 35, 50, 75, 100]}}
+      - {"tier": 2, "fixed": {"groups": true, "events_source": true}, "params": {"n_neighbors": [5, 10, 15, 20, 35, 50, 75, 100]}}
+
+  - name: count_tfidf_pca
+    family: count_tfidf
+    simplicity_rank: 6
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"n_components": 5, "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_components": 10, "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_components": 20, "sublinear_tf": true, "min_df": 1}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"n_components": [2, 3, 5, 10, 20, 30], "sublinear_tf": [true, false], "min_df": [1, 2, 5, 10, 20]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"sublinear_tf": true, "min_df": 1, "groups": true}, "params": {"n_components": [2, 3, 5, 10, 20, 30]}}
+      - {"tier": 2, "fixed": {"sublinear_tf": true, "min_df": 1, "events_source": true}, "params": {"n_components": [2, 3, 5, 10, 20, 30]}}
+      - {"tier": 2, "fixed": {"sublinear_tf": true, "min_df": 1, "groups": true, "events_source": true}, "params": {"n_components": [2, 3, 5, 10, 20, 30]}}
+  - name: count_tfidf_iforest
+    family: count_tfidf
+    simplicity_rank: 7
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"n_estimators": 300, "max_samples": "auto", "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_estimators": 300, "max_samples": 256, "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_estimators": 300, "max_samples": "auto", "sublinear_tf": false, "min_df": 1}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"min_df": 1}, "params": {"n_estimators": [50, 100, 200, 500, 1000], "max_samples": [128, 256, "auto"], "sublinear_tf": [true, false]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"max_samples": "auto", "sublinear_tf": true, "min_df": 1, "groups": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 1000]}}
+      - {"tier": 2, "fixed": {"max_samples": "auto", "sublinear_tf": true, "min_df": 1, "events_source": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 1000]}}
+      - {"tier": 2, "fixed": {"max_samples": "auto", "sublinear_tf": true, "min_df": 1, "groups": true, "events_source": true}, "params": {"n_estimators": [50, 100, 200, 300, 500, 1000]}}
+  - name: count_tfidf_lof
+    family: count_tfidf
+    simplicity_rank: 8
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"n_neighbors": 20, "metric": "cosine", "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_neighbors": 35, "metric": "cosine", "sublinear_tf": true, "min_df": 1}, "tier": 1}
+      - {"params": {"n_neighbors": 20, "metric": "euclidean", "sublinear_tf": true, "min_df": 1}, "tier": 1}
+    grids:
+      - {"tier": 2, "fixed": {"min_df": 1}, "params": {"n_neighbors": [5, 10, 20, 35, 50, 100], "metric": ["cosine", "euclidean", "manhattan"], "sublinear_tf": [true, false]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"metric": "cosine", "sublinear_tf": true, "min_df": 1, "groups": true}, "params": {"n_neighbors": [5, 10, 20, 35, 50, 100]}}
+      - {"tier": 2, "fixed": {"metric": "cosine", "sublinear_tf": true, "min_df": 1, "events_source": true}, "params": {"n_neighbors": [5, 10, 20, 35, 50, 100]}}
+      - {"tier": 2, "fixed": {"metric": "cosine", "sublinear_tf": true, "min_df": 1, "groups": true, "events_source": true}, "params": {"n_neighbors": [5, 10, 20, 35, 50, 100]}}
+  - name: count_rarity
+    family: count_rarity
+    simplicity_rank: 9
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"weight": "presence", "smoothing": 1.0}, "tier": 1}
+      - {"params": {"weight": "log_count", "smoothing": 1.0}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"weight": ["presence", "log_count"], "smoothing": [0.1, 0.5, 1.0, 5.0, 20.0]}}
+      # STEP 3B: the same main parameter with the meaning groups (item 3), with the d3_events source (item 4), with both; the settings above are the 'without' settings
+      - {"tier": 2, "fixed": {"groups": true}, "params": {"weight": ["presence", "log_count"], "smoothing": [0.1, 0.5, 1.0, 5.0, 20.0]}}
+      - {"tier": 2, "fixed": {"events_source": true}, "params": {"weight": ["presence", "log_count"], "smoothing": [0.1, 0.5, 1.0, 5.0, 20.0]}}
+      - {"tier": 2, "fixed": {"groups": true, "events_source": true}, "params": {"weight": ["presence", "log_count"], "smoothing": [0.1, 0.5, 1.0, 5.0, 20.0]}}
+  - name: rate_zscore
+    family: event_rate
+    simplicity_rank: 10
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"k": 3, "base_days": 7, "series": "total"}, "tier": 1}
+      - {"params": {"k": 2, "base_days": 7, "series": "total"}, "tier": 1}
+      - {"params": {"k": 3, "base_days": 7, "series": "critical"}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"k": [1.5, 2, 2.5, 3, 3.5, 4, 5], "base_days": [5, 7, 10, 14, 21], "series": ["total", "critical"]}}
+  - name: rate_cusum
+    family: event_rate
+    simplicity_rank: 11
+    source: "store:system_events"
+    pcs: "Windows PCs with event-ID counts in the 7-day window"
+    source_mac: "store:events"
+    settings:
+      - {"params": {"k": 0.5, "h": 4, "base_days": 7, "series": "total"}, "tier": 1}
+      - {"params": {"k": 0.5, "h": 4, "base_days": 7, "series": "critical"}, "tier": 1}
+      - {"params": {"k": 1.0, "h": 5, "base_days": 7, "series": "total"}, "tier": 1}
+    grids:
+      - {"tier": 2, "params": {"k": [0.1, 0.25, 0.5, 0.75, 1.0, 1.5], "h": [2, 3, 4, 5, 6, 8], "base_days": [7, 14], "series": ["total", "critical"]}}

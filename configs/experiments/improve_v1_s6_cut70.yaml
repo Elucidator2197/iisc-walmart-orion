@@ -1,0 +1,11 @@
+experiment: improve_v1_s6_cut70
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  empty_cut: 0.7
+  dropped_inputs: 12
+  description: inputs over 70% empty dropped (12 inputs)
+input_set: A4

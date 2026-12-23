@@ -1,0 +1,190 @@
+# configs/contests/seq_detectors.yaml: contest "seq_detectors": the sequence detectors (Markov chain, LSTM) on Drain3 templates of the raw text.
+# EXTENDED_GRIDS: wider Drain, Markov and LSTM ranges through `grids:` blocks (docs/PLAN.md 5.3a).
+# RESTRICTED POPULATION, NOT SERVED (AG6 decisions 2 and 3): rows of PCs with raw text from the three pulls option_a, backfill_extra and oct_extend
+# (healthy rows are the frame rows of the same PCs). The check results/eda/log_text_restricted_checks.csv failed for every minimum number of text days
+# (OQ-44); AG7 matched healthy to case rows on the exact number of text days (results/eda/log_text_matched.csv: gap 0 in every week by construction, OQ-52), so
+# the detectors may run on these rows only, labelled "restricted, matched, not served". Values are those of the AG5 log_detectors file; the `l0` block (pulls) is read
+# from log_detectors.yaml.
+contest: seq_detectors
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+population: {restricted_to: text_pcs_unselected_pulls, text_days_file: log_events/text_days.parquet, matched: true, label: "restricted, matched, not served"}
+
+detectors:
+  group: windows                       # device group of this run; Macs use the events source (Tier 2, not run on real Mac data in AG5)
+  count_window_days: 7                 # 7-day counts up to the window end (3 days before the reference day)
+  count_sources:
+    windows: {pull: d3_system_events, table: system_events_daily, prefix: evid_, extra_columns: [all_critical, all_error, all_warning]}
+    mac: {pull: d3_events, table: events_daily, prefix: ev_, extra_columns: []}
+  volume_columns:                      # the simple rule "event volume" sums these 7-day counts
+    windows: [all_critical, all_error, all_warning, all_information, all_verbose, all_other_level]
+    mac: [ev_rows]
+  critical_column: all_critical
+  span: 42
+  sample_rows: 20000                   # healthy rows used to fit LOF (as the old code)
+  seed: 42
+  availability: {max_gap: 0.02, chunk_rows: 60000}   # AG6 decisions 2 to 4: share of rows with log data may differ by label by at most 2 points in any week
+  text_window_days: 43                 # the days [end - 42, end] of the frame window; restricted-population text check (decision 3)
+  min_text_days_tries: [1, 2, 3, 5, 7, 10, 14, 21]   # same minimum number of text days for both labels, tried in this order if the check fails
+  lstm: {optimiser: adam, learning_rate: 0.003, batch_size: 1024, windows: 300000, history_cap: 5000, top_guesses: 5, seed: 42, threads: 1, device: cpu}
+  events_tag: full                     # which template-event files the sequence detectors read in a real run (full = all text PCs); a smoke run (make smoke) always reads the tag smoke, the PCs of the 1% slice
+  drain:
+    masks:
+      - {regex: "\\{?[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}\\}?", mask: GUID}
+      - {regex: "\\b(?:[A-Z]+\\\\)+\\S+", mask: DEVPATH}
+      - {regex: "0x[0-9A-Fa-f]+", mask: HEX}
+      - {regex: "\\b\\d+(?:[.:]\\d+)*\\b", mask: NUM}
+  labels:
+    critical: {from_day: 1, to_day: 3, column: all_critical}      # a Critical event 1 to 3 days after the window end
+    ticket_3_9: {from_day: 3, to_day: 9}                          # a device-health ticket 3 to 9 days after the window end
+
+candidates:
+  - name: markov
+    family: sequence
+    simplicity_rank: 6
+    source: raw:system_events_daily_log (Drain3 templates)
+    pcs: "Windows PCs with raw message text (option_a, backfill_extra, oct_extend), events on or before the frame cut-off"
+    settings:
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.4, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.4, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.4, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.4, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.4, drain_depth: 4}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.4, drain_depth: 4}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.4, drain_depth: 4}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.4, drain_depth: 4}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.4, drain_depth: 5}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.4, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.4, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.4, drain_depth: 5}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.5, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.5, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.5, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.5, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.5, drain_depth: 5}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.5, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.5, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.5, drain_depth: 5}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.6, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.6, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.6, drain_depth: 3}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.6, drain_depth: 3}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.6, drain_depth: 4}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.6, drain_depth: 4}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.6, drain_depth: 4}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.6, drain_depth: 4}, tier: 2}
+      - {params: {order: 1, smoothing: 0.5, drain_sim: 0.6, drain_depth: 5}, tier: 2}
+      - {params: {order: 1, smoothing: 1.0, drain_sim: 0.6, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 0.5, drain_sim: 0.6, drain_depth: 5}, tier: 2}
+      - {params: {order: 2, smoothing: 1.0, drain_sim: 0.6, drain_depth: 5}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"drain_sim": 0.5, "drain_depth": 4}, "params": {"order": [3, 4], "smoothing": [0.5, 1.0]}}
+      - {"tier": 2, "fixed": {"drain_sim": 0.5, "drain_depth": 4}, "params": {"order": [1, 2], "smoothing": [0.1, 0.25, 2.0]}}
+      - {"tier": 2, "params": {"drain_sim": [0.3, 0.7], "drain_depth": [3, 4, 5, 6], "order": [1, 2], "smoothing": [0.5, 1.0]}}
+      - {"tier": 2, "params": {"drain_sim": [0.4, 0.5, 0.6], "drain_depth": [6], "order": [1, 2], "smoothing": [0.5, 1.0]}}
+
+  - name: lstm
+    family: sequence
+    simplicity_rank: 7
+    source: raw:system_events_daily_log (Drain3 templates)
+    pcs: "Windows PCs with raw message text (option_a, backfill_extra, oct_extend), events on or before the frame cut-off"
+    settings:
+      - {params: {embedding: 16, hidden: 32, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 32, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 32, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 32, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 32, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 32, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 64, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 64, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 64, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 1}
+      - {params: {embedding: 16, hidden: 64, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 64, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 16, hidden: 128, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 32, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 64, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 10, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 10, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 10, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 10, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 20, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 20, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 20, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 20, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 50, epochs: 3, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 50, epochs: 3, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 50, epochs: 10, score: mean_surprise, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+      - {params: {embedding: 32, hidden: 128, context: 50, epochs: 10, score: share_outside_top5, drain_sim: 0.5, drain_depth: 4}, tier: 2}
+    grids:
+      - {"tier": 2, "fixed": {"hidden": 32, "context": 10, "epochs": 3, "score": "mean_surprise", "drain_sim": 0.5, "drain_depth": 4}, "params": {"embedding": [8, 64, 128]}}
+      - {"tier": 2, "fixed": {"embedding": 16, "context": 10, "epochs": 3, "score": "mean_surprise", "drain_sim": 0.5, "drain_depth": 4}, "params": {"hidden": [16, 256]}}
+      - {"tier": 2, "fixed": {"embedding": 16, "hidden": 32, "epochs": 3, "score": "mean_surprise", "drain_sim": 0.5, "drain_depth": 4}, "params": {"context": [5, 100]}}
+      - {"tier": 2, "fixed": {"embedding": 16, "hidden": 32, "context": 10, "score": "mean_surprise", "drain_sim": 0.5, "drain_depth": 4}, "params": {"epochs": [1, 5, 20]}}
+      - {"tier": 2, "fixed": {"embedding": 16, "hidden": 32, "context": 10, "epochs": 3, "score": "mean_surprise"}, "params": {"drain_sim": [0.3, 0.4, 0.6, 0.7], "drain_depth": [3, 4, 5, 6]}}
+      - {"tier": 2, "fixed": {"drain_sim": 0.5, "drain_depth": 4}, "params": {"embedding": [32], "hidden": [64, 128], "context": [10, 20, 50], "epochs": [5, 10], "score": ["mean_surprise", "share_outside_top5"]}}

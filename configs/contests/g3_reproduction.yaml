@@ -1,0 +1,28 @@
+# configs/contests/g3_reproduction.yaml — gate G3: the reference forest on frame R1, 4 forward folds, seed 0.
+# Values from docs/PLAN.md 12 (Gates): random forest, 400 trees, depth none, leaf 5, max features sqrt,
+# class weight balanced, window 45 days with 7 minimum, rule C6 (5 donor draws). Written directly with scikit-learn.
+contest: g3_reproduction
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching:
+    min_gain: 0.008
+    folds_better: 3
+  addon:
+    min_gain: 0.02
+    folds_better: 3
+
+thresholds:
+  top_k: [50, 100]       # precision at the 50 and 100 highest scores; the confusion matrix is cut at rank top_k[-1]
+  fleet_share: 0.005     # weighted precision in the top share of the fleet
+
+candidates:
+  - name: reference_forest
+    family: forest
+    simplicity_rank: 1
+    settings:
+      - params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced}
+        tier: 1
+        reference: true

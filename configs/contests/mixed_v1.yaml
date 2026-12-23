@@ -1,0 +1,27 @@
+# configs/contests/mixed_v1.yaml — contest mixed_v1 (30 Oct 2026): the MIXED architecture, one detector algorithm (robust z-score per reading family, no tickets) and one fusion algorithm (XGBoost, the
+# step-16 setting) on the 12 family scores (F1), + PROFILE (F2), + HISTORY (F3); daily event triggers. Registers the contest; the runs are `python -m ew.run --experiment mixed_v1_<set>`, the family
+# scores, the Saturday inputs and the tables `python -m ew.mixed scores|saturday|report_frame|report_fleet` (src/ew/mixed/). Frame: frame_v3b (gap 1). Train W22-W31 (25 May - 2 Aug),
+# validation W32-W36 (3 Aug - 6 Sep); test and live weeks are never read.
+contest: mixed_v1
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+
+scales:
+  dev: {fold_list: ["2026-W32_W36"], seeds: 1}          # train W22-W31, validation W32-W36 (test W37-W41 and live W42-W43 are never scored)
+
+population:
+  path: results/issue_b_refresh/population/P.parquet
+
+tickets:
+  target_issues: ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]
+
+# The registry entry of the one fusion setting (the step-16 XGBoost setting; the full parameter list is in configs/algorithms.yaml and docs/build_log/ALGORITHMS.md).
+candidates:
+  - name: xgboost
+    family: xgboost
+    simplicity_rank: 12
+    grids:
+      - {"tier": 1, "fixed": {"subsample": 0.8, "min_child_weight": 1, "class_weight": "balanced"}, "params": {"learning_rate": [0.03], "max_depth": [3], "n_estimators": [200], "issue": ["Slow / unresponsive", "Freezing / hanging", "Crash / blue screen / restart", "Boot / power", "Disk space / storage", "Driver reinstall", "Wi-Fi", "Battery / charger"]}}

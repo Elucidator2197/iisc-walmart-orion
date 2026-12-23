@@ -1,0 +1,74 @@
+# configs/mixed_families.yaml — the 12 reading families of the MIXED architecture (mixed_v1, 30 Oct 2026).
+# Each family lists the daily source columns that carry kept inputs of frame_v3b (docs/build_log/FRAME_V3B_INPUTS.csv), by daily table (the table names of configs/contests/frame_v3b.yaml `sources`).
+# Every kept source column of the 13 tables is in exactly one family (checked when the families are loaded). `changes` are two daily series built from the change tables behind the frame's
+# change counts (names changed per PC per day; the driver table has no day 27 Jul 2026, which is then missing). `issues` = the issues the family relates to (the check of Part 1 and the "why" match);
+# an empty list = no issue named by the brief; the trigger of such a family names the issue with the best training ROC-AUC.
+# Issue numbers: 0 Slow / unresponsive, 1 Freezing / hanging, 2 Crash / blue screen / restart, 3 Boot / power, 4 Disk space / storage, 5 Driver reinstall, 6 Wi-Fi, 7 Battery / charger.
+families:
+  cpu_kernel:
+    label: CPU and kernel
+    issues: [0, 1]
+    columns: {telemetry: [perf_score, cpu_util, cpu_kernel], events: [ev_cpu], perfevent: [pe_cpu]}
+  memory:
+    label: Memory
+    issues: [0, 1]
+    columns: {telemetry: [mem_util, event_mem], events: [ev_memory], perfevent: [pe_mem]}
+  disk_space:
+    label: Disk space
+    issues: [4]
+    columns: {telemetry: [disk_pct, disk_free], events: [ev_disk_capacity], perfevent: [pe_diskcap]}
+  disk_health:
+    label: Disk health
+    issues: []
+    columns: {hygiene: [hyg_bad_block_pct, hyg_disk_errors, hyg_noncompliant, hyg_smart_errors], events: [ev_disk_latency], perfevent: [pe_disklat]}
+  restarts_uptime:
+    label: Restarts and uptime
+    issues: [2, 3]
+    columns: {telemetry: [uptime, crash_count], events: [ev_boot_time, ev_logon_time, ev_system_crash], perfevent: [pe_boottime, pe_logontime, pe_syscrash]}
+  app_crash_perf:
+    label: App crashes and app performance
+    issues: []
+    columns:
+      telemetry: [event_appcrash]
+      events: [ev_app_crash]
+      perfevent: [pe_appcrash]
+      crash: [cr_max, cr_processes, cr_rows, cr_total]
+      appperf: [app_cpu_max, app_cpu_mean, app_cpu_rows, app_crashes_max, app_crashes_mean, app_crashes_rows, app_crashes_sum, app_mem_max, app_mem_mean, app_mem_rows]
+      changes: [app_changes]
+  orion_winlog:
+    label: Orion events and Windows system log
+    issues: [2, 3]
+    columns:
+      telemetry: [event_total]
+      events: [ev_no_results, ev_other_text, ev_rows]
+      perfevent: [pe_rows]
+      system_events: [all_critical, all_error, all_information, all_other_level, all_warning, evid_0, evid_1010, evid_10110, evid_10111, evid_13, evid_17, evid_19, evid_20, evid_20003,
+                      evid_219, evid_37, evid_41, evid_4101, evid_500, evid_501, evid_502, evid_503, evid_504, evid_505, evid_506, evid_507, evid_510, evid_7026, evid_86, evid_no_results,
+                      evid_none, logs, sys_rows, system_error, system_information]
+  battery:
+    label: Battery
+    issues: [7]
+    columns: {battery: [bat_cycles, bat_health_pct]}
+  network:
+    label: Network (adapters, DHCP, Wi-Fi)
+    issues: [6]
+    columns:
+      telemetry: [event_netlat, event_netoutage]
+      events: [ev_network_outage, ev_process_network_latency, ev_wifi_signal]
+      perfevent: [pe_netlat, pe_netoutage, pe_wifisignal]
+      netadapter: [adapters, man_asix, man_broadcom, man_cisco, man_dell, man_displaylink, man_fortinet, man_intel, man_marvell, man_mediatek, man_microsoft, man_missing, man_other, man_qualcomm, man_realtek, man_vmware, man_wwan]
+      dhcp: [dh_ethernet, dh_interfaces, dh_wifi]
+  drivers:
+    label: Driver errors and driver changes
+    issues: [5]
+    columns:
+      drverr: [de_code_10, de_code_14, de_code_22, de_code_24, de_code_28, de_code_43, de_code_other, de_drivers, de_error_rows, de_rows]
+      changes: [driver_changes]
+  gpu:
+    label: Graphics card
+    issues: []
+    columns: {gpu: [avg_utilization_max, avg_utilization_mean, gpu_names, gpu_rows, gpus, max_utilization_max, max_utilization_mean, min_utilization_max, min_utilization_mean, periods, sample_count_max, sample_count_sum]}
+  top_processes:
+    label: Top processes
+    issues: []
+    columns: {topproc: [metric_max, metric_mean, metric_sum, metric_top1, metric_top3, metric_top4, metric_top5, metric_top6, metric_top7, n_processes, n_rows]}

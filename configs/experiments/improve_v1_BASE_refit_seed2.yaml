@@ -1,0 +1,10 @@
+experiment: improve_v1_BASE_refit_seed2
+contest: improve_v1
+frame: frame_v3b
+seed: 0
+parts:
+  classifier: xgboost
+variant:
+  seed: 2
+  description: BASE refitted, seed 2
+input_set: A4

@@ -1,0 +1,111 @@
+# configs/data.yaml — data sources, readings, privacy columns, cleaning rules and gate settings.
+# Sections ingest, readings, extra_groups, extra_bad_low, logs, fleet and privacy are MACHINE-COPIED (AG3) from
+# _archive/configs_old/{data,features,fleet,privacy}.yaml (named at each section). Tags were turned into plain YAML:
+# !tuple -> list, !set -> sorted list, !regex -> {pattern, flags}. The sections after "NEW IN AG3" are new values
+# written from docs/PLAN.md sections 2.1, 2.8 and 2.10.
+ingest:
+  PERF_FIELDS: {perf_score: performance_overall_score, cpu_util: avg_cpu_utilization, cpu_kernel: avg_cpu_kernel_utilization, cpu_queue: avg_cpu_queue_length, mem_util: avg_memory_utilization, mem_pressure: memory_pressure_avg}
+  DETAIL_FIELDS: {disk_pct: disk_used_percent, disk_free: disk_free_space_gb, uptime: device_uptime_days}
+  EVENT_CATS: {netlat: event_netlat, appcrash: event_appcrash, mem: event_mem, netoutage: event_netoutage}
+  COUNT_METRICS: [event_total, event_netlat, event_appcrash, event_mem, event_netoutage, crash_count]
+  DEVICE_ATTRS: [model, manufacturer, chassis_type, operating_system, os_version, is_virtual, country, serial_number]
+  INCIDENT_FIELDS: [number, opened_at, resolved_at, closed_at, state, priority, category, subcategory, short_description, description, close_notes, close_code, assignment_group, u_ci_class_name, u_serial_number]
+  JUNK_SERIALS: ['', '0', '[no results]', default string, n/a, na, none, 'null', system serial number, to be filled by o.e.m.]
+  _NUM: {pattern: '\d+(?:\.\d+)?', flags: 0}
+  _RANGE: {pattern: '^\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*$', flags: 0}
+  _MISSING: ['', '[no results]', n/a, nan, no data, none, 'null']
+  CATEGORY_KEYS: {Boot Time Score: cat_boot, Disk Latency Score: cat_disk_latency, Logon Time Score: cat_logon, System Crash Score: cat_system_crash, WiFi Signal Score: cat_wifi, App Crash Score: cat_app_crash, Network Outage Score: cat_net_outage, Process Network Latency Score: cat_net_latency}
+  HEALTH: {good: 0.0, fair: 1.0, poor: 2.0, very poor: 3.0}
+  EXTRA_TABLES: [device_performance_category_daily_detail, system_events_daily_log, hygiene_checks_daily_summary, battery_daily_detail, device_driver_errors_daily_detail, application_performance_daily_summary, top_process_metric_daily_detail, wireless_network_daily_detail]
+  COUNTED: [app_crashing_apps, drv_errors, hyg_noncompliant]
+readings:
+  METRICS: [perf_score, cpu_util, cpu_kernel, cpu_queue, mem_util, mem_pressure, disk_pct, disk_free, uptime, event_total, event_netlat, event_appcrash, event_mem, event_netoutage, crash_count]
+  BAD_LOW: [disk_free, perf_score]
+  STATS: [mean, min, max, std, first, last, delta, slope, cusum]
+  LEVEL_STATS: [first, last, max, mean, min]
+  TREND_STATS: [cusum, delta, slope, std]
+  QUANTILES: [5, 10, 20, 50, 80, 90, 95]
+  PROFILE_ATTRS: {profile_model: model, profile_manufacturer: manufacturer, profile_chassis: chassis_type, profile_os: operating_system}
+extra_groups:
+  Performance categories: [cat_boot, cat_disk_latency, cat_logon, cat_system_crash, cat_wifi, cat_app_crash, cat_net_outage, cat_net_latency]
+  System event log: [sys_storage_err, sys_whea, sys_unexpected_shutdown, sys_update_fail, sys_pnp_warn, sys_cpu_throttle, sys_acpi_err, sys_driver_critical, sys_errors_total]
+  Disk hygiene / SMART: [hyg_disk_errors, hyg_smart_errors, hyg_bad_block_pct, hyg_noncompliant]
+  Battery: [bat_health_pct, bat_cycles]
+  Driver errors: [drv_errors]
+  Application performance: [app_crashing_apps, app_max_mem]
+  Top processes: [proc_max_kernel]
+  Wi-Fi: [wifi_signal]
+extra_bad_low: [bat_health_pct, wifi_signal]
+logs:
+  LEVELS: [Critical, Error, Warning]
+  SYS: system_events_daily_log
+  DET: event_details_daily_log
+fleet: {N_CONTROLS: 10000, FLEET_ORION_DEVICES: 367084, FLEET_TICKET_DEVICES: 2781}
+privacy:
+  personal:
+    snow: [caller_id, opened_by, assigned_to, resolved_by, closed_by, reopened_by, promoted_by, proposed_by, sys_created_by, sys_updated_by, u_on_behalf_of, watch_list, additional_assignee_list, u_mi_manager, u_business_sign_off_poc, u_department_contact, u_department_phone, u_department_street, u_department_zip, u_department_city, u_department_state, u_callback_info, u_conference_info, comments, work_notes, u_mim_notes, user_input]
+    orion:
+      device_daily_detail: [ad_primary_user, last_logged_in_user, device_ipv4_address, network_gateway, network_dns_server, fqdn, custom_tags]
+      dhcp_interface_daily_detail: [ip_address, dhcp_server]
+      wireless_network_daily_detail: [ip_address]
+      network_adapter_daily_detail: [mac_address]
+  identifiers:
+    snow: [number, sys_id, record_url, cmdb_ci, u_serial_number, parent_incident, problem_id, correlation_id, correlation_display, rfc, u_request, u_requested_item, u_knowledge_id, caused_by]
+    orion: [computer_name, computer_id, host, serial_number, hardware_id]
+    derived: [host, linked_host, ci_host]
+  free_text:
+    snow: [short_description, description, close_notes, u_steps_to_replicate, u_workaround, u_business_impact_statement, u_possible_root_cause, cause]
+    orion: [message, event_evidence, status_message]
+  never_share: [configs/bigquery.yaml, configs/servicenow.yaml, configs/local.yaml, .secrets/, data/, artifacts/, models/, runs/, logs/]
+
+# ---- NEW IN AG3 (docs/PLAN.md 2.1, 2.8, 2.10) --------------------------------------------------------------------
+store:
+  telemetry_weeks_first: "2025-W37"
+  telemetry_weeks_last: "2026-W43"
+  ticket_weeks_first: "2026-W05"
+  ticket_weeks_last: "2026-W43"
+  expected:                      # the 25 Oct build (PLAN 2.10); checked by the gate
+    telemetry_weeks: 59
+    telemetry_rows: 126382143
+    pcs: 439223
+    tickets: 3954917
+    tickets_first_opened: "2026-01-31"
+    tickets_last_opened: "2026-10-24"
+    tickets_with_two_label_versions: 7909834
+    link_rules:                  # PLAN 2.3 table; 'linked in total' 141,514 counts the last two rows as well
+      full name: 57925
+      text name: 40418
+      serial: 35986
+      short name: 5658
+      serial matches several machines: 1525
+      ambiguous machine: 2
+    linked_in_total: 141514
+cleaning:
+  impossible_days:               # PLAN 2.8; rule of the old step 0c (scripts/p11g_step0c_impossible.py)
+    first_possible_day: "2025-09-01"
+    last_possible_day: "2026-10-24"
+    documented_rows_removed: 6227
+    tables: [event_details_daily_log, system_events_daily_log]
+    original_dir: "_archive/runs/2026-10-25_11g/replaced/daily_extra"   # files holding the removed rows (read only)
+    store_extra_dirs: [d3_events__events_daily, d3_system_events__system_events_daily]
+gate:
+  known_ticket_differences:      # the only allowed difference of D3 (PLAN 2.10)
+    - {day: "2026-10-24", what: "raw - API", difference: 36}
+  api_count_files:               # saved API counts the ticket check reads (all under _archive/, read only)
+    - "_archive/runs/2026-10-23_pull/state_snow_history.json"
+    - "_archive/runs/2026-10-24_pull/ticket_completeness.json"
+    - "_archive/results_history/all_results.csv"
+    - "_archive/runs/2026-10-25_D4/tickets_api_counts.csv"
+  core_tables: [device_daily_detail, device_performance_daily_summary, device_performance_event_daily_summary, application_crash_daily_log]
+  steps: [D1, D2, D3, D4, D5, D6]
+eda:
+  outputs: 8                     # the eight outputs of the EDA list (PLAN 2.10)
+  max_png_dpi: 110
+  groups:                        # registry exclusion values -> EDA device group
+    Windows: [in, retired, "chassis type not among store PCs"]
+    Mac: [Mac, "Mac (retired)"]
+    VM: [virtual machine, "virtual machine (retired)"]
+  quantiles: [0.001, 0.01, 0.25, 0.5, 0.75, 0.99, 0.999]
+  window_reference_week: "2026-W39"   # the window of output 7 ends gap_days before this week's Saturday
+  top_models: 30
+  event_tables: [d3_events__events_daily, d3_system_events__system_events_daily]
