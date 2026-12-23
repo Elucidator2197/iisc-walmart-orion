@@ -1,0 +1,25 @@
+issue,input,gain,share,plain_meaning,rank_in_issue,input_set
+Battery / charger,pr_drivers__r35,8087.16259765625,0.018640366180046858,the driver ranked 35 in how common it is on PCs is installed,1,A4
+Battery / charger,se__evid_19_mean,7438.0263671875,0.0171441508028292,Windows system event 19 (system events): average over the 43 days,2,A4
+Battery / charger,pf_chassis__Notebook,6328.84326171875,0.014587558302432205,PC type (chassis) is Notebook,3,A4
+Boot / power,pr_drivers__r28,8186.37841796875,0.023263252924209374,the driver ranked 28 in how common it is on PCs is installed,1,A4
+Boot / power,pf_store_pc,7663.4091796875,0.02177712987436183,store PC (1) or not (0),2,A4
+Boot / power,pr_apps__r93,3729.228515625,0.010597358409518058,the application ranked 93 in how common it is on PCs is installed,3,A4
+Crash / blue screen / restart,pr_drivers__r28,8796.384765625,0.029957517674576085,the driver ranked 28 in how common it is on PCs is installed,1,A4
+Crash / blue screen / restart,nw_topproc__metric_sum_last,4834.5146484375,0.016464725212400704,"top processes: total top-process load, latest value",2,A4
+Crash / blue screen / restart,pf_ram_gb,3951.65869140625,0.013458015792387144,memory (RAM) size in GB,3,A4
+Disk space / storage,ev__ev_disk_capacity_mean,12520.9716796875,0.05015725903238592,disk-capacity events (D3 events): average over the 43 days,1,A4
+Disk space / storage,core__disk_pct_max,9141.1142578125,0.03661802353706633,disk space used: highest value,2,A4
+Disk space / storage,nw_perfevent__pe_diskcap_ndays,4418.2236328125,0.01769878511693244,"performance events: disk-capacity events, number of days with a reading",3,A4
+Driver reinstall,pr_drivers__r19,18016.751953125,0.08864482701134667,the driver ranked 19 in how common it is on PCs is installed,1,A4
+Driver reinstall,pr_drivers__r18,7226.189453125,0.03555381767424387,the driver ranked 18 in how common it is on PCs is installed,2,A4
+Driver reinstall,nw_hygiene__hyg_bad_block_pct_ndays,4930.755859375,0.024259977676701513,"disk-health checks: bad-block share of the disk, number of days with a reading",3,A4
+Freezing / hanging,nw_hygiene__hyg_disk_errors_last,2773.54931640625,0.009273122735020414,"disk-health checks: disk errors in the hygiene check, latest value",1,A4
+Freezing / hanging,pr_apps__r61,2556.584716796875,0.008547720323954145,the application ranked 61 in how common it is on PCs is installed,2,A4
+Freezing / hanging,pr_drivers__r15,2546.244140625,0.008513147500090724,the driver ranked 15 in how common it is on PCs is installed,3,A4
+Slow / unresponsive,pr_drivers__r15,7193.76708984375,0.052456484170295685,the driver ranked 15 in how common it is on PCs is installed,1,A4
+Slow / unresponsive,pr_apps__r71,3914.989501953125,0.02854785014182861,the application ranked 71 in how common it is on PCs is installed,2,A4
+Slow / unresponsive,se__evid_219_mean,2956.17333984375,0.021556224724747372,Windows system event 219 (system events): average over the 43 days,3,A4
+Wi-Fi,pf_has_battery_reading,8253.0166015625,0.049138232970510155,the PC reports a battery (1) or not (0),1,A4
+Wi-Fi,nw_hygiene__hyg_disk_errors_last,3293.958984375,0.019612140843007612,"disk-health checks: disk errors in the hygiene check, latest value",2,A4
+Wi-Fi,pr_apps__r58,2605.56396484375,0.015513455904089488,the application ranked 58 in how common it is on PCs is installed,3,A4

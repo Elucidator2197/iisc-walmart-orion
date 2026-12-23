@@ -1,0 +1,17 @@
+{
+ "family_signals": "no stored family score after 6 Sep: no family link on the day, no family seed; past tickets before 7 Sep keep their state",
+ "table": {
+  "tickets_of_the_8_issues_resolved_without_stored_type": 2461,
+  "with_a_close_note_assigned": 2379,
+  "median_cosine_to_centre": 0.7245517373085022,
+  "share_cosine_0.5_or_more": 0.8848255569567045,
+  "old_close_notes_re_embedded": 600,
+  "same_fix_type_as_stored": 600,
+  "seconds": 43.8,
+  "teams_saved": 205,
+  "new_candidates_with_a_team_outside_the_saved_205": 13
+ },
+ "given_issue_queries": 1661,
+ "end_to_end_queries": 359,
+ "seconds": 70.9
+}

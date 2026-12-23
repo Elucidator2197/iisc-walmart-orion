@@ -1,0 +1,5 @@
+set,tickets,predicted_1pct,predicted_5pct,top3_right
+Driver tickets of the base (any position),234,89,133,214
+... on the tower model,87,79,86,87
+... on other models,147,10,47,127
+all other tickets of the base,1112,252,428,929

@@ -1,0 +1,68 @@
+{
+ "id": "data__incoming__retired_pcs__all_retired_hosts.csv_gz",
+ "rows": 65030,
+ "ncols": 6,
+ "primary_date": "first_day",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-25 00:00:00",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 64989,
+   "rows_nonnull": 64989,
+   "unparsed": 0,
+   "min_rows_week": 90,
+   "median_rows_week": 727,
+   "max_rows_week": 45566,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 64989,
+   "rows_nonnull": 64989,
+   "unparsed": 0,
+   "min_rows_week": 224,
+   "median_rows_week": 2477,
+   "max_rows_week": 3848,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `host` (distinct = rows = 65,030, no nulls)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 65030,
+   "distinct": 65030,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 1.2
+}

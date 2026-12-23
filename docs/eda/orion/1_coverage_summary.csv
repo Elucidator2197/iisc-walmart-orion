@@ -1,0 +1,42 @@
+table,source,first_day,last_day,rows,distinct_pcs,pc_days,weeks_between,weeks_without_rows,weeks_without_rows_list,pcs_checked_for_week_gaps,pcs_with_a_week_gap
+application_crash_daily_log,raw (no store copy),2026-07-25,2026-10-21,36214023,385678,29224244,14,0,,385678,11764
+application_performance_daily_summary,raw (no store copy),2026-07-25,2026-10-21,270497801,88869,6184468,14,0,,88869,5999
+battery_daily_detail,raw (no store copy),2026-07-25,2026-10-21,31847977,385672,29224309,14,0,,385672,11762
+core_readings_daily,raw (no store copy),2025-09-08,2026-10-23,97213297,432172,97156743,59,12,2026-W31 2026-W32 2026-W33 2026-W34 2026-W35 2026-W36 2026-W37 2026-W38 2026-W39 2026-W40 2026-W41 2026-W42,153994,90154
+d3_app_perf__app_perf_daily,store (d3),2026-02-01,2026-10-23,88635794,449036,88635794,39,0,,449036,53004
+d3_app_perf_by_app__app_perf_by_app_daily,store (d3),2026-02-01,2026-10-23,88635794,449036,88635794,39,0,,449036,53004
+d3_device_extra__device_extra_daily,store (d3),2026-02-01,2026-10-23,88635583,449060,88635583,39,0,,449060,52986
+d3_drivers__driver_class_daily,store (d3),2026-02-01,2026-10-23,16411709,401487,5491962,39,0,,401487,345645
+d3_events__events_daily,store (d3),2026-02-05,2026-10-23,87321504,448365,87321504,38,0,,448365,52510
+d3_gpu_disk__disk_latency_daily,store (d3),2026-08-12,2026-10-23,24433010,379040,24433010,11,0,,379040,9345
+d3_gpu_disk__gpu_daily,store (d3),2026-04-16,2026-10-23,57004251,381241,57004251,28,0,,381241,30470
+d3_intune_profile__intune_cert_daily,store (d3),2026-10-14,2026-10-23,2948633,301021,2948633,2,0,,301021,0
+d3_intune_profile__user_profile_daily,store (d3),2026-10-14,2026-10-23,2948629,301021,2948629,2,0,,301021,0
+d3_netadapter__netadapter_daily,store (d3),2026-02-01,2026-10-23,88643667,449093,88643667,39,0,,449093,53044
+d3_perf_category__perf_category_daily,store (d3),2026-02-01,2026-10-23,46148006,434512,46148006,39,0,,434512,275417
+d3_perf_extra__perf_extra_daily,store (d3),2026-02-01,2026-10-23,88644491,449097,88644491,39,0,,449097,53038
+d3_predictions__slowness_predictions,store (d3),2026-09-09,2026-10-23,2386344,132767,1944469,7,0,,132768,78698
+d3_predictions__stability_predictions,store (d3),2026-09-09,2026-10-23,1194036,83534,1177500,7,0,,83535,22456
+d3_predictions__storage_predictions,store (d3),2026-07-30,2026-10-23,3868387,108266,3789422,13,0,,108266,28293
+d3_remediation__remediation_actions,store (d3),2026-07-14,2026-10-23,32460,9535,30362,15,2,2026-W31 2026-W32,9535,1323
+d3_system_events__system_events_daily,store (d3),2026-03-23,2026-10-23,64159579,387954,64159579,31,0,,387954,35309
+d3_targets__slowness_tanium_targets,store (d3),2026-09-13,2026-10-23,391078,29348,390052,7,0,,29348,6782
+d3_targets__stability_tanium_targets,store (d3),2026-09-13,2026-10-23,271029,17285,270995,7,0,,17285,3997
+d3_targets__tanium_targets,store (d3),2026-08-03,2026-10-23,142873,7365,142774,12,0,,7365,2004
+d3_users_all__device_user_all_weekly,store (d3),2026-01-26,2026-10-19,19642113,448957,13199045,39,0,,448957,53197
+device_daily_detail,raw (no store copy),2026-07-25,2026-10-21,35486450,385645,29222684,14,0,,385645,11757
+device_driver_errors_daily_detail,raw (no store copy),2026-07-25,2026-10-21,33509407,344610,26041446,14,0,,344610,9784
+device_drivers_daily_detail,raw (no store copy),2026-07-27,2026-10-21,29620731,344510,26002486,13,0,,344510,9763
+device_performance_category_daily_detail,raw (no store copy),2026-07-25,2026-10-21,30488009,35373,1191336,14,0,,35373,4367
+device_performance_daily_summary,raw (no store copy),2026-07-25,2026-10-21,32966444,385651,29222987,14,0,,385651,11757
+device_performance_event_daily_summary,raw (no store copy),2026-07-25,2026-10-21,62225160,385654,29222856,14,0,,385654,11745
+device_user_weekly,raw (no store copy),2026-04-27,2026-10-19,8913857,386581,8583793,26,0,,386581,32047
+dhcp_interface_daily_detail,raw (no store copy),2026-07-25,2026-10-21,30707867,344609,26041912,14,0,,344609,9788
+event_details_daily_log,raw (no store copy),2026-07-25,2026-10-21,395744992,88866,6184710,14,0,,88866,6005
+hygiene_checks_daily_summary,raw (no store copy),2026-07-25,2026-10-21,84119153,344606,26041106,14,0,,344606,9783
+installed_application_daily_detail,raw (no store copy),2026-07-27,2026-10-21,53876428,377269,30752153,13,0,,377269,6454
+network_adapter_daily_detail,raw (no store copy),2026-07-25,2026-10-21,123181289,385679,29224121,14,0,,385679,11760
+system_events_daily_log,raw (no store copy),2026-07-25,2026-10-21,308610349,332381,12577502,14,0,,332381,147658
+telemetry,store (telemetry),2025-09-08,2026-10-23,126382143,439223,126382143,59,0,,160929,30966
+top_process_metric_daily_detail,raw (no store copy),2026-07-25,2026-10-21,154230499,385674,29224861,14,0,,385674,11757
+wireless_network_daily_detail,raw (no store copy),2026-07-25,2026-10-21,28040519,344614,26041667,14,0,,344614,9786

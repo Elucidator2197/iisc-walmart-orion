@@ -1,0 +1,4 @@
+ticket_set,tickets,with_resolved_time,hours,top10pct_tickets,top10pct_hours,top10pct_share,top1pct_tickets,top1pct_share
+"all tickets of the 8 issues opened 8 Aug - 11 Sep, any PC, windows day 0-6 (21-N 1,798)",1798,1741,131373.68666666668,180,91028.36916666667,69.28965112902112,18,16.53935066719517
+"tickets opened day 1-7 after a Saturday, any PC (1,784)",1784,1728,131058.61166666666,178,90610.46416666667,69.137360005861,18,16.579112540491376
+"scorable tickets, day 1-7 (the 1,346 base)",1346,1308,107866.30972222221,135,74941.49083333334,69.47627208747846,13,14.957363824197863

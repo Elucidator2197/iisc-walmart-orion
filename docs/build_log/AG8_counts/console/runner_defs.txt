@@ -1,0 +1,23 @@
+52:def get_installed_packages_info() -> Dict[str, str]:
+63:def setting_id(candidate: str, params: Dict[str, Any]) -> str:
+68:class RunStopped(RuntimeError):
+72:class ContestRunner:
+75:    def __init__(
+114:    def current(self) -> Current:
+121:    def _thread_settings() -> dict:
+131:    def _write_run_record(self, status: str, finished: Optional[str] = None) -> None:
+132:        def _text(p) -> str:
+163:    def _update_status(self, status: str, scale: str, stage: int, done: int, total: int,
+184:    def scale_cfg(self, scale: str) -> Dict[str, Any]:
+190:    def folds_and_seeds(self, scale: str):
+197:    def extra_seeds(self, scale: str) -> List[int]:
+204:    def _code_hash(self, name: str) -> str:
+212:    def _heavy_lock(self):
+223:    def _base_row(self, key, setting: Setting, scale, stage, variant_json, fold, seed,
+244:    def _counts(df: Any) -> Tuple[int, int]:
+249:    def _run_one(self, setting: Setting, cand: Candidate, row: Dict[str, Any], scale: str,
+287:    def run_jobs(
+384:    def _finish(self, scale: str, stage: int, stopped: bool) -> pd.DataFrame:
+393:    def run_stage(
+408:    def run_two_stages(
+     464 src/ew/contest/runner.py

@@ -1,0 +1,212 @@
+{
+ "noise": {
+  "main": {
+   "h3": {
+    "up": 7.0,
+    "down": 13.0
+   },
+   "h1": {
+    "up": 6.0,
+    "down": 7.0
+   },
+   "c025": {
+    "up": 2.0,
+    "down": 10.396870967741933
+   },
+   "c1": {
+    "up": 13.0,
+    "down": 20.0
+   },
+   "c5": {
+    "up": 32.0,
+    "down": 0.0
+   }
+  },
+  "fleet": {
+   "h3": {
+    "up": 7.0,
+    "down": 13.0
+   },
+   "h1": {
+    "up": 6.0,
+    "down": 7.0
+   },
+   "c025": {
+    "up": 0.0,
+    "down": 8.0
+   },
+   "c1": {
+    "up": 17.0,
+    "down": 0.0
+   },
+   "c5": {
+    "up": 24.0,
+    "down": 0.0
+   }
+  }
+ },
+ "judgements": [
+  {
+   "improvement": "I2",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero",
+   "gains": {
+    "h3": {
+     "diff": 2.0,
+     "lo": -12.024999999999999,
+     "hi": 16.024999999999977,
+     "noise_up": 7.0,
+     "noise_down": 13.0
+    },
+    "c1": {
+     "diff": 1.0,
+     "lo": -15.0,
+     "hi": 16.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": 13.0,
+     "lo": -3.0249999999999986,
+     "hi": 30.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  },
+  {
+   "improvement": "I3",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero; loses outside the noise on: caught at 1%",
+   "gains": {
+    "h3": {
+     "diff": 3.0,
+     "lo": -15.0,
+     "hi": 22.0,
+     "noise_up": 7.0,
+     "noise_down": 13.0
+    },
+    "c1": {
+     "diff": -46.0,
+     "lo": -75.025,
+     "hi": -19.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": -9.0,
+     "lo": -37.025,
+     "hi": 18.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  },
+  {
+   "improvement": "I4",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero",
+   "gains": {
+    "c1": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": -2.0,
+     "lo": -14.0,
+     "hi": 9.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  },
+  {
+   "improvement": "I5",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero",
+   "gains": {
+    "h3": {
+     "diff": -10.0,
+     "lo": -23.0,
+     "hi": 4.0,
+     "noise_up": 7.0,
+     "noise_down": 13.0
+    },
+    "c1": {
+     "diff": -1.0,
+     "lo": -3.0,
+     "hi": 0.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": -5.0,
+     "lo": -10.0,
+     "hi": 0.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  },
+  {
+   "improvement": "I5_driver_w26_31",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero",
+   "gains": {
+    "h3": {
+     "diff": -3.0,
+     "lo": -10.0,
+     "hi": 4.0,
+     "noise_up": 7.0,
+     "noise_down": 13.0
+    },
+    "c1": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": -1.0,
+     "lo": -3.0,
+     "hi": 0.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  },
+  {
+   "improvement": "I6",
+   "kept": false,
+   "reason": "no main measure gains more than the seed noise with an interval above zero",
+   "gains": {
+    "h3": {
+     "diff": 6.0,
+     "lo": -7.0,
+     "hi": 19.024999999999977,
+     "noise_up": 7.0,
+     "noise_down": 13.0
+    },
+    "c1": {
+     "diff": 4.0,
+     "lo": -10.0,
+     "hi": 17.0,
+     "noise_up": 13.0,
+     "noise_down": 20.0
+    },
+    "c5": {
+     "diff": 24.0,
+     "lo": 9.0,
+     "hi": 41.0,
+     "noise_up": 32.0,
+     "noise_down": 0.0
+    }
+   }
+  }
+ ],
+ "kept_model_improvements": []
+}

@@ -1,0 +1,18 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,439223,exact,,,15,15,15,True,False,,hidden_id,"<id: 439,223 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,439223,exact,,,1,15,61,True,False,,hidden_id,"<id: 439,223 distinct>"
+case_variants,BIGINT,0.000000,0.000000,0.000000,2,exact,1,2,,,,False,False,,sample,1 ; 2
+ambiguous,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=9 ; false=439,214"
+serials,VARCHAR[],0.000000,0.000000,0.000000,379724,exact,,,0,1,784,True,False,,hidden_id,"<id: 379,724 distinct>"
+first_day,VARCHAR,0.000000,0.000000,0.000000,409,exact,,,10,10,10,False,False,str,sample,2026-07-27 ; 2026-08-03 ; 2025-09-08 ; 2026-02-03 ; 2026-08-10
+last_day,VARCHAR,0.000000,0.000000,0.000000,265,exact,,,10,10,10,False,False,str,sample,2026-10-21 ; 2026-07-23 ; 2026-04-04 ; 2026-09-11 ; 2026-06-11
+is_virtual,VARCHAR,0.002092,0.000146,0.002238,24,exact,,,0,2,138,False,False,,top_values,"No (407,829) ; Yes (29,749) ; TSE-Error: Sensor evaluation timed out (348) ; TSE-Error: Failed to send to sensor c... (94) ; [no results] (80)"
+model,VARCHAR,0.121986,0.000191,0.122177,585,exact,,,0,13,89,False,False,,hidden_hicard,<string: 585 distinct>
+manufacturer,VARCHAR,0.121986,0.000162,0.122148,27,exact,,,0,9,105,False,False,,top_values,"Dell Inc. (216,387) ; HP (67,122) ; Apple (41,048) ; LENOVO (29,869) ; VMware, Inc. (19,565)"
+chassis_type,VARCHAR,0.002092,0.000148,0.002240,108,exact,,,0,7,138,False,False,,sample,"Desktop ; Mac17,8 ; Notebook ; Mac15,7 ; Virtual"
+operating_system,VARCHAR,0.002092,0.000000,0.002092,32,exact,,,2,21,130,False,False,,sample,Windows 11 Enterprise ; macOS ; Windows 10 Enterprise ; Windows 11 企业版 ; Windows 11 Enterprise multi-session
+names_for_short_host,BIGINT,0.000000,0.000000,0.000000,1,exact,1,1,,,,False,False,,sample,1
+exclusion,VARCHAR,0.000000,0.000000,0.000000,11,exact,,,2,2,60,False,False,,top_values,"in (313,613) ; retired (45,120) ; Mac (41,062) ; virtual machine (29,747) ; Mac (retired) (6,530)"
+in_population,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=358,733 ; false=80,490"
+country,VARCHAR,0.853134,0.000000,0.853134,15,exact,,,2,23,23,False,False,,top_values,"Not Available in Tanium (41,074) ; US (20,723) ; IN (2,087) ; CL (270) ; [no results] (95)"
+device_role_type,VARCHAR,0.121986,0.000000,0.121986,11,exact,,,5,8,25,False,False,,top_values,"Standard (231,566) ; Kiosk (94,513) ; Not Available in Tanium (41,064) ; Empty string found (14,619) ; Vendor (2,077)"

@@ -1,0 +1,9 @@
+target,method,group C tickets,right in top 3 (group C),pct_C,all tickets,right in top 3 (all),pct_all
+fixtype,B2 as published (setting 0: {'min_tickets': 5}),701.0,325.0,46.3623395149786,970.0,488.0,50.30927835051546
+fixtype,B2 with minimum 10 tickets (setting 1),701.0,317.0,45.22111269614836,970.0,482.0,49.69072164948454
+fixtype,B3 as published (setting 1: {'lookback_days': None}),701.0,317.0,45.22111269614836,970.0,492.0,50.72164948453608
+fixtype,"share of group-C tickets whose top 3 is identical, B3 and B2 with minimum 10",,,100.0,,,
+team,B2 as published (setting 0: {'min_tickets': 5}),993.0,670.0,67.472306143001,1305.0,921.0,70.57471264367817
+team,B2 with minimum 10 tickets (setting 1),993.0,658.0,66.26384692849949,1305.0,908.0,69.57854406130268
+team,B3 as published (setting 1: {'lookback_days': None}),993.0,658.0,66.26384692849949,1305.0,934.0,71.57088122605364
+team,"share of group-C tickets whose top 3 is identical, B3 and B2 with minimum 10",,,100.0,,,

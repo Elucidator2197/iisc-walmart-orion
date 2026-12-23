@@ -1,0 +1,156 @@
+{
+ "main": {
+  "top_ten_issues": [
+   "Driver reinstall"
+  ],
+  "page_index_zero_based": 197,
+  "rows_shown": "1971-1980",
+  "rows": [
+   {
+    "rank": 1971,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.011821321211755276
+   },
+   {
+    "rank": 1972,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.01162322424352169
+   },
+   {
+    "rank": 1973,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.011581012979149818
+   },
+   {
+    "rank": 1974,
+    "issue": "Driver reinstall",
+    "outcome": "Ticket followed",
+    "chance": 0.011547454632818699
+   },
+   {
+    "rank": 1975,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.011448846198618412
+   },
+   {
+    "rank": 1976,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.011380110867321491
+   },
+   {
+    "rank": 1977,
+    "issue": "Disk space / storage",
+    "outcome": "No ticket",
+    "chance": 0.011214978992938995
+   },
+   {
+    "rank": 1978,
+    "issue": "Slow / unresponsive",
+    "outcome": "No ticket",
+    "chance": 0.01118128839880228
+   },
+   {
+    "rank": 1979,
+    "issue": "Slow / unresponsive",
+    "outcome": "No ticket",
+    "chance": 0.01118128839880228
+   },
+   {
+    "rank": 1980,
+    "issue": "Slow / unresponsive",
+    "outcome": "No ticket",
+    "chance": 0.01118128839880228
+   }
+  ],
+  "issues_on_page": [
+   "Disk space / storage",
+   "Driver reinstall",
+   "Slow / unresponsive"
+  ],
+  "n_ticket_followed": 1,
+  "n_other_issue": 0,
+  "n_no_ticket": 9,
+  "list_rows": 2890,
+  "fix_codes_on_page": [],
+  "issues_in_list": {
+   "Slow / unresponsive": 1748,
+   "Freezing / hanging": 10,
+   "Disk space / storage": 894,
+   "Driver reinstall": 238
+  },
+  "fix_codes_in_page_data": [
+   "FT43",
+   "FT45",
+   "FT46"
+  ]
+ },
+ "pc": {
+  "rank": 249,
+  "issue": "Disk space / storage",
+  "reading_title": "Disk capacity events each day",
+  "reading_meaning": "events: disk capacity: average over the days of the window",
+  "peak_on_chart": 16.0,
+  "peak_saved_in_reason_input": 1.5813953876495361,
+  "percent_axis": false,
+  "fixes_shown": [
+   "Free up disk space or increase storage",
+   "Unlock the account and reset the password",
+   "Correct the device registry setting and restart"
+  ],
+  "fix_codes_shown": [
+   "FT10",
+   "FT24",
+   "FT09"
+  ],
+  "teams_shown": [
+   "Team D",
+   "Team Q",
+   "Team FH"
+  ],
+  "alert_top3_issues": [
+   "Disk space / storage",
+   "Slow / unresponsive",
+   "Driver reinstall"
+  ],
+  "chance": 0.035806719213724136
+ },
+ "fleet": {
+  "tiles_removed": [
+   "PCs reporting on a day",
+   "Under 10% free disk",
+   "Unexpected restart",
+   "Application crash",
+   "Driver error"
+  ],
+  "issue_shares_pct": {
+   "Slow": 44.4,
+   "Driver reinstall": 14.0,
+   "Disk space": 11.0,
+   "Boot / power": 8.8,
+   "Freezing": 8.6,
+   "Crash": 6.0,
+   "Wi-Fi": 5.3,
+   "Battery": 1.9
+  },
+  "issue_share_sum": 100.0,
+  "ticket_base_of_shares": 1798,
+  "model_a_share_of_pcs_pct": 0.268073215407859,
+  "model_a_share_of_tickets_pct": 12.704309063893016,
+  "highlighted_rows": [
+   "CPU use",
+   "Free disk share",
+   "Uptime",
+   "Driver error rows per day"
+  ]
+ },
+ "text_checks": {
+  "Main_24d.html": "clean",
+  "PC_24d.html": "clean",
+  "Fleet_24d.html": "clean"
+ }
+}

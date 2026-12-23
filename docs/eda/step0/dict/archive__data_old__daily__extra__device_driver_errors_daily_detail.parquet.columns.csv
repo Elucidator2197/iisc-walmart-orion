@@ -1,0 +1,11 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,29415,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,415 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-17 ; 2026-09-26 ; 2026-08-18 ; 2026-08-13 ; 2026-09-07
+computer_name,VARCHAR,0.000000,0.000000,0.000000,29416,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,416 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-17 ; 2026-09-26 ; 2026-08-18 ; 2026-08-13 ; 2026-09-07
+driver_error_name,VARCHAR,0.219152,0.023062,0.242214,886,exact,,,0,13,326,False,True,,length_only,<text/list: length min 0 / median 13 / max 326>
+driver_id,VARCHAR,0.000082,0.000610,0.000692,5353,exact,,,0,13,174,True,False,,hidden_id,"<id: 5,353 distinct>"
+config_manager_error_code,VARCHAR,0.219152,0.061851,0.281003,28,exact,,,0,2,167,True,False,,hidden_id,<id: 28 distinct>
+n_raw,BIGINT,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,1 ; 2 ; 3 ; 5 ; 6
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (956,027) ; backfill_extra (449,006) ; oct_extend (377,166) ; new_pcs (118,502) ; option_a+sep_incident_pull (90,211)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,29415,exact,,,15,15,15,True,False,,hidden_id,"<id: 29,415 distinct>"

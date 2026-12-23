@@ -1,0 +1,37 @@
+src/ew/orchestrate/guard.py:1:"""Test guard (AG8 decision 3): a test can never run `plan`, `smoke`, `run`, `freeze`, `score-locked` or `report` against the real project folders.
+src/ew/orchestrate/plan.py:31:PROBE_MODE = "plan_probe"       # the mode part of the run id of every probe job (`<contest>_plan_probe_<time>`); the probe-row audit (AG8) finds the rows by it
+src/ew/orchestrate/plan.py:219:    """The run order as `make run` follows it, built from `run_order` in configs/project.yaml and the `population.label` of each contest YAML (AG8 decision 4).
+src/ew/orchestrate/plan.py:221:    Tier 1 first (every contest with tier_min 1, `variants` last); then Tier 2, which starts only after Tier 1 has finished: the Tier-2 settings of the same contests,
+src/ew/orchestrate/plan.py:222:    then the contests with tier_min 2, each with its population label when its YAML has one, and `variants` once more."""
+src/ew/orchestrate/plan.py:231:            "run order, Tier 2 (make run TIER=2) starts only after Tier 1 has finished: the Tier-2 settings of the same contests, then " + ", ".join(late) + "; variants last"]
+src/ew/orchestrate/plan.py:235:    guard.require_temp_root("plan")                 # a test never runs the probe on the real data and results (AG8 decision 3)
+src/ew/orchestrate/plan.py:238:    order = [e for e in project["run_order"] if e["kind"] != "variants" and (not only or e["contest"] in only)]
+src/ew/orchestrate/probe_audit.py:1:"""Probe-row audit (AG8 decision 1, OQ-57): lists every stored row that the accidental full-data timing probe of AG7 created.
+src/ew/orchestrate/probe_checks.py:1:"""Checks of the stored rows after the accidental probe (AG8 decision 2, a to d). Read-only: it opens the row parts, the prediction files and the detector score
+src/ew/orchestrate/probe_checks.py:2:files, and writes only CSV tables (the counts behind docs/build_log/AG8.md) into the folder it is given.
+src/ew/orchestrate/probe_checks.py:140:    """`python -m ew.orchestrate.probe_checks`: write the counts into docs/build_log/AG8_counts/ and print the verdicts."""
+src/ew/orchestrate/progress.py:3:States: waiting, running, done, failed, skipped (not built yet or tier not asked for). Writes are atomic and merge into the existing file, so a restart keeps
+src/ew/orchestrate/run_all.py:3:Order: first the studies that can change the frame (warning gap, window), then the contests in layer order, `variants` last. TIER=2 does that for Tier 1 first (a
+src/ew/orchestrate/run_all.py:5:reported as "restricted, matched, not served", and extras), `variants` last again (`schedule`). A contest with a dev scale runs stage 1 (every Tier-N
+src/ew/orchestrate/run_all.py:31:    """The (run_order entry, tier) steps of a run, in order (AG8 decision 4).
+src/ew/orchestrate/run_all.py:33:    TIER=1: the contests with tier_min 1 in run_order order, `variants` last. TIER=2 does all of that first, then a second pass at Tier 2: every contest again with its
+src/ew/orchestrate/run_all.py:34:    Tier-2 settings, the contests with `tier_min: 2` (matched sequence detectors, extras) after all the others, `variants` last. So Tier-2 work begins only after every
+src/ew/orchestrate/run_all.py:39:        body = sorted([e for e in entries if e["kind"] != "variants" and int(e.get("tier_min", 1)) <= t], key=lambda e: int(e.get("tier_min", 1)))     # stable sort
+src/ew/orchestrate/run_all.py:40:        out += [(e, t) for e in body] + [(e, t) for e in entries if e["kind"] == "variants"]
+src/ew/orchestrate/run_all.py:45:    guard.require_temp_root("run")                  # a test never starts a run on the real data and results (AG8 decision 3)
+src/ew/orchestrate/run_all.py:57:            state = "skipped" if str(res.get("status", "")).startswith("not built") else ("stopped" if _stopped(res) else "done")
+src/ew/orchestrate/smoke.py:22:    guard.require_temp_root("smoke")                # a test never runs the chain on the real data and results (AG8 decision 3)
+src/ew/orchestrate/smoke.py:33:            state = "skipped" if res.get("status", "").startswith("not built") else "done"
+tests/unit/test_orchestrate.py:106:               "label_classifier", "fix_classifier", "issue_type", "vectordb", "retrieval", "duplicates", "kg", "variants"]
+tests/unit/test_orchestrate.py:107:    assert [n for n in names if n in ordered] == ordered and names[-1] == "variants"
+tests/unit/test_orchestrate.py:242:def test_schedule_tier_1_leaves_out_tier_2_contests_and_ends_with_variants():
+tests/unit/test_orchestrate.py:246:    assert {t for _, t in one} == {1} and one[-1] == ("variants", 1)
+tests/unit/test_orchestrate.py:247:    assert [n for n, _ in one] == [e["contest"] for e in run_order if int(e.get("tier_min", 1)) == 1 and e["kind"] != "variants"] + ["variants"]
+tests/unit/test_orchestrate.py:252:    """AG8 decision 4: the matched sequence detectors run in Tier 2, after Tier 1 has finished, and variants come last."""
+tests/unit/test_orchestrate.py:257:    assert second[-1] == "variants" and second.index("seq_detectors") > max(second.index(n) for n in dict(one) if n not in ("variants",))
+tests/unit/test_orchestrate.py:258:    assert second.index("extras") > second.index("kg") and second.index("seq_detectors") < second.index("variants")
+tests/unit/test_orchestrate.py:283:    assert "seq_detectors" not in one and one.endswith("kg, variants")
+tests/unit/test_orchestrate.py:285:    assert two.index("seq_detectors") < two.index("variants last") and "extras" in two
+tests/gates/test_g7_smoke_chain.py:39:        if name == "variants":
+tests/gates/test_g7_smoke_chain.py:40:            assert c["state"] == "skipped"                                   # built in AG8
+tests/gates/test_g7_smoke_chain.py:50:    for name in [e["contest"] for e in config.load_project_config()["run_order"] if e["kind"] != "variants"]:

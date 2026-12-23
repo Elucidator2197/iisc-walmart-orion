@@ -1,0 +1,109 @@
+{
+ "weeks": {
+  "11": {
+   "alerts": 2898,
+   "scoring_seconds": 17.1,
+   "queries": 2898
+  },
+  "12": {
+   "alerts": 2896,
+   "scoring_seconds": 17.8,
+   "queries": 2896
+  },
+  "13": {
+   "alerts": 2890,
+   "scoring_seconds": 17.8,
+   "queries": 2890
+  },
+  "14": {
+   "alerts": 2886,
+   "scoring_seconds": 18.1,
+   "queries": 2886
+  },
+  "15": {
+   "alerts": 2890,
+   "scoring_seconds": 22.0,
+   "queries": 2890
+  },
+  "16": {
+   "alerts": 2896,
+   "scoring_seconds": 21.2,
+   "queries": 2896
+  },
+  "17": {
+   "alerts": 2903,
+   "scoring_seconds": 21.4,
+   "queries": 2903
+  },
+  "18": {
+   "alerts": 2907,
+   "scoring_seconds": 21.8,
+   "queries": 2907
+  }
+ },
+ "control_query_seconds": {
+  "b_validation": 22.1,
+  "c_test": 14.2
+ },
+ "test_lists": {
+  "16": {
+   "alerts": 2896,
+   "scored_pcs_that_saturday": 289583,
+   "positions_moved_by_the_raw_score_tie_rule": 2799
+  },
+  "17": {
+   "alerts": 2903,
+   "scored_pcs_that_saturday": 290291,
+   "positions_moved_by_the_raw_score_tie_rule": 2784
+  },
+  "18": {
+   "alerts": 2907,
+   "scored_pcs_that_saturday": 290694,
+   "positions_moved_by_the_raw_score_tie_rule": 2819
+  }
+ },
+ "fixtype_classes": [
+  "FT02",
+  "FT03",
+  "FT04",
+  "FT05",
+  "FT06",
+  "FT08",
+  "FT09",
+  "FT10",
+  "FT11",
+  "FT12",
+  "FT13",
+  "FT14",
+  "FT15",
+  "FT16",
+  "FT18",
+  "FT19",
+  "FT20",
+  "FT21",
+  "FT22",
+  "FT23",
+  "FT24",
+  "FT25",
+  "FT26",
+  "FT27",
+  "FT28",
+  "FT29",
+  "FT30",
+  "FT31",
+  "FT32",
+  "FT33",
+  "FT34",
+  "FT35",
+  "FT36",
+  "FT37",
+  "FT38",
+  "FT39",
+  "FT40",
+  "FT41",
+  "FT43",
+  "FT45",
+  "FT46"
+ ],
+ "team_classes_count": 205
+}

@@ -1,0 +1,77 @@
+{
+ "id": "data__incoming__retired_pcs__readings.jsonl_gz",
+ "rows": 3250887,
+ "ncols": 17,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 3250887,
+   "rows_nonnull": 3250887,
+   "unparsed": 0,
+   "min_rows_week": 10998,
+   "median_rows_week": 130693,
+   "max_rows_week": 218579,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + load_date (day) (all 3,250,887 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 3250887,
+   "distinct": 46421,
+   "surplus": 3204466,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 3250887,
+   "distinct": 3250887,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "core_readings_<W>",
+   "rows": 3250887,
+   "files": 26,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "distinct_pc": 46421
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 3250887
+ },
+ "copies": [],
+ "odd": [
+  "`cpu_util`: max 138 is above 100 in a percentage-named column",
+  "`cpu_queue`: all values empty (null)",
+  "`mem_pressure`: all values empty (null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name"
+ ],
+ "seconds": 23.5
+}

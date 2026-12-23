@@ -1,0 +1,20 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+source,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,5,5,5,False,False,,top_values,orion (490)
+table,VARCHAR,0.000000,0.000000,0.000000,19,exact,,,19,28,42,False,False,,top_values,application_performance_daily_summary (78) ; device_daily_detail (78) ; device_drivers_daily_detail (39) ; device_performance_category_daily_detail (39) ; device_performance_daily_summary (39)
+pull,VARCHAR,0.000000,0.000000,0.000000,15,exact,,,9,13,18,False,False,,top_values,d3_app_perf (39) ; d3_app_perf_by_app (39) ; d3_device_extra (39) ; d3_drivers (39) ; d3_gpu_disk (39)
+group,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,3,3,3,False,False,,top_values,all (490)
+week,VARCHAR,0.000000,0.000000,0.000000,39,exact,,,8,8,8,False,False,weekstr,sample,2026-W34 ; 2026-W10 ; 2026-W36 ; 2026-W30 ; 2026-W35
+file,VARCHAR,0.000000,0.000000,0.000000,490,exact (64-bit hash),,,50,61,69,False,True,,length_only,<text/list: length min 50 / median 61 / max 69>
+rows,BIGINT,0.000000,0.000000,0.000000,450,exact,1,4.87e+06,,,,False,False,,sample,2376069 ; 2343838 ; 2359160 ; 2366117 ; 519687
+pcs,BIGINT,0.000000,0.000000,0.000000,408,exact,1,344994,,,,False,False,,sample,343509 ; 339041 ; 341681 ; 344985 ; 343285
+first_day,DATE,0.079592,0.000000,0.079592,47,exact,2026-02-01,2026-10-19,,,,False,False,date,sample,2026-08-17 00:00:00 ; 2026-03-02 00:00:00 ; 2026-08-31 00:00:00 ; 2026-07-20 00:00:00 ; 2026-08-24 00:00:00
+last_day,DATE,0.079592,0.000000,0.079592,42,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-08-23 00:00:00 ; 2026-03-08 00:00:00 ; 2026-09-06 00:00:00 ; 2026-07-26 00:00:00 ; 2026-08-30 00:00:00
+size_bytes,BIGINT,0.000000,0.000000,0.000000,490,exact,390,8.563e+07,,,,False,False,,sample,19253593 ; 35393887 ; 37389522 ; 53373572 ; 10351978
+sha256_gz,VARCHAR,0.000000,0.000000,0.000000,490,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+sha256_plain_before_gzip,VARCHAR,0.000000,0.000000,0.000000,490,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+verified,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,29,29,29,False,False,,top_values,gunzip sha256 == plain sha256 (490)
+bytes_scanned,BIGINT,0.000000,0.000000,0.000000,490,exact,323,1.944e+11,,,,False,False,,sample,734732773 ; 5582372824 ; 4390204446 ; 5635435231 ; 266903014
+cost_usd,DOUBLE,0.000000,0.000000,0.000000,148,exact,0,1.215,,,,False,False,,sample,0.0046 ; 0.0349 ; 0.0274 ; 0.0352 ; 0.0017
+query_job,VARCHAR,0.000000,0.000000,0.000000,21,exact,,,12,12,12,False,False,,top_values,27e0aa9d-afd (39) ; 703fd515-94b (39) ; 8f08f40e-48d (39) ; 969dd47f-a5c (39) ; b9d8fd9a-83b (39)
+pulled_at,TIMESTAMP,0.000000,0.000000,0.000000,454,exact,2026-10-24 21:04:17,2026-10-25 02:46:32,,,,False,False,date,sample,2026-10-24 21:25:28 ; 2026-10-25 02:35:53 ; 2026-10-24 21:40:47 ; 2026-10-25 01:53:08 ; 2026-10-24 21:16:40
+notes,VARCHAR,0.000000,0.000000,0.000000,21,exact (64-bit hash),,,128,213,279,False,True,,length_only,<text/list: length min 128 / median 213 / max 279>

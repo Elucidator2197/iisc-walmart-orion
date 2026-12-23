@@ -1,0 +1,5 @@
+input_set,algorithm,setting,top3_tickets,top1_tickets,top3_hours,xgboost_top3_tickets,xgboost_top1_tickets,xgboost_top3_hours,top3_difference_tickets,top3_difference_relative,top3_difference_points_of_scorable,more_than_2_percent_better,run_id,fit_seconds
+A3r,logistic_regression,library default (class weight balanced),1102,693,78743.22972222223,1162,792,88214.68777777778,-60,-0.05163511187607573,-0.04415011037527594,False,direct_v1_quick_lr_A3r_20261029_230039,404.20114302635193
+A3r,random_forest,library default (class weight balanced),1072,709,70196.12055555555,1162,792,88214.68777777778,-90,-0.0774526678141136,-0.06622516556291391,False,direct_v1_quick_rf_A3r_20261029_231312,234.09073567390442
+A4,logistic_regression,library default (class weight balanced),1098,658,76254.205,1168,781,87718.00027777777,-70,-0.059931506849315065,-0.051508462104488596,False,direct_v1_quick_lr_A4_20261029_230918,518.027764081955
+A4,random_forest,library default (class weight balanced),1065,724,65770.24638888889,1168,781,87718.00027777777,-103,-0.08818493150684932,-0.07579102281089035,False,direct_v1_quick_rf_A4_20261029_231743,270.14694929122925

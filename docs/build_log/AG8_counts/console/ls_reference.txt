@@ -1,0 +1,13 @@
+total 904
+drwxr-xr-x@ 8 <user>  staff     256 Oct 25 16:03 .
+drwxr-xr-x@ 7 <user>  staff     224 Oct 25 16:03 ..
+-rw-r--r--@ 1 <user>  staff   73188 Oct 24 19:29 ASSUMPTIONS.md
+-rw-r--r--@ 1 <user>  staff  143910 Oct 24 09:28 DATA_CATALOG.md
+-rw-r--r--@ 1 <user>  staff   12596 Oct 22 23:49 LABELS.md
+-rw-r--r--@ 1 <user>  staff  207314 Oct 24 18:06 PARAMETERS.md
+-rw-r--r--@ 1 <user>  staff   15211 Oct 23 01:21 SPLITS.md
+drwxr-xr-x@ 5 <user>  staff     160 Oct 24 05:52 hand_check
+docs/build_log/AG1_moves.csv
+docs/build_log/AG1.md
+docs/OPEN_QUESTIONS.md
+docs/PLAN.md

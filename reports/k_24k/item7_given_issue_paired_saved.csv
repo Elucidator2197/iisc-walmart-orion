@@ -1,0 +1,91 @@
+frame,target,subset,base,a,b,measure,diff_tickets,lo,hi
+validation (stored family scores),fix,all known types,1000,LTRH,B3,top3,54.0,32.0,77.0
+validation (stored family scores),fix,all known types,1000,LTRH,B3,first,23.0,0.0,45.0
+validation (stored family scores),fix,all known types,1000,PRH,B3,top3,-2.0,-27.025,22.0
+validation (stored family scores),fix,all known types,1000,PRH,B3,first,-39.0,-66.0,-13.0
+validation (stored family scores),fix,all known types,1000,LTRH,B2,top3,49.0,27.0,73.0
+validation (stored family scores),fix,all known types,1000,LTRH,B2,first,14.0,-9.0,38.0
+validation (stored family scores),fix,all known types,1000,LTRH,B1,top3,203.0,166.0,243.0
+validation (stored family scores),fix,all known types,1000,LTRH,B1,first,124.0,92.975,158.0
+validation (stored family scores),fix,all known types,1000,LTRH,PRH,top3,56.0,33.0,81.0
+validation (stored family scores),fix,all known types,1000,LTRH,PRH,first,62.0,34.0,89.0
+validation (stored family scores),fix,real fixes only,713,LTRH,B3,top3,24.0,5.975000000000001,44.02499999999998
+validation (stored family scores),fix,real fixes only,713,LTRH,B3,first,19.0,-1.0,39.0
+validation (stored family scores),fix,real fixes only,713,PRH,B3,top3,-9.0,-29.0,11.024999999999977
+validation (stored family scores),fix,real fixes only,713,PRH,B3,first,-37.0,-60.0,-16.0
+validation (stored family scores),fix,real fixes only,713,LTRH,B2,top3,25.0,6.0,46.02499999999998
+validation (stored family scores),fix,real fixes only,713,LTRH,B2,first,10.0,-11.024999999999999,33.0
+validation (stored family scores),fix,real fixes only,713,LTRH,B1,top3,148.0,116.0,185.0
+validation (stored family scores),fix,real fixes only,713,LTRH,B1,first,121.0,91.975,152.0
+validation (stored family scores),fix,real fixes only,713,LTRH,PRH,top3,33.0,14.0,53.0
+validation (stored family scores),fix,real fixes only,713,LTRH,PRH,first,56.0,32.975,80.0
+validation (stored family scores),team,known team,1308,LTRH,B3,top3,42.0,21.0,62.02499999999998
+validation (stored family scores),team,known team,1308,LTRH,B3,first,60.0,40.975,82.0
+validation (stored family scores),team,known team,1308,PRH,B3,top3,2.0,-21.0,26.0
+validation (stored family scores),team,known team,1308,PRH,B3,first,-19.0,-46.0,12.0
+validation (stored family scores),team,known team,1308,LTRH,B2,top3,52.0,29.975,75.0
+validation (stored family scores),team,known team,1308,LTRH,B2,first,79.0,54.0,106.0
+validation (stored family scores),team,known team,1308,LTRH,B1,top3,414.0,369.975,458.025
+validation (stored family scores),team,known team,1308,LTRH,B1,first,509.0,452.0,568.025
+validation (stored family scores),team,known team,1308,LTRH,PRH,top3,40.0,24.0,56.0
+validation (stored family scores),team,known team,1308,LTRH,PRH,first,79.0,50.975,106.02499999999998
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B3,top3,52.0,30.0,75.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B3,first,24.0,2.0,46.0
+"validation (no family links, like the test)",fix,all known types,1000,PRH,B3,top3,-1.0,-25.025,23.0
+"validation (no family links, like the test)",fix,all known types,1000,PRH,B3,first,-39.0,-66.0,-13.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B2,top3,47.0,25.0,72.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B2,first,15.0,-7.024999999999999,38.02499999999998
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B1,top3,201.0,164.0,240.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,B1,first,125.0,94.0,158.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,PRH,top3,53.0,30.0,78.0
+"validation (no family links, like the test)",fix,all known types,1000,LTRH,PRH,first,63.0,35.0,90.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B3,top3,23.0,4.975000000000001,44.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B3,first,20.0,0.0,39.02499999999998
+"validation (no family links, like the test)",fix,real fixes only,713,PRH,B3,top3,-8.0,-28.0,13.0
+"validation (no family links, like the test)",fix,real fixes only,713,PRH,B3,first,-37.0,-60.0,-16.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B2,top3,24.0,5.0,46.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B2,first,11.0,-11.0,33.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B1,top3,147.0,114.975,184.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,B1,first,122.0,93.0,153.02499999999998
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,PRH,top3,31.0,12.0,51.0
+"validation (no family links, like the test)",fix,real fixes only,713,LTRH,PRH,first,57.0,34.0,81.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B3,top3,43.0,22.0,64.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B3,first,61.0,41.0,83.0
+"validation (no family links, like the test)",team,known team,1308,PRH,B3,top3,3.0,-20.0,27.0
+"validation (no family links, like the test)",team,known team,1308,PRH,B3,first,-19.0,-46.0,12.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B2,top3,53.0,30.975,76.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B2,first,80.0,55.0,107.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B1,top3,415.0,372.0,458.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,B1,first,510.0,453.975,570.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,PRH,top3,40.0,24.0,55.0
+"validation (no family links, like the test)",team,known team,1308,LTRH,PRH,first,80.0,51.0,107.0
+test,fix,all known types,542,LTRH,B3,top3,6.0,-9.0,22.0
+test,fix,all known types,542,LTRH,B3,first,-7.0,-21.025,8.0
+test,fix,all known types,542,PRH,B3,top3,-16.0,-36.0,3.0
+test,fix,all known types,542,PRH,B3,first,-25.0,-41.0,-9.0
+test,fix,all known types,542,LTRH,B2,top3,1.0,-14.0,16.0
+test,fix,all known types,542,LTRH,B2,first,-11.0,-25.025,4.024999999999977
+test,fix,all known types,542,LTRH,B1,top3,55.0,28.0,82.02499999999998
+test,fix,all known types,542,LTRH,B1,first,22.0,2.0,44.0
+test,fix,all known types,542,LTRH,PRH,top3,22.0,7.0,36.02499999999998
+test,fix,all known types,542,LTRH,PRH,first,18.0,3.0,34.0
+test,fix,real fixes only,411,LTRH,B3,top3,-4.0,-17.0,9.0
+test,fix,real fixes only,411,LTRH,B3,first,-11.0,-24.0,2.0249999999999773
+test,fix,real fixes only,411,PRH,B3,top3,-23.0,-41.0,-5.0
+test,fix,real fixes only,411,PRH,B3,first,-26.0,-40.0,-13.0
+test,fix,real fixes only,411,LTRH,B2,top3,-3.0,-17.0,10.0
+test,fix,real fixes only,411,LTRH,B2,first,-14.0,-28.0,1.0
+test,fix,real fixes only,411,LTRH,B1,top3,29.0,3.0,54.02499999999998
+test,fix,real fixes only,411,LTRH,B1,first,14.0,-4.024999999999999,35.0
+test,fix,real fixes only,411,LTRH,PRH,top3,19.0,6.0,32.0
+test,fix,real fixes only,411,LTRH,PRH,first,15.0,2.0,29.0
+test,team,known team,722,LTRH,B3,top3,11.0,-4.0,26.024999999999977
+test,team,known team,722,LTRH,B3,first,13.0,-1.0,27.0
+test,team,known team,722,PRH,B3,top3,6.0,-10.024999999999999,21.024999999999977
+test,team,known team,722,PRH,B3,first,-12.0,-31.0,8.024999999999977
+test,team,known team,722,LTRH,B2,top3,11.0,-5.0,27.024999999999977
+test,team,known team,722,LTRH,B2,first,20.0,3.0,36.0
+test,team,known team,722,LTRH,B1,top3,264.0,232.0,296.025
+test,team,known team,722,LTRH,B1,first,270.0,233.0,308.025
+test,team,known team,722,LTRH,PRH,top3,5.0,-9.0,19.0
+test,team,known team,722,LTRH,PRH,first,25.0,8.0,42.0

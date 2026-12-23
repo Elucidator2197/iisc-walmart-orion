@@ -1,0 +1,110 @@
+##### make round0 DRY=1
+R0: screening: all weeks, 4 folds, dev
+  training weeks: all weeks before the fold
+  validation folds: all four (2026-W36, 2026-W37, 2026-W38, 2026-W39)
+  scale: dev for every setting; the finalists and the setting in use run again at full scale
+  time limit: none
+  steps: window and warning gap (every setting) -> stop if a different window or gap passes the switching rule -> learning curve -> reference reproduction (0.7832 within 0.006)
+  contests, in order (settings in the grid):
+    gap                grid    18
+    window             grid    34
+    learning_curve     grid    12
+##### make round1 K=8 DRY=1
+R1: screening: 8 most recent weeks, fold W38, dev
+  training weeks: 8 most recent weeks before the fold (after the purge)
+  validation folds: 2026-W38
+  scale: dev
+  time limit: none
+  contests, in order (settings in the grid -> entering this round):
+    metric_detectors   grid   790 ->   790  at full
+    log_detectors      grid   555 ->   555  at full
+    seq_detectors      grid   200 ->   200  at full
+    fusion             grid   588 ->   588  at dev
+    predictor          grid  2410 ->  2410  at dev
+    addons             grid    58 ->    58  at dev  (pairs of settings stay together: group)
+    extras             grid    21 ->    21  at full
+    label_classifier   grid  1110 ->  1110  at full
+    fix_classifier     grid  2363 ->  2363  at full
+    issue_type         grid     4 ->     4  at full
+    vectordb           grid    56 ->    56  at full
+    retrieval          grid    49 ->    49  at full
+    duplicates         grid   495 ->   495  at full  (no training rows: K does not apply)
+    kg                 grid   186 ->   186  at full
+  (a contest whose survivors file is missing is listed with '?': run `make screen` first)
+  settings in the grids of these contests: 8885; entering this round: 8885
+##### make round2 K=8 DRY=1
+R2: screening: 16 most recent weeks, folds W37, W39, dev
+  training weeks: 16 most recent weeks before the fold (after the purge)
+  validation folds: 2026-W37, 2026-W39
+  scale: dev
+  time limit: none
+  contests, in order (settings in the grid -> entering this round):
+    metric_detectors   grid   790 ->     ?  at full
+    log_detectors      grid   555 ->     ?  at full
+    seq_detectors      grid   200 ->     ?  at full
+    fusion             grid   588 ->     ?  at dev
+    predictor          grid  2410 ->     ?  at dev
+    addons             grid    58 ->     ?  at dev  (pairs of settings stay together: group)
+    extras             grid    21 ->     ?  at full
+    label_classifier   grid  1110 ->     ?  at full
+    fix_classifier     grid  2363 ->     ?  at full
+    issue_type         grid     4 ->     ?  at full
+    vectordb           grid    56 ->     ?  at full
+    retrieval          grid    49 ->     ?  at full
+    duplicates         grid   495 ->     ?  at full  (no training rows: K does not apply)
+    kg                 grid   186 ->     ?  at full
+  (a contest whose survivors file is missing is listed with '?': run `make screen1` first)
+  settings in the grids of these contests: 8885; entering this round: 0 (+ contests not yet known)
+##### make round3 DRY=1
+R3: selecting: all weeks, 4 folds, dev
+  training weeks: all weeks before the fold
+  validation folds: all four (2026-W36, 2026-W37, 2026-W38, 2026-W39)
+  scale: dev
+  time limit: none
+  contests, in order (settings in the grid -> entering this round):
+    metric_detectors   grid   790 ->     ?  at full
+    log_detectors      grid   555 ->     ?  at full
+    seq_detectors      grid   200 ->     ?  at full
+    fusion             grid   588 ->     ?  at dev
+    predictor          grid  2410 ->     ?  at dev
+    addons             grid    58 ->     ?  at dev  (pairs of settings stay together: group)
+    a_plus_b           grid    26 ->     ?  at dev  (settings built from B's winner and finalists at run time: part 1 score sets, part 2 finalists)
+    extras             grid    21 ->     ?  at full
+    label_classifier   grid  1110 ->     ?  at full
+    fix_classifier     grid  2363 ->     ?  at full
+    issue_type         grid     4 ->     ?  at full
+    vectordb           grid    56 ->     ?  at full
+    retrieval          grid    49 ->     ?  at full
+    duplicates         grid   495 ->     ?  at full  (no training rows: K does not apply)
+    kg                 grid   186 ->     ?  at full
+  (a contest whose survivors file is missing is listed with '?': run `make screen2` first)
+  not in R3, run in R4: calibration, lists, macs, ticket_triage, variants (their inputs, the predictor's full-scale winner, exist only after R4)
+  settings in the grids of these contests: 8911; entering this round: 0 (+ contests not yet known)
+##### make round4 DRY=1
+R4: selecting: all weeks, 4 folds, full
+  training weeks: all weeks before the fold
+  validation folds: all four (2026-W36, 2026-W37, 2026-W38, 2026-W39)
+  scale: full
+  time limit: none
+  contests, in order (settings in the grid -> entering this round):
+    metric_detectors   grid   790 ->     ?  at full
+    log_detectors      grid   555 ->     ?  at full
+    seq_detectors      grid   200 ->     ?  at full
+    fusion             grid   588 ->     ?  at full
+    predictor          grid  2410 ->     ?  at full
+    addons             grid    58 ->     ?  at full  (pairs of settings stay together: group)
+    a_plus_b           grid    26 ->     ?  at full  (settings built from B's winner and finalists at run time: part 1 score sets, part 2 finalists)
+    calibration        grid    41 ->     ?  at full
+    lists              grid    42 ->     ?  at full
+    macs               grid     3 ->     ?  at full
+    extras             grid    21 ->     ?  at full
+    label_classifier   grid  1110 ->     ?  at full
+    fix_classifier     grid  2363 ->     ?  at full
+    issue_type         grid     4 ->     ?  at full
+    vectordb           grid    56 ->     ?  at full
+    retrieval          grid    49 ->     ?  at full
+    duplicates         grid   495 ->     ?  at full  (no training rows: K does not apply)
+    kg                 grid   186 ->     ?  at full
+    ticket_triage      grid    16 ->     ?  at full
+    variants           grid     3 ->     ?  at full
+  settings in the grids of these contests: 9016; entering this round: 0 (+ contests not yet known)

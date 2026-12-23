@@ -1,0 +1,7 @@
+table,pull,kind,rows,text_rows,pcs,first_day,last_day
+system_events_daily_log,backfill_extra,text,68268081,68268081,11841,2026-07-27,2026-10-07
+system_events_daily_log,new_pcs,text,12070343,12070343,2118,2026-07-25,2026-10-21
+system_events_daily_log,oct_extend,text,58319510,58319510,22289,2026-10-08,2026-10-21
+system_events_daily_log,option_a,text,131696725,131696725,12734,2026-07-27,2026-10-09
+system_events_daily_log,sep_incident_pull,text,16846532,15902427,2040,2026-07-27,2026-09-13
+system_events_daily_log,text_pcs,text,3459631,3459631,896,2026-07-25,2026-10-21

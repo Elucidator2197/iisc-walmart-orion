@@ -1,0 +1,25 @@
+block,issue,tickets_with_a_class,top_class,top_class_share_pct,tickets_all_incl_unresolved_other,top_class_share_incl_other_pct,top_incl_other
+train + validation (30 May - 11 Sep),Slow,1668,User guidance / no fault,19.124700239808153,2771,39.805124503789244,Unresolved / other
+train + validation (30 May - 11 Sep),Freezing,174,Restart / power cycle,25.28735632183908,398,56.28140703517588,Unresolved / other
+train + validation (30 May - 11 Sep),Crash,204,User guidance / no fault,34.80392156862745,353,42.20963172804532,Unresolved / other
+train + validation (30 May - 11 Sep),Boot,270,Hardware replaced / repaired,34.074074074074076,451,40.133037694013304,Unresolved / other
+train + validation (30 May - 11 Sep),Disk,109,Disk cleanup,29.357798165137616,620,82.41935483870968,Unresolved / other
+train + validation (30 May - 11 Sep),Driver,812,Known problem / workaround,23.76847290640394,1123,27.69367764915405,Unresolved / other
+train + validation (30 May - 11 Sep),Wi-Fi,236,User guidance / no fault,32.6271186440678,359,34.26183844011142,Unresolved / other
+train + validation (30 May - 11 Sep),Battery,82,Hardware replaced / repaired,79.26829268292683,115,56.52173913043478,Hardware replaced / repaired
+training,Slow,1294,User guidance / no fault,17.23338485316847,2129,39.22029121653358,Unresolved / other
+training,Freezing,127,Restart / power cycle,29.921259842519685,260,51.15384615384615,Unresolved / other
+training,Crash,150,User guidance / no fault,36.666666666666664,263,42.965779467680605,Unresolved / other
+training,Boot,183,Hardware replaced / repaired,31.693989071038253,311,41.157556270096464,Unresolved / other
+training,Disk,75,Disk cleanup,25.333333333333332,451,83.37028824833703,Unresolved / other
+training,Driver,674,Known problem / workaround,26.26112759643917,910,25.934065934065934,Unresolved / other
+training,Wi-Fi,190,User guidance / no fault,32.63157894736842,278,31.654676258992804,Unresolved / other
+training,Battery,61,Hardware replaced / repaired,77.04918032786885,84,55.95238095238095,Hardware replaced / repaired
+validation,Slow,374,User guidance / no fault,25.668449197860962,642,41.74454828660436,Unresolved / other
+validation,Freezing,47,User guidance / no fault,29.78723404255319,138,65.94202898550725,Unresolved / other
+validation,Crash,54,User guidance / no fault,29.62962962962963,90,40.0,Unresolved / other
+validation,Boot,87,Hardware replaced / repaired,39.08045977011494,140,37.857142857142854,Unresolved / other
+validation,Disk,34,Disk cleanup,38.23529411764706,169,79.88165680473372,Unresolved / other
+validation,Driver,138,User guidance / no fault,47.10144927536232,213,35.2112676056338,Unresolved / other
+validation,Wi-Fi,46,User guidance / no fault,32.608695652173914,81,43.20987654320987,Unresolved / other
+validation,Battery,21,Hardware replaced / repaired,85.71428571428571,31,58.064516129032256,Hardware replaced / repaired

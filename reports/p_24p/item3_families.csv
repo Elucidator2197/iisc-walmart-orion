@@ -1,0 +1,13 @@
+family,label,reading_columns,change_series,tables,total_incl_changes
+cpu_kernel,CPU and kernel,5,0,3,5
+memory,Memory,4,0,3,4
+disk_space,Disk space,4,0,3,4
+disk_health,Disk health,6,0,3,6
+restarts_uptime,Restarts and uptime,8,0,3,8
+app_crash_perf,App crashes and app performance,17,1,5,18
+orion_winlog,Orion events and Windows system log,40,0,4,40
+battery,Battery,2,0,1,2
+network,"Network (adapters, DHCP, Wi-Fi)",28,0,5,28
+drivers,Driver errors and driver changes,10,1,1,11
+gpu,Graphics card,12,0,1,12
+top_processes,Top processes,11,0,1,11

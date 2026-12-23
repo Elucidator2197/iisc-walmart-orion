@@ -1,0 +1,26 @@
+event_category,lines,pcs,share_of_sample_pcs
+Process Network Latency,13015263,4179,0.9416403785488959
+[no results],2993057,4356,0.9815232086525462
+App Crash,1463435,3945,0.8889139251915277
+Memory,1179209,1589,0.3580441640378549
+WiFi Signal,421027,1790,0.4033348355114917
+Network Outage,283007,3857,0.8690851735015773
+CPU,221059,1632,0.36773321315908064
+Disk Capacity,136519,374,0.08427219468228932
+Disk Latency,39850,311,0.07007661108607481
+"Exception calling ""Start"" with ""0"" argument(s): ""The system cannot find the file specified""",34777,59,0.013294276701216764
+Performance-Error: Performance-Error: TaniumTsdb is not enabled.,28966,180,0.040558810274898605
+Boot Time,19784,2012,0.4533573681838666
+"Excepción al llamar a ""Start"" con los argumentos ""0"": ""El sistema no puede encontrar el archivo especificado""",13664,19,0.004281207751239297
+Performance-Error: Performance-Error: Did not receive response in time,9302,1606,0.3618747183415953
+C:\Program Files (x86)\Tanium\Tanium Client\python312\TPython.exe: can't open file 'C:\\Program Files (x86)\\Tanium\\Tanium Client\\Tools\\Performance\\py\\performance\\sensors\\event_details_sensor_main.py': [Errno 2] No such file or directory,5723,77,0.017350157728706624
+Logon Time,5666,798,0.17981072555205047
+Performance-Error: Performance-Error: TaniumTsdb is not running.,3318,240,0.054078413699864804
+"    File ""<string>"", line 1, in <module>",2297,5,0.0011266336187471834
+  Traceback (most recent call last):,2297,5,0.0011266336187471834
+Remainder of file ignored,2297,5,0.0011266336187471834
+"    File ""<frozen site>"", line 206, in addpackage",2297,5,0.0011266336187471834
+Error processing line 2 of C:\Program Files (x86)\Tanium\Tanium Client\python312\Lib\site-packages\zzz_0_tanium_base.pth:,2297,5,0.0011266336187471834
+"    File ""C:\Program Files (x86)\Tanium\Tanium Client\python312\Lib\site-packages\tanium_base\__init__.py"", line 40, in <module>",2296,4,0.0009013068949977468
+      from tanium.sensor import _sensorize,2295,4,0.0009013068949977468
+System Crash,1938,401,0.09035601622352411

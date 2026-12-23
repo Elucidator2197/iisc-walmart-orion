@@ -1,0 +1,18 @@
+key_path,occurrences,types,array_length_min_max,id_like_name
+<root>,1,object:1,,False
+B_new_pcs,1,int:1,,False
+B_pc_days,1,int:1,,True
+C_candidate_tokens,1,int:1,,False
+C_found_in_orion_total,1,int:1,,False
+C_pc_days,1,int:1,,True
+C_text_named_already_in_store,1,int:1,,False
+C_text_named_in_orion_not_in_store,1,int:1,,False
+link_kinds,1,object:1,,False
+link_kinds.full name,1,int:1,,False
+link_kinds.serial,1,int:1,,True
+link_kinds.short name,1,int:1,,False
+pcs_in_store_already,1,int:1,,False
+pcs_linked_total,1,int:1,,False
+store_pcs_A,1,int:1,,False
+tickets_item3,1,int:1,,False
+tickets_item3_linked_by_rule,1,int:1,,False

@@ -1,0 +1,37 @@
+os_class,log_name,level,n_rows,devices_approx
+both,Microsoft-Windows-Kernel-PnP/Device Management,Information,2818,29
+both,Not Collected,Not Collected,1844,29
+both,System,Information,905,29
+both,System,Warning,516,25
+both,System,Error,86,23
+both,System,Critical,12,6
+both,system,Warning,2,2
+no device row,Not Collected,Not Collected,2182,37
+no device row,System,Information,214,21
+no device row,Microsoft-Windows-Kernel-PnP/Device Management,Information,159,7
+no device row,System,Warning,105,6
+no device row,Microsoft-Windows-Storage-ClassPnP/Operational,Error,93,9
+no device row,Microsoft-Windows-Kernel-PnP/Device Management,Error,42,8
+no device row,System,Error,22,4
+no device row,System,Critical,20,8
+other,Microsoft-Windows-Storage-ClassPnP/Operational,Error,8520,2
+other,Not Collected,Not Collected,718,13
+other,System,Error,190,8
+other,System,Information,184,12
+other,Microsoft-Windows-Kernel-PnP/Device Management,Information,179,3
+other,Microsoft-Windows-Kernel-PnP/Device Management,Error,45,9
+other,System,Warning,29,3
+other,System,Critical,10,4
+windows,Microsoft-Windows-Storage-ClassPnP/Operational,Error,240456621,25794
+windows,Microsoft-Windows-Kernel-PnP/Device Management,Information,31941024,295162
+windows,Not Collected,Not Collected,22153422,340069
+windows,System,Information,10193745,335731
+windows,System,Warning,7173764,199953
+windows,System,Error,3003936,186120
+windows,system,Warning,849426,8583
+windows,Microsoft-Windows-Kernel-PnP/Device Management,Error,187708,35715
+windows,System,Critical,115669,59080
+windows,Not Collected,Information,2936,226
+windows,No Results,No Results,330,42
+windows,system,Error,40,2
+windows,Not Collected,Warning,36,3

@@ -1,0 +1,16 @@
+population,measure,model_A,of,pct,note
+"(a) validation W32-W36, scored PCs",PC-Saturdays scored,3869,1446092,0.2675486760178467,"5 Saturdays, 8 Aug - 5 Sep"
+"(a) validation W32-W36, scored PCs",distinct PCs scored on at least one Saturday,802,299172,0.268073215407859,
+"(a) validation W32-W36, scored PCs","eight-issue tickets (21-R base: scorable, Sun..Sat, cut 11 Sep)",171,1346,12.704309063893016,
+"(a) validation W32-W36, scored PCs",Driver reinstall tickets (tickets carrying the issue),87,234,37.17948717948718,
+"(a) validation W32-W36, scored PCs",Driver reinstall tickets (first issue Driver),80,225,35.55555555555556,
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)",PC-Saturdays scored,7556,2873084,0.26299265875971606,"frame eligibility: 7+ days of readings, registry population; same rule as the validation fleet"
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)",distinct PCs scored on at least one Saturday,776,306853,0.25288982020706985,
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)","eight-issue tickets, PC scored that Saturday",323,3570,9.047619047619047,Sat..Fri windows (the training label window)
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)","Driver reinstall tickets (carrying), PC scored",171,883,19.365798414496037,
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)","eight-issue tickets, any PC",326,4686,6.95689287238583,includes PCs that were not scored
+"(b) training W22-W31, scored PCs (eligible PC-Saturdays)","Driver reinstall tickets (carrying), any PC",172,969,17.750257997936018,
+"(c) weeks 1-15 (W22-W36), any PC (population of 21-Q item 8)",Driver reinstall tickets (carrying),261,1229,21.236777868185516,"Sat..Fri windows, tickets opened before 12 Sep"
+"(c) weeks 1-15 (W22-W36), any PC (population of 21-Q item 8)",eight-issue tickets,501,6484,7.7267119062307215,
+"(c) weeks 1-15 (W22-W36), any PC (population of 21-Q item 8)","share of the PC universe (first-round PCs of the direct scoring, universe.parquet)",1394,358733,0.3885898425848751,21-Q item 8 'share_of_fleet_pcs' = 0.389%
+"(c) weeks 1-15 (W22-W36), any PC (population of 21-Q item 8)","share of all rows of the device registry (pcs.parquet), for reference",1394,439223,0.3173786436502642,

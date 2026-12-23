@@ -1,0 +1,16 @@
+week,saturday,block,driver_tickets,distinct_pcs,driver_first_issue_only,all_8_issue_tickets_that_week,top1_model,top1_model_tickets,top2_model,top2_model_tickets,top3_model,top3_model_tickets,on_overall_top_model,share_on_overall_top_model_pct,share_on_top_model_of_that_week_pct
+1,2026-05-30,train,34,33,27,388,OptiPlex SFF 7020,12,Dell Pro Tower Plus QBT1250,6,Latitude 7450,2,6,17.647058823529413,35.294117647058826
+2,2026-06-06,train,47,44,40,458,OptiPlex SFF 7020,8,ThinkPad P1 Gen 8,7,Latitude 7450,6,2,4.25531914893617,17.02127659574468
+3,2026-06-13,train,144,136,137,539,Latitude 7450,25,(no model recorded),20,Latitude 7440,15,5,3.4722222222222223,17.36111111111111
+4,2026-06-20,train,257,244,245,679,Latitude 7420,53,Latitude 7450,26,Latitude 7440,24,4,1.556420233463035,20.622568093385215
+5,2026-06-27,train,81,79,75,367,Latitude 7420,21,ThinkPad T14s Gen 6,9,ThinkPad P1 Gen 8,7,6,7.407407407407407,25.925925925925927
+6,2026-07-04,train,61,58,56,459,OptiPlex SFF 7020,7,ThinkPad T14s Gen 6,7,Latitude 7420,6,6,9.836065573770492,11.475409836065573
+7,2026-07-11,train,74,71,67,473,Dell Pro Tower Plus QBT1250,16,OptiPlex SFF 7020,9,Latitude 7450,8,16,21.62162162162162,21.62162162162162
+8,2026-07-18,train,77,74,71,441,Dell Pro Tower Plus QBT1250,20,OptiPlex SFF 7020,11,ThinkPad P1 Gen 8,9,20,25.974025974025974,25.974025974025974
+9,2026-07-25,train,138,134,136,465,Dell Pro Tower Plus QBT1250,79,OptiPlex SFF 7020,12,ThinkPad T14s Gen 6,9,79,57.2463768115942,57.2463768115942
+10,2026-08-01,train,56,53,56,417,Dell Pro Tower Plus QBT1250,28,OptiPlex SFF 7020,7,ThinkPad P1 Gen 7,3,28,50.0,50.0
+11,2026-08-08,validation,39,34,37,378,OptiPlex SFF 7020,9,Latitude 7440,6,Latitude 7450,4,3,7.6923076923076925,23.076923076923077
+12,2026-08-15,validation,60,54,60,385,Dell Pro Tower Plus QBT1250,29,OptiPlex SFF 7020,11,ThinkPad T14s Gen 6,5,29,48.333333333333336,48.333333333333336
+13,2026-08-22,validation,46,44,41,331,Dell Pro Tower Plus QBT1250,16,ThinkPad P1 Gen 8,9,ThinkPad T14s Gen 6,6,16,34.78260869565217,34.78260869565217
+14,2026-08-29,validation,75,69,74,382,Dell Pro Tower Plus QBT1250,38,OptiPlex Tower Plus 7010,8,ThinkPad T14s Gen 6,6,38,50.666666666666664,50.666666666666664
+15,2026-09-05,validation,40,38,39,322,ThinkPad T14s Gen 6,6,ThinkPad P1 Gen 7,6,OptiPlex SFF 7020,6,3,7.5,15.0

@@ -1,0 +1,112 @@
+{
+ "id": "data__raw__orion__gpu_daily.jsonl_gz",
+ "rows": 57004251,
+ "profiled_rows": 2857705,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 17,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-04-16 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 28,
+   "weeks_with_rows": 28,
+   "missing_weeks": [],
+   "rows_parsed": 57004251,
+   "rows_nonnull": 57004251,
+   "unparsed": null,
+   "min_rows_week": 1190610,
+   "median_rows_week": 2085998,
+   "max_rows_week": 2130696,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) (all 2,857,705 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 2857705,
+   "distinct": 19099,
+   "surplus": 2838606,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 2857705,
+   "distinct": 2857705,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 2857705,
+   "distinct": 19099,
+   "surplus": 2838606,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 2857705,
+   "distinct": 2857705,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "d3_gpu_disk",
+   "rows": 57004251,
+   "files": 28,
+   "first": "2026-04-16 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 381241
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 57004251
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`avg_utilization_max`: max 1.827e+13 is above 100 in a percentage-named column",
+  "`avg_utilization_mean`: max 1.827e+13 is above 100 in a percentage-named column",
+  "`min_utilization_max`: max 4.546e+04 is above 100 in a percentage-named column",
+  "`min_utilization_mean`: max 4.546e+04 is above 100 in a percentage-named column",
+  "`max_utilization_max`: max 1.834e+14 is above 100 in a percentage-named column",
+  "`max_utilization_mean`: max 1.834e+14 is above 100 in a percentage-named column",
+  "`computer_name` and `host` are identical in every row"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "gpu_name"
+ ],
+ "seconds": 30.3
+}

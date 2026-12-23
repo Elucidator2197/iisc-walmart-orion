@@ -1,0 +1,116 @@
+{
+ "id": "data__incoming__fleet_names__apps_snapshots.parquet",
+ "rows": 146612119,
+ "profiled_rows": 7356825,
+ "sample": "PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 4,
+ "primary_date": "snap_date",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "name",
+  "version"
+ ],
+ "date_summary": {
+  "snap_date": {
+   "error": "OutOfMemoryException: Out of Memory Error: failed to offload data block of size 128.0 KiB (2.3 GiB/2.3 GiB used).\nThis limit was set by the 'max_temp_directory_size' setting.\nBy default, this setting utilizes the available disk space on the drive where the 'temp_directory' is located.\nYou can adjust this setting, by using (for example) PRAGMA max_temp_directory_size='10GiB'\n\nPossible solutions:\n* Reducing the number of"
+  }
+ },
+ "one_row": "one row per host + snap_date (day) + name (all 7,356,825 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 7356825,
+   "distinct": 18047,
+   "surplus": 7338778,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + snap_date (day)",
+   "rows_tested": 7356825,
+   "distinct": 52123,
+   "surplus": 7304702,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "name",
+   "rows_tested": 7356825,
+   "distinct": 4808,
+   "surplus": 7352017,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "name + snap_date (day)",
+   "rows_tested": 7356825,
+   "distinct": 14198,
+   "surplus": 7342627,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "version",
+   "rows_tested": 7356825,
+   "distinct": 8548,
+   "surplus": 7348277,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "version + snap_date (day)",
+   "rows_tested": 7356825,
+   "distinct": 22955,
+   "surplus": 7333870,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + snap_date (day) + name",
+   "rows_tested": 7356825,
+   "distinct": 7356825,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + snap_date (day) + version",
+   "rows_tested": 7356825,
+   "distinct": 5321264,
+   "surplus": 2035561,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "host + snap_date (day)",
+  "groups_with_dups": 52123,
+  "surplus_rows": 7304702,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 52123,
+  "groups_identical_copies": 0
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`version`: 1.5% blank strings (not null)",
+  "date column `snap_date`: could not be summarised: OutOfMemoryException: Out of Memory Error: failed to offload data block of size 128.0 KiB (2.3 GiB/2.3 GiB used).\nThis limit was set by the 'max_temp_directory_size' setting.\nBy default, this setting utilizes the available disk space on the drive where the 'temp_directory' is located.\nYou can adjust this setting, by using (for example) PRAGMA max_temp_directory_size='10GiB'\n\nPossible solutions:\n* Reducing the number of"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "host",
+  "name",
+  "version"
+ ],
+ "seconds": 19.6
+}

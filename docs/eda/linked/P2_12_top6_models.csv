@@ -1,0 +1,61 @@
+group,column,value,tickets,pcs
+Password / account access,model,"Mac16,7",5355,3270
+Password / account access,model,"VMware7,1",5205,3187
+Password / account access,model,"Mac15,7",4150,2441
+Password / account access,model,ThinkPad T14s Gen 6,3070,2047
+Password / account access,model,Latitude 7450,2720,1933
+Password / account access,chassis_type,Notebook,16934,11754
+Password / account access,chassis_type,Virtual,6050,3896
+Password / account access,chassis_type,"Mac16,7",5440,3329
+Password / account access,chassis_type,"Mac15,7",4283,2530
+Password / account access,chassis_type,Desktop,2629,2060
+Software / application,model,"Mac16,7",1515,1250
+Software / application,model,OptiPlex SFF 7020,1508,1168
+Software / application,model,OptiPlex 3080,1436,1237
+Software / application,model,Dell Pro Slim Plus QBS1250,1312,1008
+Software / application,model,"Mac15,7",1295,915
+Software / application,chassis_type,Desktop,10297,8317
+Software / application,chassis_type,Notebook,7881,6474
+Software / application,chassis_type,"Mac16,7",1533,1268
+Software / application,chassis_type,"Mac15,7",1321,939
+Software / application,chassis_type,"Mac16,12",836,606
+"Other hardware (replacement, maintenance)",model,"Mac15,7",3199,362
+"Other hardware (replacement, maintenance)",model,OptiPlex 3080,1202,1101
+"Other hardware (replacement, maintenance)",model,OptiPlex 3050,881,812
+"Other hardware (replacement, maintenance)",model,Latitude 7450,795,722
+"Other hardware (replacement, maintenance)",model,Precision 5820 Tower,710,629
+"Other hardware (replacement, maintenance)",chassis_type,Desktop,9888,8730
+"Other hardware (replacement, maintenance)",chassis_type,Notebook,5694,5015
+"Other hardware (replacement, maintenance)",chassis_type,"Mac15,7",3377,382
+"Other hardware (replacement, maintenance)",chassis_type,"Mac16,7",555,499
+"Other hardware (replacement, maintenance)",chassis_type,Mini PC,546,416
+Printers and store peripherals,model,OptiPlex SFF 7020,1618,1185
+Printers and store peripherals,model,OptiPlex 3080,1485,1167
+Printers and store peripherals,model,OptiPlex 3050,925,743
+Printers and store peripherals,model,"Mac15,7",671,37
+Printers and store peripherals,model,Dell Pro Slim Plus QBS1250,670,492
+Printers and store peripherals,chassis_type,Desktop,8546,6495
+Printers and store peripherals,chassis_type,Notebook,832,789
+Printers and store peripherals,chassis_type,"Mac15,7",711,39
+Printers and store peripherals,chassis_type,"Mac16,7",101,94
+Printers and store peripherals,chassis_type,"Mac16,12",69,67
+VPN / VDI remote access,model,"VMware7,1",2834,1962
+VPN / VDI remote access,model,Azure Virtual Machine,844,688
+VPN / VDI remote access,model,"Mac16,7",444,404
+VPN / VDI remote access,model,"Mac15,7",286,266
+VPN / VDI remote access,model,ThinkPad T14s Gen 6,271,252
+VPN / VDI remote access,chassis_type,Virtual,3690,2662
+VPN / VDI remote access,chassis_type,Notebook,1714,1532
+VPN / VDI remote access,chassis_type,"Mac16,7",454,413
+VPN / VDI remote access,chassis_type,"Mac15,7",294,274
+VPN / VDI remote access,chassis_type,"Mac16,12",187,173
+Network connectivity,model,"Mac16,7",633,549
+Network connectivity,model,"Mac15,7",469,403
+Network connectivity,model,OptiPlex 3080,441,383
+Network connectivity,model,OptiPlex SFF 7020,299,259
+Network connectivity,model,Precision 5820 Tower,290,249
+Network connectivity,chassis_type,Desktop,3390,2901
+Network connectivity,chassis_type,Notebook,1143,1055
+Network connectivity,chassis_type,"Mac16,7",642,558
+Network connectivity,chassis_type,"Mac15,7",471,405
+Network connectivity,chassis_type,"Mac16,12",181,115

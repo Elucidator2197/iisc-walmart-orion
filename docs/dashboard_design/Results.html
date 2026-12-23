@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How well it works</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1D4ED8}a:hover{color:#1E40AF}
+</style>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #F5F8FC; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; min-height: 64px">
+  <div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: #0B2545">
+    <span style="width: 30px; height: 30px; border-radius: 8px; background: #1D4ED8; display: flex; align-items: center; justify-content: center">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+    </span>
+    Orion Early Warning
+  </div>
+  <nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 24px; flex: 1 1 auto">
+<a href="Main.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">This week's alerts</a>
+<a href="PC.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">One PC</a>
+<a href="Fleet.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">Fleet health</a>
+<a href="Results.html" style="color: #1D4ED8; font-weight: 600; border-bottom: 2px solid #1D4ED8; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">How well it works</a>
+  </nav>
+  <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569">Week
+    <select style="font: inherit; color: #0F172A; background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 9px 12px; min-height: 40px"><option>Sat [date] · alerts for the next 7 days</option></select>
+  </label>
+</header>
+<main style="max-width: 1376px; margin: 0 auto; padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
+  <div>
+    <h1 style="margin: 0; font-size: 26px; font-weight: 700; color: #0B2545">How well it works</h1>
+    <p style="margin: 6px 0 0; color: #475569; font-size: 15px; max-width: 820px">Measured on five validation weeks that no model was trained on. The test weeks are scored once, with the frozen design.</p>
+  </div>
+  <p style="margin: 0; font-size: 12px; color: #475569; background: #EFF4FF; border: 1px solid #DBE7FE; padding: 6px 10px; border-radius: 8px">Validation weeks · tickets of the eight issues</p>
+</div>
+<section aria-label="Key numbers" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+  <div style="background: #1D4ED8; border: 1px solid #1D4ED8; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #DCE6FF; font-weight: 500">Right issue in top 3</span>
+    <span style="font-size: 30px; font-weight: 700; color: #FFFFFF; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">85%</span>
+    <span style="font-size: 12px; color: #DCE6FF">1,158 of 1,359 tickets</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Tickets predicted, 1% list</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">18.6%</span>
+    <span style="font-size: 12px; color: #475569">210 of 1,127 · 19× random</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Median warning</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">3–4 days</span>
+    <span style="font-size: 12px; color: #475569">before the ticket is raised</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Right fix in top 3</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">54%</span>
+    <span style="font-size: 12px; color: #475569">learned ranker with the graph</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Right team first, at triage</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">82.8%</span>
+    <span style="font-size: 12px; color: #475569">from 55.9% at the alert</span>
+  </div>
+</section>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<section aria-label="List size" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Tickets predicted ahead, by list size</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Share of all tickets · count · times better than a random list</p></div>
+  <div style="display: grid; grid-template-columns: 84px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Top 0.1%</span>
+  <div style="height: 14px; background: #EFF4FF; border-radius: 4px"><div style="width: 15%; height: 14px; background: #93B4F5; border-radius: 4px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; font-weight: 400">4.7% · 53 · 47×</span>
+</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Top 0.25%</span>
+  <div style="height: 14px; background: #EFF4FF; border-radius: 4px"><div style="width: 28%; height: 14px; background: #93B4F5; border-radius: 4px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; font-weight: 400">8.8% · 99 · 35×</span>
+</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 600">Top 1%</span>
+  <div style="height: 14px; background: #EFF4FF; border-radius: 4px"><div style="width: 58%; height: 14px; background: #1D4ED8; border-radius: 4px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; font-weight: 600">18.6% · 210 · 19×</span>
+</div>
+<div style="display: grid; grid-template-columns: 84px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Top 5%</span>
+  <div style="height: 14px; background: #EFF4FF; border-radius: 4px"><div style="width: 94%; height: 14px; background: #93B4F5; border-radius: 4px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; font-weight: 400">30.0% · 338 · 6×</span>
+</div>
+
+</section>
+<section aria-label="By issue" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Right issue in the top three, by issue</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Readings show the fault building up mainly for Disk and Driver</p></div>
+  <div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Slow</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 99%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">99% · 632 of 637</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Driver reinstall</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 90%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">90% · 202 of 225</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Disk space</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 84%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">84% · 139 of 166</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Freezing</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 74%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">74% · 75 of 101</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Crash</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 67%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">67% · 50 of 75</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Battery</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 57%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">57% · 12 of 21</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Boot / power</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 48%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">48% · 37 of 77</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 128px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Wi-Fi</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 19%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">19% · 11 of 57</span>
+</div>
+
+</section>
+<section aria-label="Fix and team" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Right fix and team in the top three</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Each stage adds to the one before</p></div>
+  <div style="display: flex; flex-direction: column; gap: 6px; padding: 8px 0">
+  <span style="font-size: 13px; font-weight: 600">Most common fix (B1)</span>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Fix</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 36.5%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">36.5%</span></div>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Team</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 46.3%; height: 10px; background: #93B4F5; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">46.3%</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 8px 0">
+  <span style="font-size: 13px; font-weight: 600">Ranker with graph</span>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Fix</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 54.0%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">54.0%</span></div>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Team</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 75.3%; height: 10px; background: #93B4F5; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">75.3%</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 8px 0">
+  <span style="font-size: 13px; font-weight: 600">Triage, opening text</span>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Fix</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 82.0%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">82.0%</span></div>
+  <div style="display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; gap: 10px; align-items: center; font-size: 12px; color: #475569"><span>Team</span><div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 91.9%; height: 10px; background: #93B4F5; border-radius: 5px"></div></div><span style="font-variant-numeric: tabular-nums; color: #0F172A; font-weight: 600">91.9%</span></div>
+</div>
+
+</section>
+<section aria-label="Direct against mixed" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Direct against mixed design</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Tickets, validation weeks</p></div>
+  <table style="width: 100%; border-collapse: collapse; font-size: 14px">
+    <thead><tr style="color: #475569; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em"><th style="text-align: left; padding: 6px 0; font-weight: 600">Measure</th><th style="text-align: right; padding: 6px 8px; font-weight: 600">Direct</th><th style="text-align: right; padding: 6px 0; font-weight: 600">Mixed</th></tr></thead>
+    <tbody><tr style="border-top: 1px solid #E2E8F0"><td style="padding: 10px 0">Right issue in top 3</td><td style="padding: 10px 8px; font-variant-numeric: tabular-nums; font-weight: 700; color: #1E40AF; text-align: right">1,158</td><td style="padding: 10px 0; font-variant-numeric: tabular-nums; text-align: right; color: #475569">1,139</td></tr><tr style="border-top: 1px solid #E2E8F0"><td style="padding: 10px 0">Predicted on the 1% list</td><td style="padding: 10px 8px; font-variant-numeric: tabular-nums; font-weight: 700; color: #1E40AF; text-align: right">210</td><td style="padding: 10px 0; font-variant-numeric: tabular-nums; text-align: right; color: #475569">188</td></tr><tr style="border-top: 1px solid #E2E8F0"><td style="padding: 10px 0">Predicted on the 5% list</td><td style="padding: 10px 8px; font-variant-numeric: tabular-nums; font-weight: 700; color: #1E40AF; text-align: right">338</td><td style="padding: 10px 0; font-variant-numeric: tabular-nums; text-align: right; color: #475569">309</td></tr><tr style="border-top: 1px solid #E2E8F0"><td style="padding: 10px 0">Right issue and right fix</td><td style="padding: 10px 8px; font-variant-numeric: tabular-nums; font-weight: 700; color: #1E40AF; text-align: right">317</td><td style="padding: 10px 0; font-variant-numeric: tabular-nums; text-align: right; color: #475569">307</td></tr></tbody>
+  </table>
+</section>
+<section aria-label="Hours" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; grid-column: span 2; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Support hours predicted ahead, per year</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">If the validation rate holds for 52 weeks</p></div>
+  <div style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 0; font-size: 14px"><span style="font-weight: 400">Top 0.25%</span><span style="font-variant-numeric: tabular-nums; font-weight: 700; color: #0B2545">13,100 h</span></div><div style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid #E2E8F0; font-size: 14px"><span style="font-weight: 600">Top 1%</span><span style="font-variant-numeric: tabular-nums; font-weight: 700; color: #1E40AF">44,700 h</span></div><div style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid #E2E8F0; font-size: 14px"><span style="font-weight: 400">Top 5%</span><span style="font-variant-numeric: tabular-nums; font-weight: 700; color: #0B2545">120,300 h</span></div>
+</section>
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+contrast,issue,group,measure,a_minus_b,lo,hi,scope
+A4 + hard-failure score minus direct A4,TOTAL,top3,tickets,-6.0,-16.0,3.0249999999999773,all tickets
+A4 + hard-failure score minus direct A4,TOTAL,top3,hours,-559.102777777778,-2843.9310972222224,1341.0145763888888,all tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top3,tickets,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top3,hours,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top3,tickets,-2.0,-5.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top3,hours,-968.1016666666668,-2767.0297222222225,0.0,all tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top3,tickets,0.0,-7.0,6.0,all tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top3,hours,393.1980555555555,-409.3390763888889,1583.1890486111113,all tickets
+A4 + hard-failure score minus direct A4,Boot / power,top3,tickets,1.0,-2.0,5.0,all tickets
+A4 + hard-failure score minus direct A4,Boot / power,top3,hours,-239.31694444444443,-719.9958333333333,1.436388888888889,all tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top3,tickets,-1.0,-3.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top3,hours,-46.437222222222225,-139.31166666666667,0.0,all tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top3,tickets,-4.0,-9.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top3,hours,310.1213888888889,-2.448284722222222,933.7497222222222,all tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top3,tickets,0.0,-3.0,3.0,all tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top3,hours,-8.566388888888888,-83.48499305555553,49.00527777777778,all tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top3,tickets,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top3,hours,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,TOTAL,top1,tickets,0.0,-17.0,17.0,all tickets
+A4 + hard-failure score minus direct A4,TOTAL,top1,hours,3316.6224999999977,-1266.9104791666666,7873.921993055558,all tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top1,tickets,1.0,-11.0,13.0,all tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top1,hours,423.8463888888889,-1739.6405138888888,2938.0764513888885,all tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top1,tickets,3.0,-2.0,8.0,all tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top1,hours,1267.9186111111112,-2028.9299166666665,4790.362652777778,all tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top1,tickets,3.0,0.0,7.0,all tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top1,hours,1409.2183333333332,0.0,3249.3106666666654,all tickets
+A4 + hard-failure score minus direct A4,Boot / power,top1,tickets,3.0,0.0,7.0,all tickets
+A4 + hard-failure score minus direct A4,Boot / power,top1,hours,92.91083333333334,0.0,277.54861111111114,all tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top1,tickets,-3.0,-7.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top1,hours,-8.924999999999999,-26.50111111111111,0.0,all tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top1,tickets,-7.0,-17.0,3.0,all tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top1,hours,131.65333333333336,-112.39149305555556,519.7810277777762,all tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets
+A4 + hard-failure score minus direct A4,TOTAL,top3,tickets,-6.0,-16.0,3.0249999999999773,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,TOTAL,top3,hours,-559.102777777778,-2843.9310972222224,1341.0145763888888,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top3,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top3,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top3,tickets,-2.0,-5.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top3,hours,-968.1016666666668,-2767.0297222222225,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top3,tickets,0.0,-7.0,6.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top3,hours,393.1980555555555,-409.3390763888889,1583.1890486111113,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Boot / power,top3,tickets,1.0,-2.0,5.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Boot / power,top3,hours,-239.31694444444443,-719.9958333333333,1.436388888888889,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top3,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top3,hours,-46.437222222222225,-139.31166666666667,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top3,tickets,-4.0,-9.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top3,hours,310.1213888888889,-2.448284722222222,933.7497222222222,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top3,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top3,hours,-8.566388888888888,-83.48499305555553,49.00527777777778,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top3,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top3,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,TOTAL,top1,tickets,-1.0,-18.0,15.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,TOTAL,top1,hours,2102.8402777777774,-1757.8914583333333,6091.0460486111115,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top1,tickets,1.0,-11.0,13.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Slow / unresponsive,top1,hours,423.8463888888889,-1739.6405138888888,2938.0764513888885,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top1,tickets,2.0,-2.0,7.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Freezing / hanging,top1,hours,54.13638888888891,-2646.2997847222223,2322.543652777777,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top1,tickets,3.0,0.0,7.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Crash / blue screen / restart,top1,hours,1409.2183333333332,0.0,3249.3106666666654,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Boot / power,top1,tickets,3.0,0.0,7.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Boot / power,top1,hours,92.91083333333334,0.0,277.54861111111114,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top1,tickets,-3.0,-7.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Disk space / storage,top1,hours,-8.924999999999999,-26.50111111111111,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top1,tickets,-7.0,-17.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Driver reinstall,top1,hours,131.65333333333336,-112.39149305555556,519.7810277777762,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 + hard-failure score minus direct A4,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets

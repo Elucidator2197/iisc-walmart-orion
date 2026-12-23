@@ -1,0 +1,26 @@
+column,kind,tickets,share_non_empty,non_empty_tickets,unit_of_median_mean,median,mean,n_pairs_vs_opened_to_resolved,pearson_vs_opened_to_resolved,spearman_vs_opened_to_resolved,pearson_vs_capped_hours,note
+work_notes: number of time-stamped entries,"derived from text (counts only, no text kept)",1787,0.8802462227196418,1573,entries,1.0,1.0044500953591862,1492,0.1496959056577424,0.09383077897727414,0.12611028735628685,"an activity trace, not time worked"
+work_notes: hours from first to last entry,derived from text,1787,0.8802462227196418,1573,hours,0.0,0.009537331355513174,1492,0.112244496820266,0.09383385876680632,0.10207840757747148,"span of activity, includes waiting time; 0 when there is one entry"
+work_notes: hours from opening to last entry,derived from text,1787,0.8802462227196418,1573,hours,0.7375,52.1162529137529,1492,0.900288994340142,0.8796533620234392,0.5526855588105924,
+u_mitigation_time,text / label,1787,0.0,0,not numeric,,,0,,,,
+business_impact,text / label,1787,0.0,0,not numeric,,,0,,,,
+business_service,text / label,1787,0.00783435926133184,14,not numeric,,,0,,,,
+cmdb_ci_business_app,text / label,1787,0.0,0,not numeric,,,0,,,,
+reopened_time,date-time,1787,0.019026301063234472,34,hours after opening,26.360833333333332,81.30379901960785,29,0.36599218188398247,0.5192118226600984,0.1069384486726121,
+u_business_impact_statement,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_function_last_worked,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_service_restored_time,number with unit,1787,0.006155567991046447,11,hours (converted),14.633333333333333,26.37121212121212,11,0.9788534645471242,0.3454545454545455,0.9788534645471242,
+u_time_to_engage,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_time_to_alert,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_time_to_confirm,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_time_to_mitigate,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_business_sign_off_poc,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_major_incident_completion_time,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_time_to_escalate,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_time_resolution_team_assembled,text / label,1787,0.0,0,not numeric,,,0,,,,
+u_workaround_provided_ind,text / label,1787,1.0,1787,not numeric,,,0,,,,
+u_workaround_provided_dtm,date-time,1787,0.003357582540570789,6,hours after opening,46.83097222222222,62.78018518518518,6,0.9999999988317836,1.0,0.9999999988317836,
+u_workaround,text / label,1787,0.003357582540570789,6,not numeric,,,0,,,,
+closed_at minus opened_at,alternative: elapsed time between two stamps,1787,0.7974258533855624,1425,hours,169.48777777777778,210.99387290448342,1401,0.9475125714629936,0.7466371447033303,0.6415269203930745,"calendar time of the ticket, not work"
+sys_updated_on minus opened_at (last update),alternative: elapsed time between two stamps,1787,1.0,1787,hours,169.07527777777779,180.95510647889074,1668,0.9094417659669772,0.642941265319498,0.5760008820843705,"calendar time of the ticket, not work"
+resolved_at minus opened_at (the hours definition used everywhere),reference,1787,0.9334079462786794,1668,hours (uncapped),1.1009722222222222,62.948975985877965,1668,1.0,1.0,0.7328821146031461,capped at 7 days in the measures

@@ -1,0 +1,19 @@
+target,method,link removed,tickets,change_vs_full_graph_points,lo,hi,tickets_change
+right fix,walk alone,PC -> unusual family,970,0.0,0.0,0.0,0
+right fix,saved ranker on the ablated walk (no refit),PC -> unusual family,970,-0.10309278350515465,-0.3269055966757564,0.0,-1
+right fix,walk alone,PC -> driver,970,-0.10309278350515465,-0.4841453917118283,0.22075664995792324,-1
+right fix,saved ranker on the ablated walk (no refit),PC -> driver,970,-0.30927835051546393,-1.0090817356205852,0.4637715176527754,-3
+right fix,walk alone,ticket -> hardware model,970,-5.051546391752577,-8.43926459175208,-1.759014359097201,-49
+right fix,saved ranker on the ablated walk (no refit),ticket -> hardware model,970,-2.9896907216494846,-5.198303960310364,-0.6899688149688152,-29
+right fix,walk alone,ticket -> fix history,970,-34.02061855670103,-38.35826120818793,-29.99948132780083,-330
+right fix,saved ranker on the ablated walk (no refit),ticket -> fix history,970,-23.195876288659793,-26.708090862184953,-20.142698810749952,-225
+right team,walk alone,PC -> unusual family,1305,0.15325670498084293,-0.08463771092213948,0.46548614892376483,2
+right team,saved ranker on the ablated walk (no refit),PC -> unusual family,1305,0.07662835249042146,0.0,0.2387017012177761,1
+right team,walk alone,PC -> driver,1305,-0.15325670498084293,-0.4834810636583401,0.1507387535829306,-2
+right team,saved ranker on the ablated walk (no refit),PC -> driver,1305,0.22988505747126436,-0.15375467311403707,0.6365122698976856,3
+right team,walk alone,ticket -> hardware model,1305,-14.636015325670499,-16.885382391945498,-12.285240745808036,-191
+right team,saved ranker on the ablated walk (no refit),ticket -> hardware model,1305,-6.81992337164751,-8.641217083657663,-4.973632866424929,-89
+right team,walk alone,ticket -> fix history,1305,0.22988505747126436,-0.2373464701283863,0.7206634172986015,3
+right team,saved ranker on the ablated walk (no refit),ticket -> fix history,1305,0.07662835249042146,-0.15789728959888533,0.3808218350439163,1
+right team,walk alone,ticket -> team,1305,-72.41379310344827,-74.83406737293178,-69.77994538246918,-945
+right team,saved ranker on the ablated walk (no refit),ticket -> team,1305,-42.06896551724138,-45.15128980973383,-38.89238284333532,-549

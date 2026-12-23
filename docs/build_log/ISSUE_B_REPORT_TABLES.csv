@@ -1,0 +1,1553 @@
+table,block,rule,issue,group,metric,value
+table1,train W22-W31,,TOTAL,,tickets,4686
+table1,train W22-W31,,TOTAL,,no resolved time,49
+table1,train W22-W31,,TOTAL,,scorable,3550
+table1,train W22-W31,,TOTAL,,not scorable: not a Windows registry PC,923
+table1,train W22-W31,,TOTAL,,not scorable: under 7 days of readings,213
+table1,train W22-W31,,TOTAL,,total hours,338571.7041666667
+table1,train W22-W31,,TOTAL,,median h per ticket,1.5186111111111111
+table1,train W22-W31,,TOTAL,,tickets open over 7 days,555
+table1,train W22-W31,,TOTAL,,hours of those,264195.3680555555
+table1,train W22-W31,,Slow / unresponsive,,tickets,2129
+table1,train W22-W31,,Slow / unresponsive,,no resolved time,14
+table1,train W22-W31,,Slow / unresponsive,,scorable,1629
+table1,train W22-W31,,Slow / unresponsive,,not scorable: not a Windows registry PC,426
+table1,train W22-W31,,Slow / unresponsive,,not scorable: under 7 days of readings,74
+table1,train W22-W31,,Slow / unresponsive,,total hours,156639.5913888889
+table1,train W22-W31,,Slow / unresponsive,,median h per ticket,1.1602777777777777
+table1,train W22-W31,,Slow / unresponsive,,tickets open over 7 days,278
+table1,train W22-W31,,Slow / unresponsive,,hours of those,124337.63777777777
+table1,train W22-W31,,Freezing / hanging,,tickets,260
+table1,train W22-W31,,Freezing / hanging,,no resolved time,2
+table1,train W22-W31,,Freezing / hanging,,scorable,128
+table1,train W22-W31,,Freezing / hanging,,not scorable: not a Windows registry PC,127
+table1,train W22-W31,,Freezing / hanging,,not scorable: under 7 days of readings,5
+table1,train W22-W31,,Freezing / hanging,,total hours,21912.673888888887
+table1,train W22-W31,,Freezing / hanging,,median h per ticket,0.9036111111111111
+table1,train W22-W31,,Freezing / hanging,,tickets open over 7 days,34
+table1,train W22-W31,,Freezing / hanging,,hours of those,19015.46944444444
+table1,train W22-W31,,Crash / blue screen / restart,,tickets,263
+table1,train W22-W31,,Crash / blue screen / restart,,no resolved time,7
+table1,train W22-W31,,Crash / blue screen / restart,,scorable,182
+table1,train W22-W31,,Crash / blue screen / restart,,not scorable: not a Windows registry PC,62
+table1,train W22-W31,,Crash / blue screen / restart,,not scorable: under 7 days of readings,19
+table1,train W22-W31,,Crash / blue screen / restart,,total hours,39604.19333333333
+table1,train W22-W31,,Crash / blue screen / restart,,median h per ticket,29.999027777777776
+table1,train W22-W31,,Crash / blue screen / restart,,tickets open over 7 days,64
+table1,train W22-W31,,Crash / blue screen / restart,,hours of those,32961.09472222222
+table1,train W22-W31,,Boot / power,,tickets,311
+table1,train W22-W31,,Boot / power,,no resolved time,10
+table1,train W22-W31,,Boot / power,,scorable,186
+table1,train W22-W31,,Boot / power,,not scorable: not a Windows registry PC,114
+table1,train W22-W31,,Boot / power,,not scorable: under 7 days of readings,11
+table1,train W22-W31,,Boot / power,,total hours,24681.721388888887
+table1,train W22-W31,,Boot / power,,median h per ticket,1.0966666666666667
+table1,train W22-W31,,Boot / power,,tickets open over 7 days,33
+table1,train W22-W31,,Boot / power,,hours of those,20813.588333333333
+table1,train W22-W31,,Disk space / storage,,tickets,451
+table1,train W22-W31,,Disk space / storage,,no resolved time,3
+table1,train W22-W31,,Disk space / storage,,scorable,363
+table1,train W22-W31,,Disk space / storage,,not scorable: not a Windows registry PC,81
+table1,train W22-W31,,Disk space / storage,,not scorable: under 7 days of readings,7
+table1,train W22-W31,,Disk space / storage,,total hours,25931.471388888887
+table1,train W22-W31,,Disk space / storage,,median h per ticket,6.099166666666667
+table1,train W22-W31,,Disk space / storage,,tickets open over 7 days,44
+table1,train W22-W31,,Disk space / storage,,hours of those,19066.197222222225
+table1,train W22-W31,,Driver reinstall,,tickets,910
+table1,train W22-W31,,Driver reinstall,,no resolved time,5
+table1,train W22-W31,,Driver reinstall,,scorable,815
+table1,train W22-W31,,Driver reinstall,,not scorable: not a Windows registry PC,12
+table1,train W22-W31,,Driver reinstall,,not scorable: under 7 days of readings,83
+table1,train W22-W31,,Driver reinstall,,total hours,45151.395277777774
+table1,train W22-W31,,Driver reinstall,,median h per ticket,0.8905555555555555
+table1,train W22-W31,,Driver reinstall,,tickets open over 7 days,63
+table1,train W22-W31,,Driver reinstall,,hours of those,32207.71638888889
+table1,train W22-W31,,Wi-Fi,,tickets,278
+table1,train W22-W31,,Wi-Fi,,no resolved time,7
+table1,train W22-W31,,Wi-Fi,,scorable,195
+table1,train W22-W31,,Wi-Fi,,not scorable: not a Windows registry PC,70
+table1,train W22-W31,,Wi-Fi,,not scorable: under 7 days of readings,13
+table1,train W22-W31,,Wi-Fi,,total hours,23640.350277777776
+table1,train W22-W31,,Wi-Fi,,median h per ticket,8.555277777777778
+table1,train W22-W31,,Wi-Fi,,tickets open over 7 days,38
+table1,train W22-W31,,Wi-Fi,,hours of those,15613.758888888891
+table1,train W22-W31,,Battery / charger,,tickets,84
+table1,train W22-W31,,Battery / charger,,no resolved time,1
+table1,train W22-W31,,Battery / charger,,scorable,52
+table1,train W22-W31,,Battery / charger,,not scorable: not a Windows registry PC,31
+table1,train W22-W31,,Battery / charger,,not scorable: under 7 days of readings,1
+table1,train W22-W31,,Battery / charger,,total hours,1010.3072222222223
+table1,train W22-W31,,Battery / charger,,median h per ticket,0.5666666666666667
+table1,train W22-W31,,Battery / charger,,tickets open over 7 days,1
+table1,train W22-W31,,Battery / charger,,hours of those,179.90527777777777
+table1,validation W32-W36,,TOTAL,,tickets,1787
+table1,validation W32-W36,,TOTAL,,no resolved time,119
+table1,validation W32-W36,,TOTAL,,scorable,1345
+table1,validation W32-W36,,TOTAL,,not scorable: not a Windows registry PC,369
+table1,validation W32-W36,,TOTAL,,not scorable: under 7 days of readings,73
+table1,validation W32-W36,,TOTAL,,total hours,104998.89194444445
+table1,validation W32-W36,,TOTAL,,median h per ticket,1.1009722222222222
+table1,validation W32-W36,,TOTAL,,tickets open over 7 days,190
+table1,validation W32-W36,,TOTAL,,hours of those,79134.79777777777
+table1,validation W32-W36,,Slow / unresponsive,,tickets,787
+table1,validation W32-W36,,Slow / unresponsive,,no resolved time,41
+table1,validation W32-W36,,Slow / unresponsive,,scorable,624
+table1,validation W32-W36,,Slow / unresponsive,,not scorable: not a Windows registry PC,135
+table1,validation W32-W36,,Slow / unresponsive,,not scorable: under 7 days of readings,28
+table1,validation W32-W36,,Slow / unresponsive,,total hours,32194.2075
+table1,validation W32-W36,,Slow / unresponsive,,median h per ticket,0.6791666666666667
+table1,validation W32-W36,,Slow / unresponsive,,tickets open over 7 days,62
+table1,validation W32-W36,,Slow / unresponsive,,hours of those,20862.42972222222
+table1,validation W32-W36,,Freezing / hanging,,tickets,155
+table1,validation W32-W36,,Freezing / hanging,,no resolved time,11
+table1,validation W32-W36,,Freezing / hanging,,scorable,102
+table1,validation W32-W36,,Freezing / hanging,,not scorable: not a Windows registry PC,52
+table1,validation W32-W36,,Freezing / hanging,,not scorable: under 7 days of readings,1
+table1,validation W32-W36,,Freezing / hanging,,total hours,27666.019444444442
+table1,validation W32-W36,,Freezing / hanging,,median h per ticket,19.70111111111111
+table1,validation W32-W36,,Freezing / hanging,,tickets open over 7 days,32
+table1,validation W32-W36,,Freezing / hanging,,hours of those,25264.409444444445
+table1,validation W32-W36,,Crash / blue screen / restart,,tickets,108
+table1,validation W32-W36,,Crash / blue screen / restart,,no resolved time,12
+table1,validation W32-W36,,Crash / blue screen / restart,,scorable,74
+table1,validation W32-W36,,Crash / blue screen / restart,,not scorable: not a Windows registry PC,27
+table1,validation W32-W36,,Crash / blue screen / restart,,not scorable: under 7 days of readings,7
+table1,validation W32-W36,,Crash / blue screen / restart,,total hours,16574.714722222223
+table1,validation W32-W36,,Crash / blue screen / restart,,median h per ticket,56.90722222222222
+table1,validation W32-W36,,Crash / blue screen / restart,,tickets open over 7 days,37
+table1,validation W32-W36,,Crash / blue screen / restart,,hours of those,14921.228333333333
+table1,validation W32-W36,,Boot / power,,tickets,160
+table1,validation W32-W36,,Boot / power,,no resolved time,16
+table1,validation W32-W36,,Boot / power,,scorable,78
+table1,validation W32-W36,,Boot / power,,not scorable: not a Windows registry PC,78
+table1,validation W32-W36,,Boot / power,,not scorable: under 7 days of readings,4
+table1,validation W32-W36,,Boot / power,,total hours,7945.005555555556
+table1,validation W32-W36,,Boot / power,,median h per ticket,1.8923611111111112
+table1,validation W32-W36,,Boot / power,,tickets open over 7 days,13
+table1,validation W32-W36,,Boot / power,,hours of those,4829.275
+table1,validation W32-W36,,Disk space / storage,,tickets,195
+table1,validation W32-W36,,Disk space / storage,,no resolved time,5
+table1,validation W32-W36,,Disk space / storage,,scorable,164
+table1,validation W32-W36,,Disk space / storage,,not scorable: not a Windows registry PC,28
+table1,validation W32-W36,,Disk space / storage,,not scorable: under 7 days of readings,3
+table1,validation W32-W36,,Disk space / storage,,total hours,9726.98611111111
+table1,validation W32-W36,,Disk space / storage,,median h per ticket,16.860277777777775
+table1,validation W32-W36,,Disk space / storage,,tickets open over 7 days,22
+table1,validation W32-W36,,Disk space / storage,,hours of those,5308.870555555555
+table1,validation W32-W36,,Driver reinstall,,tickets,252
+table1,validation W32-W36,,Driver reinstall,,no resolved time,21
+table1,validation W32-W36,,Driver reinstall,,scorable,225
+table1,validation W32-W36,,Driver reinstall,,not scorable: not a Windows registry PC,5
+table1,validation W32-W36,,Driver reinstall,,not scorable: under 7 days of readings,22
+table1,validation W32-W36,,Driver reinstall,,total hours,4655.506666666666
+table1,validation W32-W36,,Driver reinstall,,median h per ticket,0.3169444444444444
+table1,validation W32-W36,,Driver reinstall,,tickets open over 7 days,10
+table1,validation W32-W36,,Driver reinstall,,hours of those,3837.1066666666666
+table1,validation W32-W36,,Wi-Fi,,tickets,95
+table1,validation W32-W36,,Wi-Fi,,no resolved time,10
+table1,validation W32-W36,,Wi-Fi,,scorable,57
+table1,validation W32-W36,,Wi-Fi,,not scorable: not a Windows registry PC,31
+table1,validation W32-W36,,Wi-Fi,,not scorable: under 7 days of readings,7
+table1,validation W32-W36,,Wi-Fi,,total hours,5670.940555555556
+table1,validation W32-W36,,Wi-Fi,,median h per ticket,19.383333333333333
+table1,validation W32-W36,,Wi-Fi,,tickets open over 7 days,13
+table1,validation W32-W36,,Wi-Fi,,hours of those,3897.6733333333336
+table1,validation W32-W36,,Battery / charger,,tickets,35
+table1,validation W32-W36,,Battery / charger,,no resolved time,3
+table1,validation W32-W36,,Battery / charger,,scorable,21
+table1,validation W32-W36,,Battery / charger,,not scorable: not a Windows registry PC,13
+table1,validation W32-W36,,Battery / charger,,not scorable: under 7 days of readings,1
+table1,validation W32-W36,,Battery / charger,,total hours,565.5113888888889
+table1,validation W32-W36,,Battery / charger,,median h per ticket,0.571388888888889
+table1,validation W32-W36,,Battery / charger,,tickets open over 7 days,1
+table1,validation W32-W36,,Battery / charger,,hours of those,213.8047222222222
+table1,test W37-W41,,TOTAL,,tickets,1696
+table1,test W37-W41,,TOTAL,,no resolved time,113
+table1,test W37-W41,,TOTAL,,scorable,1273
+table1,test W37-W41,,TOTAL,,not scorable: not a Windows registry PC,368
+table1,test W37-W41,,TOTAL,,not scorable: under 7 days of readings,55
+table1,test W37-W41,,TOTAL,,total hours,64917.72
+table1,test W37-W41,,TOTAL,,median h per ticket,1.5641666666666667
+table1,test W37-W41,,TOTAL,,tickets open over 7 days,156
+table1,test W37-W41,,TOTAL,,hours of those,38074.22944444444
+table1,test W37-W41,,Slow / unresponsive,,tickets,923
+table1,test W37-W41,,Slow / unresponsive,,no resolved time,60
+table1,test W37-W41,,Slow / unresponsive,,scorable,712
+table1,test W37-W41,,Slow / unresponsive,,not scorable: not a Windows registry PC,181
+table1,test W37-W41,,Slow / unresponsive,,not scorable: under 7 days of readings,30
+table1,test W37-W41,,Slow / unresponsive,,total hours,31940.695
+table1,test W37-W41,,Slow / unresponsive,,median h per ticket,0.8805555555555555
+table1,test W37-W41,,Slow / unresponsive,,tickets open over 7 days,77
+table1,test W37-W41,,Slow / unresponsive,,hours of those,18509.709722222226
+table1,test W37-W41,,Freezing / hanging,,tickets,121
+table1,test W37-W41,,Freezing / hanging,,no resolved time,11
+table1,test W37-W41,,Freezing / hanging,,scorable,76
+table1,test W37-W41,,Freezing / hanging,,not scorable: not a Windows registry PC,41
+table1,test W37-W41,,Freezing / hanging,,not scorable: under 7 days of readings,4
+table1,test W37-W41,,Freezing / hanging,,total hours,4875.794444444445
+table1,test W37-W41,,Freezing / hanging,,median h per ticket,17.49263888888889
+table1,test W37-W41,,Freezing / hanging,,tickets open over 7 days,7
+table1,test W37-W41,,Freezing / hanging,,hours of those,1588.0983333333334
+table1,test W37-W41,,Crash / blue screen / restart,,tickets,70
+table1,test W37-W41,,Crash / blue screen / restart,,no resolved time,13
+table1,test W37-W41,,Crash / blue screen / restart,,scorable,46
+table1,test W37-W41,,Crash / blue screen / restart,,not scorable: not a Windows registry PC,24
+table1,test W37-W41,,Crash / blue screen / restart,,not scorable: under 7 days of readings,0
+table1,test W37-W41,,Crash / blue screen / restart,,total hours,4396.493888888889
+table1,test W37-W41,,Crash / blue screen / restart,,median h per ticket,24.52138888888889
+table1,test W37-W41,,Crash / blue screen / restart,,tickets open over 7 days,15
+table1,test W37-W41,,Crash / blue screen / restart,,hours of those,3321.530555555555
+table1,test W37-W41,,Boot / power,,tickets,132
+table1,test W37-W41,,Boot / power,,no resolved time,12
+table1,test W37-W41,,Boot / power,,scorable,69
+table1,test W37-W41,,Boot / power,,not scorable: not a Windows registry PC,57
+table1,test W37-W41,,Boot / power,,not scorable: under 7 days of readings,6
+table1,test W37-W41,,Boot / power,,total hours,5884.544722222222
+table1,test W37-W41,,Boot / power,,median h per ticket,3.3380555555555556
+table1,test W37-W41,,Boot / power,,tickets open over 7 days,16
+table1,test W37-W41,,Boot / power,,hours of those,4036.6575000000003
+table1,test W37-W41,,Disk space / storage,,tickets,204
+table1,test W37-W41,,Disk space / storage,,no resolved time,6
+table1,test W37-W41,,Disk space / storage,,scorable,180
+table1,test W37-W41,,Disk space / storage,,not scorable: not a Windows registry PC,19
+table1,test W37-W41,,Disk space / storage,,not scorable: under 7 days of readings,5
+table1,test W37-W41,,Disk space / storage,,total hours,8796.86861111111
+table1,test W37-W41,,Disk space / storage,,median h per ticket,9.975000000000001
+table1,test W37-W41,,Disk space / storage,,tickets open over 7 days,16
+table1,test W37-W41,,Disk space / storage,,hours of those,4264.049444444444
+table1,test W37-W41,,Driver reinstall,,tickets,140
+table1,test W37-W41,,Driver reinstall,,no resolved time,5
+table1,test W37-W41,,Driver reinstall,,scorable,131
+table1,test W37-W41,,Driver reinstall,,not scorable: not a Windows registry PC,2
+table1,test W37-W41,,Driver reinstall,,not scorable: under 7 days of readings,7
+table1,test W37-W41,,Driver reinstall,,total hours,4215.073333333334
+table1,test W37-W41,,Driver reinstall,,median h per ticket,0.8072222222222222
+table1,test W37-W41,,Driver reinstall,,tickets open over 7 days,13
+table1,test W37-W41,,Driver reinstall,,hours of those,3169.4902777777775
+table1,test W37-W41,,Wi-Fi,,tickets,77
+table1,test W37-W41,,Wi-Fi,,no resolved time,3
+table1,test W37-W41,,Wi-Fi,,scorable,40
+table1,test W37-W41,,Wi-Fi,,not scorable: not a Windows registry PC,35
+table1,test W37-W41,,Wi-Fi,,not scorable: under 7 days of readings,2
+table1,test W37-W41,,Wi-Fi,,total hours,4698.870833333334
+table1,test W37-W41,,Wi-Fi,,median h per ticket,4.782916666666667
+table1,test W37-W41,,Wi-Fi,,tickets open over 7 days,12
+table1,test W37-W41,,Wi-Fi,,hours of those,3184.693611111111
+table1,test W37-W41,,Battery / charger,,tickets,29
+table1,test W37-W41,,Battery / charger,,no resolved time,3
+table1,test W37-W41,,Battery / charger,,scorable,19
+table1,test W37-W41,,Battery / charger,,not scorable: not a Windows registry PC,9
+table1,test W37-W41,,Battery / charger,,not scorable: under 7 days of readings,1
+table1,test W37-W41,,Battery / charger,,total hours,109.37916666666669
+table1,test W37-W41,,Battery / charger,,median h per ticket,0.5879166666666666
+table1,test W37-W41,,Battery / charger,,tickets open over 7 days,0
+table1,test W37-W41,,Battery / charger,,hours of those,0.0
+table1,live W42-W43,,TOTAL,,tickets,288
+table1,live W42-W43,,TOTAL,,no resolved time,60
+table1,live W42-W43,,TOTAL,,scorable,211
+table1,live W42-W43,,TOTAL,,not scorable: not a Windows registry PC,62
+table1,live W42-W43,,TOTAL,,not scorable: under 7 days of readings,15
+table1,live W42-W43,,TOTAL,,total hours,2212.1019444444446
+table1,live W42-W43,,TOTAL,,median h per ticket,0.7641666666666667
+table1,live W42-W43,,TOTAL,,tickets open over 7 days,0
+table1,live W42-W43,,TOTAL,,hours of those,0.0
+table1,live W42-W43,,Slow / unresponsive,,tickets,146
+table1,live W42-W43,,Slow / unresponsive,,no resolved time,23
+table1,live W42-W43,,Slow / unresponsive,,scorable,110
+table1,live W42-W43,,Slow / unresponsive,,not scorable: not a Windows registry PC,28
+table1,live W42-W43,,Slow / unresponsive,,not scorable: under 7 days of readings,8
+table1,live W42-W43,,Slow / unresponsive,,total hours,1037.2452777777778
+table1,live W42-W43,,Slow / unresponsive,,median h per ticket,0.4241666666666667
+table1,live W42-W43,,Slow / unresponsive,,tickets open over 7 days,0
+table1,live W42-W43,,Slow / unresponsive,,hours of those,0.0
+table1,live W42-W43,,Freezing / hanging,,tickets,18
+table1,live W42-W43,,Freezing / hanging,,no resolved time,8
+table1,live W42-W43,,Freezing / hanging,,scorable,11
+table1,live W42-W43,,Freezing / hanging,,not scorable: not a Windows registry PC,7
+table1,live W42-W43,,Freezing / hanging,,not scorable: under 7 days of readings,0
+table1,live W42-W43,,Freezing / hanging,,total hours,88.07111111111111
+table1,live W42-W43,,Freezing / hanging,,median h per ticket,4.038194444444445
+table1,live W42-W43,,Freezing / hanging,,tickets open over 7 days,0
+table1,live W42-W43,,Freezing / hanging,,hours of those,0.0
+table1,live W42-W43,,Crash / blue screen / restart,,tickets,14
+table1,live W42-W43,,Crash / blue screen / restart,,no resolved time,5
+table1,live W42-W43,,Crash / blue screen / restart,,scorable,7
+table1,live W42-W43,,Crash / blue screen / restart,,not scorable: not a Windows registry PC,7
+table1,live W42-W43,,Crash / blue screen / restart,,not scorable: under 7 days of readings,0
+table1,live W42-W43,,Crash / blue screen / restart,,total hours,194.5111111111111
+table1,live W42-W43,,Crash / blue screen / restart,,median h per ticket,20.946944444444444
+table1,live W42-W43,,Crash / blue screen / restart,,tickets open over 7 days,0
+table1,live W42-W43,,Crash / blue screen / restart,,hours of those,0.0
+table1,live W42-W43,,Boot / power,,tickets,29
+table1,live W42-W43,,Boot / power,,no resolved time,9
+table1,live W42-W43,,Boot / power,,scorable,17
+table1,live W42-W43,,Boot / power,,not scorable: not a Windows registry PC,11
+table1,live W42-W43,,Boot / power,,not scorable: under 7 days of readings,1
+table1,live W42-W43,,Boot / power,,total hours,85.64722222222224
+table1,live W42-W43,,Boot / power,,median h per ticket,0.7838888888888889
+table1,live W42-W43,,Boot / power,,tickets open over 7 days,0
+table1,live W42-W43,,Boot / power,,hours of those,0.0
+table1,live W42-W43,,Disk space / storage,,tickets,38
+table1,live W42-W43,,Disk space / storage,,no resolved time,7
+table1,live W42-W43,,Disk space / storage,,scorable,33
+table1,live W42-W43,,Disk space / storage,,not scorable: not a Windows registry PC,3
+table1,live W42-W43,,Disk space / storage,,not scorable: under 7 days of readings,2
+table1,live W42-W43,,Disk space / storage,,total hours,543.246388888889
+table1,live W42-W43,,Disk space / storage,,median h per ticket,7.469444444444444
+table1,live W42-W43,,Disk space / storage,,tickets open over 7 days,0
+table1,live W42-W43,,Disk space / storage,,hours of those,0.0
+table1,live W42-W43,,Driver reinstall,,tickets,25
+table1,live W42-W43,,Driver reinstall,,no resolved time,4
+table1,live W42-W43,,Driver reinstall,,scorable,22
+table1,live W42-W43,,Driver reinstall,,not scorable: not a Windows registry PC,1
+table1,live W42-W43,,Driver reinstall,,not scorable: under 7 days of readings,2
+table1,live W42-W43,,Driver reinstall,,total hours,218.03916666666666
+table1,live W42-W43,,Driver reinstall,,median h per ticket,0.49083333333333334
+table1,live W42-W43,,Driver reinstall,,tickets open over 7 days,0
+table1,live W42-W43,,Driver reinstall,,hours of those,0.0
+table1,live W42-W43,,Wi-Fi,,tickets,10
+table1,live W42-W43,,Wi-Fi,,no resolved time,4
+table1,live W42-W43,,Wi-Fi,,scorable,4
+table1,live W42-W43,,Wi-Fi,,not scorable: not a Windows registry PC,4
+table1,live W42-W43,,Wi-Fi,,not scorable: under 7 days of readings,2
+table1,live W42-W43,,Wi-Fi,,total hours,33.8575
+table1,live W42-W43,,Wi-Fi,,median h per ticket,1.711111111111111
+table1,live W42-W43,,Wi-Fi,,tickets open over 7 days,0
+table1,live W42-W43,,Wi-Fi,,hours of those,0.0
+table1,live W42-W43,,Battery / charger,,tickets,8
+table1,live W42-W43,,Battery / charger,,no resolved time,0
+table1,live W42-W43,,Battery / charger,,scorable,7
+table1,live W42-W43,,Battery / charger,,not scorable: not a Windows registry PC,1
+table1,live W42-W43,,Battery / charger,,not scorable: under 7 days of readings,0
+table1,live W42-W43,,Battery / charger,,total hours,11.484166666666667
+table1,live W42-W43,,Battery / charger,,median h per ticket,0.4851388888888889
+table1,live W42-W43,,Battery / charger,,tickets open over 7 days,0
+table1,live W42-W43,,Battery / charger,,hours of those,0.0
+table2,validation W32-W36,random forest,TOTAL,,scorable,1345
+table2,validation W32-W36,random forest,TOTAL,,no_time,88
+table2,validation W32-W36,random forest,TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,random forest,TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,random forest,TOTAL,,over_7_d,154
+table2,validation W32-W36,random forest,TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,random forest,TOTAL,,top3_named,1131
+table2,validation W32-W36,random forest,TOTAL,,top3_no_time,68
+table2,validation W32-W36,random forest,TOTAL,,top3_hours,65868.64166666666
+table2,validation W32-W36,random forest,TOTAL,,top3_share_of_scorable_hours,0.7574830763814412
+table2,validation W32-W36,random forest,TOTAL,,top3_median_h,0.93
+table2,validation W32-W36,random forest,TOTAL,,top3_over_7_d,107
+table2,validation W32-W36,random forest,TOTAL,,top3_over_7_d_hours,49598.178888888884
+table2,validation W32-W36,random forest,TOTAL,,top1_named,679
+table2,validation W32-W36,random forest,TOTAL,,top1_no_time,38
+table2,validation W32-W36,random forest,TOTAL,,top1_hours,41534.58611111111
+table2,validation W32-W36,random forest,TOTAL,,top1_share_of_scorable_hours,0.47764376594994795
+table2,validation W32-W36,random forest,TOTAL,,top1_median_h,1.5705555555555555
+table2,validation W32-W36,random forest,TOTAL,,top1_over_7_d,65
+table2,validation W32-W36,random forest,TOTAL,,top1_over_7_d_hours,31550.338055555552
+table2,validation W32-W36,random forest,Slow / unresponsive,,scorable,624
+table2,validation W32-W36,random forest,Slow / unresponsive,,no_time,33
+table2,validation W32-W36,random forest,Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,random forest,Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,random forest,Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,random forest,Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_named,622
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_no_time,33
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_hours,24246.0625
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_share_of_scorable_hours,0.9999688389811056
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_median_h,0.6575
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_over_7_d,45
+table2,validation W32-W36,random forest,Slow / unresponsive,,top3_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_named,412
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_no_time,22
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_hours,14756.656944444445
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_share_of_scorable_hours,0.6086017930531434
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_median_h,0.6286111111111111
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_over_7_d,30
+table2,validation W32-W36,random forest,Slow / unresponsive,,top1_over_7_d_hours,9575.58138888889
+table2,validation W32-W36,random forest,Freezing / hanging,,scorable,102
+table2,validation W32-W36,random forest,Freezing / hanging,,no_time,9
+table2,validation W32-W36,random forest,Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,random forest,Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,random forest,Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,random forest,Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_named,84
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_no_time,8
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_hours,25767.174444444445
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_share_of_scorable_hours,0.9808546361894054
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_median_h,67.59833333333333
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_over_7_d,29
+table2,validation W32-W36,random forest,Freezing / hanging,,top3_over_7_d_hours,23989.081111111114
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_named,62
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_no_time,5
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_hours,20222.303611111114
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_share_of_scorable_hours,0.7697832874207386
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_median_h,47.66972222222222
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_over_7_d,21
+table2,validation W32-W36,random forest,Freezing / hanging,,top1_over_7_d_hours,18910.873055555556
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_named,33
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_no_time,8
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_hours,3694.7119444444443
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_share_of_scorable_hours,0.27080826587064843
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_median_h,71.87722222222222
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_over_7_d,11
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top3_over_7_d_hours,3326.8527777777776
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_named,3
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_no_time,1
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_hours,235.2813888888889
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_share_of_scorable_hours,0.017245226657640923
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_median_h,117.64069444444445
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_over_7_d,1
+table2,validation W32-W36,random forest,Crash / blue screen / restart,,top1_over_7_d_hours,234.38611111111112
+table2,validation W32-W36,random forest,Boot / power,,scorable,78
+table2,validation W32-W36,random forest,Boot / power,,no_time,10
+table2,validation W32-W36,random forest,Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,random forest,Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,random forest,Boot / power,,over_7_d,10
+table2,validation W32-W36,random forest,Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,random forest,Boot / power,,top3_named,30
+table2,validation W32-W36,random forest,Boot / power,,top3_no_time,4
+table2,validation W32-W36,random forest,Boot / power,,top3_hours,2149.998611111111
+table2,validation W32-W36,random forest,Boot / power,,top3_share_of_scorable_hours,0.38624809190075665
+table2,validation W32-W36,random forest,Boot / power,,top3_median_h,0.25166666666666665
+table2,validation W32-W36,random forest,Boot / power,,top3_over_7_d,2
+table2,validation W32-W36,random forest,Boot / power,,top3_over_7_d_hours,1648.2783333333334
+table2,validation W32-W36,random forest,Boot / power,,top1_named,4
+table2,validation W32-W36,random forest,Boot / power,,top1_no_time,1
+table2,validation W32-W36,random forest,Boot / power,,top1_hours,0.34444444444444444
+table2,validation W32-W36,random forest,Boot / power,,top1_share_of_scorable_hours,6.187957924481065e-05
+table2,validation W32-W36,random forest,Boot / power,,top1_median_h,0.11
+table2,validation W32-W36,random forest,Boot / power,,top1_over_7_d,0
+table2,validation W32-W36,random forest,Boot / power,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,random forest,Disk space / storage,,scorable,164
+table2,validation W32-W36,random forest,Disk space / storage,,no_time,2
+table2,validation W32-W36,random forest,Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,random forest,Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,random forest,Disk space / storage,,over_7_d,21
+table2,validation W32-W36,random forest,Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,random forest,Disk space / storage,,top3_named,138
+table2,validation W32-W36,random forest,Disk space / storage,,top3_no_time,2
+table2,validation W32-W36,random forest,Disk space / storage,,top3_hours,7094.5408333333335
+table2,validation W32-W36,random forest,Disk space / storage,,top3_share_of_scorable_hours,0.7662954304780116
+table2,validation W32-W36,random forest,Disk space / storage,,top3_median_h,23.900277777777777
+table2,validation W32-W36,random forest,Disk space / storage,,top3_over_7_d,14
+table2,validation W32-W36,random forest,Disk space / storage,,top3_over_7_d_hours,3192.5025
+table2,validation W32-W36,random forest,Disk space / storage,,top1_named,126
+table2,validation W32-W36,random forest,Disk space / storage,,top1_no_time,1
+table2,validation W32-W36,random forest,Disk space / storage,,top1_hours,5549.240277777779
+table2,validation W32-W36,random forest,Disk space / storage,,top1_share_of_scorable_hours,0.5993844517049168
+table2,validation W32-W36,random forest,Disk space / storage,,top1_median_h,21.113333333333333
+table2,validation W32-W36,random forest,Disk space / storage,,top1_over_7_d,11
+table2,validation W32-W36,random forest,Disk space / storage,,top1_over_7_d_hours,2251.9038888888886
+table2,validation W32-W36,random forest,Driver reinstall,,scorable,225
+table2,validation W32-W36,random forest,Driver reinstall,,no_time,16
+table2,validation W32-W36,random forest,Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,random forest,Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,random forest,Driver reinstall,,over_7_d,8
+table2,validation W32-W36,random forest,Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,random forest,Driver reinstall,,top3_named,206
+table2,validation W32-W36,random forest,Driver reinstall,,top3_no_time,13
+table2,validation W32-W36,random forest,Driver reinstall,,top3_hours,2380.576666666667
+table2,validation W32-W36,random forest,Driver reinstall,,top3_share_of_scorable_hours,0.68930233972234
+table2,validation W32-W36,random forest,Driver reinstall,,top3_median_h,0.31277777777777777
+table2,validation W32-W36,random forest,Driver reinstall,,top3_over_7_d,5
+table2,validation W32-W36,random forest,Driver reinstall,,top3_over_7_d_hours,1954.4213888888887
+table2,validation W32-W36,random forest,Driver reinstall,,top1_named,62
+table2,validation W32-W36,random forest,Driver reinstall,,top1_no_time,8
+table2,validation W32-W36,random forest,Driver reinstall,,top1_hours,553.0624999999999
+table2,validation W32-W36,random forest,Driver reinstall,,top1_share_of_scorable_hours,0.16014072581686226
+table2,validation W32-W36,random forest,Driver reinstall,,top1_median_h,0.31277777777777777
+table2,validation W32-W36,random forest,Driver reinstall,,top1_over_7_d,1
+table2,validation W32-W36,random forest,Driver reinstall,,top1_over_7_d_hours,363.7888888888889
+table2,validation W32-W36,random forest,Wi-Fi,,scorable,57
+table2,validation W32-W36,random forest,Wi-Fi,,no_time,5
+table2,validation W32-W36,random forest,Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,random forest,Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,random forest,Wi-Fi,,over_7_d,9
+table2,validation W32-W36,random forest,Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,random forest,Wi-Fi,,top3_named,7
+table2,validation W32-W36,random forest,Wi-Fi,,top3_no_time,0
+table2,validation W32-W36,random forest,Wi-Fi,,top3_hours,315.98888888888894
+table2,validation W32-W36,random forest,Wi-Fi,,top3_share_of_scorable_hours,0.07539690482701648
+table2,validation W32-W36,random forest,Wi-Fi,,top3_median_h,24.490555555555556
+table2,validation W32-W36,random forest,Wi-Fi,,top3_over_7_d,0
+table2,validation W32-W36,random forest,Wi-Fi,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,random forest,Wi-Fi,,top1_named,1
+table2,validation W32-W36,random forest,Wi-Fi,,top1_no_time,0
+table2,validation W32-W36,random forest,Wi-Fi,,top1_hours,0.37833333333333335
+table2,validation W32-W36,random forest,Wi-Fi,,top1_share_of_scorable_hours,9.027267517704247e-05
+table2,validation W32-W36,random forest,Wi-Fi,,top1_median_h,0.37833333333333335
+table2,validation W32-W36,random forest,Wi-Fi,,top1_over_7_d,0
+table2,validation W32-W36,random forest,Wi-Fi,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,random forest,Battery / charger,,scorable,21
+table2,validation W32-W36,random forest,Battery / charger,,no_time,2
+table2,validation W32-W36,random forest,Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,random forest,Battery / charger,,median_h,0.5475
+table2,validation W32-W36,random forest,Battery / charger,,over_7_d,1
+table2,validation W32-W36,random forest,Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,random forest,Battery / charger,,top3_named,11
+table2,validation W32-W36,random forest,Battery / charger,,top3_no_time,0
+table2,validation W32-W36,random forest,Battery / charger,,top3_hours,219.58777777777777
+table2,validation W32-W36,random forest,Battery / charger,,top3_share_of_scorable_hours,0.6698476371083844
+table2,validation W32-W36,random forest,Battery / charger,,top3_median_h,0.21222222222222223
+table2,validation W32-W36,random forest,Battery / charger,,top3_over_7_d,1
+table2,validation W32-W36,random forest,Battery / charger,,top3_over_7_d_hours,213.8047222222222
+table2,validation W32-W36,random forest,Battery / charger,,top1_named,9
+table2,validation W32-W36,random forest,Battery / charger,,top1_no_time,0
+table2,validation W32-W36,random forest,Battery / charger,,top1_hours,217.3186111111111
+table2,validation W32-W36,random forest,Battery / charger,,top1_share_of_scorable_hours,0.6629255946101447
+table2,validation W32-W36,random forest,Battery / charger,,top1_median_h,0.21222222222222223
+table2,validation W32-W36,random forest,Battery / charger,,top1_over_7_d,1
+table2,validation W32-W36,random forest,Battery / charger,,top1_over_7_d_hours,213.8047222222222
+table2,validation W32-W36,XGBoost,TOTAL,,scorable,1345
+table2,validation W32-W36,XGBoost,TOTAL,,no_time,88
+table2,validation W32-W36,XGBoost,TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,XGBoost,TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,XGBoost,TOTAL,,over_7_d,154
+table2,validation W32-W36,XGBoost,TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,XGBoost,TOTAL,,top3_named,1125
+table2,validation W32-W36,XGBoost,TOTAL,,top3_no_time,65
+table2,validation W32-W36,XGBoost,TOTAL,,top3_hours,62415.895
+table2,validation W32-W36,XGBoost,TOTAL,,top3_share_of_scorable_hours,0.7177768200984006
+table2,validation W32-W36,XGBoost,TOTAL,,top3_median_h,0.8833333333333333
+table2,validation W32-W36,XGBoost,TOTAL,,top3_over_7_d,101
+table2,validation W32-W36,XGBoost,TOTAL,,top3_over_7_d_hours,46530.528333333335
+table2,validation W32-W36,XGBoost,TOTAL,,top1_named,660
+table2,validation W32-W36,XGBoost,TOTAL,,top1_no_time,29
+table2,validation W32-W36,XGBoost,TOTAL,,top1_hours,36857.19888888889
+table2,validation W32-W36,XGBoost,TOTAL,,top1_share_of_scorable_hours,0.42385426046043195
+table2,validation W32-W36,XGBoost,TOTAL,,top1_median_h,1.2113888888888888
+table2,validation W32-W36,XGBoost,TOTAL,,top1_over_7_d,62
+table2,validation W32-W36,XGBoost,TOTAL,,top1_over_7_d_hours,26212.162222222218
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,scorable,624
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,no_time,33
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_named,618
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_no_time,33
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_hours,23875.665277777778
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_share_of_scorable_hours,0.9846927222810277
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_median_h,0.6427777777777778
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_over_7_d,45
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top3_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_named,405
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_no_time,19
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_hours,17371.562222222223
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_share_of_scorable_hours,0.7164470893632148
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_median_h,0.6461111111111111
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_over_7_d,33
+table2,validation W32-W36,XGBoost,Slow / unresponsive,,top1_over_7_d_hours,11500.368333333334
+table2,validation W32-W36,XGBoost,Freezing / hanging,,scorable,102
+table2,validation W32-W36,XGBoost,Freezing / hanging,,no_time,9
+table2,validation W32-W36,XGBoost,Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,XGBoost,Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,XGBoost,Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,XGBoost,Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_named,80
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_no_time,7
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_hours,24542.29361111111
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_share_of_scorable_hours,0.9342282570827284
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_median_h,70.20083333333334
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_over_7_d,28
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top3_over_7_d_hours,22795.439166666667
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_named,40
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_no_time,3
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_hours,12373.42861111111
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_share_of_scorable_hours,0.47100759320483726
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_median_h,64.99583333333334
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_over_7_d,14
+table2,validation W32-W36,XGBoost,Freezing / hanging,,top1_over_7_d_hours,11436.210555555555
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_named,23
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_no_time,5
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_hours,1535.968888888889
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_share_of_scorable_hours,0.11258064971931434
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_median_h,26.4925
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_over_7_d,3
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top3_over_7_d_hours,1051.4005555555555
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_named,3
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_no_time,0
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_hours,430.81305555555554
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_share_of_scorable_hours,0.031576950583350034
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_median_h,124.54972222222223
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_over_7_d,1
+table2,validation W32-W36,XGBoost,Crash / blue screen / restart,,top1_over_7_d_hours,234.38611111111112
+table2,validation W32-W36,XGBoost,Boot / power,,scorable,78
+table2,validation W32-W36,XGBoost,Boot / power,,no_time,10
+table2,validation W32-W36,XGBoost,Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,XGBoost,Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,XGBoost,Boot / power,,over_7_d,10
+table2,validation W32-W36,XGBoost,Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,XGBoost,Boot / power,,top3_named,21
+table2,validation W32-W36,XGBoost,Boot / power,,top3_no_time,2
+table2,validation W32-W36,XGBoost,Boot / power,,top3_hours,493.85333333333335
+table2,validation W32-W36,XGBoost,Boot / power,,top3_share_of_scorable_hours,0.08872094460575
+table2,validation W32-W36,XGBoost,Boot / power,,top3_median_h,0.20972222222222223
+table2,validation W32-W36,XGBoost,Boot / power,,top3_over_7_d,1
+table2,validation W32-W36,XGBoost,Boot / power,,top3_over_7_d_hours,193.11888888888888
+table2,validation W32-W36,XGBoost,Boot / power,,top1_named,3
+table2,validation W32-W36,XGBoost,Boot / power,,top1_no_time,0
+table2,validation W32-W36,XGBoost,Boot / power,,top1_hours,0.23972222222222223
+table2,validation W32-W36,XGBoost,Boot / power,,top1_share_of_scorable_hours,4.3066191038928706e-05
+table2,validation W32-W36,XGBoost,Boot / power,,top1_median_h,0.07305555555555555
+table2,validation W32-W36,XGBoost,Boot / power,,top1_over_7_d,0
+table2,validation W32-W36,XGBoost,Boot / power,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,XGBoost,Disk space / storage,,scorable,164
+table2,validation W32-W36,XGBoost,Disk space / storage,,no_time,2
+table2,validation W32-W36,XGBoost,Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,XGBoost,Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,XGBoost,Disk space / storage,,over_7_d,21
+table2,validation W32-W36,XGBoost,Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_named,141
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_no_time,2
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_hours,7136.6
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_share_of_scorable_hours,0.7708383245121047
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_median_h,23.700833333333332
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_over_7_d,15
+table2,validation W32-W36,XGBoost,Disk space / storage,,top3_over_7_d_hours,3299.4313888888887
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_named,130
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_no_time,1
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_hours,6382.479166666667
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_share_of_scorable_hours,0.6893842371811153
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_median_h,22.48027777777778
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_over_7_d,14
+table2,validation W32-W36,XGBoost,Disk space / storage,,top1_over_7_d_hours,3041.197222222222
+table2,validation W32-W36,XGBoost,Driver reinstall,,scorable,225
+table2,validation W32-W36,XGBoost,Driver reinstall,,no_time,16
+table2,validation W32-W36,XGBoost,Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,XGBoost,Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,XGBoost,Driver reinstall,,over_7_d,8
+table2,validation W32-W36,XGBoost,Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_named,218
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_no_time,16
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_hours,2558.6813888888883
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_share_of_scorable_hours,0.7408730383107947
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_median_h,0.3126388888888889
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_over_7_d,6
+table2,validation W32-W36,XGBoost,Driver reinstall,,top3_over_7_d_hours,2123.6366666666668
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_named,76
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_no_time,6
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_hours,278.97305555555556
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_share_of_scorable_hours,0.08077739423666315
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_median_h,0.29555555555555557
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_over_7_d,0
+table2,validation W32-W36,XGBoost,Driver reinstall,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,XGBoost,Wi-Fi,,scorable,57
+table2,validation W32-W36,XGBoost,Wi-Fi,,no_time,5
+table2,validation W32-W36,XGBoost,Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,XGBoost,Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,XGBoost,Wi-Fi,,over_7_d,9
+table2,validation W32-W36,XGBoost,Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_named,19
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_no_time,0
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_hours,2056.592222222222
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_share_of_scorable_hours,0.4907156343126835
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_median_h,19.383333333333333
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_over_7_d,2
+table2,validation W32-W36,XGBoost,Wi-Fi,,top3_over_7_d_hours,1580.4588888888889
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_named,2
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_no_time,0
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_hours,19.56888888888889
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_share_of_scorable_hours,0.004669258018261592
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_median_h,9.784444444444444
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_over_7_d,0
+table2,validation W32-W36,XGBoost,Wi-Fi,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,XGBoost,Battery / charger,,scorable,21
+table2,validation W32-W36,XGBoost,Battery / charger,,no_time,2
+table2,validation W32-W36,XGBoost,Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,XGBoost,Battery / charger,,median_h,0.5475
+table2,validation W32-W36,XGBoost,Battery / charger,,over_7_d,1
+table2,validation W32-W36,XGBoost,Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_named,5
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_no_time,0
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_hours,216.24027777777775
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_share_of_scorable_hours,0.6596361627362107
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_median_h,0.8644444444444445
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_over_7_d,1
+table2,validation W32-W36,XGBoost,Battery / charger,,top3_over_7_d_hours,213.8047222222222
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_named,1
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_no_time,0
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_hours,0.13416666666666666
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_share_of_scorable_hours,0.0004092724356285636
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_median_h,0.13416666666666666
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_over_7_d,0
+table2,validation W32-W36,XGBoost,Battery / charger,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,logistic regression,TOTAL,,scorable,1345
+table2,validation W32-W36,logistic regression,TOTAL,,no_time,88
+table2,validation W32-W36,logistic regression,TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,logistic regression,TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,logistic regression,TOTAL,,over_7_d,154
+table2,validation W32-W36,logistic regression,TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,logistic regression,TOTAL,,top3_named,1044
+table2,validation W32-W36,logistic regression,TOTAL,,top3_no_time,60
+table2,validation W32-W36,logistic regression,TOTAL,,top3_hours,60124.76111111111
+table2,validation W32-W36,logistic regression,TOTAL,,top3_share_of_scorable_hours,0.691428999608342
+table2,validation W32-W36,logistic regression,TOTAL,,top3_median_h,0.9561111111111111
+table2,validation W32-W36,logistic regression,TOTAL,,top3_over_7_d,102
+table2,validation W32-W36,logistic regression,TOTAL,,top3_over_7_d_hours,45578.98722222222
+table2,validation W32-W36,logistic regression,TOTAL,,top1_named,502
+table2,validation W32-W36,logistic regression,TOTAL,,top1_no_time,24
+table2,validation W32-W36,logistic regression,TOTAL,,top1_hours,30666.492222222223
+table2,validation W32-W36,logistic regression,TOTAL,,top1_share_of_scorable_hours,0.3526617261650899
+table2,validation W32-W36,logistic regression,TOTAL,,top1_median_h,1.8463888888888889
+table2,validation W32-W36,logistic regression,TOTAL,,top1_over_7_d,44
+table2,validation W32-W36,logistic regression,TOTAL,,top1_over_7_d_hours,22750.24861111111
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,scorable,624
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,no_time,33
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_named,536
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_no_time,32
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_hours,20591.80888888889
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_share_of_scorable_hours,0.8492581930423974
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_median_h,0.64625
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_over_7_d,39
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top3_over_7_d_hours,13247.569166666666
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_named,253
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_no_time,16
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_hours,6972.584999999999
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_share_of_scorable_hours,0.2875670112269599
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_median_h,0.6075
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_over_7_d,13
+table2,validation W32-W36,logistic regression,Slow / unresponsive,,top1_over_7_d_hours,4083.6002777777776
+table2,validation W32-W36,logistic regression,Freezing / hanging,,scorable,102
+table2,validation W32-W36,logistic regression,Freezing / hanging,,no_time,9
+table2,validation W32-W36,logistic regression,Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,logistic regression,Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,logistic regression,Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,logistic regression,Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_named,84
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_no_time,7
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_hours,24808.36611111111
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_share_of_scorable_hours,0.94435658705349
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_median_h,64.99583333333334
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_over_7_d,28
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top3_over_7_d_hours,22962.50916666667
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_named,50
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_no_time,3
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_hours,17115.906944444443
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_share_of_scorable_hours,0.6515350262886279
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_median_h,72.03305555555555
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_over_7_d,19
+table2,validation W32-W36,logistic regression,Freezing / hanging,,top1_over_7_d_hours,15917.759444444442
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_named,28
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_no_time,0
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_hours,3492.346388888889
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_share_of_scorable_hours,0.25597564400567363
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_median_h,26.655972222222225
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_over_7_d,9
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top3_over_7_d_hours,2948.1261111111107
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_named,5
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_no_time,0
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_hours,152.14333333333335
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_share_of_scorable_hours,0.011151524904595863
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_median_h,1.5394444444444444
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_over_7_d,0
+table2,validation W32-W36,logistic regression,Crash / blue screen / restart,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,logistic regression,Boot / power,,scorable,78
+table2,validation W32-W36,logistic regression,Boot / power,,no_time,10
+table2,validation W32-W36,logistic regression,Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,logistic regression,Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,logistic regression,Boot / power,,over_7_d,10
+table2,validation W32-W36,logistic regression,Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,logistic regression,Boot / power,,top3_named,38
+table2,validation W32-W36,logistic regression,Boot / power,,top3_no_time,3
+table2,validation W32-W36,logistic regression,Boot / power,,top3_hours,1521.22
+table2,validation W32-W36,logistic regression,Boot / power,,top3_share_of_scorable_hours,0.27328776833842505
+table2,validation W32-W36,logistic regression,Boot / power,,top3_median_h,0.4305555555555556
+table2,validation W32-W36,logistic regression,Boot / power,,top3_over_7_d,5
+table2,validation W32-W36,logistic regression,Boot / power,,top3_over_7_d_hours,1192.3075
+table2,validation W32-W36,logistic regression,Boot / power,,top1_named,19
+table2,validation W32-W36,logistic regression,Boot / power,,top1_no_time,1
+table2,validation W32-W36,logistic regression,Boot / power,,top1_hours,885.0136111111112
+table2,validation W32-W36,logistic regression,Boot / power,,top1_share_of_scorable_hours,0.1589930415914111
+table2,validation W32-W36,logistic regression,Boot / power,,top1_median_h,0.3473611111111111
+table2,validation W32-W36,logistic regression,Boot / power,,top1_over_7_d,3
+table2,validation W32-W36,logistic regression,Boot / power,,top1_over_7_d_hours,690.5019444444445
+table2,validation W32-W36,logistic regression,Disk space / storage,,scorable,164
+table2,validation W32-W36,logistic regression,Disk space / storage,,no_time,2
+table2,validation W32-W36,logistic regression,Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,logistic regression,Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,logistic regression,Disk space / storage,,over_7_d,21
+table2,validation W32-W36,logistic regression,Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_named,142
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_no_time,2
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_hours,7433.398611111112
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_share_of_scorable_hours,0.8028961313257708
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_median_h,23.090555555555554
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_over_7_d,16
+table2,validation W32-W36,logistic regression,Disk space / storage,,top3_over_7_d_hours,3619.7761111111113
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_named,112
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_no_time,1
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_hours,5243.389722222222
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_share_of_scorable_hours,0.5663489264133856
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_median_h,21.841666666666665
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_over_7_d,9
+table2,validation W32-W36,logistic regression,Disk space / storage,,top1_over_7_d_hours,2058.3869444444445
+table2,validation W32-W36,logistic regression,Driver reinstall,,scorable,225
+table2,validation W32-W36,logistic regression,Driver reinstall,,no_time,16
+table2,validation W32-W36,logistic regression,Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,logistic regression,Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,logistic regression,Driver reinstall,,over_7_d,8
+table2,validation W32-W36,logistic regression,Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_named,200
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_no_time,16
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_hours,1689.837222222222
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_share_of_scorable_hours,0.48929688648031106
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_median_h,0.31375
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_over_7_d,4
+table2,validation W32-W36,logistic regression,Driver reinstall,,top3_over_7_d_hours,1408.8127777777777
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_named,59
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_no_time,3
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_hours,171.1275
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_share_of_scorable_hours,0.04955042523625287
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_median_h,0.31333333333333335
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_over_7_d,0
+table2,validation W32-W36,logistic regression,Driver reinstall,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,logistic regression,Wi-Fi,,scorable,57
+table2,validation W32-W36,logistic regression,Wi-Fi,,no_time,5
+table2,validation W32-W36,logistic regression,Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,logistic regression,Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,logistic regression,Wi-Fi,,over_7_d,9
+table2,validation W32-W36,logistic regression,Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_named,12
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_no_time,0
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_hours,485.4616666666667
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_share_of_scorable_hours,0.11583415862353921
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_median_h,19.63319444444444
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_over_7_d,1
+table2,validation W32-W36,logistic regression,Wi-Fi,,top3_over_7_d_hours,199.8863888888889
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_named,2
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_no_time,0
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_hours,25.01888888888889
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_share_of_scorable_hours,0.005969661753190793
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_median_h,12.509444444444444
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_over_7_d,0
+table2,validation W32-W36,logistic regression,Wi-Fi,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,logistic regression,Battery / charger,,scorable,21
+table2,validation W32-W36,logistic regression,Battery / charger,,no_time,2
+table2,validation W32-W36,logistic regression,Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,logistic regression,Battery / charger,,median_h,0.5475
+table2,validation W32-W36,logistic regression,Battery / charger,,over_7_d,1
+table2,validation W32-W36,logistic regression,Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_named,4
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_no_time,0
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_hours,102.32222222222222
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_share_of_scorable_hours,0.31213166539987103
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_median_h,0.5075000000000001
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_over_7_d,0
+table2,validation W32-W36,logistic regression,Battery / charger,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_named,2
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_no_time,0
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_hours,101.30722222222222
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_share_of_scorable_hours,0.3090354304520723
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_median_h,50.65361111111111
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_over_7_d,0
+table2,validation W32-W36,logistic regression,Battery / charger,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),TOTAL,,scorable,1345
+table2,validation W32-W36,rule a (training top 3),TOTAL,,no_time,88
+table2,validation W32-W36,rule a (training top 3),TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,rule a (training top 3),TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,rule a (training top 3),TOTAL,,over_7_d,154
+table2,validation W32-W36,rule a (training top 3),TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_named,906
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_no_time,54
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_hours,31891.42722222222
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_share_of_scorable_hours,0.36674836145450185
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_median_h,0.5572222222222223
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_over_7_d,62
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top3_over_7_d_hours,21406.12138888889
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_named,624
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_no_time,33
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_hours,24246.81805555556
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_share_of_scorable_hours,0.2788360875290045
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_median_h,0.6575
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_over_7_d,45
+table2,validation W32-W36,rule a (training top 3),TOTAL,,top1_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,scorable,624
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,no_time,33
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_named,624
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_no_time,33
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_hours,24246.81805555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_share_of_scorable_hours,1.0
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_median_h,0.6575
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_over_7_d,45
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top3_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_named,624
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_no_time,33
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_hours,24246.81805555556
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_share_of_scorable_hours,1.0
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_median_h,0.6575
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_over_7_d,45
+table2,validation W32-W36,rule a (training top 3),Slow / unresponsive,,top1_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,scorable,102
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,no_time,9
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_named,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_no_time,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_median_h,
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Freezing / hanging,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_named,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_no_time,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_median_h,
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Crash / blue screen / restart,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,scorable,78
+table2,validation W32-W36,rule a (training top 3),Boot / power,,no_time,10
+table2,validation W32-W36,rule a (training top 3),Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,rule a (training top 3),Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,rule a (training top 3),Boot / power,,over_7_d,10
+table2,validation W32-W36,rule a (training top 3),Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_named,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_no_time,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_median_h,
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Boot / power,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,scorable,164
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,no_time,2
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,over_7_d,21
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_named,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_no_time,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_median_h,
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Disk space / storage,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,scorable,225
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,no_time,16
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,over_7_d,8
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_named,225
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_no_time,16
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_hours,3453.6030555555553
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_share_of_scorable_hours,1.0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_median_h,0.31305555555555553
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_over_7_d,8
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top3_over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Driver reinstall,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,scorable,57
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,no_time,5
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,over_7_d,9
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_named,57
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_no_time,5
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_hours,4191.006111111112
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_share_of_scorable_hours,1.0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_median_h,21.240833333333335
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_over_7_d,9
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top3_over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Wi-Fi,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,scorable,21
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,no_time,2
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,median_h,0.5475
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,over_7_d,1
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_named,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_no_time,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_median_h,
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_named,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_no_time,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_share_of_scorable_hours,0.0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_median_h,
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_over_7_d,0
+table2,validation W32-W36,rule a (training top 3),Battery / charger,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule b (own last 3),TOTAL,,scorable,1345
+table2,validation W32-W36,rule b (own last 3),TOTAL,,no_time,88
+table2,validation W32-W36,rule b (own last 3),TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,rule b (own last 3),TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,rule b (own last 3),TOTAL,,over_7_d,154
+table2,validation W32-W36,rule b (own last 3),TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_named,987
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_no_time,57
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_hours,35420.64361111111
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_share_of_scorable_hours,0.4073340122259252
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_median_h,0.6704166666666667
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_over_7_d,68
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top3_over_7_d_hours,22969.458333333332
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_named,708
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_no_time,40
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_hours,27412.52944444444
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_share_of_scorable_hours,0.3152414655831997
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_median_h,0.8291666666666666
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_over_7_d,51
+table2,validation W32-W36,rule b (own last 3),TOTAL,,top1_over_7_d_hours,17450.849166666663
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,scorable,624
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,no_time,33
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_named,624
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_no_time,33
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_hours,24246.81805555556
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_share_of_scorable_hours,1.0
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_median_h,0.6575
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_over_7_d,45
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top3_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_named,585
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_no_time,32
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_hours,23287.75
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_share_of_scorable_hours,0.9604456117351937
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_median_h,0.6802777777777778
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_over_7_d,45
+table2,validation W32-W36,rule b (own last 3),Slow / unresponsive,,top1_over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,scorable,102
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,no_time,9
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_named,6
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_no_time,0
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_hours,102.05527777777777
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_share_of_scorable_hours,0.00388484164500673
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_median_h,8.356944444444444
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_over_7_d,0
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_named,6
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_no_time,0
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_hours,102.05527777777777
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_share_of_scorable_hours,0.00388484164500673
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_median_h,8.356944444444444
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_over_7_d,0
+table2,validation W32-W36,rule b (own last 3),Freezing / hanging,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_named,5
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_no_time,1
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_hours,630.2869444444444
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_share_of_scorable_hours,0.046197624332409246
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_median_h,193.04027777777776
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_over_7_d,2
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top3_over_7_d_hours,462.7891666666667
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_named,3
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_no_time,1
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_hours,244.20638888888888
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_share_of_scorable_hours,0.017899395049991454
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_median_h,122.10319444444444
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Crash / blue screen / restart,,top1_over_7_d_hours,244.1836111111111
+table2,validation W32-W36,rule b (own last 3),Boot / power,,scorable,78
+table2,validation W32-W36,rule b (own last 3),Boot / power,,no_time,10
+table2,validation W32-W36,rule b (own last 3),Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,rule b (own last 3),Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,rule b (own last 3),Boot / power,,over_7_d,10
+table2,validation W32-W36,rule b (own last 3),Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_named,5
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_no_time,1
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_hours,193.26805555555555
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_share_of_scorable_hours,0.03472068181714974
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_median_h,0.05722222222222222
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top3_over_7_d_hours,193.11888888888888
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_named,5
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_no_time,1
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_hours,193.26805555555555
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_share_of_scorable_hours,0.03472068181714974
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_median_h,0.05722222222222222
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Boot / power,,top1_over_7_d_hours,193.11888888888888
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,scorable,164
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,no_time,2
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,over_7_d,21
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_named,67
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_no_time,1
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_hours,2678.6158333333337
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_share_of_scorable_hours,0.28932261034361767
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_median_h,21.4775
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_over_7_d,3
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top3_over_7_d_hours,907.4288888888889
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_named,65
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_no_time,1
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_hours,2147.576111111111
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_share_of_scorable_hours,0.23196395640096268
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_median_h,20.546666666666667
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_over_7_d,2
+table2,validation W32-W36,rule b (own last 3),Disk space / storage,,top1_over_7_d_hours,502.53583333333336
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,scorable,225
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,no_time,16
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,over_7_d,8
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_named,224
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_no_time,16
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_hours,3453.3824999999997
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_share_of_scorable_hours,0.9999361375491023
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_median_h,0.31333333333333335
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_over_7_d,8
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top3_over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_named,37
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_no_time,4
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_hours,191.76361111111115
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_share_of_scorable_hours,0.055525666391403966
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_median_h,0.3525
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Driver reinstall,,top1_over_7_d_hours,177.85083333333333
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,scorable,57
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,no_time,5
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,over_7_d,9
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_named,55
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_no_time,5
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_hours,4114.929722222222
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_share_of_scorable_hours,0.9818477027062315
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_median_h,21.240833333333335
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_over_7_d,9
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top3_over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_named,6
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_no_time,1
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_hours,1244.6227777777779
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_share_of_scorable_hours,0.29697469886241845
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_median_h,22.916944444444443
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Wi-Fi,,top1_over_7_d_hours,1059.9219444444445
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,scorable,21
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,no_time,2
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,median_h,0.5475
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,over_7_d,1
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_named,1
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_no_time,0
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_hours,1.2872222222222223
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_share_of_scorable_hours,0.00392664278820448
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_median_h,1.2872222222222223
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_over_7_d,0
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_named,1
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_no_time,0
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_hours,1.2872222222222223
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_share_of_scorable_hours,0.00392664278820448
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_median_h,1.2872222222222223
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_over_7_d,0
+table2,validation W32-W36,rule b (own last 3),Battery / charger,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule c (random 3),TOTAL,,scorable,1345
+table2,validation W32-W36,rule c (random 3),TOTAL,,no_time,88
+table2,validation W32-W36,rule c (random 3),TOTAL,,scorable_hours,86957.24527777778
+table2,validation W32-W36,rule c (random 3),TOTAL,,median_h,1.1088888888888888
+table2,validation W32-W36,rule c (random 3),TOTAL,,over_7_d,154
+table2,validation W32-W36,rule c (random 3),TOTAL,,over_7_d_hours,67860.17222222222
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_named,545
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_no_time,37
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_hours,39421.943611111106
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_share_of_scorable_hours,0.4533485793527721
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_median_h,1.2622222222222221
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_over_7_d,71
+table2,validation W32-W36,rule c (random 3),TOTAL,,top3_over_7_d_hours,31656.909444444445
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_named,173
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_no_time,11
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_hours,11609.230833333333
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_share_of_scorable_hours,0.13350504372865768
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_median_h,1.113888888888889
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_over_7_d,22
+table2,validation W32-W36,rule c (random 3),TOTAL,,top1_over_7_d_hours,8970.193611111112
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,scorable,624
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,no_time,33
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,scorable_hours,24246.81805555556
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,median_h,0.6575
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,over_7_d,45
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,over_7_d_hours,15273.238055555556
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_named,266
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_no_time,19
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_hours,11102.944166666668
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_share_of_scorable_hours,0.45791345244670995
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_median_h,0.7502777777777778
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_over_7_d,22
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top3_over_7_d_hours,7299.956388888888
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_named,84
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_no_time,8
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_hours,3665.2358333333327
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_share_of_scorable_hours,0.15116358051334222
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_median_h,0.6252777777777778
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_over_7_d,8
+table2,validation W32-W36,rule c (random 3),Slow / unresponsive,,top1_over_7_d_hours,2495.463333333333
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,scorable,102
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,no_time,9
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,scorable_hours,26270.125555555554
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,median_h,39.336666666666666
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,over_7_d,30
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,over_7_d_hours,24296.988611111115
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_named,43
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_no_time,1
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_hours,13857.821666666669
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_share_of_scorable_hours,0.527512578398623
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_median_h,83.22777777777777
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_over_7_d,15
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top3_over_7_d_hours,12649.563611111109
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_named,14
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_no_time,0
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_hours,3792.930555555555
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_share_of_scorable_hours,0.1443818967493832
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_median_h,84.83819444444444
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_over_7_d,4
+table2,validation W32-W36,rule c (random 3),Freezing / hanging,,top1_over_7_d_hours,3210.415
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,scorable,74
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,no_time,11
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,scorable_hours,13643.27611111111
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,median_h,148.78444444444443
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,over_7_d,30
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,over_7_d_hours,12714.122500000001
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_named,34
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_no_time,6
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_hours,6664.881666666666
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_share_of_scorable_hours,0.48851035575236756
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_median_h,179.97472222222223
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_over_7_d,15
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top3_over_7_d_hours,6277.129444444445
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_named,8
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_no_time,1
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_hours,1723.872222222222
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_share_of_scorable_hours,0.1263532459640172
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_median_h,262.7727777777778
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_over_7_d,4
+table2,validation W32-W36,rule c (random 3),Crash / blue screen / restart,,top1_over_7_d_hours,1702.6663888888888
+table2,validation W32-W36,rule c (random 3),Boot / power,,scorable,78
+table2,validation W32-W36,rule c (random 3),Boot / power,,no_time,10
+table2,validation W32-W36,rule c (random 3),Boot / power,,scorable_hours,5566.366944444443
+table2,validation W32-W36,rule c (random 3),Boot / power,,median_h,1.2320833333333332
+table2,validation W32-W36,rule c (random 3),Boot / power,,over_7_d,10
+table2,validation W32-W36,rule c (random 3),Boot / power,,over_7_d_hours,4089.1697222222224
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_named,28
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_no_time,3
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_hours,2360.725277777778
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_share_of_scorable_hours,0.42410522003654805
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_median_h,24.29083333333333
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_over_7_d,5
+table2,validation W32-W36,rule c (random 3),Boot / power,,top3_over_7_d_hours,1730.7158333333332
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_named,12
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_no_time,1
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_hours,747.7161111111111
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_share_of_scorable_hours,0.13432749198422414
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_median_h,24.29083333333333
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_over_7_d,2
+table2,validation W32-W36,rule c (random 3),Boot / power,,top1_over_7_d_hours,507.99722222222226
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,scorable,164
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,no_time,2
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,scorable_hours,9258.231944444444
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,median_h,22.16097222222222
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,over_7_d,21
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,over_7_d_hours,5139.965277777777
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_named,51
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_no_time,0
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_hours,3074.2983333333336
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_share_of_scorable_hours,0.3320610621748484
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_median_h,18.939444444444444
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_over_7_d,7
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top3_over_7_d_hours,1820.0419444444444
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_named,15
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_no_time,0
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_hours,809.2374999999998
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_share_of_scorable_hours,0.08740734784524341
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_median_h,23.700833333333332
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_over_7_d,1
+table2,validation W32-W36,rule c (random 3),Disk space / storage,,top1_over_7_d_hours,309.88055555555553
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,scorable,225
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,no_time,16
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,scorable_hours,3453.6030555555553
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,median_h,0.31305555555555553
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,over_7_d,8
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,over_7_d_hours,3004.0488888888885
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_named,92
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_no_time,6
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_hours,322.59055555555557
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_share_of_scorable_hours,0.0934069579990173
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_median_h,0.2911111111111111
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_over_7_d,1
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top3_over_7_d_hours,177.85083333333333
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_named,31
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_no_time,1
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_hours,52.46083333333335
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_share_of_scorable_hours,0.015190174576937408
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_median_h,0.2911111111111111
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_over_7_d,0
+table2,validation W32-W36,rule c (random 3),Driver reinstall,,top1_over_7_d_hours,0.0
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,scorable,57
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,no_time,5
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,scorable_hours,4191.006111111112
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,median_h,21.240833333333335
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,over_7_d,9
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,over_7_d_hours,3128.8344444444447
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_named,24
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_no_time,2
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_hours,2030.5919444444448
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_share_of_scorable_hours,0.4845118070959095
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_median_h,21.4
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_over_7_d,6
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top3_over_7_d_hours,1701.651388888889
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_named,8
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_no_time,0
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_hours,813.4436111111111
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_share_of_scorable_hours,0.19409268074186903
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_median_h,23.540555555555557
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_over_7_d,3
+table2,validation W32-W36,rule c (random 3),Wi-Fi,,top1_over_7_d_hours,743.771111111111
+table2,validation W32-W36,rule c (random 3),Battery / charger,,scorable,21
+table2,validation W32-W36,rule c (random 3),Battery / charger,,no_time,2
+table2,validation W32-W36,rule c (random 3),Battery / charger,,scorable_hours,327.8175
+table2,validation W32-W36,rule c (random 3),Battery / charger,,median_h,0.5475
+table2,validation W32-W36,rule c (random 3),Battery / charger,,over_7_d,1
+table2,validation W32-W36,rule c (random 3),Battery / charger,,over_7_d_hours,213.8047222222222
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_named,7
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_no_time,0
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_hours,8.09
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_share_of_scorable_hours,0.02467836524895712
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_median_h,0.5475
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_over_7_d,0
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top3_over_7_d_hours,0.0
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_named,1
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_no_time,0
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_hours,4.3341666666666665
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_share_of_scorable_hours,0.013221279116174904
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_median_h,4.3341666666666665
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_over_7_d,0
+table2,validation W32-W36,rule c (random 3),Battery / charger,,top1_over_7_d_hours,0.0
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_tickets:_forest,1131
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_tickets:_rule_b,987
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_tickets:_forest__rule_b,144
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_hours:_forest,65868.64166666666
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_hours:_rule_b,35420.64361111111
+table3,validation W32-W36,forest minus rule b,TOTAL,,top3_hours:_forest__rule_b,30447.998055555552
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_tickets:_forest,679
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_tickets:_rule_b,708
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_tickets:_forest__rule_b,-29
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_hours:_forest,41534.58611111111
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_hours:_rule_b,27412.52944444444
+table3,validation W32-W36,forest minus rule b,TOTAL,,top1_hours:_forest__rule_b,14122.056666666667
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_tickets:_forest,622
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_tickets:_rule_b,624
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_tickets:_forest__rule_b,-2
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_hours:_forest,24246.0625
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_hours:_rule_b,24246.81805555556
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top3_hours:_forest__rule_b,-0.7555555555591127
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_tickets:_forest,412
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_tickets:_rule_b,585
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_tickets:_forest__rule_b,-173
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_hours:_forest,14756.656944444445
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_hours:_rule_b,23287.75
+table3,validation W32-W36,forest minus rule b,Slow / unresponsive,,top1_hours:_forest__rule_b,-8531.093055555555
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_tickets:_forest,84
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_tickets:_rule_b,6
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_tickets:_forest__rule_b,78
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_hours:_forest,25767.174444444445
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_hours:_rule_b,102.05527777777777
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top3_hours:_forest__rule_b,25665.119166666667
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_tickets:_forest,62
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_tickets:_rule_b,6
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_tickets:_forest__rule_b,56
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_hours:_forest,20222.303611111114
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_hours:_rule_b,102.05527777777777
+table3,validation W32-W36,forest minus rule b,Freezing / hanging,,top1_hours:_forest__rule_b,20120.248333333337
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_tickets:_forest,33
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_tickets:_rule_b,5
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_tickets:_forest__rule_b,28
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_hours:_forest,3694.7119444444443
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_hours:_rule_b,630.2869444444444
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top3_hours:_forest__rule_b,3064.4249999999997
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_tickets:_forest,3
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_tickets:_rule_b,3
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_tickets:_forest__rule_b,0
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_hours:_forest,235.2813888888889
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_hours:_rule_b,244.20638888888888
+table3,validation W32-W36,forest minus rule b,Crash / blue screen / restart,,top1_hours:_forest__rule_b,-8.924999999999983
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_tickets:_forest,30
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_tickets:_rule_b,5
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_tickets:_forest__rule_b,25
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_hours:_forest,2149.998611111111
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_hours:_rule_b,193.26805555555555
+table3,validation W32-W36,forest minus rule b,Boot / power,,top3_hours:_forest__rule_b,1956.7305555555556
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_tickets:_forest,4
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_tickets:_rule_b,5
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_tickets:_forest__rule_b,-1
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_hours:_forest,0.34444444444444444
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_hours:_rule_b,193.26805555555555
+table3,validation W32-W36,forest minus rule b,Boot / power,,top1_hours:_forest__rule_b,-192.92361111111111
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_tickets:_forest,138
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_tickets:_rule_b,67
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_tickets:_forest__rule_b,71
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_hours:_forest,7094.5408333333335
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_hours:_rule_b,2678.6158333333337
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top3_hours:_forest__rule_b,4415.924999999999
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_tickets:_forest,126
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_tickets:_rule_b,65
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_tickets:_forest__rule_b,61
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_hours:_forest,5549.240277777779
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_hours:_rule_b,2147.576111111111
+table3,validation W32-W36,forest minus rule b,Disk space / storage,,top1_hours:_forest__rule_b,3401.664166666668
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_tickets:_forest,206
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_tickets:_rule_b,224
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_tickets:_forest__rule_b,-18
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_hours:_forest,2380.576666666667
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_hours:_rule_b,3453.3824999999997
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top3_hours:_forest__rule_b,-1072.8058333333329
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_tickets:_forest,62
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_tickets:_rule_b,37
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_tickets:_forest__rule_b,25
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_hours:_forest,553.0624999999999
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_hours:_rule_b,191.76361111111115
+table3,validation W32-W36,forest minus rule b,Driver reinstall,,top1_hours:_forest__rule_b,361.29888888888877
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_tickets:_forest,7
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_tickets:_rule_b,55
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_tickets:_forest__rule_b,-48
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_hours:_forest,315.98888888888894
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_hours:_rule_b,4114.929722222222
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top3_hours:_forest__rule_b,-3798.940833333333
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_tickets:_forest,1
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_tickets:_rule_b,6
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_tickets:_forest__rule_b,-5
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_hours:_forest,0.37833333333333335
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_hours:_rule_b,1244.6227777777779
+table3,validation W32-W36,forest minus rule b,Wi-Fi,,top1_hours:_forest__rule_b,-1244.2444444444445
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_tickets:_forest,11
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_tickets:_rule_b,1
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_tickets:_forest__rule_b,10
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_hours:_forest,219.58777777777777
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_hours:_rule_b,1.2872222222222223
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top3_hours:_forest__rule_b,218.30055555555555
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_tickets:_forest,9
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_tickets:_rule_b,1
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_tickets:_forest__rule_b,8
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_hours:_forest,217.3186111111111
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_hours:_rule_b,1.2872222222222223
+table3,validation W32-W36,forest minus rule b,Battery / charger,,top1_hours:_forest__rule_b,216.03138888888887
+check,,,,train W22-W31 / TOTAL,earlier_now,"4686 / 4686 | 338,571.7 / 338,571.7"
+check,,,,train W22-W31 / TOTAL,same,True
+check,,,,train W22-W31 / Slow / unresponsive,earlier_now,"2129 / 2129 | 156,639.6 / 156,639.6"
+check,,,,train W22-W31 / Slow / unresponsive,same,True
+check,,,,train W22-W31 / Freezing / hanging,earlier_now,"260 / 260 | 21,912.7 / 21,912.7"
+check,,,,train W22-W31 / Freezing / hanging,same,True
+check,,,,train W22-W31 / Crash / blue screen / restart,earlier_now,"263 / 263 | 39,604.2 / 39,604.2"
+check,,,,train W22-W31 / Crash / blue screen / restart,same,True
+check,,,,train W22-W31 / Boot / power,earlier_now,"311 / 311 | 24,681.7 / 24,681.7"
+check,,,,train W22-W31 / Boot / power,same,True
+check,,,,train W22-W31 / Disk space / storage,earlier_now,"451 / 451 | 25,931.5 / 25,931.5"
+check,,,,train W22-W31 / Disk space / storage,same,True
+check,,,,train W22-W31 / Driver reinstall,earlier_now,"910 / 910 | 45,151.4 / 45,151.4"
+check,,,,train W22-W31 / Driver reinstall,same,True
+check,,,,train W22-W31 / Wi-Fi,earlier_now,"278 / 278 | 23,640.4 / 23,640.4"
+check,,,,train W22-W31 / Wi-Fi,same,True
+check,,,,train W22-W31 / Battery / charger,earlier_now,"84 / 84 | 1,010.3 / 1,010.3"
+check,,,,train W22-W31 / Battery / charger,same,True
+check,,,,validation W32-W36 / TOTAL,earlier_now,"1787 / 1787 | 104,998.9 / 104,998.9"
+check,,,,validation W32-W36 / TOTAL,same,True
+check,,,,validation W32-W36 / Slow / unresponsive,earlier_now,"787 / 787 | 32,194.2 / 32,194.2"
+check,,,,validation W32-W36 / Slow / unresponsive,same,True
+check,,,,validation W32-W36 / Freezing / hanging,earlier_now,"155 / 155 | 27,666.0 / 27,666.0"
+check,,,,validation W32-W36 / Freezing / hanging,same,True
+check,,,,validation W32-W36 / Crash / blue screen / restart,earlier_now,"108 / 108 | 16,574.7 / 16,574.7"
+check,,,,validation W32-W36 / Crash / blue screen / restart,same,True
+check,,,,validation W32-W36 / Boot / power,earlier_now,"160 / 160 | 7,945.0 / 7,945.0"
+check,,,,validation W32-W36 / Boot / power,same,True
+check,,,,validation W32-W36 / Disk space / storage,earlier_now,"195 / 195 | 9,727.0 / 9,727.0"
+check,,,,validation W32-W36 / Disk space / storage,same,True
+check,,,,validation W32-W36 / Driver reinstall,earlier_now,"252 / 252 | 4,655.5 / 4,655.5"
+check,,,,validation W32-W36 / Driver reinstall,same,True
+check,,,,validation W32-W36 / Wi-Fi,earlier_now,"95 / 95 | 5,670.9 / 5,670.9"
+check,,,,validation W32-W36 / Wi-Fi,same,True
+check,,,,validation W32-W36 / Battery / charger,earlier_now,35 / 35 | 565.5 / 565.5
+check,,,,validation W32-W36 / Battery / charger,same,True
+check,,,,"validation named top-3 total, random forest",earlier_now,"1131 / 1131 | 65,868.6 / 65,868.6"
+check,,,,"validation named top-3 total, random forest",same,True
+check,,,,"validation named top-3 total, rule b (own last 3)",earlier_now,"987 / 987 | 35,420.6 / 35,420.6"
+check,,,,"validation named top-3 total, rule b (own last 3)",same,True

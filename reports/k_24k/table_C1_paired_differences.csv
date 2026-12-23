@@ -1,0 +1,167 @@
+table,frame,item,base,contrast,diff,lo,hi,unit
+given the issue,validation,"fix, all known types, top3",1000,ranker with the graph (kept) minus ranker without the graph,50.0,30.0,72.02499999999998,tickets
+given the issue,validation,"fix, all known types, first",1000,ranker with the graph (kept) minus ranker without the graph,-2.0,-16.025,14.0,tickets
+given the issue,validation,"fix, all known types, top3",1000,ranker with the graph (kept) minus B3 the PC's own history,54.0,32.0,77.0,tickets
+given the issue,validation,"fix, all known types, first",1000,ranker with the graph (kept) minus B3 the PC's own history,23.0,0.0,45.0,tickets
+given the issue,validation,"fix, all known types, top3",1000,graph walk alone minus B3 the PC's own history,-2.0,-27.025,22.0,tickets
+given the issue,validation,"fix, all known types, first",1000,graph walk alone minus B3 the PC's own history,-39.0,-66.0,-13.0,tickets
+given the issue,validation,"fix, all known types, top3",1000,ranker without the graph minus B3 the PC's own history,4.0,-11.0,21.024999999999977,tickets
+given the issue,validation,"fix, all known types, first",1000,ranker without the graph minus B3 the PC's own history,25.0,5.0,43.0,tickets
+given the issue,validation,"fix, real fixes only, top3",713,ranker with the graph (kept) minus ranker without the graph,31.0,13.0,50.0,tickets
+given the issue,validation,"fix, real fixes only, first",713,ranker with the graph (kept) minus ranker without the graph,-2.0,-14.0,10.0,tickets
+given the issue,validation,"fix, real fixes only, top3",713,ranker with the graph (kept) minus B3 the PC's own history,24.0,5.975000000000001,44.02499999999998,tickets
+given the issue,validation,"fix, real fixes only, first",713,ranker with the graph (kept) minus B3 the PC's own history,19.0,-1.0,39.0,tickets
+given the issue,validation,"fix, real fixes only, top3",713,graph walk alone minus B3 the PC's own history,-9.0,-29.0,11.024999999999975,tickets
+given the issue,validation,"fix, real fixes only, first",713,graph walk alone minus B3 the PC's own history,-37.0,-60.0,-16.0,tickets
+given the issue,validation,"fix, real fixes only, top3",713,ranker without the graph minus B3 the PC's own history,-7.0,-22.0,8.0,tickets
+given the issue,validation,"fix, real fixes only, first",713,ranker without the graph minus B3 the PC's own history,21.0,2.0,39.0,tickets
+given the issue,validation,"team, known team, top3",1308,ranker with the graph (kept) minus ranker without the graph,44.0,25.0,63.0,tickets
+given the issue,validation,"team, known team, first",1308,ranker with the graph (kept) minus ranker without the graph,36.0,16.0,58.0,tickets
+given the issue,validation,"team, known team, top3",1308,ranker with the graph (kept) minus B3 the PC's own history,42.0,21.0,62.02499999999998,tickets
+given the issue,validation,"team, known team, first",1308,ranker with the graph (kept) minus B3 the PC's own history,60.0,40.975,82.0,tickets
+given the issue,validation,"team, known team, top3",1308,graph walk alone minus B3 the PC's own history,2.0,-21.0,26.0,tickets
+given the issue,validation,"team, known team, first",1308,graph walk alone minus B3 the PC's own history,-19.0,-46.0,12.0,tickets
+given the issue,validation,"team, known team, top3",1308,ranker without the graph minus B3 the PC's own history,-2.0,-20.0,14.024999999999975,tickets
+given the issue,validation,"team, known team, first",1308,ranker without the graph minus B3 the PC's own history,24.0,9.0,38.0,tickets
+given the issue,test,"fix, all known types, top3",542,ranker with the graph (kept) minus ranker without the graph,8.0,-7.0,22.0,tickets
+given the issue,test,"fix, all known types, first",542,ranker with the graph (kept) minus ranker without the graph,1.0,-10.0,12.0,tickets
+given the issue,test,"fix, all known types, top3",542,ranker with the graph (kept) minus B3 the PC's own history,6.0,-9.0,22.0,tickets
+given the issue,test,"fix, all known types, first",542,ranker with the graph (kept) minus B3 the PC's own history,-7.0,-21.025,8.0,tickets
+given the issue,test,"fix, all known types, top3",542,graph walk alone minus B3 the PC's own history,-16.0,-36.0,3.0,tickets
+given the issue,test,"fix, all known types, first",542,graph walk alone minus B3 the PC's own history,-25.0,-41.0,-9.0,tickets
+given the issue,test,"fix, all known types, top3",542,ranker without the graph minus B3 the PC's own history,-2.0,-17.025,13.0,tickets
+given the issue,test,"fix, all known types, first",542,ranker without the graph minus B3 the PC's own history,-8.0,-21.0,4.0,tickets
+given the issue,test,"fix, real fixes only, top3",411,ranker with the graph (kept) minus ranker without the graph,9.0,-5.0,22.0,tickets
+given the issue,test,"fix, real fixes only, first",411,ranker with the graph (kept) minus ranker without the graph,5.0,-5.0,15.0,tickets
+given the issue,test,"fix, real fixes only, top3",411,ranker with the graph (kept) minus B3 the PC's own history,-4.0,-17.0,9.0,tickets
+given the issue,test,"fix, real fixes only, first",411,ranker with the graph (kept) minus B3 the PC's own history,-11.0,-24.0,2.0249999999999773,tickets
+given the issue,test,"fix, real fixes only, top3",411,graph walk alone minus B3 the PC's own history,-23.0,-41.0,-5.0,tickets
+given the issue,test,"fix, real fixes only, first",411,graph walk alone minus B3 the PC's own history,-26.0,-40.0,-13.0,tickets
+given the issue,test,"fix, real fixes only, top3",411,ranker without the graph minus B3 the PC's own history,-13.0,-27.0,-1.0,tickets
+given the issue,test,"fix, real fixes only, first",411,ranker without the graph minus B3 the PC's own history,-16.0,-28.0,-5.0,tickets
+given the issue,test,"team, known team, top3",722,ranker with the graph (kept) minus ranker without the graph,15.0,2.0,28.0,tickets
+given the issue,test,"team, known team, first",722,ranker with the graph (kept) minus ranker without the graph,12.0,-4.0,28.0,tickets
+given the issue,test,"team, known team, top3",722,ranker with the graph (kept) minus B3 the PC's own history,11.0,-4.0,26.024999999999977,tickets
+given the issue,test,"team, known team, first",722,ranker with the graph (kept) minus B3 the PC's own history,13.0,-1.0,27.0,tickets
+given the issue,test,"team, known team, top3",722,graph walk alone minus B3 the PC's own history,6.0,-10.025,21.024999999999977,tickets
+given the issue,test,"team, known team, first",722,graph walk alone minus B3 the PC's own history,-12.0,-31.0,8.024999999999977,tickets
+given the issue,test,"team, known team, top3",722,ranker without the graph minus B3 the PC's own history,-4.0,-17.025,9.0,tickets
+given the issue,test,"team, known team, first",722,ranker without the graph minus B3 the PC's own history,1.0,-12.0,13.0,tickets
+triage,validation,"team, known team, first",1308,triage minus ranker,335.0,297.0,377.025,tickets
+triage,validation,"team, known team, top3",1308,triage minus ranker,214.0,185.0,246.0,tickets
+triage,validation,"fix, all known types, top3",1000,triage minus ranker,279.0,240.975,318.0,tickets
+triage,validation,"fix, real fixes only, top3",713,triage minus ranker,242.0,206.0,276.025,tickets
+triage,test,"team, known team, first",722,triage minus ranker,218.0,189.0,251.025,tickets
+triage,test,"team, known team, top3",722,triage minus ranker,131.0,107.0,155.0,tickets
+triage,test,"fix, all known types, top3",542,triage minus ranker,183.0,154.0,213.0,tickets
+triage,test,"fix, real fixes only, top3",411,triage minus ranker,172.0,144.975,201.0,tickets
+variants vs kept,validation,"A3r_saved, named right",1346,A3r_saved minus kept XGBoost,12.0,0.0,25.0,tickets
+variants vs kept,validation,"A3r_saved, named first",1346,A3r_saved minus kept XGBoost,10.0,-14.0,34.0,tickets
+variants vs kept,validation,"A3r_saved, predicted 0.1%",1346,A3r_saved minus kept XGBoost,-9.0,-27.0,10.0,tickets
+variants vs kept,validation,"A3r_saved, predicted 0.25%",1346,A3r_saved minus kept XGBoost,4.0,-20.024999618530273,30.0,tickets
+variants vs kept,validation,"A3r_saved, predicted 1.0%",1346,A3r_saved minus kept XGBoost,-21.0,-42.0,0.0,tickets
+variants vs kept,validation,"A3r_saved, predicted 5.0%",1346,A3r_saved minus kept XGBoost,-39.0,-65.0,-10.0,tickets
+variants vs kept,validation,"A4_seed1, named right",1346,A4_seed1 minus kept XGBoost,1.0,-13.0,15.0,tickets
+variants vs kept,validation,"A4_seed1, named first",1346,A4_seed1 minus kept XGBoost,-2.0,-24.0,21.0,tickets
+variants vs kept,validation,"A4_seed1, predicted 0.1%",1346,A4_seed1 minus kept XGBoost,2.0,-11.0,15.0,tickets
+variants vs kept,validation,"A4_seed1, predicted 0.25%",1346,A4_seed1 minus kept XGBoost,5.0,-5.0,16.0,tickets
+variants vs kept,validation,"A4_seed1, predicted 1.0%",1346,A4_seed1 minus kept XGBoost,-4.0,-17.0,10.0,tickets
+variants vs kept,validation,"A4_seed1, predicted 5.0%",1346,A4_seed1 minus kept XGBoost,12.0,-9.0,34.0,tickets
+variants vs kept,validation,"A4_seed2, named right",1346,A4_seed2 minus kept XGBoost,-1.0,-16.0,16.0,tickets
+variants vs kept,validation,"A4_seed2, named first",1346,A4_seed2 minus kept XGBoost,9.0,-13.0,31.0,tickets
+variants vs kept,validation,"A4_seed2, predicted 0.1%",1346,A4_seed2 minus kept XGBoost,12.0,0.0,25.0,tickets
+variants vs kept,validation,"A4_seed2, predicted 0.25%",1346,A4_seed2 minus kept XGBoost,13.0,-3.0,30.0,tickets
+variants vs kept,validation,"A4_seed2, predicted 1.0%",1346,A4_seed2 minus kept XGBoost,2.0,-13.0,18.0,tickets
+variants vs kept,validation,"A4_seed2, predicted 5.0%",1346,A4_seed2 minus kept XGBoost,-1.0,-22.0,19.0250244140625,tickets
+variants vs kept,validation,"A4_seed3, named right",1346,A4_seed3 minus kept XGBoost,-1.0,-16.024999618530273,14.0,tickets
+variants vs kept,validation,"A4_seed3, named first",1346,A4_seed3 minus kept XGBoost,21.0,2.0,40.0,tickets
+variants vs kept,validation,"A4_seed3, predicted 0.1%",1346,A4_seed3 minus kept XGBoost,7.0,-8.0,21.0,tickets
+variants vs kept,validation,"A4_seed3, predicted 0.25%",1346,A4_seed3 minus kept XGBoost,13.0,-4.0,31.0,tickets
+variants vs kept,validation,"A4_seed3, predicted 1.0%",1346,A4_seed3 minus kept XGBoost,-2.0,-17.0,12.0,tickets
+variants vs kept,validation,"A4_seed3, predicted 5.0%",1346,A4_seed3 minus kept XGBoost,15.0,-7.0,37.0,tickets
+variants vs kept,validation,"A4_seed4, named right",1346,A4_seed4 minus kept XGBoost,10.0,-4.0,24.0,tickets
+variants vs kept,validation,"A4_seed4, named first",1346,A4_seed4 minus kept XGBoost,16.0,-7.024999618530273,39.0,tickets
+variants vs kept,validation,"A4_seed4, predicted 0.1%",1346,A4_seed4 minus kept XGBoost,-3.0,-16.0,10.0,tickets
+variants vs kept,validation,"A4_seed4, predicted 0.25%",1346,A4_seed4 minus kept XGBoost,9.0,-6.0,25.0,tickets
+variants vs kept,validation,"A4_seed4, predicted 1.0%",1346,A4_seed4 minus kept XGBoost,-3.0,-18.0,10.0250244140625,tickets
+variants vs kept,validation,"A4_seed4, predicted 5.0%",1346,A4_seed4 minus kept XGBoost,17.0,-4.024999618530273,37.0,tickets
+variants vs kept,validation,"alg_lightgbm, named right",1346,alg_lightgbm minus kept XGBoost,-35.0,-59.0,-12.0,tickets
+variants vs kept,validation,"alg_lightgbm, named first",1346,alg_lightgbm minus kept XGBoost,-100.0,-138.0,-63.0,tickets
+variants vs kept,validation,"alg_lightgbm, predicted 0.1%",1346,alg_lightgbm minus kept XGBoost,-65.0,-86.0,-45.9749755859375,tickets
+variants vs kept,validation,"alg_lightgbm, predicted 0.25%",1346,alg_lightgbm minus kept XGBoost,-129.0,-160.0,-100.9749755859375,tickets
+variants vs kept,validation,"alg_lightgbm, predicted 1.0%",1346,alg_lightgbm minus kept XGBoost,-246.0,-289.0249938964844,-207.0,tickets
+variants vs kept,validation,"alg_lightgbm, predicted 5.0%",1346,alg_lightgbm minus kept XGBoost,-124.0,-156.0,-90.0,tickets
+variants vs kept,validation,"alg_logistic_regression, named right",1346,alg_logistic_regression minus kept XGBoost,16.0,-3.0,35.0250244140625,tickets
+variants vs kept,validation,"alg_logistic_regression, named first",1346,alg_logistic_regression minus kept XGBoost,-39.0,-71.0,-5.9749755859375,tickets
+variants vs kept,validation,"alg_logistic_regression, predicted 0.1%",1346,alg_logistic_regression minus kept XGBoost,-12.0,-31.0,7.0,tickets
+variants vs kept,validation,"alg_logistic_regression, predicted 0.25%",1346,alg_logistic_regression minus kept XGBoost,-10.0,-31.0,11.0,tickets
+variants vs kept,validation,"alg_logistic_regression, predicted 1.0%",1346,alg_logistic_regression minus kept XGBoost,-44.0,-71.0,-18.0,tickets
+variants vs kept,validation,"alg_logistic_regression, predicted 5.0%",1346,alg_logistic_regression minus kept XGBoost,2.0,-26.024999618530273,31.0250244140625,tickets
+variants vs kept,validation,"alg_mlp, named right",1346,alg_mlp minus kept XGBoost,-79.0,-111.0,-51.0,tickets
+variants vs kept,validation,"alg_mlp, named first",1346,alg_mlp minus kept XGBoost,-90.0,-129.0500030517578,-51.0,tickets
+variants vs kept,validation,"alg_mlp, predicted 0.1%",1346,alg_mlp minus kept XGBoost,-25.0,-48.025001525878906,-4.0,tickets
+variants vs kept,validation,"alg_mlp, predicted 0.25%",1346,alg_mlp minus kept XGBoost,-64.0,-89.0,-38.9749755859375,tickets
+variants vs kept,validation,"alg_mlp, predicted 1.0%",1346,alg_mlp minus kept XGBoost,-21.0,-40.025001525878906,0.0,tickets
+variants vs kept,validation,"alg_mlp, predicted 5.0%",1346,alg_mlp minus kept XGBoost,-38.0,-70.0250015258789,-6.0,tickets
+variants vs kept,validation,"alg_random_forest, named right",1346,alg_random_forest minus kept XGBoost,3.0,-14.024999618530272,22.0,tickets
+variants vs kept,validation,"alg_random_forest, named first",1346,alg_random_forest minus kept XGBoost,-8.0,-35.0,19.0,tickets
+variants vs kept,validation,"alg_random_forest, predicted 0.1%",1346,alg_random_forest minus kept XGBoost,-48.0,-68.0,-31.0,tickets
+variants vs kept,validation,"alg_random_forest, predicted 0.25%",1346,alg_random_forest minus kept XGBoost,-56.0,-78.0250015258789,-33.0,tickets
+variants vs kept,validation,"alg_random_forest, predicted 1.0%",1346,alg_random_forest minus kept XGBoost,-27.0,-48.0,-5.0,tickets
+variants vs kept,validation,"alg_random_forest, predicted 5.0%",1346,alg_random_forest minus kept XGBoost,-50.0,-81.0,-20.0,tickets
+variants vs kept,validation,"alg_xgboost_retuned, named right",1346,alg_xgboost_retuned minus kept XGBoost,-24.0,-42.025001525878906,-4.0,tickets
+variants vs kept,validation,"alg_xgboost_retuned, named first",1346,alg_xgboost_retuned minus kept XGBoost,-26.0,-53.0,1.0,tickets
+variants vs kept,validation,"alg_xgboost_retuned, predicted 0.1%",1346,alg_xgboost_retuned minus kept XGBoost,-15.0,-37.0,7.0,tickets
+variants vs kept,validation,"alg_xgboost_retuned, predicted 0.25%",1346,alg_xgboost_retuned minus kept XGBoost,-2.0,-18.0,13.0,tickets
+variants vs kept,validation,"alg_xgboost_retuned, predicted 1.0%",1346,alg_xgboost_retuned minus kept XGBoost,-14.0,-30.0,1.0250244140625,tickets
+variants vs kept,validation,"alg_xgboost_retuned, predicted 5.0%",1346,alg_xgboost_retuned minus kept XGBoost,1.0,-24.0,26.0,tickets
+variants vs kept,validation,"healthy_half, named right",1346,healthy_half minus kept XGBoost,-5.0,-20.0,10.0,tickets
+variants vs kept,validation,"healthy_half, named first",1346,healthy_half minus kept XGBoost,-9.0,-32.0,13.0,tickets
+variants vs kept,validation,"healthy_half, predicted 0.1%",1346,healthy_half minus kept XGBoost,-3.0,-19.0,12.0,tickets
+variants vs kept,validation,"healthy_half, predicted 0.25%",1346,healthy_half minus kept XGBoost,13.0,0.0,27.0,tickets
+variants vs kept,validation,"healthy_half, predicted 1.0%",1346,healthy_half minus kept XGBoost,-9.0,-23.024999618530273,5.0,tickets
+variants vs kept,validation,"healthy_half, predicted 5.0%",1346,healthy_half minus kept XGBoost,-3.0,-23.0,18.0250244140625,tickets
+variants vs kept,validation,"sig_history_only, named right",1346,sig_history_only minus kept XGBoost,-112.0,-142.0,-82.0,tickets
+variants vs kept,validation,"sig_history_only, named first",1346,sig_history_only minus kept XGBoost,-62.0,-100.0250015258789,-29.0,tickets
+variants vs kept,validation,"sig_history_only, predicted 0.1%",1346,sig_history_only minus kept XGBoost,-24.0,-40.0,-8.0,tickets
+variants vs kept,validation,"sig_history_only, predicted 0.25%",1346,sig_history_only minus kept XGBoost,-35.0,-58.0,-12.0,tickets
+variants vs kept,validation,"sig_history_only, predicted 1.0%",1346,sig_history_only minus kept XGBoost,-112.0,-146.0,-82.0,tickets
+variants vs kept,validation,"sig_history_only, predicted 5.0%",1346,sig_history_only minus kept XGBoost,-214.0,-253.0,-175.0,tickets
+variants vs kept,validation,"sig_profile_history, named right",1346,sig_profile_history minus kept XGBoost,-27.0,-51.0,-3.0,tickets
+variants vs kept,validation,"sig_profile_history, named first",1346,sig_profile_history minus kept XGBoost,-15.0,-45.025001525878906,19.0,tickets
+variants vs kept,validation,"sig_profile_history, predicted 0.1%",1346,sig_profile_history minus kept XGBoost,0.0,-16.024999618530273,18.0,tickets
+variants vs kept,validation,"sig_profile_history, predicted 0.25%",1346,sig_profile_history minus kept XGBoost,16.0,-1.0249996185302734,35.0,tickets
+variants vs kept,validation,"sig_profile_history, predicted 1.0%",1346,sig_profile_history minus kept XGBoost,-77.0,-105.0,-50.0,tickets
+variants vs kept,validation,"sig_profile_history, predicted 5.0%",1346,sig_profile_history minus kept XGBoost,-55.0,-85.0,-23.9749755859375,tickets
+variants vs kept,validation,"sig_profile_only, named right",1346,sig_profile_only minus kept XGBoost,-34.0,-62.0,-8.0,tickets
+variants vs kept,validation,"sig_profile_only, named first",1346,sig_profile_only minus kept XGBoost,-69.0,-104.0,-35.0,tickets
+variants vs kept,validation,"sig_profile_only, predicted 0.1%",1346,sig_profile_only minus kept XGBoost,-37.0,-59.0,-17.0,tickets
+variants vs kept,validation,"sig_profile_only, predicted 0.25%",1346,sig_profile_only minus kept XGBoost,-67.0,-93.0,-38.0,tickets
+variants vs kept,validation,"sig_profile_only, predicted 1.0%",1346,sig_profile_only minus kept XGBoost,-100.0,-130.0,-74.0,tickets
+variants vs kept,validation,"sig_profile_only, predicted 5.0%",1346,sig_profile_only minus kept XGBoost,-125.0,-158.0,-92.9749755859375,tickets
+variants vs kept,validation,"sig_readings_only, named right",1346,sig_readings_only minus kept XGBoost,4.0,-11.0,17.0,tickets
+variants vs kept,validation,"sig_readings_only, named first",1346,sig_readings_only minus kept XGBoost,-4.0,-29.0,21.0,tickets
+variants vs kept,validation,"sig_readings_only, predicted 0.1%",1346,sig_readings_only minus kept XGBoost,-10.0,-31.0,9.0,tickets
+variants vs kept,validation,"sig_readings_only, predicted 0.25%",1346,sig_readings_only minus kept XGBoost,6.0,-19.0,32.0,tickets
+variants vs kept,validation,"sig_readings_only, predicted 1.0%",1346,sig_readings_only minus kept XGBoost,-32.0,-55.0,-10.0,tickets
+variants vs kept,validation,"sig_readings_only, predicted 5.0%",1346,sig_readings_only minus kept XGBoost,-52.0,-80.0,-25.0,tickets
+signals,validation,named right,1346,readings only minus profile only,38.0,11.0,65.0,tickets
+signals,validation,named first,1346,readings only minus profile only,65.0,30.0,100.0,tickets
+signals,validation,predicted 1%,1346,readings only minus profile only,68.0,40.974998474121094,97.0,tickets
+signals,validation,predicted 5%,1346,readings only minus profile only,73.0,38.0,106.0,tickets
+signals,validation,named right,1346,readings only minus history only,116.0,85.9749984741211,146.0,tickets
+signals,validation,named first,1346,readings only minus history only,58.0,24.0,95.0250244140625,tickets
+signals,validation,predicted 1%,1346,readings only minus history only,80.0,48.0,116.0,tickets
+signals,validation,predicted 5%,1346,readings only minus history only,162.0,120.0,204.0250244140625,tickets
+signals,validation,named right,1346,readings only minus all signals (kept),4.0,-11.0,17.0,tickets
+signals,validation,named first,1346,readings only minus all signals (kept),-4.0,-29.0,21.0,tickets
+signals,validation,predicted 1%,1346,readings only minus all signals (kept),-32.0,-55.0,-10.0,tickets
+signals,validation,predicted 5%,1346,readings only minus all signals (kept),-52.0,-80.0,-25.0,tickets
+signals,validation,named right,1346,all signals (kept) minus profile + history,27.0,3.0,51.0,tickets
+signals,validation,named first,1346,all signals (kept) minus profile + history,15.0,-19.0,45.0250244140625,tickets
+signals,validation,predicted 1%,1346,all signals (kept) minus profile + history,77.0,50.0,105.0,tickets
+signals,validation,predicted 5%,1346,all signals (kept) minus profile + history,55.0,23.975000381469727,85.0,tickets
+signals,validation,named right,1346,all signals (kept) minus readings + profile,-12.0,-25.0,0.0,tickets
+signals,validation,named first,1346,all signals (kept) minus readings + profile,-10.0,-34.0,14.0,tickets
+signals,validation,predicted 1%,1346,all signals (kept) minus readings + profile,21.0,0.0,42.0,tickets
+signals,validation,predicted 5%,1346,all signals (kept) minus readings + profile,39.0,10.0,65.0,tickets

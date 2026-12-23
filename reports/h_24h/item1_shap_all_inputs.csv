@@ -1,0 +1,625 @@
+input,mean_abs_shap_over_issues,largest_issue_mean_abs_shap,issue_of_largest,reading,plain_name
+nw_hygiene__hyg_disk_errors_last,0.27598802745711587,0.6326226823179452,Freezing,disk errors,disk errors: last day with a value
+nw_hygiene__hyg_disk_errors_mean,0.2184785828381659,0.4660384804759297,Driver,disk errors,disk errors: average over the days of the window
+se__evid_219_mean,0.16580313240922273,0.4307145276576276,Battery,event 219,event 219: average over the days of the window
+nw_dhcp__dh_wifi_mean,0.15055938057627521,0.6028972093984493,Wi-Fi,Wi-Fi interfaces (DHCP),Wi-Fi interfaces (DHCP): average over the days of the window
+se__evid_1010_mean,0.08594069413766661,0.3208937218659331,Crash,event 1010,event 1010: average over the days of the window
+nw_perfevent__pe_rows_ndays,0.08196178499278785,0.423646825907102,Wi-Fi,event categories reported,event categories reported: number of days with a value (0 to 43)
+nw_netadapter__man_cisco_mean,0.07225347042364264,0.44483443400335476,Battery,adapters made by Cisco,adapters made by Cisco: average over the days of the window
+nw_gpu__sample_count_max_mean,0.06458517633824248,0.44376929677859966,Wi-Fi,"GPU samples, largest","GPU samples, largest: average over the days of the window"
+se__evid_219_max,0.06369156298506487,0.2065915420428579,Driver,event 219,event 219: highest day
+se__evid_7026_mean,0.061087310942708854,0.1640130900371803,Driver,event 7026,event 7026: average over the days of the window
+nw_appperf__app_cpu_rows_max,0.06055357237221325,0.27092834411525557,Slow,programs with a CPU reading,programs with a CPU reading: highest day
+hc_apps_names,0.05942672691633637,0.26235706198038705,Disk,applications: names changed,applications: names changed
+core__disk_pct_max,0.054389023749454354,0.4136349404059998,Disk,disk used,disk used: highest day
+nw_netadapter__adapters_mean,0.051234761572611184,0.28236499655216407,Battery,network adapters,network adapters: average over the days of the window
+core__mem_util_min,0.04546812954672205,0.13484469679108654,Battery,memory use,memory use: lowest day
+ev__ev_disk_capacity_mean,0.04355324998653387,0.3446035979081285,Disk,events: disk capacity,events: disk capacity: average over the days of the window
+core__uptime_mean,0.04144655928526777,0.14998765929416585,Freezing,uptime,uptime: average over the days of the window
+nw_appperf__app_crashes_rows_mean,0.03991132441447387,0.17655071351262802,Wi-Fi,programs with a crash reading,programs with a crash reading: average over the days of the window
+nw_gpu__sample_count_sum_last,0.039348105545386106,0.2524604363036038,Boot,"GPU samples, total","GPU samples, total: last day with a value"
+core__disk_free_max,0.03831910938395819,0.12066799757713315,Boot,disk free,disk free: highest day
+nw_perfevent__pe_netlat_mean,0.035839314692328005,0.20897705171822462,Battery,events: slow network response,events: slow network response: average over the days of the window
+se__evid_1010_max,0.03553180747739857,0.12879968437360548,Boot,event 1010,event 1010: highest day
+nw_gpu__avg_utilization_mean_max,0.034577353057499344,0.22398329348951282,Battery,"GPU load, average (mean card)","GPU load, average (mean card): highest day"
+nw_netadapter__man_intel_mean,0.03454411565823658,0.12321101222719104,Disk,adapters made by Intel,adapters made by Intel: average over the days of the window
+nw_gpu__max_utilization_max_max,0.03382991874342557,0.12812282083301305,Freezing,"GPU load, peak (highest card)","GPU load, peak (highest card): highest day"
+core__disk_free_std,0.03222913822917228,0.1861621399941777,Disk,disk free,disk free: day-to-day spread (standard deviation)
+core__disk_free_first,0.031169457328519404,0.14357805090583836,Driver,disk free,disk free: first day with a value
+se__all_information_max,0.03015764209173154,0.09697777100221727,Disk,log entries: Information,log entries: Information: highest day
+core__event_total_mean,0.029042301159983266,0.10700261550717041,Driver,"events, all kinds","events, all kinds: average over the days of the window"
+se__sys_rows_mean,0.02772040635409486,0.07761036201528483,Freezing,System log: all entries,System log: all entries: average over the days of the window
+nw_appperf__app_mem_mean_mean,0.02750700318989504,0.10989768496062853,Boot,memory per program,memory per program: average over the days of the window
+hc_drivers_names,0.026992115567727144,0.12758906693462413,Driver,drivers: names changed,drivers: names changed
+nw_drverr__de_code_22_mean,0.02646086414737364,0.15974939560306506,Battery,driver error 22,driver error 22: average over the days of the window
+ev__ev_no_results_mean,0.026359188447806277,0.0864100856263761,Battery,events: no result,events: no result: average over the days of the window
+core__event_netlat_mean,0.024954172970091015,0.05717012906027729,Freezing,events: slow network response,events: slow network response: average over the days of the window
+se__evid_20_mean,0.02433185939383638,0.15514602430492883,Battery,event 20,event 20: average over the days of the window
+nw_appperf__app_mem_rows_mean,0.02366502518662113,0.1495391908261584,Crash,programs with a memory reading,programs with a memory reading: average over the days of the window
+nw_drverr__de_error_rows_mean,0.02361625407843445,0.11369723657729677,Battery,drivers with an error,drivers with an error: average over the days of the window
+nw_gpu__avg_utilization_mean_mean,0.023557465151471592,0.0866560763464418,Disk,"GPU load, average (mean card)","GPU load, average (mean card): average over the days of the window"
+core__perf_score_last,0.023547048027486733,0.07180567449535177,Battery,Orion performance score,Orion performance score: last day with a value
+core__disk_pct_std,0.022879079887004165,0.09200990049680091,Disk,disk used,disk used: day-to-day spread (standard deviation)
+core__cpu_kernel_mean,0.022667753051157875,0.11021936039910797,Wi-Fi,CPU kernel time,CPU kernel time: average over the days of the window
+nw_gpu__max_utilization_mean_mean,0.022515008116332384,0.14179547404666556,Freezing,"GPU load, peak (mean card)","GPU load, peak (mean card): average over the days of the window"
+ev__ev_logon_time_mean,0.02195747993391712,0.0804987676009422,Disk,events: logon time,events: logon time: average over the days of the window
+nw_appperf__app_cpu_rows_mean,0.021003692647579987,0.12484306500757383,Crash,programs with a CPU reading,programs with a CPU reading: average over the days of the window
+core__perf_score_mean,0.020799222835659447,0.08245722518079088,Driver,Orion performance score,Orion performance score: average over the days of the window
+ev__ev_process_network_latency_mean,0.01987148009637538,0.054246442844660715,Battery,events: slow network response,events: slow network response: average over the days of the window
+ev__ev_process_network_latency_last,0.019702434770777502,0.08605443208968798,Battery,events: slow network response,events: slow network response: last day with a value
+ev__ev_rows_mean,0.019629482842926177,0.07346702955829049,Wi-Fi,events: all records,events: all records: average over the days of the window
+nw_netadapter__man_microsoft_mean,0.01948092561731142,0.0489186748426039,Boot,adapters made by Microsoft,adapters made by Microsoft: average over the days of the window
+nw_gpu__avg_utilization_max_mean,0.018729344769064706,0.055099516517569384,Battery,"GPU load, average (highest card)","GPU load, average (highest card): average over the days of the window"
+nw_appperf__app_mem_max_max,0.018224202309008588,0.05777132707095282,Slow,memory of the hungriest program,memory of the hungriest program: highest day
+nw_gpu__sample_count_max_last,0.018170842354500883,0.11009667368807652,Battery,"GPU samples, largest","GPU samples, largest: last day with a value"
+nw_appperf__app_cpu_max_trend,0.017842849137372916,0.10402854343203632,Battery,CPU of the hungriest program,CPU of the hungriest program: straight-line change per day
+core__disk_free_last,0.017625562539921927,0.0371051015434409,Slow,disk free,disk free: last day with a value
+ev__ev_boot_time_mean,0.017589530610091872,0.10510259293134235,Boot,events: boot time,events: boot time: average over the days of the window
+ev__ev_no_results_last,0.01745624466956148,0.05680859552275492,Crash,events: no result,events: no result: last day with a value
+nw_gpu__sample_count_sum_mean,0.017407901769903363,0.05274159220647063,Wi-Fi,"GPU samples, total","GPU samples, total: average over the days of the window"
+nw_battery__bat_health_pct_last,0.017123030375068286,0.028901633010110773,Boot,battery health,battery health: last day with a value
+hc_drivers_days,0.01689294147562588,0.07333120509421161,Crash,drivers: days with a change,drivers: days with a change
+core__cpu_util_min,0.01667798964471825,0.06236688618371445,Battery,CPU use,CPU use: lowest day
+nw_gpu__sample_count_sum_trend,0.016621476907085014,0.07459870154418828,Disk,"GPU samples, total","GPU samples, total: straight-line change per day"
+nw_gpu__max_utilization_max_mean,0.01657618534814413,0.04480515512452242,Crash,"GPU load, peak (highest card)","GPU load, peak (highest card): average over the days of the window"
+se__all_error_mean,0.015857489493327884,0.06867864774286259,Wi-Fi,log entries: Error,log entries: Error: average over the days of the window
+se__sys_rows_max,0.015626134057805233,0.03905647569019466,Freezing,System log: all entries,System log: all entries: highest day
+nw_appperf__app_cpu_mean_mean,0.01546663041361071,0.04921737717575563,Battery,CPU per program,CPU per program: average over the days of the window
+se__all_information_mean,0.015305603021874175,0.048848259831564815,Disk,log entries: Information,log entries: Information: average over the days of the window
+nw_appperf__app_mem_rows_max,0.015271203751739224,0.037598065760461895,Boot,programs with a memory reading,programs with a memory reading: highest day
+core__cpu_util_mean,0.015182216990521073,0.0837935020239286,Wi-Fi,CPU use,CPU use: average over the days of the window
+ev__ev_rows_last,0.015163893260549947,0.03446229963937161,Freezing,events: all records,events: all records: last day with a value
+se__all_warning_max,0.014851114867823081,0.08135368765414501,Battery,log entries: Warning,log entries: Warning: highest day
+nw_gpu__avg_utilization_mean_last,0.014849499791509414,0.04324420625756874,Disk,"GPU load, average (mean card)","GPU load, average (mean card): last day with a value"
+nw_appperf__app_mem_mean_last,0.014839308618496068,0.05678651856631374,Battery,memory per program,memory per program: last day with a value
+nw_dhcp__dh_interfaces_mean,0.014711058839592474,0.05664115948182976,Driver,network interfaces (DHCP),network interfaces (DHCP): average over the days of the window
+se__evid_19_max,0.014704531916465228,0.029096646230169623,Disk,event 19,event 19: highest day
+nw_appperf__app_mem_mean_trend,0.014420734886859618,0.04846251293241031,Boot,memory per program,memory per program: straight-line change per day
+nw_appperf__app_mem_rows_trend,0.01422298601050453,0.03386063245775997,Crash,programs with a memory reading,programs with a memory reading: straight-line change per day
+core__event_netlat_cusum,0.01413493210420438,0.09419708912174823,Battery,events: slow network response,events: slow network response: largest build-up of days worse than the PC's own median
+nw_netadapter__man_realtek_mean,0.014123280587811177,0.054322860821351675,Battery,adapters made by Realtek,adapters made by Realtek: average over the days of the window
+nw_netadapter__adapters_last,0.013918409490368043,0.050549226443413524,Freezing,network adapters,network adapters: last day with a value
+core__disk_free_min,0.013525935800373028,0.035782520965972335,Disk,disk free,disk free: lowest day
+core__event_netoutage_std,0.013183973863025675,0.0631922780771259,Wi-Fi,events: network outage,events: network outage: day-to-day spread (standard deviation)
+nw_appperf__app_mem_mean_max,0.012983622152062207,0.022203599397010935,Disk,memory per program,memory per program: highest day
+nw_dhcp__dh_ethernet_mean,0.012916461642981178,0.09917329787551636,Battery,wired interfaces (DHCP),wired interfaces (DHCP): average over the days of the window
+core__mem_util_std,0.012743120876194749,0.028129525049385498,Freezing,memory use,memory use: day-to-day spread (standard deviation)
+nw_appperf__app_mem_max_trend,0.012633814759258299,0.0676025628214992,Boot,memory of the hungriest program,memory of the hungriest program: straight-line change per day
+ev__ev_app_crash_mean,0.01262308986346659,0.03203730405071852,Disk,events: application crash,events: application crash: average over the days of the window
+nw_perfevent__pe_netlat_trend,0.012590756742210812,0.05595312607458197,Battery,events: slow network response,events: slow network response: straight-line change per day
+nw_gpu__avg_utilization_max_ndays,0.01253204400344427,0.09025679721264344,Driver,"GPU load, average (highest card)","GPU load, average (highest card): number of days with a value (0 to 43)"
+se__evid_7026_max,0.012395272243745939,0.03925749298615791,Slow,event 7026,event 7026: highest day
+se__system_error_mean,0.01235804802372749,0.03984259896063176,Slow,System log: Error,System log: Error: average over the days of the window
+nw_gpu__max_utilization_mean_max,0.012326095612474835,0.05373542767335545,Disk,"GPU load, peak (mean card)","GPU load, peak (mean card): highest day"
+core__mem_util_mean,0.012013145049655276,0.024972067110399537,Disk,memory use,memory use: average over the days of the window
+nw_topproc__metric_sum_mean,0.011905261914554177,0.07054124250053898,Wi-Fi,all listed processes,all listed processes: average over the days of the window
+nw_perfevent__pe_rows_mean,0.011723770932783954,0.026457064950157053,Crash,event categories reported,event categories reported: average over the days of the window
+core__uptime_std,0.011654493317417115,0.03232331549897764,Battery,uptime,uptime: day-to-day spread (standard deviation)
+core__event_netlat_std,0.011641440054501639,0.03322299342608748,Driver,events: slow network response,events: slow network response: day-to-day spread (standard deviation)
+nw_topproc__metric_max_last,0.011602801106914333,0.053197019779659134,Crash,busiest process,busiest process: last day with a value
+core__uptime_cusum,0.01158415577134163,0.04199586438606744,Wi-Fi,uptime,uptime: largest build-up of days worse than the PC's own median
+core__cpu_util_slope,0.011386096732128734,0.07040401040624046,Battery,CPU use,CPU use: straight-line change per day
+se__evid_19_mean,0.011367848398852031,0.056509449833943126,Crash,event 19,event 19: average over the days of the window
+hc_apps_days,0.01121687673860999,0.04432960778299227,Slow,applications: days with a change,applications: days with a change
+nw_gpu__max_utilization_mean_last,0.011215813631208561,0.04028326586015967,Battery,"GPU load, peak (mean card)","GPU load, peak (mean card): last day with a value"
+nw_crash__cr_max_mean,0.011159799452674105,0.04069026873396477,Boot,crashes of the worst program,crashes of the worst program: average over the days of the window
+core__perf_score_cusum,0.010938483409398457,0.046425065334960346,Battery,Orion performance score,Orion performance score: largest build-up of days worse than the PC's own median
+ev__ev_network_outage_max,0.01055700566434285,0.029612365982048482,Driver,events: network outage,events: network outage: highest day
+nw_appperf__app_cpu_mean_max,0.010542403610197735,0.02503880623748615,Crash,CPU per program,CPU per program: highest day
+se__all_information_last,0.010537651774895834,0.051183871828856205,Battery,log entries: Information,log entries: Information: last day with a value
+nw_battery__bat_cycles_trend,0.01038798778172806,0.04120286368507339,Disk,battery charge cycles,battery charge cycles: straight-line change per day
+nw_gpu__max_utilization_max_last,0.010240845552905593,0.022624209240952858,Slow,"GPU load, peak (highest card)","GPU load, peak (highest card): last day with a value"
+ev__ev_process_network_latency_max,0.010231022884225865,0.03238014585300537,Battery,events: slow network response,events: slow network response: highest day
+core__event_total_min,0.010195653522985878,0.041379104718668035,Driver,"events, all kinds","events, all kinds: lowest day"
+core__uptime_delta,0.010018672154754202,0.03529499394671952,Disk,uptime,uptime: last value minus first value
+core__disk_free_slope,0.009902362127073173,0.02515062008515868,Crash,disk free,disk free: straight-line change per day
+nw_gpu__avg_utilization_max_max,0.00964909456905679,0.023223599860455305,Battery,"GPU load, average (highest card)","GPU load, average (highest card): highest day"
+core__event_total_last,0.00949481621787663,0.02979441267067969,Battery,"events, all kinds","events, all kinds: last day with a value"
+core__uptime_first,0.009482706908111541,0.048224662953474134,Freezing,uptime,uptime: first day with a value
+nw_perfevent__pe_logontime_ndays,0.009455720705325634,0.04628453637636145,Disk,events: logon time,events: logon time: number of days with a value (0 to 43)
+nw_netadapter__man_microsoft_trend,0.009438731222568183,0.017183759809827465,Freezing,adapters made by Microsoft,adapters made by Microsoft: straight-line change per day
+nw_battery__bat_health_pct_mean,0.009385269705535739,0.03304643326130996,Battery,battery health,battery health: average over the days of the window
+core__event_netoutage_cusum,0.009325080361187227,0.042153898388003756,Disk,events: network outage,events: network outage: largest build-up of days worse than the PC's own median
+nw_drverr__de_rows_mean,0.009241915057090228,0.02662119000100791,Battery,driver records,driver records: average over the days of the window
+nw_netadapter__man_realtek_trend,0.008945488073085177,0.062161446486107504,Battery,adapters made by Realtek,adapters made by Realtek: straight-line change per day
+se__evid_1010_last,0.008945282883373791,0.031140345348431943,Boot,event 1010,event 1010: last day with a value
+nw_topproc__metric_max_trend,0.008891173651661402,0.030407824993958034,Freezing,busiest process,busiest process: straight-line change per day
+se__system_information_mean,0.008889532395571059,0.03486526029459123,Driver,System log: Information,System log: Information: average over the days of the window
+nw_drverr__de_code_10_trend,0.008869158153537822,0.03385250064107637,Battery,driver error 10,driver error 10: straight-line change per day
+core__mem_util_last,0.008822720269853875,0.023443906008511175,Battery,memory use,memory use: last day with a value
+core__event_total_first,0.008629449584992859,0.018669834700538613,Crash,"events, all kinds","events, all kinds: first day with a value"
+nw_gpu__min_utilization_max_trend,0.008624334596446034,0.02838963889416273,Boot,"GPU load, minimum (highest card)","GPU load, minimum (highest card): straight-line change per day"
+nw_gpu__avg_utilization_max_trend,0.008595472108190519,0.0311040708639049,Freezing,"GPU load, average (highest card)","GPU load, average (highest card): straight-line change per day"
+nw_appperf__app_cpu_mean_last,0.008571942033064783,0.06415756615842721,Battery,CPU per program,CPU per program: last day with a value
+core__mem_util_first,0.008561316051997052,0.020809782859920918,Battery,memory use,memory use: first day with a value
+nw_topproc__metric_sum_last,0.00846790384956126,0.05679135382657678,Crash,all listed processes,all listed processes: last day with a value
+nw_netadapter__man_missing_mean,0.008467656590272444,0.046242455665736114,Boot,adapters with no maker,adapters with no maker: average over the days of the window
+nw_gpu__sample_count_max_trend,0.008433302144087865,0.025966274176745067,Disk,"GPU samples, largest","GPU samples, largest: straight-line change per day"
+core__cpu_kernel_first,0.00836210661360286,0.05234973995618994,Wi-Fi,CPU kernel time,CPU kernel time: first day with a value
+core__mem_util_slope,0.008354539852001013,0.036504907010584016,Battery,memory use,memory use: straight-line change per day
+nw_perfevent__pe_diskcap_ndays,0.008279962187533145,0.06405431121744393,Disk,events: disk capacity,events: disk capacity: number of days with a value (0 to 43)
+nw_perfevent__pe_boottime_ndays,0.008235873081237749,0.036594525593184574,Boot,events: boot time,events: boot time: number of days with a value (0 to 43)
+nw_appperf__app_cpu_rows_trend,0.00817333322329972,0.022767632327744067,Crash,programs with a CPU reading,programs with a CPU reading: straight-line change per day
+core__crash_count_cusum,0.008132075731480929,0.03608602138908275,Disk,application crashes,application crashes: largest build-up of days worse than the PC's own median
+nw_appperf__app_crashes_sum_trend,0.008063287220595329,0.04965912853514172,Battery,"crashes, all programs","crashes, all programs: straight-line change per day"
+ev__ev_other_text_mean,0.007927996928604299,0.05496956407016599,Disk,events: other,events: other: average over the days of the window
+nw_gpu__min_utilization_max_mean,0.007886994159968332,0.024492623376199327,Battery,"GPU load, minimum (highest card)","GPU load, minimum (highest card): average over the days of the window"
+nw_topproc__metric_max_max,0.007839137733713235,0.017661823451012065,Battery,busiest process,busiest process: highest day
+se__evid_17_mean,0.007792567231684543,0.032886570701695414,Crash,event 17,event 17: average over the days of the window
+core__event_total_cusum,0.007698996319647866,0.02513993858278329,Disk,"events, all kinds","events, all kinds: largest build-up of days worse than the PC's own median"
+nw_appperf__app_mem_max_mean,0.007673715609589377,0.021688746418485824,Battery,memory of the hungriest program,memory of the hungriest program: average over the days of the window
+se__system_information_last,0.007555972271858855,0.036506262796193525,Freezing,System log: Information,System log: Information: last day with a value
+nw_appperf__app_crashes_rows_trend,0.007530012637815034,0.02177182800012741,Wi-Fi,programs with a crash reading,programs with a crash reading: straight-line change per day
+nw_appperf__app_mem_max_last,0.007396134111762468,0.019962515473798965,Disk,memory of the hungriest program,memory of the hungriest program: last day with a value
+se__evid_219_last,0.007356256316719807,0.053503178435927806,Battery,event 219,event 219: last day with a value
+nw_crash__cr_processes_trend,0.007348229391730329,0.01800648644026233,Driver,programs that crashed,programs that crashed: straight-line change per day
+se__evid_37_mean,0.00726848536702883,0.018674026815634365,Boot,event 37,event 37: average over the days of the window
+core__perf_score_max,0.007161748814858662,0.054492233588429355,Freezing,Orion performance score,Orion performance score: highest day
+core__perf_score_std,0.007025575918024607,0.018936800082557555,Freezing,Orion performance score,Orion performance score: day-to-day spread (standard deviation)
+core__uptime_min,0.007010123188557794,0.04296103831965534,Battery,uptime,uptime: lowest day
+nw_appperf__app_cpu_max_mean,0.0069603790945751655,0.02386600110025483,Boot,CPU of the hungriest program,CPU of the hungriest program: average over the days of the window
+core__crash_count_std,0.0069516889701092,0.03060467953202421,Disk,application crashes,application crashes: day-to-day spread (standard deviation)
+nw_battery__bat_cycles_mean,0.006948073638798051,0.023470903217552058,Disk,battery charge cycles,battery charge cycles: average over the days of the window
+nw_crash__cr_max_trend,0.006943953782804196,0.025029109816504014,Freezing,crashes of the worst program,crashes of the worst program: straight-line change per day
+hc_apps_maxday,0.006940832637111366,0.01931358335641212,Battery,applications: largest one-day change,applications: largest one-day change
+nw_perfevent__pe_netlat_max,0.006922707293400011,0.05538165834720009,Battery,events: slow network response,events: slow network response: highest day
+core__perf_score_min,0.006915299350561326,0.022329001803604285,Wi-Fi,Orion performance score,Orion performance score: lowest day
+nw_perfevent__pe_netoutage_trend,0.006850688161987116,0.03577000331887696,Battery,events: network outage,events: network outage: straight-line change per day
+core__event_total_std,0.006796843752281364,0.02222897733000306,Wi-Fi,"events, all kinds","events, all kinds: day-to-day spread (standard deviation)"
+nw_appperf__app_cpu_max_max,0.00676278505764344,0.01711242844513421,Freezing,CPU of the hungriest program,CPU of the hungriest program: highest day
+core__event_total_slope,0.006725315470494861,0.022417898926428263,Crash,"events, all kinds","events, all kinds: straight-line change per day"
+nw_topproc__metric_max_mean,0.006706929116361215,0.022459594467994077,Boot,busiest process,busiest process: average over the days of the window
+core__mem_util_cusum,0.006567572766505642,0.02045936501657488,Battery,memory use,memory use: largest build-up of days worse than the PC's own median
+nw_gpu__avg_utilization_max_last,0.006556199771051882,0.017791024403517108,Crash,"GPU load, average (highest card)","GPU load, average (highest card): last day with a value"
+nw_perfevent__pe_netoutage_mean,0.006476759351432654,0.04337033201699541,Wi-Fi,events: network outage,events: network outage: average over the days of the window
+nw_battery__bat_cycles_max,0.00645660039940331,0.021338213001274902,Boot,battery charge cycles,battery charge cycles: highest day
+core__event_appcrash_mean,0.006453651733433662,0.013957406985985642,Crash,events: application crash,events: application crash: average over the days of the window
+core__disk_free_delta,0.006298181952014987,0.02147315854137292,Slow,disk free,disk free: last value minus first value
+nw_netadapter__man_cisco_trend,0.006204052309764915,0.01607819638509439,Disk,adapters made by Cisco,adapters made by Cisco: straight-line change per day
+ev__ev_network_outage_mean,0.006095196048368294,0.017881025484906502,Battery,events: network outage,events: network outage: average over the days of the window
+core__disk_free_mean,0.006085465099348346,0.015352796583857941,Driver,disk free,disk free: average over the days of the window
+se__all_warning_mean,0.006062155238179871,0.012600762418867043,Wi-Fi,log entries: Warning,log entries: Warning: average over the days of the window
+core__uptime_max,0.006014107089097754,0.024182276384010347,Boot,uptime,uptime: highest day
+nw_appperf__app_cpu_max_ndays,0.006008047305647665,0.04018234338600485,Disk,CPU of the hungriest program,CPU of the hungriest program: number of days with a value (0 to 43)
+nw_battery__bat_health_pct_trend,0.005956464946834621,0.027623373094899508,Battery,battery health,battery health: straight-line change per day
+nw_drverr__de_code_22_trend,0.005827605205101054,0.017464122179861534,Freezing,driver error 22,driver error 22: straight-line change per day
+se__evid_20003_mean,0.005753513076587092,0.03670848568351298,Freezing,event 20003,event 20003: average over the days of the window
+core__event_total_delta,0.005662451067670983,0.014330636516557381,Crash,"events, all kinds","events, all kinds: last value minus first value"
+nw_netadapter__man_microsoft_last,0.005640118282013747,0.01716874538240169,Crash,adapters made by Microsoft,adapters made by Microsoft: last day with a value
+core__disk_pct_slope,0.005630916033850554,0.015980510188133543,Crash,disk used,disk used: straight-line change per day
+nw_perfevent__pe_mem_mean,0.005551631492164813,0.030977977203024407,Crash,events: memory,events: memory: average over the days of the window
+ev__ev_rows_max,0.0055512269528899235,0.01665158696024706,Disk,events: all records,events: all records: highest day
+nw_drverr__de_code_10_mean,0.00548665454600663,0.020884409284110634,Wi-Fi,driver error 10,driver error 10: average over the days of the window
+core__perf_score_slope,0.0054402294655997606,0.01947673509117748,Crash,Orion performance score,Orion performance score: straight-line change per day
+nw_dhcp__dh_interfaces_trend,0.00540622834123414,0.034702349034030744,Battery,network interfaces (DHCP),network interfaces (DHCP): straight-line change per day
+core__event_netlat_first,0.005298622550383922,0.02735154543773296,Battery,events: slow network response,events: slow network response: first day with a value
+nw_topproc__metric_mean_last,0.005248226883227825,0.009127010269818792,Battery,average listed process,average listed process: last day with a value
+nw_topproc__metric_mean_max,0.0052436224099962295,0.013273422677563623,Boot,average listed process,average listed process: highest day
+core__cpu_util_first,0.005226439708867974,0.018711467015863282,Crash,CPU use,CPU use: first day with a value
+nw_perfevent__pe_appcrash_ndays,0.005168913968976426,0.011063274201684884,Disk,events: application crash,events: application crash: number of days with a value (0 to 43)
+core__crash_count_max,0.005164441602855835,0.02737528131159399,Disk,application crashes,application crashes: highest day
+core__event_mem_slope,0.005112085748454647,0.028801133527814986,Battery,events: memory,events: memory: straight-line change per day
+nw_gpu__min_utilization_mean_last,0.005077591796830988,0.01935621774423387,Driver,"GPU load, minimum (mean card)","GPU load, minimum (mean card): last day with a value"
+se__all_critical_last,0.005031218718705152,0.03954273105912515,Boot,log entries: Critical,log entries: Critical: last day with a value
+nw_crash__cr_max_ndays,0.005010096201257426,0.02899819494466364,Battery,crashes of the worst program,crashes of the worst program: number of days with a value (0 to 43)
+nw_perfevent__pe_netlat_ndays,0.004993044225915081,0.014580387023175928,Disk,events: slow network response,events: slow network response: number of days with a value (0 to 43)
+se__all_error_last,0.004986015955548993,0.0162391857696858,Slow,log entries: Error,log entries: Error: last day with a value
+nw_appperf__app_crashes_max_mean,0.0049074300516379135,0.025950341809427603,Slow,crashes of the worst program,crashes of the worst program: average over the days of the window
+core__event_appcrash_std,0.004862635822801337,0.014420472622071518,Disk,events: application crash,events: application crash: day-to-day spread (standard deviation)
+core__mem_util_max,0.004836952665827678,0.031452848834115206,Disk,memory use,memory use: highest day
+nw_gpu__min_utilization_mean_trend,0.004833146899611208,0.01158876264623878,Freezing,"GPU load, minimum (mean card)","GPU load, minimum (mean card): straight-line change per day"
+core__disk_pct_mean,0.004774025914166206,0.008341994479487953,Freezing,disk used,disk used: average over the days of the window
+core__cpu_util_delta,0.004769374108967406,0.021806606253297837,Battery,CPU use,CPU use: last value minus first value
+nw_gpu__min_utilization_max_max,0.004742272816762275,0.01930781247262862,Battery,"GPU load, minimum (highest card)","GPU load, minimum (highest card): highest day"
+core__uptime_slope,0.004728861311212021,0.008643302518765644,Disk,uptime,uptime: straight-line change per day
+hc_drivers_maxday,0.004637764128158952,0.011162790964826272,Freezing,drivers: largest one-day change,drivers: largest one-day change
+nw_drverr__de_code_other_last,0.004596103368095342,0.028394041717407163,Wi-Fi,"driver error, other code","driver error, other code: last day with a value"
+nw_drverr__de_code_other_trend,0.004557518639385849,0.029489663429563894,Driver,"driver error, other code","driver error, other code: straight-line change per day"
+se__evid_19_last,0.004552975017724653,0.02359966737358403,Battery,event 19,event 19: last day with a value
+nw_topproc__metric_sum_trend,0.004547343970930753,0.022173938284406846,Crash,all listed processes,all listed processes: straight-line change per day
+nw_perfevent__pe_appcrash_trend,0.0045111463913592685,0.015711995194377274,Boot,events: application crash,events: application crash: straight-line change per day
+nw_perfevent__pe_netoutage_ndays,0.0044693226263713675,0.011750073964305266,Driver,events: network outage,events: network outage: number of days with a value (0 to 43)
+core__event_total_max,0.004454180148190803,0.015557627445593053,Driver,"events, all kinds","events, all kinds: highest day"
+nw_dhcp__dh_wifi_max,0.004443615588790148,0.01610338680201064,Crash,Wi-Fi interfaces (DHCP),Wi-Fi interfaces (DHCP): highest day
+se__logs_mean,0.004375855335097374,0.010800138922997303,Freezing,number of logs,number of logs: average over the days of the window
+core__crash_count_delta,0.004209368419265405,0.015711447091677083,Crash,application crashes,application crashes: last value minus first value
+core__event_mem_std,0.004085773223766142,0.013460084750128989,Driver,events: memory,events: memory: day-to-day spread (standard deviation)
+nw_gpu__avg_utilization_mean_trend,0.004037701110047363,0.021635410280189483,Freezing,"GPU load, average (mean card)","GPU load, average (mean card): straight-line change per day"
+nw_gpu__max_utilization_max_trend,0.003952609335390325,0.012033249965349721,Slow,"GPU load, peak (highest card)","GPU load, peak (highest card): straight-line change per day"
+nw_gpu__max_utilization_mean_trend,0.0039013410986827304,0.012351386051532891,Freezing,"GPU load, peak (mean card)","GPU load, peak (mean card): straight-line change per day"
+nw_perfevent__pe_wifisignal_ndays,0.0038894111220419587,0.01842438709665733,Battery,events: Wi-Fi signal,events: Wi-Fi signal: number of days with a value (0 to 43)
+nw_appperf__app_cpu_rows_last,0.0038634385984679174,0.013122312762584454,Disk,programs with a CPU reading,programs with a CPU reading: last day with a value
+core__crash_count_first,0.0038416066535063133,0.015256101353723912,Disk,application crashes,application crashes: first day with a value
+core__event_netoutage_slope,0.0037475744198781015,0.014357800151632159,Driver,events: network outage,events: network outage: straight-line change per day
+nw_drverr__de_drivers_mean,0.003708806119574695,0.024257551096975315,Freezing,drivers listed,drivers listed: average over the days of the window
+nw_topproc__metric_mean_trend,0.0036866672688092277,0.016262581409286988,Disk,average listed process,average listed process: straight-line change per day
+core__cpu_kernel_std,0.0036795376337617385,0.007988150668389704,Wi-Fi,CPU kernel time,CPU kernel time: day-to-day spread (standard deviation)
+nw_hygiene__hyg_disk_errors_ndays,0.0036242395348673124,0.028169426555347304,Freezing,disk errors,disk errors: number of days with a value (0 to 43)
+nw_topproc__metric_sum_max,0.003613351940351037,0.01077798202205963,Disk,all listed processes,all listed processes: highest day
+core__event_netlat_delta,0.0036130688884940766,0.010675090835887717,Battery,events: slow network response,events: slow network response: last value minus first value
+nw_netadapter__adapters_trend,0.0035779767523814805,0.008388316307968234,Disk,network adapters,network adapters: straight-line change per day
+core__cpu_util_cusum,0.0035444782997464943,0.009057632814314095,Disk,CPU use,CPU use: largest build-up of days worse than the PC's own median
+core__event_mem_cusum,0.0035374311886058594,0.02383504107576754,Disk,events: memory,events: memory: largest build-up of days worse than the PC's own median
+core__disk_free_cusum,0.0035077497133343127,0.008510233329324891,Boot,disk free,disk free: largest build-up of days worse than the PC's own median
+se__all_error_max,0.0034997669778681715,0.013898119225543517,Boot,log entries: Error,log entries: Error: highest day
+core__cpu_kernel_max,0.0034973499389099284,0.014341289965795007,Wi-Fi,CPU kernel time,CPU kernel time: highest day
+core__crash_count_slope,0.0034628844784351954,0.014557542116258673,Crash,application crashes,application crashes: straight-line change per day
+core__mem_util_delta,0.0034604229005962507,0.008737548869107598,Battery,memory use,memory use: last value minus first value
+se__evid_13_mean,0.0034372650806734732,0.02596449236133021,Battery,event 13,event 13: average over the days of the window
+nw_appperf__app_mem_rows_last,0.0034299999991541817,0.009297806864726274,Slow,programs with a memory reading,programs with a memory reading: last day with a value
+nw_perfevent__pe_mem_trend,0.003421793396867209,0.012095341020557588,Disk,events: memory,events: memory: straight-line change per day
+nw_gpu__min_utilization_mean_max,0.0034073732600429472,0.005679105294154246,Disk,"GPU load, minimum (mean card)","GPU load, minimum (mean card): highest day"
+nw_gpu__min_utilization_mean_mean,0.0034002777788988167,0.010473690924606037,Driver,"GPU load, minimum (mean card)","GPU load, minimum (mean card): average over the days of the window"
+core__disk_pct_min,0.0033982106275169516,0.01382624911288368,Driver,disk used,disk used: lowest day
+nw_battery__bat_health_pct_max,0.0033815689585825173,0.010738054559209282,Driver,battery health,battery health: highest day
+core__event_netlat_slope,0.0033790228640699534,0.010263509040406174,Freezing,events: slow network response,events: slow network response: straight-line change per day
+core__disk_pct_cusum,0.0033505355724633068,0.011205247067976239,Freezing,disk used,disk used: largest build-up of days worse than the PC's own median
+core__event_netlat_max,0.003346061039884848,0.01536566289334664,Disk,events: slow network response,events: slow network response: highest day
+core__event_appcrash_slope,0.003337286465778184,0.010677543143958126,Crash,events: application crash,events: application crash: straight-line change per day
+core__event_netoutage_last,0.0032872250484082505,0.026297800387266004,Wi-Fi,events: network outage,events: network outage: last day with a value
+ev__ev_memory_max,0.003271972957456347,0.01575216679188002,Boot,events: memory,events: memory: highest day
+core__event_netoutage_mean,0.0031732236716955236,0.011549284650029664,Driver,events: network outage,events: network outage: average over the days of the window
+core__cpu_kernel_slope,0.00315975483938371,0.007398476078654353,Disk,CPU kernel time,CPU kernel time: straight-line change per day
+core__uptime_last,0.0031439348683143615,0.011391734144669033,Battery,uptime,uptime: last day with a value
+nw_drverr__de_code_10_last,0.0030838812889638764,0.016463582931371786,Wi-Fi,driver error 10,driver error 10: last day with a value
+nw_netadapter__man_microsoft_max,0.0030671933802466,0.01148780119371331,Battery,adapters made by Microsoft,adapters made by Microsoft: highest day
+se__sys_rows_last,0.0030384232350880937,0.013758833189155698,Disk,System log: all entries,System log: all entries: last day with a value
+core__cpu_kernel_delta,0.0030330205332803847,0.013043687117353216,Battery,CPU kernel time,CPU kernel time: last value minus first value
+se__system_error_max,0.0029761655403115947,0.015135031836933608,Boot,System log: Error,System log: Error: highest day
+nw_hygiene__hyg_noncompliant_ndays,0.0029568233762650876,0.0236545870101207,Freezing,non-compliant checks,non-compliant checks: number of days with a value (0 to 43)
+nw_gpu__sample_count_sum_max,0.002927293317004108,0.009210056866463392,Slow,"GPU samples, total","GPU samples, total: highest day"
+nw_topproc__metric_top6_max,0.0028787241086719894,0.01910619908866307,Crash,fleet's no. 6 process,fleet's no. 6 process: highest day
+core__cpu_kernel_cusum,0.0027584144490876115,0.006846188633258309,Disk,CPU kernel time,CPU kernel time: largest build-up of days worse than the PC's own median
+se__system_information_max,0.0027038342016319967,0.009137466655717838,Battery,System log: Information,System log: Information: highest day
+core__cpu_util_std,0.002654735158190764,0.013095721423091936,Disk,CPU use,CPU use: day-to-day spread (standard deviation)
+nw_crash__cr_total_trend,0.002650187607134551,0.008374559143148696,Wi-Fi,"crashes, all programs","crashes, all programs: straight-line change per day"
+se__evid_none_max,0.002643686899366887,0.01966102372223102,Slow,entries without a number,entries without a number: highest day
+se__all_other_level_mean,0.0025818250473665354,0.010059429986555457,Disk,log entries: other level,log entries: other level: average over the days of the window
+nw_drverr__de_rows_trend,0.0025701710720882425,0.016754212521539167,Crash,driver records,driver records: straight-line change per day
+nw_perfevent__pe_netlat_last,0.0025583407434682675,0.02046672594774614,Battery,events: slow network response,events: slow network response: last day with a value
+nw_topproc__metric_top6_mean,0.0025430607450688337,0.009446800971850432,Boot,fleet's no. 6 process,fleet's no. 6 process: average over the days of the window
+nw_topproc__metric_top4_max,0.002533598157028158,0.018459036258399012,Disk,fleet's no. 4 process,fleet's no. 4 process: highest day
+nw_crash__cr_rows_mean,0.002491452644013721,0.019529564772404258,Disk,crash-log records,crash-log records: average over the days of the window
+core__event_appcrash_cusum,0.0024610405441707773,0.0073076392260024,Battery,events: application crash,events: application crash: largest build-up of days worse than the PC's own median
+core__event_mem_mean,0.002427906030507457,0.012712582974867883,Boot,events: memory,events: memory: average over the days of the window
+nw_crash__cr_processes_mean,0.0024267604637663986,0.012729100604765162,Crash,programs that crashed,programs that crashed: average over the days of the window
+nw_hygiene__hyg_disk_errors_trend,0.0023885796365625293,0.009041855406898973,Freezing,disk errors,disk errors: straight-line change per day
+nw_netadapter__adapters_max,0.002382268628244877,0.009484164036925117,Disk,network adapters,network adapters: highest day
+core__crash_count_mean,0.002377022806001935,0.009931448070620708,Wi-Fi,application crashes,application crashes: average over the days of the window
+nw_drverr__de_rows_last,0.0023532701685658095,0.011856529313344412,Crash,driver records,driver records: last day with a value
+nw_perfevent__pe_cpu_ndays,0.00230830013105746,0.0053022731918207534,Slow,events: CPU,events: CPU: number of days with a value (0 to 43)
+se__all_other_level_last,0.0022889904525703083,0.009646286028910161,Battery,log entries: other level,log entries: other level: last day with a value
+se__logs_max,0.0022883488593645846,0.018306790874916677,Wi-Fi,number of logs,number of logs: highest day
+nw_perfevent__pe_rows_trend,0.0022249145330344305,0.005110631848997599,Freezing,event categories reported,event categories reported: straight-line change per day
+nw_perfevent__pe_appcrash_mean,0.002213128750967522,0.014490261227817623,Disk,events: application crash,events: application crash: average over the days of the window
+core__disk_pct_first,0.002212712019148893,0.016544221764585323,Driver,disk used,disk used: first day with a value
+nw_topproc__metric_mean_mean,0.0021699066642207757,0.0065169718456619145,Disk,average listed process,average listed process: average over the days of the window
+nw_perfevent__pe_rows_last,0.0021676953242267417,0.007792034565680061,Crash,event categories reported,event categories reported: last day with a value
+nw_crash__cr_max_last,0.002164974998681757,0.006372994744068015,Boot,crashes of the worst program,crashes of the worst program: last day with a value
+ev__ev_app_crash_max,0.0021605243625392144,0.007636428394769272,Disk,events: application crash,events: application crash: highest day
+nw_crash__cr_rows_trend,0.0021521983855162237,0.0053283505012649375,Boot,crash-log records,crash-log records: straight-line change per day
+nw_hygiene__hyg_bad_block_pct_trend,0.0020878642789308515,0.0064110926956510925,Freezing,bad blocks,bad blocks: straight-line change per day
+se__all_warning_last,0.0020606239501243934,0.00803552913274782,Disk,log entries: Warning,log entries: Warning: last day with a value
+core__perf_score_first,0.0020007955603304566,0.0053113506257044035,Disk,Orion performance score,Orion performance score: first day with a value
+nw_appperf__app_cpu_mean_trend,0.0019584657954301622,0.007272118455983938,Crash,CPU per program,CPU per program: straight-line change per day
+nw_netadapter__man_missing_last,0.0019354545673676397,0.01513826728895268,Boot,adapters with no maker,adapters with no maker: last day with a value
+nw_netadapter__man_missing_trend,0.0019250323808951294,0.0058736202304655065,Boot,adapters with no maker,adapters with no maker: straight-line change per day
+nw_drverr__de_code_14_trend,0.001908492590888686,0.006673761425913278,Driver,driver error 14,driver error 14: straight-line change per day
+nw_battery__bat_cycles_last,0.0019006422416314038,0.006688005493453188,Disk,battery charge cycles,battery charge cycles: last day with a value
+nw_netadapter__man_intel_max,0.0018959452553820877,0.014631286825860353,Freezing,adapters made by Intel,adapters made by Intel: highest day
+nw_drverr__de_code_other_mean,0.001859012481593449,0.007147237076928711,Wi-Fi,"driver error, other code","driver error, other code: average over the days of the window"
+se__all_other_level_max,0.0018396516727284973,0.009837542970837736,Slow,log entries: other level,log entries: other level: highest day
+nw_drverr__de_error_rows_trend,0.001832516835248384,0.004214414125203282,Wi-Fi,drivers with an error,drivers with an error: straight-line change per day
+nw_crash__cr_rows_max,0.0017828537067912712,0.011898585233106737,Disk,crash-log records,crash-log records: highest day
+core__cpu_kernel_last,0.0017357635920160928,0.010966063529930176,Wi-Fi,CPU kernel time,CPU kernel time: last day with a value
+se__evid_41_last,0.001734520355058597,0.011697279120942828,Boot,event 41,event 41: last day with a value
+nw_netadapter__man_intel_trend,0.0017251721577012625,0.005335482196067861,Battery,adapters made by Intel,adapters made by Intel: straight-line change per day
+core__event_mem_delta,0.0017104422703259608,0.007778627325122569,Freezing,events: memory,events: memory: last value minus first value
+nw_topproc__metric_top7_mean,0.0016599805687782245,0.008740112610981293,Freezing,fleet's no. 7 process,fleet's no. 7 process: average over the days of the window
+core__cpu_util_last,0.0016477363103035614,0.008266682819185182,Battery,CPU use,CPU use: last day with a value
+nw_netadapter__man_realtek_last,0.0016454878000555194,0.013163902400444155,Battery,adapters made by Realtek,adapters made by Realtek: last day with a value
+core__disk_pct_delta,0.0016390122255167487,0.005976532514240197,Disk,disk used,disk used: last value minus first value
+nw_appperf__app_cpu_max_last,0.0016233547256554667,0.006770302288592756,Battery,CPU of the hungriest program,CPU of the hungriest program: last day with a value
+se__evid_37_last,0.0016116113113452126,0.007728113493181604,Disk,event 37,event 37: last day with a value
+nw_perfevent__pe_rows_max,0.0015907545251118524,0.00781850514981112,Boot,event categories reported,event categories reported: highest day
+core__cpu_kernel_min,0.0015832776313780036,0.007367616307580119,Freezing,CPU kernel time,CPU kernel time: lowest day
+se__evid_20003_max,0.001575944293885134,0.005341013003973103,Battery,event 20003,event 20003: highest day
+nw_drverr__de_drivers_trend,0.0015384771179962954,0.004637186010818646,Disk,drivers listed,drivers listed: straight-line change per day
+ev__ev_system_crash_mean,0.001489813074523936,0.008278957401219226,Battery,events: system crash,events: system crash: average over the days of the window
+nw_gpu__periods_mean,0.0014891193740715928,0.007972668964135,Freezing,GPU reporting periods,GPU reporting periods: average over the days of the window
+core__disk_pct_last,0.001477307221980309,0.008901622041456857,Disk,disk used,disk used: last day with a value
+se__evid_10111_mean,0.0014436592774859872,0.01033710441286096,Battery,event 10111,event 10111: average over the days of the window
+nw_topproc__metric_top6_trend,0.0014281061064562916,0.00981060150710656,Crash,fleet's no. 6 process,fleet's no. 6 process: straight-line change per day
+nw_appperf__app_crashes_max_trend,0.001402788719794598,0.004717713015332751,Wi-Fi,crashes of the worst program,crashes of the worst program: straight-line change per day
+nw_gpu__gpus_mean,0.001360597697377789,0.009600057736781114,Crash,graphics cards,graphics cards: average over the days of the window
+nw_crash__cr_total_last,0.001349402332832683,0.0050508549018430365,Disk,"crashes, all programs","crashes, all programs: last day with a value"
+nw_dhcp__dh_ethernet_trend,0.0013483221122664092,0.009829637726716743,Disk,wired interfaces (DHCP),wired interfaces (DHCP): straight-line change per day
+nw_appperf__app_crashes_sum_mean,0.0013073067198037859,0.009448978666306134,Battery,"crashes, all programs","crashes, all programs: average over the days of the window"
+se__evid_7026_last,0.0012947081465463743,0.0036993082225421905,Freezing,event 7026,event 7026: last day with a value
+nw_dhcp__dh_wifi_trend,0.0012795077964154662,0.0055563540141320925,Slow,Wi-Fi interfaces (DHCP),Wi-Fi interfaces (DHCP): straight-line change per day
+nw_topproc__metric_top4_mean,0.0012607084227744577,0.010085667382195662,Disk,fleet's no. 4 process,fleet's no. 4 process: average over the days of the window
+nw_hygiene__hyg_smart_errors_ndays,0.0012528022863492942,0.005160576088636786,Freezing,disk SMART errors,disk SMART errors: number of days with a value (0 to 43)
+nw_drverr__de_error_rows_max,0.0012520723503595922,0.010016578802876737,Boot,drivers with an error,drivers with an error: highest day
+nw_crash__cr_total_mean,0.0012389419580889063,0.00991153566471125,Wi-Fi,"crashes, all programs","crashes, all programs: average over the days of the window"
+ev__ev_wifi_signal_mean,0.001226509085795882,0.0034095309748340985,Slow,events: Wi-Fi signal,events: Wi-Fi signal: average over the days of the window
+nw_netadapter__man_intel_last,0.0012162319598663322,0.007379451959461573,Disk,adapters made by Intel,adapters made by Intel: last day with a value
+nw_perfevent__pe_wifisignal_trend,0.0012103528904632492,0.005856080670959899,Freezing,events: Wi-Fi signal,events: Wi-Fi signal: straight-line change per day
+ev__ev_app_crash_last,0.0012007901224963939,0.0029602860935071668,Boot,events: application crash,events: application crash: last day with a value
+core__event_netoutage_delta,0.0011930566277819524,0.005425309106839358,Wi-Fi,events: network outage,events: network outage: last value minus first value
+se__evid_none_mean,0.0011755746221963777,0.0039664341381444,Crash,entries without a number,entries without a number: average over the days of the window
+nw_appperf__app_crashes_mean_trend,0.0011333084107938943,0.006067779283248606,Freezing,crashes per program,crashes per program: straight-line change per day
+core__cpu_util_max,0.0011243929520724488,0.00257325521093086,Freezing,CPU use,CPU use: highest day
+se__all_critical_mean,0.0010804964415811272,0.005428167014819568,Disk,log entries: Critical,log entries: Critical: average over the days of the window
+se__system_error_last,0.0010646770246021048,0.008517416196816839,Freezing,System log: Error,System log: Error: last day with a value
+nw_crash__cr_max_max,0.0010604723297647767,0.005489076661722905,Boot,crashes of the worst program,crashes of the worst program: highest day
+core__perf_score_delta,0.0010491985347323976,0.003906837314870317,Boot,Orion performance score,Orion performance score: last value minus first value
+nw_gpu__min_utilization_max_last,0.0010417666419476022,0.004348970466704234,Boot,"GPU load, minimum (highest card)","GPU load, minimum (highest card): last day with a value"
+nw_drverr__de_error_rows_last,0.0010381936116878622,0.008305548893502898,Driver,drivers with an error,drivers with an error: last day with a value
+core__crash_count_min,0.0010147266173937122,0.005941716115169155,Disk,application crashes,application crashes: lowest day
+ev__ev_network_outage_last,0.0009252515978116463,0.0050298136450830635,Wi-Fi,events: network outage,events: network outage: last day with a value
+core__event_netlat_min,0.0009157978835701337,0.003621122596280684,Crash,events: slow network response,events: slow network response: lowest day
+se__evid_507_mean,0.0009106446480602228,0.004352403000022846,Wi-Fi,event 507,event 507: average over the days of the window
+se__evid_20_last,0.0009045231194865855,0.0034801295230174525,Driver,event 20,event 20: last day with a value
+nw_drverr__de_code_43_trend,0.0008976241520765238,0.002034320912844813,Boot,driver error 43,driver error 43: straight-line change per day
+ev__ev_cpu_mean,0.0008865610823100276,0.0058526433079767355,Wi-Fi,events: CPU,events: CPU: average over the days of the window
+nw_dhcp__dh_wifi_last,0.0008753735523462402,0.005894489705433118,Battery,Wi-Fi interfaces (DHCP),Wi-Fi interfaces (DHCP): last day with a value
+nw_crash__cr_total_max,0.0008322134824561184,0.004073552630722594,Crash,"crashes, all programs","crashes, all programs: highest day"
+nw_hygiene__hyg_bad_block_pct_ndays,0.0008190007967851713,0.00482630803212276,Boot,bad blocks,bad blocks: number of days with a value (0 to 43)
+nw_drverr__de_code_43_mean,0.000816918939635677,0.0030371648974865037,Boot,driver error 43,driver error 43: average over the days of the window
+nw_topproc__n_rows_mean,0.0007928474451765505,0.002887807607719581,Boot,top-process records,top-process records: average over the days of the window
+nw_dhcp__dh_interfaces_last,0.0007819415693333713,0.005692805174389547,Battery,network interfaces (DHCP),network interfaces (DHCP): last day with a value
+nw_perfevent__pe_wifisignal_mean,0.0007641318693654543,0.004292795821292717,Crash,events: Wi-Fi signal,events: Wi-Fi signal: average over the days of the window
+core__crash_count_last,0.0007628939468564057,0.0038136740735393864,Disk,application crashes,application crashes: last day with a value
+nw_drverr__de_code_28_trend,0.0007434373800627966,0.005308911451357393,Battery,driver error 28,driver error 28: straight-line change per day
+nw_topproc__metric_top7_trend,0.0007226993426227817,0.003910736513731647,Battery,fleet's no. 7 process,fleet's no. 7 process: straight-line change per day
+ev__ev_logon_time_max,0.0007214632728453913,0.002354630916303998,Slow,events: logon time,events: logon time: highest day
+nw_topproc__metric_max_ndays,0.0007197674604796576,0.005758139683837261,Boot,busiest process,busiest process: number of days with a value (0 to 43)
+nw_gpu__sample_count_max_max,0.0006780618956541267,0.003286893525076629,Wi-Fi,"GPU samples, largest","GPU samples, largest: highest day"
+nw_hygiene__hyg_noncompliant_mean,0.0006757536005986715,0.005406028804789372,Slow,non-compliant checks,non-compliant checks: average over the days of the window
+se__evid_17_max,0.0006741289712826064,0.0020739386218225015,Freezing,event 17,event 17: highest day
+ev__ev_wifi_signal_max,0.0006609058511749839,0.002125793233373753,Crash,events: Wi-Fi signal,events: Wi-Fi signal: highest day
+nw_perfevent__pe_wifisignal_last,0.0006584609265802843,0.003332926032511603,Crash,events: Wi-Fi signal,events: Wi-Fi signal: last day with a value
+nw_perfevent__pe_mem_ndays,0.0006149872673127829,0.004919898138502263,Freezing,events: memory,events: memory: number of days with a value (0 to 43)
+nw_drverr__de_code_24_trend,0.0005929372468882717,0.003434907398501205,Boot,driver error 24,driver error 24: straight-line change per day
+nw_drverr__de_code_14_mean,0.0005838159235634207,0.0036718080787748217,Disk,driver error 14,driver error 14: average over the days of the window
+core__event_appcrash_delta,0.000560059216762567,0.0026213764991853566,Crash,events: application crash,events: application crash: last value minus first value
+nw_appperf__app_crashes_mean_mean,0.0005401343281516952,0.0036093904817231003,Battery,crashes per program,crashes per program: average over the days of the window
+se__evid_20_max,0.0005308676884696241,0.0029224314356343347,Driver,event 20,event 20: highest day
+nw_drverr__de_rows_max,0.0005207978103195907,0.004166382482556725,Disk,driver records,driver records: highest day
+nw_drverr__de_code_other_max,0.0004980138061550998,0.00371669030962354,Battery,"driver error, other code","driver error, other code: highest day"
+nw_appperf__app_crashes_mean_max,0.0004929996864057012,0.00394399749124561,Crash,crashes per program,crashes per program: highest day
+nw_topproc__metric_top7_last,0.000487300865699669,0.0035500781725390576,Battery,fleet's no. 7 process,fleet's no. 7 process: last day with a value
+ev__ev_system_crash_last,0.0004838665272297031,0.0031138101791131595,Battery,events: system crash,events: system crash: last day with a value
+nw_hygiene__hyg_smart_errors_mean,0.0004765482174614128,0.0023574967539060202,Wi-Fi,disk SMART errors,disk SMART errors: average over the days of the window
+se__evid_17_last,0.0004688555340742318,0.002513662871047211,Disk,event 17,event 17: last day with a value
+nw_gpu__gpu_rows_trend,0.0004349390958228801,0.001752045437992221,Crash,GPU records,GPU records: straight-line change per day
+core__event_mem_max,0.00042655363257436386,0.00330603337093331,Driver,events: memory,events: memory: highest day
+nw_hygiene__hyg_disk_errors_max,0.00042243139854078286,0.0022385673668917304,Slow,disk errors,disk errors: highest day
+se__evid_510_mean,0.000411095349112142,0.002814502043681861,Wi-Fi,event 510,event 510: average over the days of the window
+se__evid_507_max,0.0004033846762775507,0.0017354674862093977,Crash,event 507,event 507: highest day
+ev__ev_cpu_max,0.00040120013527541196,0.0032096010822032957,Disk,events: CPU,events: CPU: highest day
+nw_drverr__de_code_28_max,0.000398474076190144,0.003187792609521152,Battery,driver error 28,driver error 28: highest day
+se__evid_41_mean,0.0003973437744157507,0.0020248372090428107,Disk,event 41,event 41: average over the days of the window
+ev__ev_memory_mean,0.000371479453648034,0.002180503390721192,Wi-Fi,events: memory,events: memory: average over the days of the window
+nw_netadapter__man_cisco_last,0.00036782270939566744,0.0018512800706674101,Crash,adapters made by Cisco,adapters made by Cisco: last day with a value
+nw_perfevent__pe_wifisignal_max,0.00036493241106399116,0.0029194592885119293,Battery,events: Wi-Fi signal,events: Wi-Fi signal: highest day
+nw_topproc__metric_top7_max,0.0003494885820312548,0.0015318803380451503,Wi-Fi,fleet's no. 7 process,fleet's no. 7 process: highest day
+nw_topproc__n_rows_trend,0.00034948148816136117,0.0012901527170925489,Boot,top-process records,top-process records: straight-line change per day
+ev__ev_disk_capacity_last,0.00032815449326719227,0.002462228543852752,Disk,events: disk capacity,events: disk capacity: last day with a value
+nw_drverr__de_code_14_last,0.0003261246649554863,0.0015801218719300669,Battery,driver error 14,driver error 14: last day with a value
+nw_hygiene__hyg_smart_errors_trend,0.0003113614091269801,0.0024908912730158407,Wi-Fi,disk SMART errors,disk SMART errors: straight-line change per day
+nw_drverr__de_code_28_mean,0.0003084175267651105,0.0021653373298373634,Battery,driver error 28,driver error 28: average over the days of the window
+nw_netadapter__adapters_ndays,0.0003066152135297634,0.0024529217082381073,Driver,network adapters,network adapters: number of days with a value (0 to 43)
+nw_dhcp__dh_ethernet_last,0.0003035564915583789,0.0024284519324670314,Freezing,wired interfaces (DHCP),wired interfaces (DHCP): last day with a value
+nw_gpu__periods_trend,0.0002935659827190064,0.0016513062471773194,Freezing,GPU reporting periods,GPU reporting periods: straight-line change per day
+ev__ev_no_results_max,0.00028645227678183164,0.002291618214254653,Freezing,events: no result,events: no result: highest day
+nw_gpu__gpus_last,0.00028471783320689094,0.0022777426656551275,Crash,graphics cards,graphics cards: last day with a value
+nw_netadapter__man_asix_mean,0.0002800093837446783,0.0022400750699574264,Boot,adapters made by ASIX,adapters made by ASIX: average over the days of the window
+ev__ev_boot_time_last,0.000279107816172652,0.0021020360899802644,Battery,events: boot time,events: boot time: last day with a value
+nw_perfevent__pe_mem_last,0.00027910559742336434,0.0022328447793869147,Boot,events: memory,events: memory: last day with a value
+ev__ev_other_text_last,0.000266164332662086,0.002129314661296688,Disk,events: other,events: other: last day with a value
+core__event_netoutage_first,0.00025284332993568293,0.0014427965586967179,Freezing,events: network outage,events: network outage: first day with a value
+nw_hygiene__hyg_bad_block_pct_mean,0.0002448380810522638,0.001542151794268493,Wi-Fi,bad blocks,bad blocks: average over the days of the window
+se__evid_37_max,0.00023727051210249453,0.0018981640968199563,Slow,event 37,event 37: highest day
+nw_topproc__metric_top4_trend,0.0002300711709703957,0.0014805671000286986,Disk,fleet's no. 4 process,fleet's no. 4 process: straight-line change per day
+nw_dhcp__dh_interfaces_ndays,0.00022642210974467826,0.0018113768779574261,Freezing,network interfaces (DHCP),network interfaces (DHCP): number of days with a value (0 to 43)
+nw_perfevent__pe_syscrash_ndays,0.0002197043546508576,0.0016839012469389058,Disk,events: system crash,events: system crash: number of days with a value (0 to 43)
+ev__ev_wifi_signal_last,0.00021454580928776616,0.0012018092499093771,Battery,events: Wi-Fi signal,events: Wi-Fi signal: last day with a value
+nw_gpu__gpu_rows_ndays,0.00021446774729338996,0.0017157419783471197,Driver,GPU records,GPU records: number of days with a value (0 to 43)
+se__evid_500_mean,0.00021252052766705662,0.001700164221336453,Freezing,event 500,event 500: average over the days of the window
+se__evid_20003_last,0.00020961366256981706,0.0011797586398753104,Battery,event 20003,event 20003: last day with a value
+nw_hygiene__hyg_bad_block_pct_max,0.0002000699065962247,0.0016005592527697976,Freezing,bad blocks,bad blocks: highest day
+nw_gpu__gpu_names_mean,0.00019233280327611606,0.0015386624262089285,Crash,graphics card names,graphics card names: average over the days of the window
+nw_crash__cr_rows_last,0.00018876191280996161,0.001510095302479693,Disk,crash-log records,crash-log records: last day with a value
+nw_appperf__app_mem_max_ndays,0.00016452996515866993,0.0013162397212693594,Disk,memory of the hungriest program,memory of the hungriest program: number of days with a value (0 to 43)
+ev__ev_disk_latency_max,0.00015959689413299832,0.0008773624927128277,Disk,events: disk latency,events: disk latency: highest day
+ev__ev_disk_capacity_max,0.00015614892744886158,0.0012491914195908926,Disk,events: disk capacity,events: disk capacity: highest day
+nw_perfevent__pe_cpu_mean,0.00015347261865152352,0.0012277809492121882,Crash,events: CPU,events: CPU: average over the days of the window
+nw_gpu__periods_max,0.00015026947975039297,0.0012021558380031438,Freezing,GPU reporting periods,GPU reporting periods: highest day
+ev__ev_boot_time_max,0.0001474556059537178,0.0011796448476297423,Driver,events: boot time,events: boot time: highest day
+se__evid_502_mean,0.00013570224853179112,0.001085617988254329,Disk,event 502,event 502: average over the days of the window
+se__evid_500_last,0.0001354194698558917,0.0008912114871446476,Boot,event 500,event 500: last day with a value
+nw_gpu__gpus_trend,0.00011464969843015305,0.0009171975874412244,Crash,graphics cards,graphics cards: straight-line change per day
+nw_topproc__metric_top1_trend,0.00010935964365513728,0.0008748771492410982,Boot,fleet's no. 1 process,fleet's no. 1 process: straight-line change per day
+nw_appperf__app_crashes_rows_ndays,9.942254016910111e-05,0.0006846579545825427,Wi-Fi,programs with a crash reading,programs with a crash reading: number of days with a value (0 to 43)
+nw_gpu__gpu_names_trend,9.903228519472203e-05,0.00046125338439446603,Slow,graphics card names,graphics card names: straight-line change per day
+nw_topproc__n_processes_trend,9.660964038168785e-05,0.0007728771230535028,Crash,top-process count,top-process count: straight-line change per day
+nw_appperf__app_crashes_rows_last,9.625782826544336e-05,0.0007700626261235468,Disk,programs with a crash reading,programs with a crash reading: last day with a value
+nw_perfevent__pe_cpu_trend,9.509616042740881e-05,0.0007607692834192705,Crash,events: CPU,events: CPU: straight-line change per day
+nw_hygiene__hyg_noncompliant_trend,9.278303363770659e-05,0.0004417816384135486,Freezing,non-compliant checks,non-compliant checks: straight-line change per day
+core__event_netoutage_min,7.838921233591292e-05,0.0006271136986873033,Boot,events: network outage,events: network outage: lowest day
+core__event_appcrash_min,7.71156386082642e-05,0.0004075591020391819,Slow,events: application crash,events: application crash: lowest day
+nw_netadapter__man_fortinet_trend,7.65232247504119e-05,0.0006121857980032952,Battery,adapters made by Fortinet,adapters made by Fortinet: straight-line change per day
+ev__ev_cpu_last,6.899436031834517e-05,0.00044108384314417936,Driver,events: CPU,events: CPU: last day with a value
+ev__ev_memory_last,6.676944200751038e-05,0.0005341555360600831,Slow,events: memory,events: memory: last day with a value
+se__evid_510_max,6.150371293307715e-05,0.0004920297034646172,Wi-Fi,event 510,event 510: highest day
+nw_drverr__de_code_24_mean,5.630066143528266e-05,0.0002360332603778494,Driver,driver error 24,driver error 24: average over the days of the window
+nw_perfevent__pe_cpu_last,4.5690949125784156e-05,0.00036552759300627325,Disk,events: CPU,events: CPU: last day with a value
+nw_drverr__de_code_14_max,4.067587488879737e-05,0.00032540699911037894,Wi-Fi,driver error 14,driver error 14: highest day
+ev__ev_disk_latency_mean,3.8984065169350884e-05,0.0003118725213548071,Slow,events: disk latency,events: disk latency: average over the days of the window
+nw_topproc__metric_top1_max,3.8364328456927584e-05,0.0003069146276554207,Disk,fleet's no. 1 process,fleet's no. 1 process: highest day
+se__evid_500_max,3.7295376737521274e-05,0.0002983630139001702,Slow,event 500,event 500: highest day
+nw_drverr__de_code_24_max,3.673668447045778e-05,0.00029389347576366223,Freezing,driver error 24,driver error 24: highest day
+se__evid_10110_mean,3.198484507514621e-05,0.0002558787606011697,Freezing,event 10110,event 10110: average over the days of the window
+nw_perfevent__pe_disklat_ndays,3.154309953303895e-05,0.0002523447962643116,Wi-Fi,events: disk latency,events: disk latency: number of days with a value (0 to 43)
+nw_drverr__de_code_10_max,3.078331896025469e-05,0.00024626655168203754,Disk,driver error 10,driver error 10: highest day
+nw_topproc__metric_top4_last,2.9164147412380958e-05,0.00023331317929904766,Disk,fleet's no. 4 process,fleet's no. 4 process: last day with a value
+nw_perfevent__pe_boottime_trend,2.6193959093638362e-05,0.0002095516727491069,Wi-Fi,events: boot time,events: boot time: straight-line change per day
+nw_topproc__n_rows_max,2.5848791891897204e-05,0.00020679033513517763,Freezing,top-process records,top-process records: highest day
+core__event_appcrash_first,2.3463529956716927e-05,0.00018770823965373541,Wi-Fi,events: application crash,events: application crash: first day with a value
+nw_netadapter__man_asix_trend,2.0241623238243516e-05,0.00016193298590594813,Wi-Fi,adapters made by ASIX,adapters made by ASIX: straight-line change per day
+se__evid_4101_mean,2.0140438159575215e-05,0.00016112350527660172,Driver,event 4101,event 4101: average over the days of the window
+nw_netadapter__man_broadcom_mean,1.8803703684932338e-05,0.0001504296294794587,Driver,adapters made by Broadcom,adapters made by Broadcom: average over the days of the window
+nw_appperf__app_crashes_mean_last,1.669332268800942e-05,0.00013354658150407537,Slow,crashes per program,crashes per program: last day with a value
+nw_drverr__de_code_24_last,9.195017831550099e-06,7.356014265240079e-05,Wi-Fi,driver error 24,driver error 24: last day with a value
+nw_battery__bat_health_pct_ndays,4.708091465464053e-06,3.766473172371242e-05,Boot,battery health,battery health: number of days with a value (0 to 43)
+core__event_mem_first,0.0,0.0,Slow,events: memory,events: memory: first day with a value
+se__evid_no_results_last,0.0,0.0,Slow,entries with no result,entries with no result: last day with a value
+se__evid_505_mean,0.0,0.0,Slow,event 505,event 505: average over the days of the window
+nw_hygiene__hyg_bad_block_pct_last,0.0,0.0,Slow,bad blocks,bad blocks: last day with a value
+nw_hygiene__hyg_noncompliant_max,0.0,0.0,Slow,non-compliant checks,non-compliant checks: highest day
+nw_hygiene__hyg_smart_errors_last,0.0,0.0,Slow,disk SMART errors,disk SMART errors: last day with a value
+se__evid_no_results_mean,0.0,0.0,Slow,entries with no result,entries with no result: average over the days of the window
+nw_hygiene__hyg_smart_errors_max,0.0,0.0,Slow,disk SMART errors,disk SMART errors: highest day
+nw_hygiene__hyg_noncompliant_last,0.0,0.0,Slow,non-compliant checks,non-compliant checks: last day with a value
+core__event_appcrash_last,0.0,0.0,Slow,events: application crash,events: application crash: last day with a value
+core__event_mem_min,0.0,0.0,Slow,events: memory,events: memory: lowest day
+core__event_netlat_last,0.0,0.0,Slow,events: slow network response,events: slow network response: last day with a value
+core__event_appcrash_max,0.0,0.0,Slow,events: application crash,events: application crash: highest day
+nw_battery__bat_cycles_ndays,0.0,0.0,Slow,battery charge cycles,battery charge cycles: number of days with a value (0 to 43)
+se__evid_no_results_max,0.0,0.0,Slow,entries with no result,entries with no result: highest day
+nw_perfevent__pe_appcrash_last,0.0,0.0,Slow,events: application crash,events: application crash: last day with a value
+se__evid_none_last,0.0,0.0,Slow,entries without a number,entries without a number: last day with a value
+se__evid_503_last,0.0,0.0,Slow,event 503,event 503: last day with a value
+se__evid_503_mean,0.0,0.0,Slow,event 503,event 503: average over the days of the window
+nw_perfevent__pe_mem_max,0.0,0.0,Slow,events: memory,events: memory: highest day
+se__evid_504_last,0.0,0.0,Slow,event 504,event 504: last day with a value
+se__evid_504_max,0.0,0.0,Slow,event 504,event 504: highest day
+nw_perfevent__pe_cpu_max,0.0,0.0,Slow,events: CPU,events: CPU: highest day
+se__evid_504_mean,0.0,0.0,Slow,event 504,event 504: average over the days of the window
+nw_perfevent__pe_boottime_mean,0.0,0.0,Slow,events: boot time,events: boot time: average over the days of the window
+nw_perfevent__pe_boottime_max,0.0,0.0,Slow,events: boot time,events: boot time: highest day
+nw_perfevent__pe_boottime_last,0.0,0.0,Slow,events: boot time,events: boot time: last day with a value
+se__evid_41_max,0.0,0.0,Slow,event 41,event 41: highest day
+se__evid_0_last,0.0,0.0,Slow,event 0,event 0: last day with a value
+nw_perfevent__pe_logontime_mean,0.0,0.0,Slow,events: logon time,events: logon time: average over the days of the window
+nw_perfevent__pe_logontime_max,0.0,0.0,Slow,events: logon time,events: logon time: highest day
+nw_perfevent__pe_logontime_last,0.0,0.0,Slow,events: logon time,events: logon time: last day with a value
+nw_perfevent__pe_logontime_trend,0.0,0.0,Slow,events: logon time,events: logon time: straight-line change per day
+se__evid_0_max,0.0,0.0,Slow,event 0,event 0: highest day
+se__evid_0_mean,0.0,0.0,Slow,event 0,event 0: average over the days of the window
+se__evid_505_max,0.0,0.0,Slow,event 505,event 505: highest day
+se__evid_505_last,0.0,0.0,Slow,event 505,event 505: last day with a value
+se__evid_503_max,0.0,0.0,Slow,event 503,event 503: highest day
+se__evid_13_max,0.0,0.0,Slow,event 13,event 13: highest day
+se__evid_86_max,0.0,0.0,Slow,event 86,event 86: highest day
+se__evid_13_last,0.0,0.0,Slow,event 13,event 13: last day with a value
+se__evid_86_mean,0.0,0.0,Slow,event 86,event 86: average over the days of the window
+nw_gpu__periods_last,0.0,0.0,Slow,GPU reporting periods,GPU reporting periods: last day with a value
+se__evid_10110_last,0.0,0.0,Slow,event 10110,event 10110: last day with a value
+se__evid_10110_max,0.0,0.0,Slow,event 10110,event 10110: highest day
+se__evid_510_last,0.0,0.0,Slow,event 510,event 510: last day with a value
+se__evid_4101_last,0.0,0.0,Slow,event 4101,event 4101: last day with a value
+se__evid_4101_max,0.0,0.0,Slow,event 4101,event 4101: highest day
+se__evid_501_last,0.0,0.0,Slow,event 501,event 501: last day with a value
+se__evid_501_max,0.0,0.0,Slow,event 501,event 501: highest day
+se__evid_501_mean,0.0,0.0,Slow,event 501,event 501: average over the days of the window
+nw_perfevent__pe_appcrash_max,0.0,0.0,Slow,events: application crash,events: application crash: highest day
+se__evid_507_last,0.0,0.0,Slow,event 507,event 507: last day with a value
+se__evid_10111_last,0.0,0.0,Slow,event 10111,event 10111: last day with a value
+se__evid_10111_max,0.0,0.0,Slow,event 10111,event 10111: highest day
+se__evid_506_last,0.0,0.0,Slow,event 506,event 506: last day with a value
+nw_perfevent__pe_netoutage_max,0.0,0.0,Slow,events: network outage,events: network outage: highest day
+nw_perfevent__pe_netoutage_last,0.0,0.0,Slow,events: network outage,events: network outage: last day with a value
+se__evid_506_max,0.0,0.0,Slow,event 506,event 506: highest day
+se__evid_506_mean,0.0,0.0,Slow,event 506,event 506: average over the days of the window
+core__event_mem_last,0.0,0.0,Slow,events: memory,events: memory: last day with a value
+nw_drverr__de_code_43_max,0.0,0.0,Slow,driver error 43,driver error 43: highest day
+se__logs_last,0.0,0.0,Slow,number of logs,number of logs: last day with a value
+nw_netadapter__man_realtek_max,0.0,0.0,Slow,adapters made by Realtek,adapters made by Realtek: highest day
+ev__ev_disk_latency_last,0.0,0.0,Slow,events: disk latency,events: disk latency: last day with a value
+nw_appperf__app_crashes_max_max,0.0,0.0,Slow,crashes of the worst program,crashes of the worst program: highest day
+nw_appperf__app_crashes_max_last,0.0,0.0,Slow,crashes of the worst program,crashes of the worst program: last day with a value
+se__all_critical_max,0.0,0.0,Slow,log entries: Critical,log entries: Critical: highest day
+nw_appperf__app_crashes_max_ndays,0.0,0.0,Slow,crashes of the worst program,crashes of the worst program: number of days with a value (0 to 43)
+nw_crash__cr_rows_ndays,0.0,0.0,Slow,crash-log records,crash-log records: number of days with a value (0 to 43)
+nw_dhcp__dh_ethernet_max,0.0,0.0,Slow,wired interfaces (DHCP),wired interfaces (DHCP): highest day
+nw_dhcp__dh_interfaces_max,0.0,0.0,Slow,network interfaces (DHCP),network interfaces (DHCP): highest day
+nw_netadapter__man_missing_max,0.0,0.0,Slow,adapters with no maker,adapters with no maker: highest day
+nw_netadapter__man_other_trend,0.0,0.0,Slow,adapters made by another maker,adapters made by another maker: straight-line change per day
+nw_netadapter__man_other_last,0.0,0.0,Slow,adapters made by another maker,adapters made by another maker: last day with a value
+nw_netadapter__man_other_max,0.0,0.0,Slow,adapters made by another maker,adapters made by another maker: highest day
+nw_netadapter__man_other_mean,0.0,0.0,Slow,adapters made by another maker,adapters made by another maker: average over the days of the window
+nw_netadapter__man_marvell_trend,0.0,0.0,Slow,adapters made by Marvell,adapters made by Marvell: straight-line change per day
+nw_netadapter__man_marvell_last,0.0,0.0,Slow,adapters made by Marvell,adapters made by Marvell: last day with a value
+nw_netadapter__man_marvell_max,0.0,0.0,Slow,adapters made by Marvell,adapters made by Marvell: highest day
+nw_netadapter__man_marvell_mean,0.0,0.0,Slow,adapters made by Marvell,adapters made by Marvell: average over the days of the window
+nw_netadapter__man_dell_trend,0.0,0.0,Slow,adapters made by Dell,adapters made by Dell: straight-line change per day
+nw_netadapter__man_dell_max,0.0,0.0,Slow,adapters made by Dell,adapters made by Dell: highest day
+nw_appperf__app_crashes_rows_max,0.0,0.0,Slow,programs with a crash reading,programs with a crash reading: highest day
+nw_crash__cr_processes_max,0.0,0.0,Slow,programs that crashed,programs that crashed: highest day
+nw_crash__cr_processes_last,0.0,0.0,Slow,programs that crashed,programs that crashed: last day with a value
+nw_topproc__metric_top3_last,0.0,0.0,Slow,fleet's no. 3 process,fleet's no. 3 process: last day with a value
+ev__ev_other_text_max,0.0,0.0,Slow,events: other,events: other: highest day
+ev__ev_logon_time_last,0.0,0.0,Slow,events: logon time,events: logon time: last day with a value
+nw_topproc__n_processes_last,0.0,0.0,Slow,top-process count,top-process count: last day with a value
+nw_topproc__n_processes_max,0.0,0.0,Slow,top-process count,top-process count: highest day
+nw_topproc__metric_top1_mean,0.0,0.0,Slow,fleet's no. 1 process,fleet's no. 1 process: average over the days of the window
+nw_topproc__metric_top1_last,0.0,0.0,Slow,fleet's no. 1 process,fleet's no. 1 process: last day with a value
+nw_topproc__metric_top3_mean,0.0,0.0,Slow,fleet's no. 3 process,fleet's no. 3 process: average over the days of the window
+nw_topproc__metric_top3_max,0.0,0.0,Slow,fleet's no. 3 process,fleet's no. 3 process: highest day
+nw_topproc__metric_top3_trend,0.0,0.0,Slow,fleet's no. 3 process,fleet's no. 3 process: straight-line change per day
+nw_topproc__n_rows_last,0.0,0.0,Slow,top-process records,top-process records: last day with a value
+se__evid_502_last,0.0,0.0,Slow,event 502,event 502: last day with a value
+nw_topproc__n_processes_mean,0.0,0.0,Slow,top-process count,top-process count: average over the days of the window
+nw_topproc__metric_top5_mean,0.0,0.0,Slow,fleet's no. 5 process,fleet's no. 5 process: average over the days of the window
+nw_topproc__metric_top5_max,0.0,0.0,Slow,fleet's no. 5 process,fleet's no. 5 process: highest day
+nw_topproc__metric_top5_last,0.0,0.0,Slow,fleet's no. 5 process,fleet's no. 5 process: last day with a value
+nw_topproc__metric_top5_trend,0.0,0.0,Slow,fleet's no. 5 process,fleet's no. 5 process: straight-line change per day
+nw_topproc__n_rows_ndays,0.0,0.0,Slow,top-process records,top-process records: number of days with a value (0 to 43)
+nw_topproc__metric_top6_last,0.0,0.0,Slow,fleet's no. 6 process,fleet's no. 6 process: last day with a value
+nw_netadapter__man_dell_mean,0.0,0.0,Slow,adapters made by Dell,adapters made by Dell: average over the days of the window
+nw_netadapter__man_wwan_trend,0.0,0.0,Slow,adapters made by WWAN (mobile broadband),adapters made by WWAN (mobile broadband): straight-line change per day
+nw_netadapter__man_wwan_last,0.0,0.0,Slow,adapters made by WWAN (mobile broadband),adapters made by WWAN (mobile broadband): last day with a value
+nw_netadapter__man_broadcom_trend,0.0,0.0,Slow,adapters made by Broadcom,adapters made by Broadcom: straight-line change per day
+nw_drverr__de_code_22_last,0.0,0.0,Slow,driver error 22,driver error 22: last day with a value
+nw_netadapter__man_fortinet_mean,0.0,0.0,Slow,adapters made by Fortinet,adapters made by Fortinet: average over the days of the window
+nw_drverr__de_code_28_last,0.0,0.0,Slow,driver error 28,driver error 28: last day with a value
+nw_netadapter__man_asix_last,0.0,0.0,Slow,adapters made by ASIX,adapters made by ASIX: last day with a value
+nw_netadapter__man_asix_max,0.0,0.0,Slow,adapters made by ASIX,adapters made by ASIX: highest day
+ev__ev_system_crash_max,0.0,0.0,Slow,events: system crash,events: system crash: highest day
+nw_drverr__de_code_43_last,0.0,0.0,Slow,driver error 43,driver error 43: last day with a value
+nw_netadapter__man_vmware_mean,0.0,0.0,Slow,adapters made by VMware,adapters made by VMware: average over the days of the window
+nw_netadapter__man_broadcom_last,0.0,0.0,Slow,adapters made by Broadcom,adapters made by Broadcom: last day with a value
+core__event_netoutage_max,0.0,0.0,Slow,events: network outage,events: network outage: highest day
+nw_netadapter__man_broadcom_max,0.0,0.0,Slow,adapters made by Broadcom,adapters made by Broadcom: highest day
+nw_gpu__gpu_rows_mean,0.0,0.0,Slow,GPU records,GPU records: average over the days of the window
+nw_gpu__gpu_rows_max,0.0,0.0,Slow,GPU records,GPU records: highest day
+nw_gpu__gpu_rows_last,0.0,0.0,Slow,GPU records,GPU records: last day with a value
+nw_netadapter__man_cisco_max,0.0,0.0,Slow,adapters made by Cisco,adapters made by Cisco: highest day
+nw_gpu__gpus_max,0.0,0.0,Slow,graphics cards,graphics cards: highest day
+nw_gpu__gpu_names_max,0.0,0.0,Slow,graphics card names,graphics card names: highest day
+nw_gpu__gpu_names_last,0.0,0.0,Slow,graphics card names,graphics card names: last day with a value
+nw_drverr__de_code_22_max,0.0,0.0,Slow,driver error 22,driver error 22: highest day
+nw_netadapter__man_fortinet_max,0.0,0.0,Slow,adapters made by Fortinet,adapters made by Fortinet: highest day
+nw_netadapter__man_wwan_max,0.0,0.0,Slow,adapters made by WWAN (mobile broadband),adapters made by WWAN (mobile broadband): highest day
+nw_drverr__de_rows_ndays,0.0,0.0,Slow,driver records,driver records: number of days with a value (0 to 43)
+nw_netadapter__man_wwan_mean,0.0,0.0,Slow,adapters made by WWAN (mobile broadband),adapters made by WWAN (mobile broadband): average over the days of the window
+nw_appperf__app_crashes_sum_max,0.0,0.0,Slow,"crashes, all programs","crashes, all programs: highest day"
+nw_appperf__app_crashes_sum_last,0.0,0.0,Slow,"crashes, all programs","crashes, all programs: last day with a value"
+nw_netadapter__man_qualcomm_trend,0.0,0.0,Slow,adapters made by Qualcomm,adapters made by Qualcomm: straight-line change per day
+nw_netadapter__man_qualcomm_last,0.0,0.0,Slow,adapters made by Qualcomm,adapters made by Qualcomm: last day with a value
+nw_netadapter__man_qualcomm_max,0.0,0.0,Slow,adapters made by Qualcomm,adapters made by Qualcomm: highest day
+nw_netadapter__man_qualcomm_mean,0.0,0.0,Slow,adapters made by Qualcomm,adapters made by Qualcomm: average over the days of the window
+nw_netadapter__man_mediatek_trend,0.0,0.0,Slow,adapters made by MediaTek,adapters made by MediaTek: straight-line change per day
+nw_netadapter__man_mediatek_last,0.0,0.0,Slow,adapters made by MediaTek,adapters made by MediaTek: last day with a value
+nw_netadapter__man_fortinet_last,0.0,0.0,Slow,adapters made by Fortinet,adapters made by Fortinet: last day with a value
+nw_netadapter__man_mediatek_max,0.0,0.0,Slow,adapters made by MediaTek,adapters made by MediaTek: highest day
+nw_netadapter__man_mediatek_mean,0.0,0.0,Slow,adapters made by MediaTek,adapters made by MediaTek: average over the days of the window
+nw_netadapter__man_displaylink_trend,0.0,0.0,Slow,adapters made by DisplayLink,adapters made by DisplayLink: straight-line change per day
+nw_netadapter__man_displaylink_last,0.0,0.0,Slow,adapters made by DisplayLink,adapters made by DisplayLink: last day with a value
+nw_drverr__de_drivers_max,0.0,0.0,Slow,drivers listed,drivers listed: highest day
+nw_drverr__de_drivers_last,0.0,0.0,Slow,drivers listed,drivers listed: last day with a value
+nw_netadapter__man_displaylink_max,0.0,0.0,Slow,adapters made by DisplayLink,adapters made by DisplayLink: highest day
+nw_netadapter__man_displaylink_mean,0.0,0.0,Slow,adapters made by DisplayLink,adapters made by DisplayLink: average over the days of the window
+se__evid_502_max,0.0,0.0,Slow,event 502,event 502: highest day

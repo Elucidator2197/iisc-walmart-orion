@@ -1,0 +1,103 @@
+{
+ "id": "archive__artifacts.parquet_v14",
+ "rows": 669597,
+ "ncols": 21,
+ "primary_date": "opened_at",
+ "pc_cols": [
+  "host",
+  "u_serial_number",
+  "ci_host",
+  "u_ci_class_name"
+ ],
+ "ticket_cols": [
+  "number"
+ ],
+ "other_id_cols": [
+  "assignment_group"
+ ],
+ "date_summary": {
+  "opened_at": {
+   "first": "2026-08-26 00:00:10",
+   "last": "2026-10-10 04:29:35",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 669597,
+   "rows_nonnull": 669597,
+   "unparsed": 0,
+   "min_rows_week": 65800,
+   "median_rows_week": 100723,
+   "max_rows_week": 107192,
+   "kind": "date",
+   "is_primary": true
+  },
+  "resolved_at": {
+   "first": "2026-08-26 00:01:12",
+   "last": "2026-10-10 05:40:01",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 530117,
+   "rows_nonnull": 530117,
+   "unparsed": 0,
+   "min_rows_week": 41514,
+   "median_rows_week": 81317,
+   "max_rows_week": 86128,
+   "kind": "date",
+   "is_primary": false
+  },
+  "closed_at": {
+   "first": "2026-08-26 00:01:22",
+   "last": "2026-10-10 05:30:26",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 433348,
+   "rows_nonnull": 433348,
+   "unparsed": 0,
+   "min_rows_week": 16025,
+   "median_rows_week": 76728,
+   "max_rows_week": 91604,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `number` (distinct = rows = 669,597, no nulls)",
+ "key_tests": [
+  {
+   "key": "number",
+   "rows_tested": 669597,
+   "distinct": 669597,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`short_description`: 0.0% blank strings (not null)",
+  "`description`: 5.3% blank strings (not null)",
+  "`close_notes`: 21.2% blank strings (not null)",
+  "`assignment_group`: 0.0% blank strings (not null)",
+  "`u_serial_number`: 77.4% blank strings (not null)",
+  "`host`: 56.9% blank strings (not null)",
+  "`ci_host`: 57.9% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "number",
+  "assignment_group",
+  "u_ci_class_name",
+  "u_serial_number",
+  "host",
+  "ci_host"
+ ],
+ "seconds": 3.9
+}

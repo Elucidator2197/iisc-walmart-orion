@@ -1,0 +1,6 @@
+what,tickets_of_the_8_issues,of_them_scorable,of_them_top3_right,predicted_1pct,predicted_5pct,hours_of_scorable,note
+"21-R base window, all five lists (Sun 9 Aug .. Fri 11 Sep)",1784,1346,1143.0,341.0,561.0,107866.30972222221,"day 1 to day 7 after each Saturday, cut before 12 Sep"
+of them opened Mon 7 .. Fri 11 Sep (ISO week 37 = week 16 by the calendar),294,219,187.0,55.0,91.0,10280.16277777778,"week-15 list, days 2..6 of its window"
+of them opened Sun 6 Sep (ISO week 36),10,6,4.0,2.0,2.0,265.25888888888886,"week-15 list, day 1"
+"week-15 list, all tickets of its window (Sat 5 Sep itself is day 0 of the training window and in no 21-R window)",304,225,191.0,57.0,93.0,10545.421666666667,
+"week-15 list, 21-R window as run: Sun 6 Sep .. Fri 11 Sep (6 days; Sat 12 Sep would be day 7 and is the first day of the test block: not read)",304,225,,,,,a full 7-day window would end Sat 12 Sep

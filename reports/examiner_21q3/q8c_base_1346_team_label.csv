@@ -1,0 +1,6 @@
+set,tickets
+"base tickets (21-R: scorable, opened Sun to Sat, cut 12 Sep)",1346
+resolved before 7 Sep (a team label exists),971
+resolved on or after 7 Sep,337
+not resolved in the store (28 Oct pull),38
+mean hours: tickets with a resolved time only (n),1308

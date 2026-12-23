@@ -1,0 +1,24 @@
+22:class CalibrationCandidate(Candidate):
+25:    def __init__(self, name: str, simplicity_rank: int, cal_cfg: Dict[str, Any], thresholds: Dict[str, Any]):
+29:    def fit_score(self, train, valid, params, seed):
+56:class ListCandidate(Candidate):
+59:    def __init__(self, name: str, simplicity_rank: int, thresholds: Dict[str, Any]):
+63:    def fit_score(self, train, valid, params, seed):
+72:def make_calibration_candidates(cfg: Dict[str, Any]) -> Dict[str, Candidate]:
+77:def make_list_candidates(cfg: Dict[str, Any]) -> Dict[str, Candidate]:
+81:def saved_provider(contest: str):
+89:def run_calibration(runner, scale: str = "full", stage: int = 1) -> Dict[str, Any]:
+99:def tied_groups(table, margin: float):
+117:def decide_lists(contest: str, rows: pd.DataFrame, scale: str, rules: Dict[str, Any], in_use: Dict[str, Any], reason: str = ""):
+153:def run_lists(runner, scale: str = "full", stage: int = 1) -> Dict[str, Any]:
+---
+1:"""Candidates of the two contests that train nothing: calibration (8 methods) and lists (18 designs).
+3:Both read the saved predictions of the predictor contest through ew.predictor.saved.SavedPredictions. A calibration
+17:from ew.predictor import calibration as CAL
+23:    """One calibration method; the setting is {method}."""
+44:        m["calibration_rows"] = int(len(train))
+52:                    "calibration_rows": int(len(train)), "calibrator": type(cal).__name__}
+72:def make_calibration_candidates(cfg: Dict[str, Any]) -> Dict[str, Candidate]:
+73:    return {c["name"]: CalibrationCandidate(c["name"], int(c["simplicity_rank"]), cfg["calibration"], cfg["thresholds"])
+84:    key = "calibration" if contest == "calibration" else "lists"
+89:def run_calibration(runner, scale: str = "full", stage: int = 1) -> Dict[str, Any]:

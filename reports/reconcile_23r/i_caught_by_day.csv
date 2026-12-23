@@ -1,0 +1,5 @@
+list_pct,population,day1,day2,day3,day4,day5,day6,day7,total,day0
+1.0,"whole fleet 21-R window (day 1-7), predicted",24.0,67.0,87.0,59.0,40.0,43.0,21.0,341.0,
+5.0,"whole fleet 21-R window (day 1-7), predicted",28.0,102.0,138.0,105.0,82.0,81.0,25.0,561.0,
+1.0,"sampled rows BASE, window day 0-6 (fleet list)",17.0,49.0,53.0,39.0,32.0,33.0,,240.0,17.0
+5.0,"sampled rows BASE, window day 0-6 (fleet list)",21.0,87.0,86.0,73.0,66.0,68.0,,423.0,22.0

@@ -1,0 +1,37 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__fleet_uniform__fleet_pcs.csv_gz",
+ "rows": 385652,
+ "ncols": 7,
+ "primary_date": null,
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {},
+ "one_row": "one row per `host` (distinct = rows = 385,652, no nulls)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 385651,
+   "distinct": 385651,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 2.6
+}

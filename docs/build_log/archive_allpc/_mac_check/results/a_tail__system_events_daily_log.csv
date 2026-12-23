@@ -1,0 +1,16 @@
+os,win,days,devices,mean_rows_per_device_day
+both,A,1,1,24.0
+both,A,2,25,40.72
+both,E,0,26,
+both,L,0,26,
+no device row,A,1,2,12.5
+no device row,A,2,18,16.22222222222222
+no device row,E,0,20,
+no device row,L,0,20,
+other,A,2,7,32.714285714285715
+other,E,0,7,
+other,L,0,7,
+windows,A,1,906,151.7240618101545
+windows,A,2,300014,126.35809662215787
+windows,E,0,300920,
+windows,L,0,300920,

@@ -1,0 +1,8 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,3221,exact,,,15,15,15,True,False,,hidden_id,"<id: 3,221 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,3221,exact,,,8,15,15,True,False,,hidden_id,"<id: 3,221 distinct>"
+first_ticket_day,DATE,0.000000,0.000000,0.000000,17,exact,2026-08-24,2026-10-21,,,,False,False,date,sample,2026-10-13 00:00:00 ; 2026-10-21 00:00:00 ; 2026-09-13 00:00:00 ; 2026-10-16 00:00:00 ; 2026-10-14 00:00:00
+start_day,DATE,0.000000,0.000000,0.000000,17,exact,2026-07-25,2026-09-21,,,,False,False,date,sample,2026-09-13 00:00:00 ; 2026-09-21 00:00:00 ; 2026-08-14 00:00:00 ; 2026-09-16 00:00:00 ; 2026-09-14 00:00:00
+end_day,DATE,0.000000,0.000000,0.000000,1,exact,2026-10-21,2026-10-21,,,,False,False,date,sample,2026-10-21 00:00:00
+tickets_in_new_set,BIGINT,0.000000,0.000000,0.000000,6,exact,1,6,,,,False,False,,sample,1 ; 2 ; 4 ; 3 ; 6
+group,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,1,1,1,False,False,,top_values,"B (3,221)"

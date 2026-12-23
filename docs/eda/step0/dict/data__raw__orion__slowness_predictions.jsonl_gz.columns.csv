@@ -1,0 +1,66 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.038817,0.000000,0.038817,135243,exact,,,1,15,34,True,False,,hidden_id,"<id: 135,243 distinct>"
+host,VARCHAR,0.038817,0.000000,0.038817,135243,exact,,,1,15,34,True,False,,hidden_id,"<id: 135,243 distinct>"
+serial,VARCHAR,0.038817,0.000090,0.038906,134872,exact,,,0,7,79,True,False,,hidden_id,"<id: 134,872 distinct>"
+computer_id,VARCHAR,0.000000,0.000000,0.000000,143791,exact,,,9,10,10,True,False,,hidden_id,"<id: 143,791 distinct>"
+day,DATE,0.000000,0.000000,0.000000,45,exact,2026-09-09,2026-10-23,,,,False,False,date,sample,2026-09-15 00:00:00 ; 2026-09-17 00:00:00 ; 2026-10-12 00:00:00 ; 2026-10-22 00:00:00 ; 2026-09-26 00:00:00
+model,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,8,8,8,False,False,,top_values,"slowness (2,386,344)"
+risk_level,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,4,4,4,False,False,,top_values,"HIGH (2,386,344)"
+risk_score,DOUBLE,0.000000,0.000000,0.000000,8001,exact,0.2,1,,,,False,False,,sample,0.9952 ; 0.2781 ; 0.5446 ; 0.2417 ; 0.7336
+days_in_current_state,BIGINT,0.000000,0.000000,0.000000,45,exact,1,45,,,,False,False,,sample,7 ; 9 ; 13 ; 1 ; 6
+total_scored,BIGINT,0.000000,0.000000,0.000000,45,exact,336546,357174,,,,False,False,,sample,341380 ; 341627 ; 337807 ; 337572 ; 356026
+flag_rate,DOUBLE,0.000000,0.000000,0.000000,43,exact,0.1387,0.1743,,,,False,False,,sample,0.1437 ; 0.143 ; 0.1677 ; 0.1683 ; 0.1464
+days_since_first_flagged,BIGINT,0.000000,0.000000,0.000000,45,exact,0,44,,,,False,False,,sample,6 ; 8 ; 12 ; 0 ; 5
+source_lag_days,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+load_lag_days,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+is_newly_flagged,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+data_is_stale,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+reason_score,BIGINT,0.000000,0.000000,0.000000,1,exact,1,1,,,,False,False,,sample,1
+reason_cpu,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,1 ; 0
+reason_mem,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,1 ; 0
+reason_n_codes,BIGINT,0.000000,0.000000,0.000000,4,exact,1,4,,,,False,False,,sample,3 ; 4 ; 2 ; 1
+ctx_raw_acpi_event_count_7d,DOUBLE,0.003477,0.000000,0.003477,208,exact,0,20634,,,,False,False,,sample,0 ; 1 ; 4 ; 2 ; 7
+ctx_raw_acpi_event_count_ewma,DOUBLE,0.003045,0.000000,0.003045,2528,exact,0,3121,,,,False,False,,sample,0 ; 0.0409 ; 0.0325 ; 0.0129 ; 0.0334
+ctx_raw_avg_cpu_pct_7d_avg,DOUBLE,0.003477,0.000000,0.003477,1541,exact,2,159,,,,False,False,,sample,46.71 ; 27 ; 36 ; 27.43 ; 54
+ctx_raw_avg_cpu_pct_ewma,DOUBLE,0.003045,0.000000,0.003045,453540,exact,2.113,125,,,,False,False,,sample,39.83 ; 27 ; 36 ; 26.15 ; 39.22
+ctx_raw_avg_cpu_pct_zscore,DOUBLE,0.016349,0.000000,0.016349,60557,exact,-3.474,3.474,,,,False,False,,sample,-1.304 ; 0 ; 0.5177 ; 0.9636 ; 0.228
+ctx_raw_avg_kernel_pct_7d_avg,DOUBLE,0.005102,0.000000,0.005102,1095,exact,0,89,,,,False,False,,sample,6.429 ; 15 ; 19 ; 15.86 ; 25
+ctx_raw_avg_kernel_pct_ewma,DOUBLE,0.003782,0.000000,0.003782,292742,exact,0,95,,,,False,False,,sample,5.662 ; 15 ; 19 ; 15.22 ; 18.56
+ctx_raw_avg_kernel_pct_zscore,DOUBLE,0.021269,0.000000,0.021269,56949,exact,-3.474,3.474,,,,False,False,,sample,-0.8493 ; 0 ; 0.2829 ; 0.9636 ; 0.4869
+ctx_raw_avg_memory_pct_7d_avg,DOUBLE,0.005230,0.000000,0.005230,1363,exact,9,99,,,,False,False,,sample,59.57 ; 52 ; 59 ; 57.43 ; 68
+ctx_raw_avg_memory_pct_ewma,DOUBLE,0.003823,0.000000,0.003823,505268,exact,10.83,100,,,,False,False,,sample,58.39 ; 52 ; 59 ; 58.78 ; 66.86
+ctx_raw_avg_memory_pct_zscore,DOUBLE,0.023764,0.000000,0.023764,58914,exact,-3.474,3.474,,,,False,False,,sample,-0.2055 ; 0 ; -0.4245 ; 0.9636 ; 0.7946
+ctx_raw_battery_health_pct,DOUBLE,0.165880,0.000000,0.165880,1092,exact,0,137.1,,,,False,False,,sample,79 ; 99.7 ; 98.1 ; 70.5 ; 73.6
+ctx_raw_cpu_throttle_count_7d,DOUBLE,0.003477,0.000000,0.003477,180,exact,0,696,,,,False,False,,sample,0 ; 7 ; 5 ; 2 ; 9
+ctx_raw_cpu_throttle_count_ewma,DOUBLE,0.003045,0.000000,0.003045,27617,exact,0,121.2,,,,False,False,,sample,0 ; 1 ; 0.873 ; 0.1539 ; 1.357
+ctx_raw_display_tdr_count_7d,DOUBLE,0.003477,0.000000,0.003477,36,exact,0,61,,,,False,False,,sample,0 ; 1 ; 2
+ctx_raw_display_tdr_count_ewma,DOUBLE,0.003045,0.000000,0.003045,243,exact,0,25.97,,,,False,False,,sample,0 ; 0.0394 ; 0.1031 ; 0.0162 ; 0.0819
+ctx_raw_driver_crash_count_7d,DOUBLE,0.003477,0.000000,0.003477,58,exact,0,180,,,,False,False,,sample,0 ; 1 ; 5 ; 7 ; 2
+ctx_raw_driver_crash_count_ewma,DOUBLE,0.003045,0.000000,0.003045,3618,exact,0,22.7,,,,False,False,,sample,0 ; 0.1317 ; 0.0205 ; 0.095 ; 0.0409
+ctx_raw_kernel_power_error_count_7d,DOUBLE,0.003477,0.000000,0.003477,4,exact,0,4,,,,False,False,,sample,0
+ctx_raw_kernel_power_error_count_ewma,DOUBLE,0.003045,0.000000,0.003045,20,exact,0,0.6031,,,,False,False,,sample,0
+ctx_raw_service_crash_count_7d,DOUBLE,0.003477,0.000000,0.003477,1,exact,0,0,,,,False,False,,sample,0
+ctx_raw_service_crash_count_ewma,DOUBLE,0.003045,0.000000,0.003045,1,exact,0,0,,,,False,False,,sample,0
+ctx_raw_slow_boot_count_7d,DOUBLE,0.003477,0.000000,0.003477,54,exact,0,149,,,,False,False,,sample,0 ; 4 ; 1 ; 3 ; 2
+ctx_raw_slow_boot_count_ewma,DOUBLE,0.003045,0.000000,0.003045,15118,exact,0,21.06,,,,False,False,,sample,0 ; 1 ; 0.1508 ; 0.0992 ; 0.249
+ctx_raw_smart_disk_failure,DOUBLE,0.003045,0.000000,0.003045,2,exact,0,1,,,,False,False,,sample,0 ; 1
+ctx_raw_storage_diag_count_7d,DOUBLE,0.003477,0.000000,0.003477,9997,exact,0,81703,,,,False,False,,sample,0 ; 30 ; 78 ; 6 ; 19544
+ctx_raw_storage_diag_count_ewma,DOUBLE,0.003045,0.000000,0.003045,42893,exact,0,1.224e+04,,,,False,False,,sample,0 ; 5.603 ; 1.687 ; 13.71 ; 9.799
+ctx_raw_stordiag_degraded_count_7d,DOUBLE,0.003477,0.000000,0.003477,525,exact,0,9869,,,,False,False,,sample,0 ; 15 ; 2 ; 1 ; 4
+ctx_raw_stordiag_degraded_count_ewma,DOUBLE,0.003045,0.000000,0.003045,6807,exact,0,1305,,,,False,False,,sample,0 ; 2.802 ; 0.2988 ; 0.0409 ; 0.1766
+ctx_raw_stordiag_other_count_7d,DOUBLE,0.003477,0.000000,0.003477,674,exact,0,61530,,,,False,False,,sample,0 ; 15 ; 4 ; 12 ; 11
+ctx_raw_stordiag_other_count_ewma,DOUBLE,0.003045,0.000000,0.003045,7543,exact,0,7759,,,,False,False,,sample,0 ; 2.802 ; 0.0162 ; 0.0701 ; 0.6353
+ctx_raw_stordiag_predictive_count_7d,DOUBLE,0.003477,0.000000,0.003477,929,exact,0,10323,,,,False,False,,sample,0 ; 4 ; 6 ; 1 ; 117
+ctx_raw_stordiag_predictive_count_ewma,DOUBLE,0.003045,0.000000,0.003045,12730,exact,0,1568,,,,False,False,,sample,0 ; 0.5 ; 0.6852 ; 0.7573 ; 0.1513
+ctx_raw_system_crash_count_7d,DOUBLE,0.003477,0.000000,0.003477,45,exact,0,98,,,,False,False,,sample,0 ; 1 ; 5 ; 2 ; 3
+ctx_raw_system_crash_count_ewma,DOUBLE,0.003045,0.000000,0.003045,4793,exact,0,11.76,,,,False,False,,sample,0 ; 0.0496 ; 0.0325 ; 0.0863 ; 0.065
+ctx_raw_unexpected_shutdown_count_7d,DOUBLE,0.003477,0.000000,0.003477,96,exact,0,163,,,,False,False,,sample,0 ; 4 ; 1 ; 2 ; 3
+ctx_raw_unexpected_shutdown_count_ewma,DOUBLE,0.003045,0.000000,0.003045,14313,exact,0,21.11,,,,False,False,,sample,0 ; 0.0162 ; 0.3425 ; 0.0516 ; 0.0572
+ctx_raw_whea_error_count_7d,DOUBLE,0.003477,0.000000,0.003477,2,exact,0,1,,,,False,False,,sample,0
+ctx_raw_whea_error_count_ewma,DOUBLE,0.003045,0.000000,0.003045,11,exact,0,0.2063,,,,False,False,,sample,0
+ctx_raw_whea_warning_17_count_7d,DOUBLE,0.003477,0.000000,0.003477,1061,exact,0,76536,,,,False,False,,sample,0 ; 2 ; 1 ; 39 ; 2642
+ctx_raw_whea_warning_17_count_ewma,DOUBLE,0.003045,0.000000,0.003045,14546,exact,0,1.004e+04,,,,False,False,,sample,0 ; 0.1441 ; 0.2586 ; 0.1339 ; 0.0258
+ctx_raw_whea_warning_19_count_7d,DOUBLE,0.003477,0.000000,0.003477,103,exact,0,47271,,,,False,False,,sample,0 ; 2 ; 1 ; 89 ; 3
+ctx_raw_whea_warning_19_count_ewma,DOUBLE,0.003045,0.000000,0.003045,974,exact,0,6778,,,,False,False,,sample,0 ; 0.37 ; 0.13 ; 0.0325 ; 0.0162
+ctx_raw_whea_warning_count_7d,DOUBLE,0.003477,0.000000,0.003477,1089,exact,0,76536,,,,False,False,,sample,0 ; 2 ; 1 ; 39 ; 2642
+ctx_raw_whea_warning_count_ewma,DOUBLE,0.003045,0.000000,0.003045,14916,exact,0,1.004e+04,,,,False,False,,sample,0 ; 0.1441 ; 0.2586 ; 0.1339 ; 0.0258

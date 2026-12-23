@@ -1,0 +1,3 @@
+cut_days,pcs_changed_on_1pct_list_sum_5_weeks,per_week_changed,per_week_list_size_before,per_week_list_size_after,list_size_total_before,right_top3_before,right_top3_after,right_first_before,right_first_after,scorable,pred_0p1_before,pred_0p1_after,pred_0p25_before,pred_0p25_after,pred_1p0_before,pred_1p0_after,pred_5p0_before,pred_5p0_after
+5,38,5/8/6/9/10,2898/2896/2890/2886/2890,2898/2896/2890/2886/2890,14460,1143,1137,773,771,1346,71,74,145,147,341,341,561,559
+12,45,8/9/7/11/10,2898/2896/2890/2886/2890,2898/2896/2890/2886/2890,14460,1143,1135,773,772,1346,71,74,145,147,341,341,561,558

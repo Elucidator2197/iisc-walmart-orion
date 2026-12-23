@@ -1,0 +1,49 @@
+frame,target,subset,base,a,b,measure,diff_tickets,lo,hi
+validation,fix,all known types,1000,ranker with the graph (kept),ranker without the graph,top3,50.0,30.0,72.02499999999998
+validation,fix,all known types,1000,ranker with the graph (kept),ranker without the graph,first,-2.0,-16.025,14.0
+validation,fix,all known types,1000,ranker with the graph (kept),B3 the PC's own history,top3,54.0,32.0,77.0
+validation,fix,all known types,1000,ranker with the graph (kept),B3 the PC's own history,first,23.0,0.0,45.0
+validation,fix,all known types,1000,graph walk alone,B3 the PC's own history,top3,-2.0,-27.025,22.0
+validation,fix,all known types,1000,graph walk alone,B3 the PC's own history,first,-39.0,-66.0,-13.0
+validation,fix,all known types,1000,ranker without the graph,B3 the PC's own history,top3,4.0,-11.0,21.024999999999977
+validation,fix,all known types,1000,ranker without the graph,B3 the PC's own history,first,25.0,5.0,43.0
+validation,fix,real fixes only,713,ranker with the graph (kept),ranker without the graph,top3,31.0,13.0,50.0
+validation,fix,real fixes only,713,ranker with the graph (kept),ranker without the graph,first,-2.0,-14.0,10.0
+validation,fix,real fixes only,713,ranker with the graph (kept),B3 the PC's own history,top3,24.0,5.975000000000001,44.02499999999998
+validation,fix,real fixes only,713,ranker with the graph (kept),B3 the PC's own history,first,19.0,-1.0,39.0
+validation,fix,real fixes only,713,graph walk alone,B3 the PC's own history,top3,-9.0,-29.0,11.024999999999977
+validation,fix,real fixes only,713,graph walk alone,B3 the PC's own history,first,-37.0,-60.0,-16.0
+validation,fix,real fixes only,713,ranker without the graph,B3 the PC's own history,top3,-7.0,-22.0,8.0
+validation,fix,real fixes only,713,ranker without the graph,B3 the PC's own history,first,21.0,2.0,39.0
+validation,team,known team,1308,ranker with the graph (kept),ranker without the graph,top3,44.0,25.0,63.0
+validation,team,known team,1308,ranker with the graph (kept),ranker without the graph,first,36.0,16.0,58.0
+validation,team,known team,1308,ranker with the graph (kept),B3 the PC's own history,top3,42.0,21.0,62.02499999999998
+validation,team,known team,1308,ranker with the graph (kept),B3 the PC's own history,first,60.0,40.975,82.0
+validation,team,known team,1308,graph walk alone,B3 the PC's own history,top3,2.0,-21.0,26.0
+validation,team,known team,1308,graph walk alone,B3 the PC's own history,first,-19.0,-46.0,12.0
+validation,team,known team,1308,ranker without the graph,B3 the PC's own history,top3,-2.0,-20.0,14.024999999999977
+validation,team,known team,1308,ranker without the graph,B3 the PC's own history,first,24.0,9.0,38.0
+test,fix,all known types,542,ranker with the graph (kept),ranker without the graph,top3,8.0,-7.0,22.0
+test,fix,all known types,542,ranker with the graph (kept),ranker without the graph,first,1.0,-10.0,12.0
+test,fix,all known types,542,ranker with the graph (kept),B3 the PC's own history,top3,6.0,-9.0,22.0
+test,fix,all known types,542,ranker with the graph (kept),B3 the PC's own history,first,-7.0,-21.025,8.0
+test,fix,all known types,542,graph walk alone,B3 the PC's own history,top3,-16.0,-36.0,3.0
+test,fix,all known types,542,graph walk alone,B3 the PC's own history,first,-25.0,-41.0,-9.0
+test,fix,all known types,542,ranker without the graph,B3 the PC's own history,top3,-2.0,-17.025,13.0
+test,fix,all known types,542,ranker without the graph,B3 the PC's own history,first,-8.0,-21.0,4.0
+test,fix,real fixes only,411,ranker with the graph (kept),ranker without the graph,top3,9.0,-5.0,22.0
+test,fix,real fixes only,411,ranker with the graph (kept),ranker without the graph,first,5.0,-5.0,15.0
+test,fix,real fixes only,411,ranker with the graph (kept),B3 the PC's own history,top3,-4.0,-17.0,9.0
+test,fix,real fixes only,411,ranker with the graph (kept),B3 the PC's own history,first,-11.0,-24.0,2.0249999999999773
+test,fix,real fixes only,411,graph walk alone,B3 the PC's own history,top3,-23.0,-41.0,-5.0
+test,fix,real fixes only,411,graph walk alone,B3 the PC's own history,first,-26.0,-40.0,-13.0
+test,fix,real fixes only,411,ranker without the graph,B3 the PC's own history,top3,-13.0,-27.0,-1.0
+test,fix,real fixes only,411,ranker without the graph,B3 the PC's own history,first,-16.0,-28.0,-5.0
+test,team,known team,722,ranker with the graph (kept),ranker without the graph,top3,15.0,2.0,28.0
+test,team,known team,722,ranker with the graph (kept),ranker without the graph,first,12.0,-4.0,28.0
+test,team,known team,722,ranker with the graph (kept),B3 the PC's own history,top3,11.0,-4.0,26.024999999999977
+test,team,known team,722,ranker with the graph (kept),B3 the PC's own history,first,13.0,-1.0,27.0
+test,team,known team,722,graph walk alone,B3 the PC's own history,top3,6.0,-10.024999999999999,21.024999999999977
+test,team,known team,722,graph walk alone,B3 the PC's own history,first,-12.0,-31.0,8.024999999999977
+test,team,known team,722,ranker without the graph,B3 the PC's own history,top3,-4.0,-17.025,9.0
+test,team,known team,722,ranker without the graph,B3 the PC's own history,first,1.0,-12.0,13.0

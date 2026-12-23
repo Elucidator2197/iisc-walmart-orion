@@ -1,0 +1,5 @@
+issue,predicted_tickets,reading_among_top3_reasons,daily_value_beyond_unusual,mean_beyond_unusual,both_reasons_and_beyond
+Slow / unresponsive,191,89,58,14,10
+Disk space / storage,83,83,73,53,73
+Driver reinstall,67,34,5,3,3
+TOTAL,341,206,136,70,86

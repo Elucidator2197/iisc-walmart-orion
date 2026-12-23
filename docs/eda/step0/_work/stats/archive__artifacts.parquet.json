@@ -1,0 +1,79 @@
+{
+ "id": "archive__artifacts.parquet",
+ "rows": 100667,
+ "ncols": 30,
+ "primary_date": "date",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 100667,
+   "rows_nonnull": 100667,
+   "unparsed": 0,
+   "min_rows_week": 6263,
+   "median_rows_week": 16403,
+   "max_rows_week": 18288,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per host + date (day) (all 100,667 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 100667,
+   "distinct": 2781,
+   "surplus": 97886,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + date (day)",
+   "rows_tested": 100667,
+   "distinct": 100667,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [
+  {
+   "a": "cat_boot",
+   "b": "cat_logon",
+   "rows_differ": 0
+  },
+  {
+   "a": "cat_boot",
+   "b": "cat_system_crash",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`cat_boot`: constant column (one distinct value, 74.6% null)",
+  "`cat_logon`: constant column (one distinct value, 74.6% null)",
+  "`cat_system_crash`: constant column (one distinct value, 74.6% null)",
+  "`bat_health_pct`: max 108.5 is above 100 in a percentage-named column",
+  "`cat_boot` and `cat_logon` are identical in every row",
+  "`cat_boot` and `cat_system_crash` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 0.7
+}

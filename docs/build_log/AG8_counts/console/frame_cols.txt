@@ -1,0 +1,19 @@
+156 ['ref_day', 'label', 'label_any', 'week', 'weight', 'ticket_opened', 'part', 'label_end', 'end_day', 'known_problem', 'purge_2026-W36', 'purge_2026-W37', 'purge_2026-W38', 'purge_2026-W39', 'coverage', 'perf_score_mean', 'perf_score_min', 'perf_score_max', 'perf_score_std', 'perf_score_first', 'perf_score_last', 'perf_score_delta', 'perf_score_slope', 'perf_score_cusum', 'uptime_mean', 'uptime_min', 'uptime_max', 'uptime_std', 'uptime_first', 'uptime_last', 'uptime_delta', 'uptime_slope', 'uptime_cusum', 'event_total_mean', 'event_total_min', 'event_total_max', 'event_total_std', 'event_total_first', 'event_total_last', 'event_total_delta', 'event_total_slope', 'event_total_cusum', 'event_netlat_mean', 'event_netlat_min', 'event_netlat_max', 'event_netlat_std', 'event_netlat_first', 'event_netlat_last', 'event_netlat_delta', 'event_netlat_slope', 'event_netlat_cusum', 'event_appcrash_mean', 'event_appcrash_min', 'event_appcrash_max', 'event_appcrash_std', 'event_appcrash_first', 'event_appcrash_last', 'event_appcrash_delta', 'event_appcrash_slope', 'event_appcrash_cusum']
+{'pc_key': dtype('O'), 'ref_day': dtype('<M8[ns]'), 'label': dtype('int64'), 'week': dtype('O'), 'weight': dtype('float64'), 'part': dtype('O'), 'label_end': dtype('<M8[ns]'), 'end_day': dtype('int64'), 'known_problem': dtype('bool'), 'coverage': dtype('int64')}
+         n  cases      wmin      wmax
+part                                 
+sat   3989     98  2026-W05  2026-W34
+v6     352      3  2026-W35  2026-W39
+label_end max by week (last 6):
+            n  cases     le_max    ref_max
+week                                      
+2026-W32  153      5 2026-08-21 2026-08-08
+2026-W33  165      5 2026-08-28 2026-08-15
+2026-W34  146      2 2026-09-04 2026-08-22
+2026-W35   77      1 2026-08-29 2026-08-29
+2026-W36   85      0 2026-09-06 2026-09-06
+2026-W37   73      0 2026-09-13 2026-09-13
+2026-W38   58      1 2026-09-20 2026-09-20
+2026-W39   59      1 2026-09-27 2026-09-27
+rows with label_end >= 2026-09-28: 0
+weeks 2026-W05 2026-W39 n weeks 35

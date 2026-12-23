@@ -1,0 +1,3 @@
+set,tickets,label known,label not known,of them never resolved in the store (28 Oct pull),of them resolved on or after 7 Sep (label cut),of them resolved before 7 Sep (should not happen),of them opened Sat 5 to Fri 11 Sep (week 15)
+"validation pairs, first issue (the 1,305-ticket target set is a part of these)",1578,1305,273,54.0,219.0,0.0,88.0
+"same tickets, fix type",1578,970,608,,,,

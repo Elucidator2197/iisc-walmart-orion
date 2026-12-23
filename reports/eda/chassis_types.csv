@@ -1,0 +1,110 @@
+chassis_type,pcs
+Desktop,190418
+Notebook,132277
+Virtual,29735
+Convertible,14545
+"Mac16,7",12683
+Mini PC,11010
+"Mac15,7",9920
+"MacBookPro18,1",6571
+"Mac16,12",3671
+"Mac17,8",3042
+Mini Tower,2868
+Space Saving,2763
+All-in-One,2689
+"Mac15,13",2519
+"Mac14,10",2365
+"Mac14,2",1739
+Laptop,1214
+"Mac17,3",1197
+Lunch Box,1022
+(none),919
+Detachable,534
+TSE-Error: Sensor evaluation timed out,518
+"MacBookAir10,1",470
+"MacBookPro16,1",463
+"Mac16,13",437
+"Mac16,5",412
+Low Profile Desktop,348
+"MacBookPro18,2",254
+"MacBookPro18,3",209
+"MacBookPro15,1",156
+"Mac15,12",144
+"Mac16,8",131
+TSE-Error: Failed to send to sensor child process: timed out,124
+Tower,121
+"Mac15,6",116
+"Mac15,9",110
+"Mac14,9",99
+"Mac14,15",96
+"MacBookPro16,2",92
+Tablet,87
+"Convertible, Docking Station",86
+TSE-Error: Error,78
+"Detachable, Docking Station",78
+[no results],77
+"Mac17,6",77
+,65
+"MacBookPro17,1",62
+"Mac14,6",55
+"Notebook, Docking Station",47
+"Mac17,4",47
+"Mac15,11",37
+"Mac16,6",35
+"Mac17,9",35
+"MacBookPro15,2",34
+"Mac17,2",32
+"Mac14,14",29
+TSE-Error: Failed to send to sensor child process: broken pipe,26
+"Mac14,7",25
+"Mac16,1",23
+"MacBookPro14,3",23
+"Mac17,7",18
+"Mac16,10",14
+"Mac14,3",14
+"Mac17,5",13
+Other,12
+"Mac15,3",7
+"MacBookPro14,2",6
+"Mac16,3",5
+Rack Mount Chassis,5
+"Mac14,12",5
+"MacBookPro11,4",5
+"MacBookPro11,5",4
+"iMac20,1",4
+"Macmini8,1",3
+"iMac21,1",3
+"MacBookPro14,1",3
+"Mac13,2",3
+"MacBookPro13,3",2
+"TSE-Error: Failed to open file ""/dev/null"": EMFILE: Too many open files",2
+TSE-Error: Failed to create process: Error code 0x000005af: The paging file is too small for this operation to complete.,2
+"MacPro7,1",2
+"Mac16,11",2
+"Mac14,8",2
+"MacBookPro12,1",2
+"iMacPro1,1",2
+"Laptop, Docking Station",1
+"MacBookPro18,4",1
+TSE-Error: Failed to create process: Error code 0x000005aa: Insufficient system resources exist to complete the requested service.,1
+"Mac13,1",1
+TSE-Error: Failed to create pipe: EMFILE: Too many open files,1
+TSE-Error: Error: Microsoft VBScript runtime error: Out of memory,1
+"TSE-Error: Failed to open file ""[filepath].sh"": ENOSPC: No space left on device",1
+"iMac19,1",1
+TSE-Error: Failed to receive from sensor child process: broken pipe,1
+"Mac14,13",1
+TSE-Error: Failed to create process: Error code 0x000005af: 页面文件太小，无法完成操作。,1
+"MacBookPro11,3",1
+TSE-Error: Error: Microsoft VBScript runtime error: The remote server machine does not exist or is unavailable,1
+"TSE-Error: Error near: 		Case ""Xen - 0s"": Microsoft VBScript compilation error: Out of memory",1
+"Mac15,10",1
+"MacBookPro16,3",1
+"MacPro6,1",1
+"MacBookPro11,1",1
+"Macmini9,1",1
+"Mac15,5",1
+"Mac16,9",1
+TSE-Error: Failed to create IActiveScript engine: Error code 0x800705af: The paging file is too small for this operation to complete.,1
+TSE-Error: Error: Microsoft VBScript compilation error: Out of memory,1
+"TSE-Error: Error near: 	Dim strVMPlatform, strMake, strModel, strBIOSVersion, blnIsVM: Microsoft VBScript compilation error: Out of memory",1

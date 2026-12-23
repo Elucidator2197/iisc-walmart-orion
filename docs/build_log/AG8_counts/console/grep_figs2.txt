@@ -1,0 +1,20 @@
+33:| T18 | Capacity curve | Done, gaps | `results/capacity.csv` (sample + fleet, CIs) | Figure waits for T42. |
+41:| T26 | Learning curve | Done, gaps | `reports.learning_curve()`, `results/learning_curve.csv` (+ `_runs.csv`, `.md`), full model and telemetry only | Subsets mix both training weeks, so this shows "less data", not "fewer weeks". Figure waits for T42. |
+50:| T35 | Knowledge-graph evaluation | Done, gaps | `orion_ew/kg_eval.py`, `results/kg.md` (schema as a mermaid diagram, node / edge tables, pattern strength, coverage, replication), `kg_nodes.csv`, `kg_edges.csv`, `kg_replication.csv` | Added a replication test the plan did not ask for: production patterns are mined on all weeks including W37, so they were re-mined on W35+W36 and re-measured on W37. Schema figure (PNG/PDF) waits for T42. |
+57:| T42 | Figures | Deferred | — | 15 figures. Deferred: product first, thesis output later. |
+58:| T43 | Tables | Deferred | — | 12 tables. Deferred. |
+79:| 7. Changelog for headline changes | Kept in `outputs/RESULTS_CHANGELOG.md`. The fleet-scale numbers are new figures, not changes, so they are not logged. |
+139:| L1 | Only 814 of 74,652 device-health tickets (1.1%) link to an Orion device (by hostname or serial); 501 become training positives. Fleet precision is therefore a lower bound. (Earlier sessions quoted 849 of 67,841, from before the label fixes.) | figures/01_funnel, backtest.md |
+203:| 2026-10-09 | — | Thesis outputs (T42-T47) deferred; focus switched to product improvements (section 6). |
+====
+54:- `python run_thesis.py` regenerates every number, table and figure in the
+118:| T42 | Figure generation | High | T15–T36 |
+313:- **Done when:** every precision figure in the thesis appears in both a sample
+320:- **Done when:** `outputs/thesis/results/capacity.csv` exists and the figure is generated (T42).
+354:- **Done when:** the lead-time CSV includes CI columns and the figure has CI bands.
+492:  least one matching pattern); a schema figure of node and edge types.
+557:### T42 Figure generation
+559:- **Build:** `scripts/make_figures.py` builds every figure from saved results
+561:  `outputs/thesis/figures/`:
+====
+docs/PLAN.md

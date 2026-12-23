@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+week,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,8,8,8,False,False,weekstr,top_values,2026-W35 (1) ; 2026-W36 (1) ; 2026-W37 (1) ; 2026-W38 (1) ; 2026-W39 (1)
+complete,BIGINT,0.000000,0.000000,0.000000,7,exact,1209,8501,,,,False,False,,sample,2675 ; 6998 ; 1329 ; 3224 ; 2024
+no extra rows at all,BIGINT,0.000000,0.000000,0.000000,7,exact,180,8115,,,,False,False,,sample,254 ; 7595 ; 2175 ; 273 ; 180
+partly covered,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+examples,BIGINT,0.000000,0.000000,0.000000,7,exact,2205,16616,,,,False,False,,sample,2929 ; 14593 ; 3504 ; 3497 ; 2205
+pcs_to_pull,BIGINT,0.000000,0.000000,0.000000,7,exact,181,8115,,,,False,False,,sample,254 ; 7595 ; 2175 ; 273 ; 181

@@ -1,0 +1,236 @@
+{
+ "id": "data__raw__orion__device_drivers_daily_detail.jsonl_gz",
+ "rows": 39692953,
+ "profiled_rows": 176776,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 22,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "hardware_id"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 3618264,
+   "rows_nonnull": 3618264,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 228878,
+   "median_rows_week": 591036,
+   "max_rows_week": 673432,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:59:59.635715",
+   "last": "2026-09-13 13:17:37.162102",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 3618264,
+   "rows_nonnull": 3618264,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 228878,
+   "median_rows_week": 591036,
+   "max_rows_week": 673432,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 11:26:06",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 3618264,
+   "rows_nonnull": 3618264,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 228878,
+   "median_rows_week": 591036,
+   "max_rows_week": 673432,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: hardware_id + load_date (day) -> 176,776 rows, 40,169 distinct, 136,607 surplus rows. Rows repeat on that key; one row is NOT one per this key [tested on the 1-in-20 PC sample]",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 176776,
+   "distinct": 106,
+   "surplus": 176670,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 176776,
+   "distinct": 3935,
+   "surplus": 172841,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 176776,
+   "distinct": 3935,
+   "surplus": 172841,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + dataproc_processed_ts (day)",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "hardware_id",
+   "rows_tested": 176776,
+   "distinct": 1096,
+   "surplus": 175680,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "hardware_id + load_date (day)",
+   "rows_tested": 176776,
+   "distinct": 40169,
+   "surplus": 136607,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "hardware_id + dataproc_processed_ts (day)",
+   "rows_tested": 176776,
+   "distinct": 40169,
+   "surplus": 136607,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 4189,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "fleet_agg",
+   "rows": 26002467,
+   "files": 13,
+   "first": null,
+   "last": null,
+   "distinct_pc": 0
+  },
+  {
+   "pull": "option_a",
+   "rows": 5859053,
+   "files": 11,
+   "first": null,
+   "last": null,
+   "distinct_pc": 0
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 3618264,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 2040
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 3195122,
+   "files": 3,
+   "first": null,
+   "last": null,
+   "distinct_pc": 0
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 809360,
+   "files": 14,
+   "first": null,
+   "last": null,
+   "distinct_pc": 0
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 208687,
+   "files": 14,
+   "first": null,
+   "last": null,
+   "distinct_pc": 0
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 2930727,
+  "rows_with_file_week": 3618264
+ },
+ "copies": [],
+ "odd": [
+  "`host`: all values empty (null)",
+  "`driver_name`: 12.1% blank strings (not null)",
+  "`driver_version`: 0.3% blank strings (not null)",
+  "`driver_date`: 12.4% blank strings (not null)",
+  "`week`: all values empty (null)",
+  "`first_seen`: all values empty (null)",
+  "`last_seen`: all values empty (null)",
+  "`days_seen`: all values empty (null)",
+  "`day`: all values empty (null)",
+  "`n_drivers`: all values empty (null)",
+  "`drv_new`: all values empty (null)",
+  "`drv_changed`: all values empty (null)",
+  "`os_build`: all values empty (null)",
+  "`driver_class`: 12.1% blank strings (not null)",
+  "`driver_provider`: 12.4% blank strings (not null)",
+  "`hardware_id`: 12.4% blank strings (not null)",
+  "`driver_id`: 0.3% blank strings (not null)",
+  "2,930,727 of 3,618,264 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "host",
+  "driver_name",
+  "driver_version",
+  "driver_date",
+  "computer_name",
+  "computer_id",
+  "driver_provider",
+  "hardware_id"
+ ],
+ "seconds": 20.2
+}

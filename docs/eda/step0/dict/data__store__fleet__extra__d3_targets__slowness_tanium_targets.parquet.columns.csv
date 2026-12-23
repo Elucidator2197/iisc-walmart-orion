@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,29348,exact,,,15,15,15,True,False,,hidden_id,"<id: 29,348 distinct>"
+date,DATE,0.000000,0.000000,0.000000,41,exact,2026-09-13,2026-10-23,,,,False,False,date,sample,2026-10-18 00:00:00 ; 2026-09-28 00:00:00 ; 2026-09-14 00:00:00 ; 2026-10-01 00:00:00 ; 2026-09-22 00:00:00
+serial,VARCHAR,0.000000,0.000061,0.000061,29381,exact,,,0,7,79,True,False,,hidden_id,"<id: 29,381 distinct>"
+day,DATE,0.000000,0.000000,0.000000,41,exact,2026-09-13,2026-10-23,,,,False,False,date,sample,2026-10-18 00:00:00 ; 2026-09-28 00:00:00 ; 2026-09-14 00:00:00 ; 2026-10-01 00:00:00 ; 2026-09-22 00:00:00
+tag_1,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,17,17,17,False,False,,top_values,"slownesscheck_win (294,475) ; slownesscheck_mac (96,603)"
+tag_count,BIGINT,0.000000,0.000000,0.000000,1,exact,1,1,,,,False,False,,sample,1

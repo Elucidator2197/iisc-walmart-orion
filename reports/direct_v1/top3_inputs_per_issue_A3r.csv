@@ -1,0 +1,25 @@
+issue,input,gain,share,plain_meaning,rank_in_issue,input_set
+Battery / charger,nw_battery__bat_health_pct_ndays,8844.8896484375,0.023043082286512293,"battery: battery health (% of design capacity), number of days with a reading",1,A3r
+Battery / charger,pf_chassis__Notebook,6245.06396484375,0.016269905962235376,PC type (chassis) is Notebook,2,A3r
+Battery / charger,nw_battery__bat_health_pct_mean,5323.03955078125,0.013867808786589013,"battery: battery health (% of design capacity), average over the 43 days",3,A3r
+Boot / power,pf_store_pc,6717.056640625,0.020822349365912655,store PC (1) or not (0),1,A3r
+Boot / power,nw_appperf__app_cpu_max_max,4208.7939453125,0.013046931509912119,"application performance: highest application CPU use, highest value",2,A3r
+Boot / power,nw_appperf__app_cpu_rows_last,3587.366943359375,0.011120556486986054,"application performance: applications measured for CPU, latest value",3,A3r
+Crash / blue screen / restart,pf_ram_gb,4576.12158203125,0.018271801685441846,memory (RAM) size in GB,1,A3r
+Crash / blue screen / restart,nw_topproc__metric_sum_last,4051.466552734375,0.016176928881750523,"top processes: total top-process load, latest value",2,A3r
+Crash / blue screen / restart,se__evid_219_mean,3272.461181640625,0.013066471391195624,Windows system event 219 (system events): average over the 43 days,3,A3r
+Disk space / storage,ev__ev_disk_capacity_mean,11057.1318359375,0.04662700202982649,disk-capacity events (D3 events): average over the 43 days,1,A3r
+Disk space / storage,core__disk_pct_max,8613.564453125,0.036322682337435304,disk space used: highest value,2,A3r
+Disk space / storage,nw_perfevent__pe_diskcap_ndays,3872.989990234375,0.016332075516113674,"performance events: disk-capacity events, number of days with a reading",3,A3r
+Driver reinstall,se__evid_219_max,5617.970703125,0.03328143011628911,Windows system event 219 (system events): highest value,1,A3r
+Driver reinstall,se__evid_219_mean,5503.5595703125,0.032603646923310435,Windows system event 219 (system events): average over the 43 days,2,A3r
+Driver reinstall,se__evid_7026_mean,4274.87255859375,0.025324780037699373,Windows system event 7026 (system events): average over the 43 days,3,A3r
+Freezing / hanging,nw_netadapter__man_intel_max,2433.79638671875,0.008689509801183019,"network adapters: network adapters made by intel, highest value",1,A3r
+Freezing / hanging,nw_hygiene__hyg_disk_errors_last,2235.899169921875,0.007982947077050745,"disk-health checks: disk errors in the hygiene check, latest value",2,A3r
+Freezing / hanging,core__perf_score_max,2197.326171875,0.00784522789626043,performance score: highest value,3,A3r
+Slow / unresponsive,se__evid_219_mean,5007.962890625,0.041185554833295675,Windows system event 219 (system events): average over the 43 days,1,A3r
+Slow / unresponsive,pf_role__Standard,2736.56982421875,0.02250558740391098,device role is Standard,2,A3r
+Slow / unresponsive,nw_appperf__app_cpu_rows_max,2470.43017578125,0.020316851320311784,"application performance: applications measured for CPU, highest value",3,A3r
+Wi-Fi,pf_has_battery_reading,7996.11474609375,0.051978528216192484,the PC reports a battery (1) or not (0),1,A3r
+Wi-Fi,nw_hygiene__hyg_disk_errors_last,2683.684326171875,0.01744521757137411,"disk-health checks: disk errors in the hygiene check, latest value",2,A3r
+Wi-Fi,nw_hygiene__hyg_disk_errors_mean,2147.751708984375,0.013961402049833852,"disk-health checks: disk errors in the hygiene check, average over the 43 days",3,A3r

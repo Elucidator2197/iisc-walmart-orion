@@ -1,0 +1,2 @@
+banned word: {'docs/DECISIONS.md': 2}
+abs paths in configs: [('configs/privacy.yaml', 32)]

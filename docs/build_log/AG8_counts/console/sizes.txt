@@ -1,0 +1,14 @@
+ 87M	results
+520K	results/gap
+660K	results/fusion
+932K	results/lists
+936K	results/log_detectors
+1.2M	results/metric_detectors
+3.6M	results/predictor
+6.6M	results/_runs
+ 69M	results/kg
+722M	data/cases
+9.8M	data/features
+388K	data/_build
+ 10G	data/store
+/dev/disk3s5   460Gi   411Gi    24Gi    95%    7.0M  256M    3%   /System/Volumes/Data

@@ -1,0 +1,9 @@
+source,source_id,rows,distinct_numbers,numbers_appearing_more_than_once,surplus_rows,of_those_all_copies_identical,of_those_with_different_sys_updated_on
+store_tickets,data__store__tickets__W.parquet,3954917,3954917,0,0,0,0
+store_by_folder,data__store__tickets___by_folder__W.parquet,3954917,3954917,0,0,0,0
+raw_snow,data__raw__snow__incidents.jsonl_gz,4481277,3954917,388247,526360,234423,136473
+incoming_ext,data__incoming__snow_incidents_week_W_ext.jsonl_gz,28995,28995,0,0,0,0
+incoming_refresh,data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,46931,46931,0,0,0,0
+incoming_completeness,data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,16728,16728,0,0,0,0
+archive_tickets,archive__data_old__tickets.parquet,2109256,2109256,0,0,0,0
+ticket_links,data__store__tickets__ticket_links.parquet,3954917,3954917,0,0,0,0

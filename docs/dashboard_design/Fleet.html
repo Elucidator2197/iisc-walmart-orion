@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fleet health</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1D4ED8}a:hover{color:#1E40AF}
+</style>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #F5F8FC; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; min-height: 64px">
+  <div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: #0B2545">
+    <span style="width: 30px; height: 30px; border-radius: 8px; background: #1D4ED8; display: flex; align-items: center; justify-content: center">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+    </span>
+    Orion Early Warning
+  </div>
+  <nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 24px; flex: 1 1 auto">
+<a href="Main.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">This week's alerts</a>
+<a href="PC.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">One PC</a>
+<a href="Fleet.html" style="color: #1D4ED8; font-weight: 600; border-bottom: 2px solid #1D4ED8; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">Fleet health</a>
+<a href="Results.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">How well it works</a>
+  </nav>
+  <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569">Week
+    <select style="font: inherit; color: #0F172A; background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 9px 12px; min-height: 40px"><option>Sat [date] · alerts for the next 7 days</option></select>
+  </label>
+</header>
+<main style="max-width: 1376px; margin: 0 auto; padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
+  <div>
+    <h1 style="margin: 0; font-size: 26px; font-weight: 700; color: #0B2545">Fleet health</h1>
+    <p style="margin: 6px 0 0; color: #475569; font-size: 15px; max-width: 820px">How the PCs look in a typical week, which readings are unusual, and which of them move before a ticket.</p>
+  </div>
+  <p style="margin: 0; font-size: 12px; color: #475569; background: #EFF4FF; border: 1px solid #DBE7FE; padding: 6px 10px; border-radius: 8px">From the data description of the study period</p>
+</div>
+<section aria-label="Key numbers" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">PCs reporting on a day</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">87%</span>
+    <span style="font-size: 12px; color: #475569">of about 290,000 PCs</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Under 10% free disk</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">5.1%</span>
+    <span style="font-size: 12px; color: #475569">of PCs in a typical week</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Unexpected restart</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">18.6%</span>
+    <span style="font-size: 12px; color: #475569">of PCs in a typical week</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Application crash</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">63.5%</span>
+    <span style="font-size: 12px; color: #475569">of PCs in a typical week</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Driver error</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">47.2%</span>
+    <span style="font-size: 12px; color: #475569">of PCs in a typical week</span>
+  </div>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<section aria-label="Normal values" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; flex: 999 1 720px; min-width: 0">
+  <div style="padding: 16px 20px; border-bottom: 1px solid #E2E8F0">
+    <h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">What normal looks like, and the week before a ticket</h2>
+    <p style="margin: 4px 0 0; font-size: 13px; color: #475569">Fixed sample of 50,000 PCs. Highlighted rows show a clear warning sign before the ticket.</p>
+  </div>
+  <div style="overflow-x: auto">
+  <table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 700px">
+    <thead><tr style="text-align: left; color: #475569; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; background: #F8FAFD">
+      <th style="padding: 12px 20px; font-weight: 600">Reading</th><th style="padding: 12px 8px; font-weight: 600">Normal</th><th style="padding: 12px 8px; font-weight: 600">Range</th><th style="padding: 12px 8px; font-weight: 600">Unusual when</th><th style="padding: 12px 20px; font-weight: 600">Week before a ticket vs none</th>
+    </tr></thead>
+    <tbody>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">CPU use</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">10.3%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">5.0–20.1%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">above 34.8%</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">Slow: 13.3% vs 9.4%</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">Memory use</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">60.4%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">51.7–73.6%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">above 84.0%</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">Slow: 59.5% vs 60.9%</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0; background: #EFF4FF">
+  <td style="padding: 12px 20px; font-weight: 600">Free disk share</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">61.1%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">40.9–70.0%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">below 9.1%</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 600; color: #1E40AF">Disk: 10.7% vs 59.7%</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">Orion performance score</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">92.6</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">86.3–96.3</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">below 72.6</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">Slow: 90.9 vs 91.3</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">Uptime</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">5.6 days</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">3.4–8.8</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">above 15.5 days</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">Boot: 2.0 vs 4.6 days</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">Application crashes per day</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">0.65</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">0.14–1.23</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">above 31.5</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">Crash: 0.43 vs 0.29</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0; background: #EFF4FF">
+  <td style="padding: 12px 20px; font-weight: 600">Driver error rows per day</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">0.07</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">0–0.98</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">above 1.95</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 600; color: #1E40AF">Driver: 1.0 vs 0</td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 12px 20px; font-weight: 500">Battery health</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">82.6%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums; color: #475569">71.5–98.4%</td>
+  <td style="padding: 12px 8px; font-variant-numeric: tabular-nums">below 44.7%</td>
+  <td style="padding: 12px 20px; font-variant-numeric: tabular-nums; font-weight: 400; color: #0F172A">too few tickets to compare</td>
+</tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<aside style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Tickets by issue" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Tickets by issue, whole study period</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Tickets of the eight issues · mean hours per ticket</p></div>
+  <div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Slow</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 100%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">7,374 · 94 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Driver reinstall</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 28%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">2,041 · 93 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Disk space</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 21%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">1,519 · 66 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Boot / power</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 16%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">1,150 · 106 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Crash</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 14%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">1,009 · 218 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Freezing</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 13%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">990 · 110 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Wi-Fi</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 11%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">794 · 148 h</span>
+</div>
+<div style="display: grid; grid-template-columns: 112px minmax(0, 1fr) 110px; align-items: center; gap: 12px; font-size: 13px">
+  <span style="font-weight: 400">Battery</span>
+  <div style="height: 10px; background: #EFF4FF; border-radius: 5px"><div style="width: 4%; height: 10px; background: #1D4ED8; border-radius: 5px"></div></div>
+  <span style="font-variant-numeric: tabular-nums; text-align: right; color: #0F172A; font-weight: 400">287 · 33 h</span>
+</div>
+
+</section>
+<section aria-label="Families" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+  <div><h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Twelve reading families watched</h2><p style="margin: 4px 0 0; font-size: 13px; color: #475569">Each family is compared with the PC's own usual and its model</p></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Memory</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Disk</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Crashes</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Driver errors</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Battery</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">and seven more</span> </div>
+</section>
+</aside>
+</div>
+</main>
+</div>
+</body>
+</html>

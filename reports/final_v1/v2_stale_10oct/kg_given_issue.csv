@@ -1,0 +1,31 @@
+target,subset,method,method_name,measure,tickets,right_tickets,value,lo,hi
+right fix type,all tickets with a known label,B1,B1 issue popularity,hit_at_3,252,100,0.3968253968253968,0.3333333333333333,0.4560150943396226
+right fix type,all tickets with a known label,B1,B1 issue popularity,hit_at_1,252,42,0.16666666666666666,0.1196547144754316,0.21514070301074184
+right fix type,all tickets with a known label,B2,B2 issue + hardware model,hit_at_3,252,131,0.5198412698412699,0.45782622013477636,0.5840017699115044
+right fix type,all tickets with a known label,B2,B2 issue + hardware model,hit_at_1,252,79,0.3134920634920635,0.2550607287449393,0.3740270564583682
+right fix type,all tickets with a known label,B3,B3 the PC's own last label,hit_at_3,252,130,0.5158730158730159,0.4549169231224478,0.5814022977856018
+right fix type,all tickets with a known label,B3,B3 the PC's own last label,hit_at_1,252,83,0.32936507936507936,0.26851761781236494,0.3852879048662181
+right fix type,all tickets with a known label,PRH,walk alone (history-only graph),hit_at_3,252,126,0.5,0.43650625504439067,0.5633284719529261
+right fix type,all tickets with a known label,PRH,walk alone (history-only graph),hit_at_1,252,62,0.24603174603174602,0.19420446537254146,0.2983901059220029
+right fix type,all tickets with a known label,LTRH,ranker with graph (saved LTRH),hit_at_3,252,140,0.5555555555555556,0.4901146086321571,0.6220472440944882
+right fix type,all tickets with a known label,LTRH,ranker with graph (saved LTRH),hit_at_1,252,79,0.3134920634920635,0.25206291242232043,0.3705246430010296
+right fix type,real fixes only (9 note-only types out),B1,B1 issue popularity,hit_at_3,192,75,0.390625,0.319271371199082,0.4610893597420544
+right fix type,real fixes only (9 note-only types out),B1,B1 issue popularity,hit_at_1,192,22,0.11458333333333333,0.06964455180743681,0.16771492424682186
+right fix type,real fixes only (9 note-only types out),B2,B2 issue + hardware model,hit_at_3,192,100,0.5208333333333334,0.4499859550561798,0.5926062091503268
+right fix type,real fixes only (9 note-only types out),B2,B2 issue + hardware model,hit_at_1,192,57,0.296875,0.2330083296557811,0.3650894367899444
+right fix type,real fixes only (9 note-only types out),B3,B3 the PC's own last label,hit_at_3,192,100,0.5208333333333334,0.44746888255336903,0.5925973654066438
+right fix type,real fixes only (9 note-only types out),B3,B3 the PC's own last label,hit_at_1,192,59,0.3072916666666667,0.2387775249313968,0.3731494044926881
+right fix type,real fixes only (9 note-only types out),PRH,walk alone (history-only graph),hit_at_3,192,92,0.4791666666666667,0.40861066017316017,0.5515463917525774
+right fix type,real fixes only (9 note-only types out),PRH,walk alone (history-only graph),hit_at_1,192,40,0.20833333333333334,0.15073492462311558,0.2663400335008375
+right fix type,real fixes only (9 note-only types out),LTRH,ranker with graph (saved LTRH),hit_at_3,192,107,0.5572916666666666,0.48686839741008087,0.6344191736136281
+right fix type,real fixes only (9 note-only types out),LTRH,ranker with graph (saved LTRH),hit_at_1,192,56,0.2916666666666667,0.2282033862876254,0.3566896195558616
+right team,all tickets with a known label,B1,B1 issue popularity,hit_at_3,330,160,0.48484848484848486,0.42990582972418506,0.545185123921374
+right team,all tickets with a known label,B1,B1 issue popularity,hit_at_1,330,64,0.19393939393939394,0.14859534457057677,0.2390872637439488
+right team,all tickets with a known label,B2,B2 issue + hardware model,hit_at_3,330,222,0.6727272727272727,0.6194968553459119,0.7242556296914094
+right team,all tickets with a known label,B2,B2 issue + hardware model,hit_at_1,330,175,0.5303030303030303,0.4738372093023256,0.5884025600185822
+right team,all tickets with a known label,B3,B3 the PC's own last label,hit_at_3,330,231,0.7,0.6474519444581707,0.7492070773263434
+right team,all tickets with a known label,B3,B3 the PC's own last label,hit_at_1,330,184,0.5575757575757576,0.5046112759643917,0.6102661064425771
+right team,all tickets with a known label,PRH,walk alone (history-only graph),hit_at_3,330,237,0.7181818181818181,0.6721519545765949,0.7636426767676768
+right team,all tickets with a known label,PRH,walk alone (history-only graph),hit_at_1,330,173,0.5242424242424243,0.47352941176470587,0.5768055220641428
+right team,all tickets with a known label,LTRH,ranker with graph (saved LTRH),hit_at_3,330,243,0.7363636363636363,0.6913233141956546,0.782611930641822
+right team,all tickets with a known label,LTRH,ranker with graph (saved LTRH),hit_at_1,330,192,0.5818181818181818,0.5301569109018965,0.6341026937648494

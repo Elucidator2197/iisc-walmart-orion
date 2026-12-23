@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,65030,exact,,,1,15,61,True,False,,hidden_id,"<id: 65,030 distinct>"
+chassis_type,VARCHAR,0.000630,0.000000,0.000630,91,exact,,,5,8,138,False,False,,sample,Tower ; Virtual ; Desktop ; Notebook ; Mini Tower
+is_virtual,VARCHAR,0.000630,0.000000,0.000630,20,exact,,,2,2,138,False,False,,top_values,"No (53,694) ; Yes (10,786) ; TSE-Error: Sensor evaluation timed out (294) ; TSE-Error: Failed to send to sensor c... (92) ; [no results] (50)"
+operating_system,VARCHAR,0.000630,0.000000,0.000630,25,exact,,,5,21,60,False,False,,top_values,"Windows 11 Enterprise (50,597) ; macOS (6,112) ; Windows 10 Enterprise (5,139) ; Windows 11 Enterprise multi-session (1,641) ; macOS) (642)"
+first_day,DATE,0.000630,0.000000,0.000630,175,exact,2026-02-01,2026-07-25,,,,False,False,date,sample,2026-02-01 00:00:00 ; 2026-02-07 00:00:00 ; 2026-03-28 00:00:00 ; 2026-02-05 00:00:00 ; 2026-03-07 00:00:00
+last_day,DATE,0.000630,0.000000,0.000630,176,exact,2026-02-01,2026-07-26,,,,False,False,date,sample,2026-02-11 00:00:00 ; 2026-04-09 00:00:00 ; 2026-03-21 00:00:00 ; 2026-03-25 00:00:00 ; 2026-03-28 00:00:00

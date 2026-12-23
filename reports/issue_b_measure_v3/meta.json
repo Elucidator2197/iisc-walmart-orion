@@ -1,0 +1,62 @@
+{
+ "mean_hours_per_issue_training": {
+  "Slow / unresponsive": 36.193414132721365,
+  "Freezing / hanging": 45.54715168930686,
+  "Crash / blue screen / restart": 60.275377174298896,
+  "Boot / power": 31.99550894854586,
+  "Disk space / storage": 34.70217137896825,
+  "Driver reinstall": 28.36641684587814,
+  "Wi-Fi": 39.597884815392625,
+  "Battery / charger": 12.75337552742616
+ },
+ "training_saturdays_used": [
+  "2026-05-30",
+  "2026-06-06",
+  "2026-06-13",
+  "2026-06-20",
+  "2026-06-27",
+  "2026-07-04",
+  "2026-07-11",
+  "2026-07-18"
+ ],
+ "training_tickets": 3804,
+ "best_settings": {
+  "random_forest": "max_depth=8, min_samples_leaf=5, n_estimators=500 | core_events | week",
+  "xgboost": "learning_rate=0.03, max_depth=3, n_estimators=500 | core_events | week",
+  "logistic_regression": "C=1 | core_events | week"
+ },
+ "tickets": 1787,
+ "tickets_with_row": 1345,
+ "follow_ups": 134,
+ "hours_capped_all": 57784.09416666666,
+ "hours_capped_with_row": 44969.07305555556,
+ "fleet_weight_by_saturday": {
+  "2026-08-08": 281040.99999999994,
+  "2026-08-15": 280994.99999999994,
+  "2026-08-22": 280777.99999999994,
+  "2026-08-29": 280278.00000000006,
+  "2026-09-05": 280685.99999999994
+ },
+ "r1_candidates": {
+  "2026-08-08": [
+   1293,
+   126
+  ],
+  "2026-08-15": [
+   1218,
+   124
+  ],
+  "2026-08-22": [
+   1199,
+   149
+  ],
+  "2026-08-29": [
+   1081,
+   140
+  ],
+  "2026-09-05": [
+   1051,
+   139
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+item,value
+rows in ticket_links (all weeks),3954917
+rows with a rule other than none (4 PC rules + 2 no-PC),141514
+"of those, with a PC (L1)",139987
+"of those, with NO PC (serial several machines + ambiguous machine)",1527
+L1 tickets W05-W39,125535
+distinct PCs W05-W39,71579
+distinct PCs W40-W43 only (new),6514
+distinct PCs all weeks,78093
+tickets W05-W39 (all),3562328

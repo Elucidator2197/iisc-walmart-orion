@@ -1,0 +1,108 @@
+{
+ "id": "data__raw__orion__intune_cert_daily.jsonl_gz",
+ "rows": 2948633,
+ "ncols": 20,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-10-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 2,
+   "weeks_with_rows": 2,
+   "missing_weeks": [],
+   "rows_parsed": 2948633,
+   "rows_nonnull": 2948633,
+   "unparsed": 0,
+   "min_rows_week": 1469505,
+   "median_rows_week": 1479128,
+   "max_rows_week": 1479128,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) (all 2,948,633 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 2948633,
+   "distinct": 301021,
+   "surplus": 2647612,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 2948633,
+   "distinct": 2948633,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 2948633,
+   "distinct": 301021,
+   "surplus": 2647612,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 2948633,
+   "distinct": 2948633,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "d3_intune_profile",
+   "rows": 2948633,
+   "files": 2,
+   "first": "2026-10-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 301021
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 2948633
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  },
+  {
+   "a": "store_location_localmachine",
+   "b": "store_name_my",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`computer_name` and `host` are identical in every row",
+  "`store_location_localmachine` and `store_name_my` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "store_name_my"
+ ],
+ "seconds": 104.4
+}

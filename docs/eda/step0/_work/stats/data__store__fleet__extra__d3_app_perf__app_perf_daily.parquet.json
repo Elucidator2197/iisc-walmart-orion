@@ -1,0 +1,83 @@
+{
+ "id": "data__store__fleet__extra__d3_app_perf__app_perf_daily.parquet",
+ "rows": 88635794,
+ "profiled_rows": 88635794,
+ "sample": null,
+ "ncols": 14,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 88635794,
+   "rows_nonnull": 88635794,
+   "unparsed": 0,
+   "min_rows_week": 331004,
+   "median_rows_week": 2336442,
+   "max_rows_week": 2385567,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 88635794,
+   "rows_nonnull": 88635794,
+   "unparsed": 0,
+   "min_rows_week": 331004,
+   "median_rows_week": 2336442,
+   "max_rows_week": 2385567,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per pc_key + date (day) (all 88,635,794 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 88635794,
+   "distinct": 88635794,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "error": "not computed in the light profile"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 88635794,
+   "files": 39,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 449036
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 88635794
+ },
+ "copies": [],
+ "odd": [],
+ "notes": [
+  "LIGHT PROFILE: distinct counts only for identifier-like and date-like columns; key/duplicate tests limited; no per-column top values."
+ ],
+ "id_stored": [
+  "pc_key"
+ ],
+ "seconds": 33.9
+}

@@ -1,0 +1,130 @@
+{
+ "id": "data__incoming__PULL_MANIFEST_D3_orion.csv",
+ "rows": 490,
+ "ncols": 19,
+ "primary_date": "week",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W05",
+   "last": "2026-W43",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 490,
+   "rows_nonnull": 490,
+   "unparsed": 0,
+   "min_rows_week": 8,
+   "median_rows_week": 11,
+   "max_rows_week": 21,
+   "kind": "weekstr",
+   "is_primary": true
+  },
+  "first_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-19 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 451,
+   "rows_nonnull": 451,
+   "unparsed": 0,
+   "min_rows_week": 7,
+   "median_rows_week": 10,
+   "max_rows_week": 20,
+   "kind": "date",
+   "is_primary": false
+  },
+  "pulled_at": {
+   "first": "2026-10-24 21:04:17",
+   "last": "2026-10-25 02:46:32",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 490,
+   "rows_nonnull": 490,
+   "unparsed": 0,
+   "min_rows_week": 490,
+   "median_rows_week": 490,
+   "max_rows_week": 490,
+   "kind": "date",
+   "is_primary": false
+  },
+  "last_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 451,
+   "rows_nonnull": 451,
+   "unparsed": 0,
+   "min_rows_week": 7,
+   "median_rows_week": 10,
+   "max_rows_week": 20,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `file` (distinct = rows = 490, no nulls)",
+ "key_tests": [
+  {
+   "key": "file",
+   "rows_tested": 490,
+   "distinct": 490,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "size_bytes",
+   "rows_tested": 490,
+   "distinct": 490,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_gz",
+   "rows_tested": 490,
+   "distinct": 490,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_plain_before_gzip",
+   "rows_tested": 490,
+   "distinct": 490,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "bytes_scanned",
+   "rows_tested": 490,
+   "distinct": 490,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`source`: constant column (one distinct value, 0.0% null)",
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "`verified`: constant column (one distinct value, 0.0% null)"
+ ],
+ "notes": [],
+ "id_stored": [],
+ "seconds": 1.1
+}

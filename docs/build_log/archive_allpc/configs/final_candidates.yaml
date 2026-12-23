@@ -1,0 +1,188 @@
+stage1:
+  contest: allpc_compare_v1
+  rule: keep the current choice unless another beats it beyond the seed spread with
+    a pooled paired 95% interval above zero
+  choices:
+    C1:
+      title: input set
+      current: A4 (all six groups)
+      changed: false
+      chosen: A4 (all six groups)
+      evidence:
+        best: A4 minus trend
+        diff_h3: 15.0
+        diff_lo: -14.0
+        diff_hi: 47.0
+        seed_spread: 46.0
+        change: false
+    C2:
+      title: input window
+      current: 43 days
+      changed: false
+      chosen: 43 days
+      evidence:
+        best: span28
+        diff_h3: -31.0
+        diff_lo: -71.0
+        diff_hi: 9.0
+        seed_spread: 46.0
+        change: false
+    C3:
+      title: gap before the alert day
+      current: 1 day
+      changed: false
+      chosen: 1 day
+      evidence:
+        best: gap 3
+        diff_h3: -50.0
+        diff_lo: -87.025
+        diff_hi: -11.0
+        seed_spread: 46.0
+        change: false
+    C4:
+      title: label window
+      current: 7 days
+      changed: false
+      chosen: 7 days
+      evidence:
+        best: label window 14 days, last training week purged
+        diff_h3: -20.0
+        diff_lo: -58.025
+        diff_hi: 24.0
+        seed_spread: 46.0
+        change: false
+      note: The 14-day label window looks +116 top-3 tickets better when the last
+        training week is kept, but that week's labels reach into the first check week
+        (leak). With the last training week purged it is -20 [-58, +24] (it also trains
+        on one week less).
+    C5:
+      title: healthy rows per case
+      current: '20'
+      changed: false
+      chosen: '20'
+      evidence:
+        best: 5 per case
+        diff_h3: -7.0
+        diff_lo: -44.0
+        diff_hi: 28.024999999999977
+        seed_spread: 46.0
+        change: false
+    C6:
+      title: training weights
+      current: class balance by scale_pos_weight (healthy rows / case rows)
+      changed: false
+      chosen: class balance by scale_pos_weight (healthy rows / case rows)
+      evidence:
+        best: recency half-life 4 weeks
+        diff_h3: 13.0
+        diff_lo: -24.0
+        diff_hi: 49.02499999999998
+        seed_spread: 46.0
+        change: false
+    C7:
+      title: classifier
+      current: XGBoost step-16 setting (lr 0.03, depth 3, 200 trees)
+      changed: false
+      chosen: XGBoost step-16 setting (lr 0.03, depth 3, 200 trees)
+      evidence:
+        best: 'cat #4'
+        diff_h3: 22.0
+        diff_lo: -23.025
+        diff_hi: 63.0
+        seed_spread: 46.0
+        change: false
+    C8:
+      title: seed averaging
+      current: 1 seed
+      changed: false
+      chosen: 1 seed
+      evidence:
+        best: 'cat: cat #4 (5-seed average)'
+        diff_h3: 31.0
+        diff_lo: -10.0
+        diff_hi: 73.0
+        seed_spread: 46.0
+        change: false
+    C9:
+      title: multi-issue structure
+      current: one binary model per issue
+      changed: false
+      chosen: one binary model per issue
+      evidence:
+        best: any ticket, then the issue (renormalised)
+        diff_h3: 0.0
+        diff_lo: 0.0
+        diff_hi: 0.0
+        seed_spread: 46.0
+        change: false
+      note: '''Any ticket then the issue (renormalised)'' has the same top-3 and top-1
+        as the current choice by construction (it only rescales each PC''s per-issue
+        chances); only its fleet-list key differs.'
+    C10:
+      title: sequence nets stacked
+      current: none
+      changed: false
+      chosen: none
+      evidence:
+        best: GRU h32 d0.1 lr0.001 frame
+        diff_h3: 1.0
+        diff_lo: -30.0
+        diff_hi: 34.0
+        seed_spread: 46.0
+        change: false
+      note: 'REDUCED: one setting per net.'
+    C11:
+      title: calibration
+      current: isotonic, last 4 training weeks
+      changed: false
+      chosen: isotonic, last 4 training weeks
+      evidence:
+        best: isotonic, last 6 weeks
+        diff_h3: 31.0
+        diff_lo: 2.0
+        diff_hi: 61.02499999999998
+        seed_spread: 46.0
+        change: false
+      note: 'Isotonic on the last 6 training weeks is +31 top-3 tickets [+2, +61]:
+        the interval is above zero but the gain is inside the seed spread (46), so
+        not adopted; carry it to stage 2 as a candidate.'
+    C12:
+      title: scoring cadence
+      current: weekly Saturday
+      changed: false
+      chosen: weekly Saturday
+      evidence:
+        best: Saturday b/2 + daily top-up b/12 (6 days)
+        diff: -92.0
+        lo: -114.0
+        hi: -73.0
+        seed_spread_c1: 13.0
+        change: false
+      note: 'REDUCED: the weekly-trained model is applied to daily rows, not retrained
+        on them.'
+    C13:
+      title: alert list
+      current: fleet list
+      changed: false
+      chosen: fleet list
+      evidence:
+        best: per-issue budgets
+        diff: -46.0
+        lo: -75.0
+        hi: -17.0
+        seed_spread_c1: 13.0
+        change: false
+    C14:
+      title: mixed vs direct
+      current: direct
+      changed: false
+      chosen: direct
+      evidence:
+        best: mixed rz F3 step-16 XGBoost
+        diff_h3: -97.0
+        diff_lo: -141.025
+        diff_hi: -46.0
+        seed_spread: 46.0
+        change: false
+      note: 'REDUCED: fusion set F3 only.'
+stage2: added by step 21j

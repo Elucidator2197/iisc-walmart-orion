@@ -1,0 +1,182 @@
+{
+ "id": "data__raw__orion__device_performance_daily_summary.jsonl_gz",
+ "rows": 32966444,
+ "profiled_rows": 32966444,
+ "sample": null,
+ "ncols": 21,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 32966444,
+   "rows_nonnull": 32966444,
+   "unparsed": 0,
+   "min_rows_week": 1151,
+   "median_rows_week": 2666271,
+   "max_rows_week": 2718781,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:57:14.099395",
+   "last": "2026-09-13 13:28:53.944632",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 586783,
+   "rows_nonnull": 586783,
+   "unparsed": 0,
+   "min_rows_week": 74410,
+   "median_rows_week": 85394,
+   "max_rows_week": 89120,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 12:21:26",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 586783,
+   "rows_nonnull": 586783,
+   "unparsed": 0,
+   "min_rows_week": 74410,
+   "median_rows_week": 85394,
+   "max_rows_week": 89120,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + load_date (day) -> 32,966,444 rows, 29,233,628 distinct, 3,732,816 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 32966444,
+   "distinct": 29233628,
+   "surplus": 3732816,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "error": "not computed in the light profile"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 29467976,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 395429
+  },
+  {
+   "pull": "option_a",
+   "rows": 1141031,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 17193
+  },
+  {
+   "pull": "fresh_controls",
+   "rows": 701040,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 10229
+  },
+  {
+   "pull": "option_a_topup",
+   "rows": 466017,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 7723
+  },
+  {
+   "pull": "sep_controls",
+   "rows": 456100,
+   "files": 1,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 10194
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 430335,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 32329
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 144686,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 3565
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 130683,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 3060
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 28576,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 496385,
+  "rows_with_file_week": 32966444
+ },
+ "copies": [],
+ "odd": [
+  "`computer_name`: 0.0% blank strings (not null)",
+  "`performance_overall_score`: 0.0% blank strings (not null)",
+  "`avg_cpu_utilization`: 0.0% blank strings (not null)",
+  "`avg_cpu_kernel_utilization`: 0.0% blank strings (not null)",
+  "`avg_cpu_queue_length`: 0.1% blank strings (not null)",
+  "`avg_memory_utilization`: 0.0% blank strings (not null)",
+  "`memory_pressure_sample_count`: 0.0% blank strings (not null)",
+  "`memory_pressure_min`: 0.0% blank strings (not null)",
+  "`memory_pressure_max`: 0.0% blank strings (not null)",
+  "`memory_pressure_lookback_hours`: 0.0% blank strings (not null)",
+  "`max_cpu_queue_length`: 0.0% blank strings (not null)",
+  "`max_cpu_kernel_utilization`: 0.0% blank strings (not null)",
+  "`avg_cpu_interrupt`: 0.0% blank strings (not null)",
+  "`max_cpu_interrupt`: 0.0% blank strings (not null)",
+  "`avg_cpu_dpc`: 0.0% blank strings (not null)",
+  "`max_cpu_utilization`: 0.0% blank strings (not null)",
+  "496,385 of 32,966,444 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "LIGHT PROFILE: distinct counts only for identifier-like and date-like columns; key/duplicate tests limited; no per-column top values."
+ ],
+ "id_stored": [
+  "computer_name",
+  "computer_id"
+ ],
+ "seconds": 233.9
+}

@@ -1,0 +1,5 @@
+setup,caught_tickets,caught_with_known_fix,right_fix_top3,right_fix_top1
+direct@1,210,123,85,26
+direct@5,338,190,128,45
+mixed@1,188,102,59,17
+mixed@5,309,169,107,45

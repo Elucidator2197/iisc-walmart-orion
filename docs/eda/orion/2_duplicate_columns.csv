@@ -1,0 +1,41 @@
+table,column_a,column_b,how
+d3_app_perf__app_perf_daily,app_crashes_max,app_crashes_sum,correlation 0.99996 (same up to scale / rounding)
+d3_gpu_disk__gpu_daily,max_utilization_max,max_utilization_mean,correlation 0.99999 (same up to scale / rounding)
+d3_intune_profile__intune_cert_daily,store_location_localmachine,store_name_my,identical values in the 300k-row subset
+d3_perf_category__perf_category_daily,cat_boot_time_weight,cat_logon_time_weight,identical values in the 300k-row subset
+d3_perf_category__perf_category_daily,cat_wifi_signal_weight,cat_process_network_latency_weight,identical values in the 300k-row subset
+d3_perf_category__perf_category_daily,cat_boot_time_weight,cat_memory_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_logon_time_weight,cat_memory_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_boot_time_weight,cat_network_outage_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_boot_time_weight,cat_wifi_signal_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_boot_time_weight,cat_process_network_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_disk_capacity_weight,cat_disk_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_logon_time_weight,cat_network_outage_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_logon_time_weight,cat_wifi_signal_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_logon_time_weight,cat_process_network_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_network_outage_weight,cat_wifi_signal_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_network_outage_weight,cat_process_network_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_memory_weight,cat_network_outage_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_memory_weight,cat_wifi_signal_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_memory_weight,cat_process_network_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_app_crash_weight,cat_disk_capacity_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_app_crash_weight,cat_disk_latency_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_disk_capacity_weight,cat_system_crash_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_disk_latency_weight,cat_system_crash_weight,correlation 1.00000 (same up to scale / rounding)
+d3_perf_category__perf_category_daily,cat_app_crash_weight,cat_system_crash_weight,correlation 1.00000 (same up to scale / rounding)
+d3_predictions__slowness_predictions,days_in_current_state,days_since_first_flagged,correlation 1.00000 (same up to scale / rounding)
+d3_predictions__slowness_predictions,ctx_raw_whea_warning_17_count_ewma,ctx_raw_whea_warning_count_ewma,correlation 1.00000 (same up to scale / rounding)
+d3_predictions__slowness_predictions,ctx_raw_whea_warning_17_count_7d,ctx_raw_whea_warning_count_7d,correlation 1.00000 (same up to scale / rounding)
+d3_predictions__stability_predictions,days_in_current_state,days_since_first_flagged,correlation 1.00000 (same up to scale / rounding)
+d3_predictions__storage_predictions,flag_disk_low,reason_disk_low,identical values in the 300k-row subset
+d3_predictions__storage_predictions,flag_smart_failure,reason_smart_failure,identical values in the 300k-row subset
+d3_predictions__storage_predictions,flag_disk_capacity_event,reason_disk_cap_event,identical values in the 300k-row subset
+d3_predictions__storage_predictions,flag_disk_latency,reason_disk_latency,identical values in the 300k-row subset
+d3_predictions__storage_predictions,flag_slow_boot,reason_slow_boot,identical values in the 300k-row subset
+d3_predictions__storage_predictions,cross_stability_signal,reason_cross_stability,identical values in the 300k-row subset
+d3_predictions__storage_predictions,days_in_current_state,days_since_first_flagged,correlation 1.00000 (same up to scale / rounding)
+d3_remediation__remediation_actions,disk_total_gb_before,disk_total_gb_after,identical values in the 300k-row subset
+d3_system_events__system_events_daily,all_critical,system_critical,identical values in the 300k-row subset
+d3_system_events__system_events_daily,all_warning,system_warning,identical values in the 300k-row subset
+d3_system_events__system_events_daily,evid_86,evid_18,identical values in the 300k-row subset
+d3_system_events__system_events_daily,all_error,storage_error,correlation 0.99999 (same up to scale / rounding)

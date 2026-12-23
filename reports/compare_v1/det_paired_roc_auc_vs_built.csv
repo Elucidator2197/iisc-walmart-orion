@@ -1,0 +1,49 @@
+contrast,issue,roc_auc_diff,lo,hi,algorithm
+Robust z-score minus built choice: mixed_v2 F3,Slow,0.0027474347263403143,0.0010928856612192534,0.0046189299632021065,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Freezing,0.00966694777503918,-0.008988444313320377,0.03013091498944754,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Crash,0.000193807701076687,-0.016166891524738543,0.017304234088549787,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Boot,0.011952253334298613,-0.00033700370678385323,0.02499602689264964,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Disk,-0.0005550610279871915,-0.012248393455496507,0.009775439130131472,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Driver,0.0014646385992229671,-0.0009084243025257982,0.003844501564834304,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Wi-Fi,0.0005851709774444824,-0.007567938955276435,0.0076023925278183874,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,Battery,-0.003660773170179099,-0.022090744535411606,0.01463600468504716,Robust z-score
+Isolation Forest minus built choice: mixed_v2 F3,Slow,0.0021683642635340616,-0.0013227825584285811,0.00566525934669367,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Freezing,-0.005884053040247528,-0.037489570471163115,0.027959171770468274,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Crash,-0.006278581413398099,-0.024674145144560487,0.012334569059805883,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Boot,-0.0030370485500132993,-0.024274170935561157,0.019064630655242255,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Disk,0.003248881697017536,-0.012917776978785381,0.01957696195368526,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Driver,0.0016057015844639366,-0.002283500728828114,0.005562865553854906,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Wi-Fi,0.0057658220696500395,-0.004103256313584291,0.01683867896556196,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,Battery,0.0019028488051798798,-0.022831405240385617,0.0276252789285186,Isolation Forest
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Slow,-0.004156470098521381,-0.007780679963721324,-0.00012172582291240046,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Freezing,-0.035074654773635916,-0.06796256192680147,0.0008664801296034128,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Crash,-0.007395103870770581,-0.03557877188109892,0.018215074750482143,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Boot,-0.0014414270068247026,-0.019484352256351485,0.01758234628294861,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Disk,-0.00999416329133751,-0.03235835457714888,0.010011930389123383,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Driver,0.002467744213211498,-0.0028038522825717172,0.008214651061317234,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Wi-Fi,0.004277382188741852,-0.007026244037613575,0.015240762567838675,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,Battery,-0.030438002203302283,-0.06765580268404207,0.005437945748893468,Local Outlier Factor (novelty)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Slow,-0.0021432870929823933,-0.0052717127469679385,0.0013225123676627814,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Freezing,-0.00481816851568051,-0.03729975269011768,0.03063530875888688,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Crash,-0.01620489402461245,-0.03684465047765845,0.002866801193410558,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Boot,-0.008440849297017605,-0.03148473375292169,0.01362406433843743,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Disk,0.006567903330266023,-0.011117659507979003,0.022867475029386183,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Driver,0.0014175350083223126,-0.0040066629310926884,0.0061765119815575704,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Wi-Fi,0.005952831091344701,-0.0061644351269700805,0.018200804898657337,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,Battery,0.0012202594408212697,-0.020757158774386247,0.023816596567652434,ECOD (PyOD)
+Autoencoder minus built choice: mixed_v2 F3,Slow,0.0004675006444756491,-0.002375100729526791,0.0033831688047797513,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Freezing,0.007151801319776108,-0.021106046623167587,0.03318461724290146,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Crash,-0.025715740415775845,-0.05013937618420121,-0.003431282153097524,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Boot,-0.009309776842300499,-0.02988779220394395,0.01205914538787707,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Disk,0.02145867048085548,0.006271214023614432,0.03685943496401567,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Driver,-0.00021715861128024372,-0.003886674472068463,0.0032401201959651993,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Wi-Fi,0.004825415254921306,-0.003692868880376918,0.0141719873304011,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,Battery,0.019347864419425376,-0.002255555092225861,0.04031355114343862,Autoencoder
+CUSUM change point minus built choice: mixed_v2 F3,Slow,-0.0036382480486758517,-0.0076247010122552,0.0002507168971161569,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Freezing,0.018100387000784646,-0.009553209266767013,0.04885541424574251,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Crash,-0.01893860916158885,-0.04673838043198777,0.009179554931687386,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Boot,-0.010047668578287428,-0.03439178486899202,0.012918947399323382,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Disk,-0.0016643796495546814,-0.027054908624460767,0.022485064591535632,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Driver,-0.00162663948148567,-0.007109005793462067,0.0034997119997485196,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Wi-Fi,-0.0009532022733225176,-0.016468180987715176,0.012435081702707853,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,Battery,0.012649140579789053,-0.012950056551287883,0.04072022471364681,CUSUM change point

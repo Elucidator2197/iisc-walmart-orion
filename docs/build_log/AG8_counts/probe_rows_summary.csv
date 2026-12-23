@@ -1,0 +1,12 @@
+contest,scale,status,rows
+gap,dev,ok,1
+gap,full,ok,1
+window,dev,ok,1
+window,full,ok,1
+metric_detectors,full,ok,6
+log_detectors,full,ok,5
+seq_detectors,full,ok,2
+fusion,dev,failed,8
+fusion,full,failed,8
+predictor,dev,ok,15
+predictor,full,ok,2

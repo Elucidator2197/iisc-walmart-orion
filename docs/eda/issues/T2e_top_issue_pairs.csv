@@ -1,0 +1,41 @@
+issue_a,issue_b,tickets_in_both
+VPN,Network connectivity,1970
+Login / sign-in failure,VDI access,1578
+2-step verification / MFA,VPN,1433
+Browser / web,Unable to access application / site,1363
+Desk phone / telephony,Mobile enrollment / activation,1314
+Unable to access application / site,Website or access issue (non-ADE web apps),1289
+Browser / web,Website or access issue (non-ADE web apps),1242
+Notebook / desktop incident (CL),Software error (CL),1154
+Password reset,Login / sign-in failure,1040
+Password reset,2-step verification / MFA,985
+Login / sign-in failure,VPN,927
+Slow / unresponsive,Windows OS issue,767
+Slow / unresponsive,Freezing / hanging,708
+Peripherals / cables,Peripherals validation / request,701
+Login / sign-in failure,VDI error / failure,672
+PC whole-unit / hardware replacement,Component failure,620
+Monitor / display / screen,Peripherals / cables,594
+Login / sign-in failure,2-step verification / MFA,504
+Monitor / display / screen,Component failure,503
+Slow / unresponsive,Browser / web,475
+Driver reinstall,Wi-Fi,449
+Login / sign-in failure,Windows OS issue,430
+Login / sign-in failure,Yubikey,425
+Peripherals / cables,Keyboard / mouse / dock,424
+PC whole-unit / hardware replacement,Mac hardware,411
+Hardware issue validation,Mac hardware,410
+Account locked / disabled,Wi-Fi,401
+Account locked / disabled,Driver reinstall,400
+Disk space / storage,OneDrive,394
+Monitor / display / screen,Keyboard / mouse / dock,377
+Software license,Slack,375
+Login / sign-in failure,Monitor / display / screen,370
+Disk space / storage,Storage / NAS,369
+VPN,Certificate,356
+Component failure,Mac hardware,353
+Signature pad,Driver reinstall,347
+Slow / unresponsive,Crash / blue screen / restart,343
+Monitor / display / screen,Physical damage,331
+Component failure,Physical damage,325
+Login / sign-in failure,New hire inquiry / onboarding,324

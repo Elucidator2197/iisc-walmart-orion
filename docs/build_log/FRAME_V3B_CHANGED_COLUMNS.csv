@@ -1,0 +1,11 @@
+scaling,group,input,status,rows,rows_changed,share_changed,share_empty_old,share_empty_new
+raw,NEW,nw_battery__bat_health_pct_mean,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483
+raw,NEW,nw_battery__bat_health_pct_max,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483
+raw,NEW,nw_battery__bat_health_pct_last,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483
+raw,NEW,nw_battery__bat_health_pct_trend,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483
+raw,NEW,nw_battery__bat_health_pct_ndays,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483
+week,NEW,nw_battery__bat_health_pct_mean,values changed,137574,54038,0.39279224272028146,0.6071059938651199,0.6071132626804483
+week,NEW,nw_battery__bat_health_pct_max,values changed,137574,54037,0.392784973904953,0.6071059938651199,0.6071132626804483
+week,NEW,nw_battery__bat_health_pct_last,values changed,137574,54045,0.3928431244275808,0.6071059938651199,0.6071132626804483
+week,NEW,nw_battery__bat_health_pct_trend,values changed,137574,53875,0.3916074258217396,0.6071059938651199,0.6071132626804483
+week,NEW,nw_battery__bat_health_pct_ndays,values changed,137574,2,1.453763065695553e-05,0.6071059938651199,0.6071132626804483

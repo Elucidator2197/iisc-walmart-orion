@@ -1,0 +1,4 @@
+contrast,h3_tickets_diff,h3_tickets_diff_lo,h3_tickets_diff_hi,h1_tickets_diff,h1_tickets_diff_lo,h1_tickets_diff_hi,c025_tickets_diff,c025_tickets_diff_lo,c025_tickets_diff_hi,c1_tickets_diff,c1_tickets_diff_lo,c1_tickets_diff_hi,c5_tickets_diff,c5_tickets_diff_lo,c5_tickets_diff_hi
+"readings only minus full model (BASE, A4)",-3.0,-19.0,12.0,-23.0,-50.025,1.0,-35.0,-56.0,-12.975000000000023,-32.0,-55.0,-11.0,-64.0,-92.0,-36.0
+readings only minus profile only (A1),37.0,10.0,63.0,54.0,22.0,88.02499999999998,60.0,42.0,80.02499999999998,72.0,43.975,101.02499999999998,63.0,27.975,99.0
+readings only minus ticket history only (A2),115.0,86.0,144.0,46.0,8.0,82.0,-11.0,-35.025,15.0,13.0,-17.0,43.0,86.0,49.975,124.0

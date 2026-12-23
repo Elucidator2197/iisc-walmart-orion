@@ -1,0 +1,8 @@
+set,tickets
+base tickets (21-R),1346
+in the KG ticket table (opened before 7 Sep): a team can be read,1127
+not in the KG ticket table (opened Mon 7 to Fri 11 Sep): no team read,219
+   of them opened 7-11 Sep,219
+resolved before 7 Sep (team label allowed by the label cut),971
+resolved on or after 7 Sep,337
+never resolved in the store,38

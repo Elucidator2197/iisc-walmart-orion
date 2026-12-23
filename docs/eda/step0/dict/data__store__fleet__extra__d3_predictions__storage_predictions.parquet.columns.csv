@@ -1,0 +1,39 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,108266,exact,,,15,15,15,True,False,,hidden_id,"<id: 108,266 distinct>"
+date,DATE,0.000000,0.000000,0.000000,86,exact,2026-07-30,2026-10-23,,,,False,False,date,sample,2026-10-04 00:00:00 ; 2026-09-11 00:00:00 ; 2026-08-10 00:00:00 ; 2026-09-27 00:00:00 ; 2026-07-30 00:00:00
+serial,VARCHAR,0.000000,0.000007,0.000007,110312,exact,,,0,8,143,True,False,,hidden_id,"<id: 110,312 distinct>"
+computer_id,VARCHAR,0.000000,0.000000,0.000000,113003,exact,,,10,10,10,True,False,,hidden_id,"<id: 113,003 distinct>"
+day,DATE,0.000000,0.000000,0.000000,86,exact,2026-07-30,2026-10-23,,,,False,False,date,sample,2026-10-04 00:00:00 ; 2026-09-11 00:00:00 ; 2026-08-10 00:00:00 ; 2026-09-27 00:00:00 ; 2026-07-30 00:00:00
+storage_risk_level,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,4,4,4,False,False,,top_values,"HIGH (3,868,387)"
+overall_severity,VARCHAR,0.000000,0.000000,0.000000,3,exact,,,4,5,8,False,False,,top_values,"WATCH (2,358,977) ; CRITICAL (816,678) ; HIGH (692,732)"
+disk_severity,VARCHAR,0.517415,0.000000,0.517415,3,exact,,,4,5,8,False,False,,top_values,"WATCH (954,379) ; CRITICAL (461,100) ; HIGH (451,346)"
+smart_severity,VARCHAR,0.838789,0.000000,0.838789,2,exact,,,4,8,8,False,False,,top_values,"CRITICAL (362,464) ; HIGH (261,162)"
+days_in_current_state,BIGINT,0.000000,0.000000,0.000000,86,exact,1,86,,,,False,False,,sample,13 ; 42 ; 4 ; 60 ; 1
+disk_free_gb,DOUBLE,0.000000,0.000000,0.000000,7218,exact,0,4096,,,,False,False,,sample,37 ; 74 ; 38 ; 4 ; 9
+disk_delta_7d,DOUBLE,0.027749,0.000000,0.027749,12562,exact,-1653,1650,,,,False,False,,sample,5 ; 31 ; -35 ; 2 ; 0
+smart_days_in_window,BIGINT,0.079520,0.000000,0.079520,16,exact,0,15,,,,False,False,,sample,0 ; 10 ; 11 ; 12 ; 15
+diskcap_event_count_7d,BIGINT,0.000000,0.000000,0.000000,1542,exact,0,7722,,,,False,False,,sample,0 ; 9 ; 109 ; 8 ; 6
+disklat_event_count_7d,BIGINT,0.000000,0.000000,0.000000,2923,exact,0,4831,,,,False,False,,sample,0 ; 4 ; 16 ; 1056 ; 3
+slow_boot_count_7d,BIGINT,0.000000,0.000000,0.000000,162,exact,0,1338,,,,False,False,,sample,1 ; 0 ; 6 ; 8 ; 5
+days_since_first_flagged,BIGINT,0.000000,0.000000,0.000000,86,exact,0,85,,,,False,False,,sample,12 ; 41 ; 3 ; 59 ; 0
+days_since_smart_first_seen,BIGINT,0.838789,0.000000,0.838789,15,exact,0,14,,,,False,False,,sample,12 ; 11 ; 14 ; 7 ; 6
+days_since_disk_last_seen,BIGINT,0.000000,0.000000,0.000000,15,exact,0,14,,,,False,False,,sample,0 ; 6 ; 8 ; 3 ; 4
+source_lag_days,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+load_lag_days,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+is_newly_flagged,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+flag_disk_low,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,1 ; 0
+flag_smart_failure,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+flag_disk_capacity_event,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+flag_disk_latency,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+flag_slow_boot,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+flag_disk_decline,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+disk_low_worsening,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+cross_stability_signal,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+data_is_stale,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+reason_slow_boot,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+reason_disk_low,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,1 ; 0
+reason_disk_cap_event,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+reason_smart_failure,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+reason_cross_stability,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+reason_disk_latency,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+reason_n_codes,BIGINT,0.000000,0.000000,0.000000,6,exact,1,6,,,,False,False,,sample,1 ; 3 ; 2 ; 4 ; 5

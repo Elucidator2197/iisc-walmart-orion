@@ -1,0 +1,20 @@
+................................F.................                       [100%]
+=================================== FAILURES ===================================
+_ test_the_document_is_rendered_from_the_two_saved_files_and_the_check_passes __
+
+fake_store = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-138/test_the_document_is_rendered_0/root')
+
+    def test_the_document_is_rendered_from_the_two_saved_files_and_the_check_passes(fake_store):
+        info = DC.write()
+>       assert info == {"tables": 3, "columns": 11, "files": 4, "locked_not_opened": 1, "changed": True}
+E       AssertionError: assert {'tables': 3,...ened': 1, ...} == {'tables': 3,...ened': 1, ...}
+E         
+E         Omitting 4 identical items, use -vv to show
+E         Differing items:
+E         {'columns': 10} != {'columns': 11}
+E         Use -v to get more diff
+
+tests/unit/test_docs_catalog.py:146: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/test_docs_catalog.py::test_the_document_is_rendered_from_the_two_saved_files_and_the_check_passes
+1 failed, 49 passed in 20.70s

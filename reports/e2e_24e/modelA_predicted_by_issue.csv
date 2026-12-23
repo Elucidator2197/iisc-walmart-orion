@@ -1,0 +1,41 @@
+list_pct,issue,predicted_model_a
+0.1,Slow / unresponsive,18
+0.1,Freezing / hanging,0
+0.1,Crash / blue screen / restart,0
+0.1,Boot / power,0
+0.1,Disk space / storage,0
+0.1,Driver reinstall,26
+0.1,Wi-Fi,0
+0.1,Battery / charger,0
+0.1,TOTAL,44
+0.1,all predicted tickets,71
+0.25,Slow / unresponsive,28
+0.25,Freezing / hanging,0
+0.25,Crash / blue screen / restart,0
+0.25,Boot / power,0
+0.25,Disk space / storage,0
+0.25,Driver reinstall,35
+0.25,Wi-Fi,0
+0.25,Battery / charger,0
+0.25,TOTAL,63
+0.25,all predicted tickets,145
+1.0,Slow / unresponsive,74
+1.0,Freezing / hanging,0
+1.0,Crash / blue screen / restart,0
+1.0,Boot / power,4
+1.0,Disk space / storage,0
+1.0,Driver reinstall,79
+1.0,Wi-Fi,0
+1.0,Battery / charger,0
+1.0,TOTAL,157
+1.0,all predicted tickets,341
+5.0,Slow / unresponsive,78
+5.0,Freezing / hanging,0
+5.0,Crash / blue screen / restart,0
+5.0,Boot / power,4
+5.0,Disk space / storage,0
+5.0,Driver reinstall,86
+5.0,Wi-Fi,0
+5.0,Battery / charger,0
+5.0,TOTAL,168
+5.0,all predicted tickets,561

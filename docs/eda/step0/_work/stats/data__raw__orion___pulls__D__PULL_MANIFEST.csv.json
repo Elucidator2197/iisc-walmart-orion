@@ -1,0 +1,129 @@
+{
+ "id": "data__raw__orion___pulls__D__PULL_MANIFEST.csv",
+ "rows": 917,
+ "ncols": 19,
+ "primary_date": "week",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W18",
+   "last": "2026-W43",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 913,
+   "rows_nonnull": 917,
+   "unparsed": 4,
+   "min_rows_week": 2,
+   "median_rows_week": 62,
+   "max_rows_week": 80,
+   "kind": "weekstr",
+   "is_primary": true
+  },
+  "first_day": {
+   "first": "2026-05-01 00:00:00",
+   "last": "2026-10-19 00:00:00",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 891,
+   "rows_nonnull": 891,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 61,
+   "max_rows_week": 80,
+   "kind": "date",
+   "is_primary": false
+  },
+  "pulled_at": {
+   "first": "2026-10-22 12:18:04",
+   "last": "2026-10-24 00:23:57",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 917,
+   "rows_nonnull": 917,
+   "unparsed": 0,
+   "min_rows_week": 917,
+   "median_rows_week": 917,
+   "max_rows_week": 917,
+   "kind": "date",
+   "is_primary": false
+  },
+  "last_day": {
+   "first": "2026-05-03 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 891,
+   "rows_nonnull": 891,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 61,
+   "max_rows_week": 80,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `file` (distinct = rows = 917, no nulls)",
+ "key_tests": [
+  {
+   "key": "file",
+   "rows_tested": 917,
+   "distinct": 917,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "size_bytes",
+   "rows_tested": 917,
+   "distinct": 917,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_gz",
+   "rows_tested": 917,
+   "distinct": 917,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_plain_before_gzip",
+   "rows_tested": 917,
+   "distinct": 917,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "PULL_MANIFEST",
+   "rows": 917,
+   "files": 3
+  }
+ ],
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`verified`: constant column (one distinct value, 0.0% null)",
+  "date column `week`: 4 non-null values could not be parsed as a date"
+ ],
+ "notes": [],
+ "id_stored": [
+  "query_job"
+ ],
+ "seconds": 0.8
+}

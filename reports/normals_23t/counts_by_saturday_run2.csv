@@ -1,0 +1,8 @@
+saturday,week_index,iso_week,scored_pcs_all,scored_sample_pcs,sample_with_ticket_of_8,all_pcs_ticket_Slow / unresponsive,all_pcs_ticket_Freezing / hanging,all_pcs_ticket_Crash / blue screen / restart,all_pcs_ticket_Boot / power,all_pcs_ticket_Disk space / storage,all_pcs_ticket_Driver reinstall,all_pcs_ticket_Wi-Fi,all_pcs_ticket_Battery / charger
+2026-07-18,8,29,289054,45522,46,153,22,28,27,42,65,18,4
+2026-07-25,9,30,289359,45607,53,139,29,27,18,37,123,22,4
+2026-08-01,10,31,289664,45695,37,147,29,27,20,32,43,12,3
+2026-08-08,11,32,289815,45680,31,128,34,24,18,41,29,12,6
+2026-08-15,12,33,289620,45645,40,121,45,25,25,32,47,13,7
+2026-08-22,13,34,289009,45572,38,112,22,20,19,38,47,14,5
+2026-08-29,14,35,288630,45557,37,121,28,16,22,33,57,15,4

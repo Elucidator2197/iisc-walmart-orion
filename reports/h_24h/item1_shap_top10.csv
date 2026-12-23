@@ -1,0 +1,11 @@
+input,mean_abs_shap_over_issues,largest_issue_mean_abs_shap,issue_of_largest,reading,plain_name
+nw_hygiene__hyg_disk_errors_last,0.27598802745711587,0.6326226823179452,Freezing,disk errors,disk errors: last day with a value
+nw_hygiene__hyg_disk_errors_mean,0.2184785828381659,0.4660384804759297,Driver,disk errors,disk errors: average over the days of the window
+se__evid_219_mean,0.16580313240922273,0.4307145276576276,Battery,event 219,event 219: average over the days of the window
+nw_dhcp__dh_wifi_mean,0.15055938057627521,0.6028972093984493,Wi-Fi,Wi-Fi interfaces (DHCP),Wi-Fi interfaces (DHCP): average over the days of the window
+se__evid_1010_mean,0.08594069413766661,0.3208937218659331,Crash,event 1010,event 1010: average over the days of the window
+nw_perfevent__pe_rows_ndays,0.08196178499278785,0.423646825907102,Wi-Fi,event categories reported,event categories reported: number of days with a value (0 to 43)
+nw_netadapter__man_cisco_mean,0.07225347042364264,0.44483443400335476,Battery,adapters made by Cisco,adapters made by Cisco: average over the days of the window
+nw_gpu__sample_count_max_mean,0.06458517633824248,0.44376929677859966,Wi-Fi,"GPU samples, largest","GPU samples, largest: average over the days of the window"
+se__evid_219_max,0.06369156298506487,0.2065915420428579,Driver,event 219,event 219: highest day
+se__evid_7026_mean,0.061087310942708854,0.1640130900371803,Driver,event 7026,event 7026: average over the days of the window

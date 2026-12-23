@@ -1,0 +1,5 @@
+data/store/fleet/pcs.parquet 439223 rows; 1 row groups; ['pc_key:string', 'host:string', 'case_variants:int64', 'ambiguous:bool', 'serials:list<element: string>', 'first_day:string', 'last_day:string', 'is_virtual:string', 'model:string', 'manufacturer:string', 'chassis_type:string', 'operating_system:string', 'names_for_short_host:int64', 'exclusion:string', 'in_population:bool', 'country:string', 'device_role_type:string']
+data/store/tickets/ticket_links.parquet 3954917 rows; 4 row groups; ['number:string', 'pc_key_fleet:string', 'link_fleet:string']
+data/store/tickets/2026-W39.parquet 104564 rows; 1 row groups
+['number:string', 'caller_id:string', 'cmdb_ci:string', 'u_serial_number:string', 'work_notes:string', 'comments:string', 'watch_list:string', 'opened_at_ts:timestamp[ns]', 'linked_host:string', 'ci_host:string', 'issue_type:string', 'resolution:string', 'pc_key_v5:string']
+has stats: True True

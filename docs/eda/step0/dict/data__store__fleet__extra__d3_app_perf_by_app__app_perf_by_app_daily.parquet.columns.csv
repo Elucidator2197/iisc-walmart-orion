@@ -1,0 +1,41 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,449036,exact,,,15,15,15,True,False,,hidden_id,"<id: 449,036 distinct>"
+date,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-06-21 00:00:00 ; 2026-09-10 00:00:00 ; 2026-06-09 00:00:00 ; 2026-03-26 00:00:00 ; 2026-04-25 00:00:00
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-06-21 00:00:00 ; 2026-09-10 00:00:00 ; 2026-06-09 00:00:00 ; 2026-03-26 00:00:00 ; 2026-04-25 00:00:00
+app_microsoft_defender_crash,DOUBLE,0.047789,0.000000,0.047789,423,exact,0,6658,,,,False,False,,sample,0 ; 1 ; 2 ; 3 ; 52
+app_microsoft_defender_cpu,DOUBLE,0.150225,0.000000,0.150225,85,exact,0,100,,,,False,False,,sample,0 ; 1 ; 2 ; 5 ; 3
+app_microsoft_defender_mem,DOUBLE,0.149445,0.000000,0.149445,92,exact,0,239,,,,False,False,,sample,2 ; 4 ; 3 ; 7 ; 5
+app_trellix_crash,DOUBLE,0.047788,0.000000,0.047788,,not computed (light profile),0,8,,,,False,False,,sample,0 ; 1 ; 2
+app_trellix_cpu,DOUBLE,0.424462,0.000000,0.424462,,not computed (light profile),0,100,,,,False,False,,sample,0 ; 1
+app_trellix_mem,DOUBLE,0.389454,0.000000,0.389454,,not computed (light profile),0,9,,,,False,False,,sample,0 ; 3 ; 1 ; 2 ; 4
+app_microsoft_onedrive_crash,JSON,0.268767,0.000000,0.268767,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_onedrive_cpu,JSON,0.467132,0.000000,0.467132,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_onedrive_mem,JSON,0.456123,0.000000,0.456123,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_edge_crash,JSON,0.268766,0.000000,0.268766,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_edge_cpu,JSON,0.480638,0.000000,0.480638,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_edge_mem,JSON,0.470730,0.000000,0.470730,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_google_chrome_crash,JSON,0.268766,0.000000,0.268766,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_google_chrome_cpu,JSON,0.616319,0.000000,0.616319,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_google_chrome_mem,JSON,0.572058,0.000000,0.572058,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_teams_crash,JSON,0.268766,0.000000,0.268766,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_teams_cpu,JSON,0.643980,0.000000,0.643980,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_teams_mem,JSON,0.632996,0.000000,0.632996,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_cisco_secure_client_crash,JSON,0.268766,0.000000,0.268766,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_cisco_secure_client_cpu,JSON,0.703208,0.000000,0.703208,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_cisco_secure_client_mem,JSON,0.698300,0.000000,0.698300,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_excel_crash,JSON,0.268844,0.000000,0.268844,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_excel_cpu,JSON,0.745558,0.000000,0.745558,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_excel_mem,JSON,0.722759,0.000000,0.722759,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_outlook_crash,JSON,0.268844,0.000000,0.268844,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_outlook_cpu,JSON,0.757255,0.000000,0.757255,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_outlook_mem,JSON,0.746745,0.000000,0.746745,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_zoom_crash,JSON,0.268844,0.000000,0.268844,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_zoom_cpu,JSON,0.827070,0.000000,0.827070,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_zoom_mem,JSON,0.811236,0.000000,0.811236,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_word_crash,JSON,0.268844,0.000000,0.268844,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_word_cpu,JSON,0.872865,0.000000,0.872865,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_word_mem,JSON,0.852972,0.000000,0.852972,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_onenote_crash,JSON,0.268844,0.000000,0.268844,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_onenote_cpu,JSON,0.892322,0.000000,0.892322,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+app_microsoft_onenote_mem,JSON,0.859554,0.000000,0.859554,,not computed (light profile),,,,,,False,False,,type_only,<nested>
+apps_listed,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,32,,,,False,False,,sample,25 ; 2 ; 19 ; 24 ; 28

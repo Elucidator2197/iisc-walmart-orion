@@ -1,0 +1,8 @@
+item,tickets
+tickets of the 8 issues opened day 1-7 after a Saturday of the period,1001
+of them scorable by the direct model (the PC was scored that Saturday),747
+with a resolved time,965
+"with a known fix type (close note, one of the 41 kept types)",688
+"with a known fix type, without the 9 note-only types",532
+"with a known team (resolved, assignment group)",965
+known team outside the 205 saved teams (never a hit),6

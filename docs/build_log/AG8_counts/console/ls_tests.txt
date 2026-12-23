@@ -1,0 +1,60 @@
+tests/fixtures:
+__init__.py
+__pycache__
+raw.py
+store.py
+tables.py
+
+tests/gates:
+__init__.py
+__pycache__
+test_g1_data.py
+test_g2_cases.py
+test_g3_reproduction.py
+test_g4_predictor.py
+test_g5_detectors.py
+test_g6_ticket_side.py
+test_g7_smoke_chain.py
+test_gate_g5.py
+
+tests/smoke:
+__init__.py
+__pycache__
+test_toy_contest.py
+
+tests/toy:
+__init__.py
+__pycache__
+build.py
+failing.py
+lr.py
+provider.py
+rf.py
+rows.py
+worker.py
+       1 tests/fixtures/__init__.py
+     104 tests/fixtures/raw.py
+     132 tests/fixtures/store.py
+      36 tests/fixtures/tables.py
+       0 tests/smoke/__init__.py
+     333 tests/smoke/test_toy_contest.py
+       1 tests/toy/__init__.py
+      41 tests/toy/build.py
+      13 tests/toy/failing.py
+      26 tests/toy/lr.py
+      47 tests/toy/provider.py
+      26 tests/toy/rf.py
+      48 tests/toy/rows.py
+      19 tests/toy/worker.py
+       0 tests/gates/__init__.py
+      78 tests/gates/test_g1_data.py
+     207 tests/gates/test_g2_cases.py
+      63 tests/gates/test_g3_reproduction.py
+      81 tests/gates/test_g4_predictor.py
+      42 tests/gates/test_g5_detectors.py
+      48 tests/gates/test_g6_ticket_side.py
+     115 tests/gates/test_g7_smoke_chain.py
+      91 tests/gates/test_gate_g5.py
+     364 tests/unit/test_orchestrate.py
+     116 tests/unit/test_serving.py
+    2032 total

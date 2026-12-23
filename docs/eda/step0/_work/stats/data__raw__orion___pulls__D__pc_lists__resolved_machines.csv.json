@@ -1,0 +1,168 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__resolved_machines.csv",
+ "rows": 9120,
+ "ncols": 5,
+ "primary_date": "first_day",
+ "pc_cols": [
+  "host",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "exact"
+ ],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 9120,
+   "rows_nonnull": 9120,
+   "unparsed": 0,
+   "min_rows_week": 132,
+   "median_rows_week": 261,
+   "max_rows_week": 5827,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 9120,
+   "rows_nonnull": 9120,
+   "unparsed": 0,
+   "min_rows_week": 181,
+   "median_rows_week": 248,
+   "max_rows_week": 5970,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per exact + last_day (day) + serial (all 9,120 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 9120,
+   "distinct": 7349,
+   "surplus": 1771,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + first_day (day)",
+   "rows_tested": 9120,
+   "distinct": 8170,
+   "surplus": 950,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + last_day (day)",
+   "rows_tested": 9120,
+   "distinct": 8189,
+   "surplus": 931,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial",
+   "rows_tested": 9119,
+   "distinct": 6445,
+   "surplus": 2674,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "serial + first_day (day)",
+   "rows_tested": 9119,
+   "distinct": 7380,
+   "surplus": 1739,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + last_day (day)",
+   "rows_tested": 9119,
+   "distinct": 7376,
+   "surplus": 1743,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "exact",
+   "rows_tested": 9120,
+   "distinct": 7928,
+   "surplus": 1192,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "exact + first_day (day)",
+   "rows_tested": 9120,
+   "distinct": 8194,
+   "surplus": 926,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "exact + last_day (day)",
+   "rows_tested": 9120,
+   "distinct": 8217,
+   "surplus": 903,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "exact + last_day (day) + first_day",
+   "rows_tested": 9120,
+   "distinct": 8694,
+   "surplus": 426,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "exact + last_day (day) + serial",
+   "rows_tested": 9120,
+   "distinct": 9120,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "exact + last_day (day) + host",
+   "rows_tested": 9120,
+   "distinct": 8217,
+   "surplus": 903,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "exact + last_day (day)",
+  "groups_with_dups": 126,
+  "surplus_rows": 903,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 126,
+  "groups_identical_copies": 0
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "exact",
+  "host",
+  "serial"
+ ],
+ "seconds": 1.1
+}

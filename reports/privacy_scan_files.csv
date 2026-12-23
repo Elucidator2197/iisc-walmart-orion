@@ -1,0 +1,108 @@
+file,kind,count
+docs/build_log/AG1_env.md,personal column values,1
+docs/build_log/AG1_env.md,login name,1
+docs/build_log/AG1_env.md,absolute paths,1
+docs/build_log/AG1_moves.csv,personal column values,1
+docs/build_log/AG1_moves.csv,login name,188
+docs/build_log/AG1_moves.csv,absolute paths,94
+docs/build_log/AG8_counts/console/import_check2.txt,personal column values,1
+docs/build_log/AG8_counts/console/import_check2.txt,login name,1
+docs/build_log/AG8_counts/console/import_check2.txt,absolute paths,1
+docs/build_log/AG8_counts/console/make_smoke_final.txt,personal column values,1
+docs/build_log/AG8_counts/console/make_smoke_final.txt,login name,468
+docs/build_log/AG8_counts/console/make_smoke_final.txt,absolute paths,468
+docs/build_log/AG8_counts/console/row_samples.txt,hostnames,8
+docs/build_log/DASH_24D_scripts/d3_shot.py,personal column values,1
+docs/build_log/DASH_24D_scripts/d3_shot.py,login name,2
+docs/build_log/DASH_24D_scripts/d3_shot.py,absolute paths,2
+docs/build_log/DASH_24D_scripts/d_common.py,personal column values,1
+docs/build_log/DASH_24D_scripts/d_common.py,login name,2
+docs/build_log/DASH_24D_scripts/d_common.py,absolute paths,2
+docs/build_log/DASH_24L_scripts/l1_rule.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l1_rule.py,login name,1
+docs/build_log/DASH_24L_scripts/l1_rule.py,absolute paths,1
+docs/build_log/DASH_24L_scripts/l2_data.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l2_data.py,login name,1
+docs/build_log/DASH_24L_scripts/l2_data.py,absolute paths,1
+docs/build_log/DASH_24L_scripts/l3_facts.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l3_facts.py,login name,1
+docs/build_log/DASH_24L_scripts/l3_facts.py,absolute paths,1
+docs/build_log/DASH_24L_scripts/l4_render.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l4_render.py,login name,2
+docs/build_log/DASH_24L_scripts/l4_render.py,absolute paths,2
+docs/build_log/DASH_24L_scripts/l5_shot.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l5_shot.py,login name,2
+docs/build_log/DASH_24L_scripts/l5_shot.py,absolute paths,2
+docs/build_log/DASH_24L_scripts/l_common.py,personal column values,1
+docs/build_log/DASH_24L_scripts/l_common.py,login name,2
+docs/build_log/DASH_24L_scripts/l_common.py,absolute paths,2
+docs/build_log/DATA_EXPLAINED.md,hostnames,34
+docs/build_log/DATA_EXPLAINED.md,personal column values,2
+docs/build_log/DATA_EXPLAINED.md,IP / MAC addresses,1
+docs/build_log/DELETIONS_10h2.csv,login name,16
+docs/build_log/DELETIONS_10h2.csv,absolute paths,13
+docs/build_log/F_24F_scripts/f5_results_page.py,login name,1
+docs/build_log/F_24F_scripts/f5_results_page.py,absolute paths,1
+docs/build_log/ISSUE_B2_INPUTS_PLAIN.csv,ticket numbers,4
+docs/build_log/ISSUE_B2_INPUTS_PLAIN.md,ticket numbers,4
+docs/build_log/I_24I_scripts/i6_chart.py,login name,1
+docs/build_log/I_24I_scripts/i6_chart.py,absolute paths,1
+docs/build_log/NORMALS_23T_scripts/n1_normals.py,personal column values,1
+docs/build_log/NORMALS_23T_scripts/n1_normals.py,login name,1
+docs/build_log/NORMALS_23T_scripts/n1_normals.py,absolute paths,1
+docs/build_log/NORMALS_23T_scripts/n2_recount.py,personal column values,1
+docs/build_log/NORMALS_23T_scripts/n2_recount.py,login name,1
+docs/build_log/NORMALS_23T_scripts/n2_recount.py,absolute paths,1
+docs/build_log/NORMALS_23T_scripts/n3_render_fleet.py,personal column values,1
+docs/build_log/NORMALS_23T_scripts/n3_render_fleet.py,login name,1
+docs/build_log/NORMALS_23T_scripts/n3_render_fleet.py,absolute paths,1
+docs/build_log/NORMALS_23T_scripts/n4_make_md.py,personal column values,1
+docs/build_log/NORMALS_23T_scripts/n4_make_md.py,login name,1
+docs/build_log/NORMALS_23T_scripts/n4_make_md.py,absolute paths,1
+docs/build_log/PREPLAN_snapshot.txt,personal column values,1
+docs/build_log/PREPLAN_snapshot.txt,login name,1
+docs/build_log/PREPLAN_snapshot.txt,absolute paths,1
+docs/build_log/P_25A_scripts/c1_check.py,personal column values,1
+docs/build_log/P_25A_scripts/c1_check.py,login name,2
+docs/build_log/P_25A_scripts/c1_check.py,absolute paths,2
+docs/build_log/P_25B_scripts/c5_privacy_size.py,absolute paths,1
+docs/build_log/P_25C_scripts/c4_privacy_size.py,absolute paths,1
+docs/build_log/VPN_PULL_PLAN.md,personal column values,1
+docs/build_log/VPN_PULL_PLAN.md,login name,21
+docs/build_log/VPN_PULL_PLAN.md,absolute paths,19
+docs/build_log/archive_allpc/MAC_SIGNALS_V1.md,personal column values,2
+docs/build_log/archive_allpc/MAC_SIGNALS_V1_scripts/b11_report.py,personal column values,1
+docs/eda/linked/SAMPLE_FOR_CHECK.csv,hostnames,3
+docs/eda/linked/SAMPLE_FOR_CHECK.csv,ticket numbers,183
+docs/eda/linked/SAMPLE_LINK_CHECK.csv,hostnames,3
+docs/eda/linked/SAMPLE_LINK_CHECK.csv,ticket numbers,165
+docs/eda/linked/SAMPLE_LINK_CHECK.csv,personal column values,1
+docs/eda/linked/SAMPLE_LINK_CHECK.csv,IP / MAC addresses,6
+docs/eda/step0/SURPRISES.md,personal column values,1
+docs/eda/step0/SURPRISES.md,login name,1
+docs/eda/step0/SURPRISES.md,absolute paths,1
+docs/eda/step0/SURPRISES_AUTO.md,personal column values,1
+docs/eda/step0/SURPRISES_AUTO.md,login name,1
+docs/eda/step0/SURPRISES_AUTO.md,absolute paths,1
+docs/eda/step0/_work/stats/data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet.json,personal column values,1
+docs/eda/step0/_work/stats/data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet.json,login name,2
+docs/eda/step0/dict/data__raw__phase1__orion_clean_controls.json.md,personal column values,1
+docs/eda/step0/dict/data__raw__phase1__orion_clean_controls.json.md,login name,2
+docs/eda/step0/dict/data__raw__phase1__orion_clean_controls.json.md,absolute paths,1
+docs/eda/step0/dict/data__raw__phase1__orion_incident_events.json.md,personal column values,1
+docs/eda/step0/dict/data__raw__phase1__orion_incident_events.json.md,login name,2
+docs/eda/step0/dict/data__raw__phase1__orion_incident_events.json.md,absolute paths,1
+docs/eda/step0/dict/data__raw__phase1__orion_match_results.json.md,personal column values,1
+docs/eda/step0/dict/data__raw__phase1__orion_match_results.json.md,login name,2
+docs/eda/step0/dict/data__raw__phase1__orion_match_results.json.md,absolute paths,1
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_orion_candidates.json.md,personal column values,1
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_orion_candidates.json.md,login name,2
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_orion_candidates.json.md,absolute paths,1
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_raw.json.md,personal column values,1
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_raw.json.md,login name,2
+docs/eda/step0/dict/data__raw__phase1__snow_incidents_raw.json.md,absolute paths,1
+docs/eda/step0/dict/data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet.md,personal column values,1
+docs/eda/step0/dict/data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet.md,login name,2
+docs/eda/step0/dict/data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet.md,absolute paths,2
+docs/eda/step0/scripts/common.py,login name,1
+docs/eda/step0/scripts/common.py,absolute paths,1

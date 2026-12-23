@@ -1,0 +1,19 @@
+set,comparison,tickets,difference_points,lo,hi,tickets_difference
+all tickets with a known fix type,graph gain: ranker with graph minus ranker without graph,970,4.22680412371134,1.9585617815787801,6.307436954543021,41.0
+all tickets with a known fix type,ranker with graph minus B3,970,4.329896907216495,2.02224514186557,6.705157878259313,42.0
+all tickets with a known fix type,ranker with graph minus B2,970,4.742268041237113,2.187484468190855,7.461291520053538,46.0
+all tickets with a known fix type,walk alone minus B3,970,0.9278350515463918,-1.6589954805415075,3.455587935065362,9.0
+all tickets with a known fix type,ranker without graph minus B3,970,0.10309278350515465,-1.7207787870691957,1.8067815410159949,1.0
+real fixes only (9 note-only types out),graph gain: ranker with graph minus ranker without graph,723,3.7344398340248963,0.9407299243952916,6.123543251080592,27.0
+real fixes only (9 note-only types out),ranker with graph minus B3,723,2.904564315352697,0.1337027499310218,5.660510984018387,21.0
+real fixes only (9 note-only types out),ranker with graph minus B2,723,4.011065006915629,0.788820811570912,7.311861042536692,29.0
+real fixes only (9 note-only types out),walk alone minus B3,723,-0.4149377593360996,-3.429302509385497,2.4866200754577794,-3.0
+real fixes only (9 note-only types out),ranker without graph minus B3,723,-0.8298755186721992,-2.8846153846153846,1.3853805474304086,-6.0
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)",B1 issue popularity,723,-5.097888237726539,-7.193621053913844,-3.0156746778144323,
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)",B2 issue + hardware model,723,-4.251187064208412,-6.301933768457493,-2.3723178755417984,
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)",B3 the PC's own last fix,723,-3.5570575066660948,-5.5943416881390835,-1.6489342449893152,
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)","walk alone (PageRank, history-only graph)",723,-4.899830317548592,-6.82040391566264,-3.010381729999446,
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)",ranker without graph,723,-4.490025808843445,-6.4804300185538875,-2.5280557824626553,
+"real fixes only minus all tickets (same method; subset against whole set, same PC resamples)",ranker with graph (GraphH),723,-4.982390098529899,-6.840715747730272,-2.9726902231349603,
+"real fixes only, the 9 types removed from the choices too","graph gain, note-only types also removed from the choices",723,4.426002766251729,1.5864608555286521,7.034725662030864,32.0
+"real fixes only, the 9 types removed from the choices too","ranker with graph minus B3, note-only types also removed from the choices",723,3.7344398340248963,0.8644912054059426,6.562191204987741,27.0

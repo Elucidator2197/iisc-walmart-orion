@@ -1,0 +1,23 @@
+row,column,value,keys,how,op,metric
+0,rows,70,csv:eda/log_availability_by_label.csv,rows of eda/log_availability_by_label.csv,csv_count,
+0,flagged,44,csv:eda/log_availability_by_label.csv,rows of eda/log_availability_by_label.csv where exceeds is true,csv_true,exceeds
+0,largest_gap,0.0401,csv:eda/log_availability_by_label.csv,largest absolute value of gap_counts in eda/log_availability_by_label.csv,csv_max_abs,gap_counts
+0,limit,0.0200,csv:eda/log_availability_by_label.csv,max_gap_allowed in eda/log_availability_by_label.csv,csv_max,max_gap_allowed
+1,rows,70,csv:eda/log_availability_by_label.csv,rows of eda/log_availability_by_label.csv,csv_count,
+1,flagged,44,csv:eda/log_availability_by_label.csv,rows of eda/log_availability_by_label.csv where exceeds is true,csv_true,exceeds
+1,largest_gap,0.5480,csv:eda/log_availability_by_label.csv,largest absolute value of gap_text in eda/log_availability_by_label.csv,csv_max_abs,gap_text
+1,limit,0.0200,csv:eda/log_availability_by_label.csv,max_gap_allowed in eda/log_availability_by_label.csv,csv_max,max_gap_allowed
+2,rows,35,csv:eda/log_counts_matched.csv,rows of eda/log_counts_matched.csv,csv_count,
+2,flagged,9,csv:eda/log_counts_matched.csv,rows of eda/log_counts_matched.csv where exceeds is true,csv_true,exceeds
+2,largest_gap,0.0401,csv:eda/log_counts_matched.csv,largest absolute value of gap_unmatched in eda/log_counts_matched.csv,csv_max_abs,gap_unmatched
+2,limit,0.0200,csv:eda/log_counts_matched.csv,max_gap_allowed in eda/log_counts_matched.csv,csv_max,max_gap_allowed
+3,rows,35,csv:eda/log_counts_matched.csv,rows of eda/log_counts_matched.csv,csv_count,
+3,flagged,9,csv:eda/log_counts_matched.csv,rows of eda/log_counts_matched.csv where exceeds is true,csv_true,exceeds
+3,largest_gap,0.0278,csv:eda/log_counts_matched.csv,largest absolute value of gap_matched in eda/log_counts_matched.csv,csv_max_abs,gap_matched
+3,limit,0.0200,csv:eda/log_counts_matched.csv,max_gap_allowed in eda/log_counts_matched.csv,csv_max,max_gap_allowed
+4,rows,198,csv:eda/log_text_restricted_checks.csv,rows of eda/log_text_restricted_checks.csv,csv_count,
+4,flagged,78,csv:eda/log_text_restricted_checks.csv,rows of eda/log_text_restricted_checks.csv where exceeds is true,csv_true,exceeds
+4,largest_gap,0.1809,csv:eda/log_text_restricted_checks.csv,largest absolute value of gap_1_minus_0 in eda/log_text_restricted_checks.csv,csv_max_abs,gap_1_minus_0
+4,limit,0.0200,csv:eda/log_text_restricted_checks.csv,max_gap_allowed in eda/log_text_restricted_checks.csv,csv_max,max_gap_allowed
+5,rows,16,csv:eda/probe_rows_audit.csv,rows of eda/probe_rows_audit.csv with status failed,csv_count,status=failed
+6,rows,34,csv:eda/probe_rows_audit.csv,rows of eda/probe_rows_audit.csv with status ok,csv_count,status=ok

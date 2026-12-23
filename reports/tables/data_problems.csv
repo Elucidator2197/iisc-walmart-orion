@@ -1,0 +1,8 @@
+check,measure,file,rows,flagged,largest_gap,limit
+"Log counts and text: share of rows with log data, by label",gap_counts,eda/log_availability_by_label.csv,70,44,0.0401,0.0200
+"Log counts and text: share of rows with log data, by label",gap_text,eda/log_availability_by_label.csv,70,44,0.5480,0.0200
+Log counts after matching on telemetry coverage,gap_unmatched,eda/log_counts_matched.csv,35,9,0.0401,0.0200
+Log counts after matching on telemetry coverage,gap_matched,eda/log_counts_matched.csv,35,9,0.0278,0.0200
+"Share of window days with text, restricted population",gap_1_minus_0,eda/log_text_restricted_checks.csv,198,78,0.1809,0.0200
+"Rows of the accidental timing probe (OQ-57), by status",status failed,eda/probe_rows_audit.csv,16,,,
+"Rows of the accidental timing probe (OQ-57), by status",status ok,eda/probe_rows_audit.csv,34,,,

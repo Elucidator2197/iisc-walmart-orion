@@ -1,0 +1,19 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,1.000000,0.000000,1.000000,0,exact,,,,,,True,False,,hidden_id,<id: 0 distinct>
+application_name,VARCHAR,0.000000,0.000000,0.000000,1505,exact,,,2,20,79,True,False,,hidden_id,"<id: 1,505 distinct>"
+application_version,VARCHAR,0.000000,0.024056,0.024056,2561,exact,,,0,10,113,True,False,,hidden_id,"<id: 2,561 distinct>"
+application_vendor,VARCHAR,0.000000,0.000000,0.000000,399,exact,,,2,9,162,False,False,,hidden_hicard,<string: 399 distinct>
+week,VARCHAR,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,top_values,
+first_seen,DATE,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,date,sample,
+last_seen,DATE,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,date,sample,
+days_seen,BIGINT,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,sample,
+day,DATE,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,date,sample,
+n_apps,BIGINT,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,sample,
+app_new,BIGINT,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,sample,
+app_removed,BIGINT,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,sample,
+app_changed,BIGINT,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,sample,
+computer_name,VARCHAR,0.000000,0.000000,0.000000,138,exact,,,11,15,15,True,False,,hidden_id,<id: 138 distinct>
+computer_id,VARCHAR,0.000000,0.000000,0.000000,145,exact,,,10,10,10,True,False,,hidden_id,<id: 145 distinct>
+load_date,DATE,0.000000,0.000000,0.000000,49,exact,2026-07-27,2026-09-13,,,,False,False,date,sample,2026-09-06 00:00:00 ; 2026-08-21 00:00:00 ; 2026-08-25 00:00:00 ; 2026-08-03 00:00:00 ; 2026-08-07 00:00:00
+dataproc_processed_ts,VARCHAR,0.000000,0.000000,0.000000,98,exact,,,32,32,32,False,False,str,sample,2026-09-06 12:58:55.108547+00:00 ; 2026-08-21 13:02:06.108478+00:00 ; 2026-08-25 13:20:16.640086+00:00 ; 2026-08-03 13:14:44.250737+00:00 ; 2026-08-07 12:56:46.916287+00:00
+tanium_collected_ts,VARCHAR,0.000000,0.000000,0.000000,98,exact,,,25,25,25,False,False,str,sample,2026-09-06 10:02:04+00:00 ; 2026-08-21 10:02:01+00:00 ; 2026-08-25 10:36:53+00:00 ; 2026-08-03 10:36:59+00:00 ; 2026-08-07 10:02:07+00:00

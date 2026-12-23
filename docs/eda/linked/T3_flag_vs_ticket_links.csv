@@ -1,0 +1,5 @@
+ticket_table_linked_flag,in_ticket_links,tickets,combination
+False,False,3814795,neither
+False,True,105076,link only
+True,False,135,flag only
+True,True,34911,both

@@ -1,0 +1,33 @@
+{
+ "direct": {
+  "tickets_all_windows": 1798,
+  "scorable_full_window": 1359,
+  "top3_full_window": 1153,
+  "scorable_study_window": 1127,
+  "caught_study_0.25": 99,
+  "caught_full_0.25": 119,
+  "caught_study_1.0": 210,
+  "caught_full_1.0": 259,
+  "caught_study_5.0": 338,
+  "caught_full_5.0": 407
+ },
+ "mixed": {
+  "tickets_all_windows": 1798,
+  "scorable_full_window": 1359,
+  "top3_full_window": 1139,
+  "scorable_study_window": 1127,
+  "caught_study_0.25": 111,
+  "caught_full_0.25": 134,
+  "caught_study_1.0": 188,
+  "caught_full_1.0": 225,
+  "caught_study_5.0": 309,
+  "caught_full_5.0": 376
+ },
+ "dashboard_cache": {
+  "naming_tickets": 1359,
+  "naming_top3": 1152,
+  "study_tickets": 1127,
+  "caught_W_1pct": 210,
+  "caught_5pct": 338
+ }
+}

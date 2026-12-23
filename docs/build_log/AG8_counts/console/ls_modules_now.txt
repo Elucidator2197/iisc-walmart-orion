@@ -1,0 +1,94 @@
+src/ew/core/:
+__init__.py
+__pycache__
+config.py
+disk.py
+hashing.py
+logging.py
+moves.py
+paths.py
+privacy.py
+seeds.py
+timing.py
+
+src/ew/evaluation/:
+__init__.py
+__pycache__
+figures.py
+metrics.py
+nab.py
+privacy_scan.py
+significance.py
+tables.py
+
+src/ew/freeze/:
+__init__.py
+__pycache__
+calibrate.py
+command.py
+detector_fit.py
+g6.py
+locked_command.py
+locked_metrics.py
+locked_rows.py
+locked_text.py
+manifest.py
+model_a.py
+model_ab.py
+model_b.py
+training_rows.py
+winners.py
+
+src/ew/report/:
+__init__.py
+__pycache__
+aggregate.py
+cell.py
+command.py
+context.py
+docs_readers.py
+docs_studies.py
+figure.py
+figures_bars.py
+figures_curves.py
+figures_matrix.py
+files.py
+intervals.py
+layers.py
+manifest.py
+registry.py
+results_md.py
+sources.py
+table.py
+tables_decisions.py
+tables_layers.py
+tables_selection.py
+tables_studies.py
+verify.py
+write.py
+       8 src/ew/report/__init__.py
+     212 src/ew/report/aggregate.py
+     102 src/ew/report/cell.py
+     114 src/ew/report/command.py
+      40 src/ew/report/context.py
+     306 src/ew/report/docs_readers.py
+     205 src/ew/report/docs_studies.py
+      58 src/ew/report/figure.py
+     198 src/ew/report/figures_bars.py
+     157 src/ew/report/figures_curves.py
+     128 src/ew/report/figures_matrix.py
+      74 src/ew/report/files.py
+     116 src/ew/report/intervals.py
+      98 src/ew/report/layers.py
+      50 src/ew/report/manifest.py
+      68 src/ew/report/registry.py
+      64 src/ew/report/results_md.py
+     130 src/ew/report/sources.py
+      99 src/ew/report/table.py
+     133 src/ew/report/tables_decisions.py
+     179 src/ew/report/tables_layers.py
+     197 src/ew/report/tables_selection.py
+     216 src/ew/report/tables_studies.py
+     242 src/ew/report/verify.py
+      40 src/ew/report/write.py
+    3234 total

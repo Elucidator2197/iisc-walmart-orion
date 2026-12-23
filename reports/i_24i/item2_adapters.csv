@@ -1,0 +1,2 @@
+sample_pcs,scored_sample_pc_saturdays,pc_saturdays_with_the_statistic,pc_saturdays_without,p1,p5,p25,p50,p75,p95,p99,share_below_1,share_at_or_below_1,share_above_6,before_wifi_ticket_median,before_wifi_ticket_n,wifi_ticket_saturdays_scored
+50000,319278,304434,14844,1.0,1.0,3.0,4.0,6.0,8.0,8.714285714285714,0.0,0.19196607474854976,0.22520152151205186,5.714285714285714,101,106

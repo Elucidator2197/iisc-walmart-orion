@@ -1,0 +1,4 @@
+date_col,is_primary,iso_week,rows,days_present,distinct_pc,distinct_ticket
+first_day,True,2026-W43,1,1,,
+last_day,False,2026-W43,1,1,,
+pulled_at,False,2026-W43,1,1,,

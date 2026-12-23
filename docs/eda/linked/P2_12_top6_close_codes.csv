@@ -1,0 +1,31 @@
+group,close_code,tickets
+Password / account access,Solved,32421
+Password / account access,Solved Remotely,5811
+Password / account access,Integration,2064
+Password / account access,Not Solved,1852
+Password / account access,Closed/Resolved by Caller,1028
+Software / application,Solved,14176
+Software / application,Integration,4747
+Software / application,Solved Remotely,2070
+Software / application,Solved Remotely (Permanently),1916
+Software / application,(empty),769
+"Other hardware (replacement, maintenance)",Integration,9395
+"Other hardware (replacement, maintenance)",Solved,7697
+"Other hardware (replacement, maintenance)",Solved Remotely,3635
+"Other hardware (replacement, maintenance)",(empty),906
+"Other hardware (replacement, maintenance)",Not Solved,238
+Printers and store peripherals,Integration,4340
+Printers and store peripherals,Solved Remotely,3799
+Printers and store peripherals,Solved,1306
+Printers and store peripherals,Solved Remotely (Permanently),845
+Printers and store peripherals,(empty),133
+VPN / VDI remote access,Solved,4395
+VPN / VDI remote access,Solved Remotely,1224
+VPN / VDI remote access,Integration,394
+VPN / VDI remote access,Not Solved,363
+VPN / VDI remote access,Solved Remotely (Permanently),256
+Network connectivity,Solved,2814
+Network connectivity,Integration,1677
+Network connectivity,Solved Remotely,1644
+Network connectivity,(empty),97
+Network connectivity,Not Solved,89

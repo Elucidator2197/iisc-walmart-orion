@@ -1,0 +1,86 @@
+.venv/bin/python -m ew doctor
+doctor: 56 failed job(s), 1214 missing job(s), 0 failed contest(s)
+  failed  fusion average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion calibrated_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion calibrated_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion logistic dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion logistic dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion calibrated_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion noisy_or dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion rank_average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion noisy_or full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion noisy_or full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion noisy_or full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion weighted_rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion maximum dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion maximum dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion calibrated_average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion logistic full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion logistic full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion geometric_mean full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion logistic full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion average dev 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion maximum full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion maximum full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion mlp full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion mlp full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  failed  fusion rank_average full 2026-W36: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest dev 2026-W36 seed 0
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest dev 2026-W36 seed 0
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest dev 2026-W36 seed 0
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest dev 2026-W36 seed 0
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest dev 2026-W36 seed 0
+  missing gap gap_forest dev 2026-W37 seed 0
+  missing gap gap_forest dev 2026-W38 seed 0
+  missing gap gap_forest dev 2026-W39 seed 0
+  missing gap gap_forest full 2026-W37 seed 0
+  missing gap gap_forest full 2026-W38 seed 0
+  missing gap gap_forest full 2026-W39 seed 0
+  missing gap gap_forest full 2026-W36 seed 0
+  missing gap gap_forest full 2026-W37 seed 0
+  missing gap gap_forest full 2026-W38 seed 0
+  missing gap gap_forest full 2026-W39 seed 0
+  missing gap gap_forest full 2026-W36 seed 0
+  missing gap gap_forest full 2026-W37 seed 0
+  missing gap gap_forest full 2026-W38 seed 0
+  missing gap gap_forest full 2026-W39 seed 0
+  missing gap gap_forest full 2026-W36 seed 0
+  missing gap gap_forest full 2026-W37 seed 0
+  missing gap gap_forest full 2026-W38 seed 0
+  missing gap gap_forest full 2026-W39 seed 0
+  missing gap gap_forest full 2026-W36 seed 0
+  missing gap gap_forest full 2026-W37 seed 0
+  (22 failed row(s) are superseded by a newer row of the same job or belong to jobs no longer in the plan; they stay stored and are not listed)
+run `make run` to fill the gaps
+make: *** [doctor] Error 1
+exit code: 2

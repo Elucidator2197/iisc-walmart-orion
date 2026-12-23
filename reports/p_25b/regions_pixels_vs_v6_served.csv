@@ -1,0 +1,7 @@
+opened_from,region,v6_file,target_px,new_px,same_size,diff_any_pct,diff_gt16_pct,diff_gt64_pct,n_boxes_gt64,boxes_gt64_top,max_abs_diff_level,n_boxes_any,boxes_any_top
+served,4.7a,reports/p_25a/compare/new_4.7a.png,"[2880, 3801]","[2880, 3801]",True,0.0,0.0,0.0,0,[],0,0,[]
+served,4.7b,reports/p_25a/compare/new_4.7b.png,"[2880, 1011]","[2880, 1011]",True,0.0,0.0,0.0,0,[],0,0,[]
+served,4.8a,reports/p_25a/compare/new_4.8a.png,"[2880, 2613]","[2880, 2613]",True,0.0,0.0,0.0,0,[],0,0,[]
+served,4.8b,reports/p_25a/compare/new_4.8b.png,"[2880, 2670]","[2880, 2670]",True,0.0,0.0,0.0,0,[],0,0,[]
+served,4.9,reports/p_25a/compare/new_4.9.png,"[2925, 1451]","[2925, 1451]",True,0.0,0.0,0.0,0,[],0,0,[]
+served,4.10,reports/p_25a/compare/new_4.10.png,"[2925, 1409]","[2925, 1409]",True,0.0,0.0,0.0,0,[],0,0,[]

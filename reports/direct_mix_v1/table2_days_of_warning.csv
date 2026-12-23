@@ -1,0 +1,100 @@
+setup_id,kind,budget,setup,issue,tickets_caught,median_days_of_warning,mean_days_of_warning,same day,same day share,1-2 days,1-2 days share,3-6 days,3-6 days share,7+ days,7+ days share
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),TOTAL,210,3.0,3.2523809523809524,11,0.05238095238095238,64,0.3047619047619048,135,0.6428571428571429,0,0.0
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Slow / unresponsive,112,3.0,3.267857142857143,3,0.026785714285714284,37,0.33035714285714285,72,0.6428571428571429,0,0.0
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Freezing / hanging,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Boot / power,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Disk space / storage,66,3.0,3.1818181818181817,8,0.12121212121212122,18,0.2727272727272727,40,0.6060606060606061,0,0.0
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Driver reinstall,32,3.0,3.34375,0,0.0,9,0.28125,23,0.71875,0,0.0
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Wi-Fi,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|1,weekly,1,weekly A4 (step 17),Battery / charger,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",TOTAL,207,3.0,2.792270531400966,41,0.19806763285024154,61,0.2946859903381642,105,0.5072463768115942,0,0.0
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Slow / unresponsive,132,3.0,2.8636363636363638,27,0.20454545454545456,37,0.2803030303030303,68,0.5151515151515151,0,0.0
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Freezing / hanging,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Crash / blue screen / restart,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Boot / power,1,3.0,3.0,0,0.0,0,0.0,1,1.0,0,0.0
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Disk space / storage,66,2.0,2.696969696969697,12,0.18181818181818182,22,0.3333333333333333,32,0.48484848484848486,0,0.0
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Driver reinstall,8,2.0,2.375,2,0.25,2,0.25,4,0.5,0,0.0
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Wi-Fi,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|1,daily,1,"best daily of step 17: A4, 7-day",Battery / charger,0,,,0,,0,,0,,0,
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",TOTAL,203,3.0,2.8669950738916254,45,0.22167487684729065,45,0.22167487684729065,113,0.5566502463054187,0,0.0
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Slow / unresponsive,125,3.0,2.776,34,0.272,23,0.184,68,0.544,0,0.0
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Freezing / hanging,0,,,0,,0,,0,,0,
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Boot / power,0,,,0,,0,,0,,0,
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Disk space / storage,61,3.0,2.8688524590163933,9,0.14754098360655737,19,0.3114754098360656,33,0.5409836065573771,0,0.0
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Driver reinstall,17,4.0,3.5294117647058822,2,0.11764705882352941,3,0.17647058823529413,12,0.7058823529411765,0,0.0
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Wi-Fi,0,,,0,,0,,0,,0,
+m1|1,m1,1,"M1 per-issue cadence (Slow:D, Freez:D, Crash:D, Boot:D, Disk:D, Driver:S, Wi-Fi:S, Batt:D)",Battery / charger,0,,,0,,0,,0,,0,
+m2|1,m2,1,M2 Saturday 60% + daily top-up,TOTAL,204,3.0,3.142156862745098,25,0.12254901960784313,53,0.25980392156862747,126,0.6176470588235294,0,0.0
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Slow / unresponsive,116,4.0,3.353448275862069,12,0.10344827586206896,29,0.25,75,0.646551724137931,0,0.0
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Freezing / hanging,0,,,0,,0,,0,,0,
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Boot / power,1,2.0,2.0,0,0.0,1,1.0,0,0.0,0,0.0
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Disk space / storage,66,3.0,2.712121212121212,13,0.19696969696969696,17,0.25757575757575757,36,0.5454545454545454,0,0.0
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Driver reinstall,21,3.0,3.380952380952381,0,0.0,6,0.2857142857142857,15,0.7142857142857143,0,0.0
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Wi-Fi,0,,,0,,0,,0,,0,
+m2|1,m2,1,M2 Saturday 60% + daily top-up,Battery / charger,0,,,0,,0,,0,,0,
+m3|1,m3,1,M3 Saturday 80% + daily jumps,TOTAL,201,3.0,3.3482587064676617,16,0.07960199004975124,53,0.263681592039801,132,0.6567164179104478,0,0.0
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Slow / unresponsive,105,3.0,3.380952380952381,7,0.06666666666666667,30,0.2857142857142857,68,0.6476190476190476,0,0.0
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Freezing / hanging,0,,,0,,0,,0,,0,
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Boot / power,1,2.0,2.0,0,0.0,1,1.0,0,0.0,0,0.0
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Disk space / storage,67,3.0,3.283582089552239,9,0.13432835820895522,15,0.22388059701492538,43,0.6417910447761194,0,0.0
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Driver reinstall,28,3.0,3.4285714285714284,0,0.0,7,0.25,21,0.75,0,0.0
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Wi-Fi,0,,,0,,0,,0,,0,
+m3|1,m3,1,M3 Saturday 80% + daily jumps,Battery / charger,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),TOTAL,338,3.0,3.43491124260355,16,0.047337278106508875,93,0.27514792899408286,229,0.6775147928994083,0,0.0
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Slow / unresponsive,200,3.0,3.45,6,0.03,59,0.295,135,0.675,0,0.0
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Freezing / hanging,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Boot / power,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Disk space / storage,91,3.0,3.3626373626373627,10,0.10989010989010989,22,0.24175824175824176,59,0.6483516483516484,0,0.0
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Driver reinstall,47,3.0,3.5106382978723403,0,0.0,12,0.2553191489361702,35,0.7446808510638298,0,0.0
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Wi-Fi,0,,,0,,0,,0,,0,
+s17|weekly|A4|w7|5,weekly,5,weekly A4 (step 17),Battery / charger,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",TOTAL,348,3.0,2.7155172413793105,70,0.20114942528735633,102,0.29310344827586204,176,0.5057471264367817,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Slow / unresponsive,232,3.0,2.7801724137931036,43,0.1853448275862069,72,0.3103448275862069,117,0.5043103448275862,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Freezing / hanging,2,4.5,4.5,0,0.0,0,0.0,2,1.0,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Crash / blue screen / restart,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Boot / power,7,4.0,3.4285714285714284,1,0.14285714285714285,2,0.2857142857142857,4,0.5714285714285714,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Disk space / storage,88,2.0,2.5,20,0.22727272727272727,26,0.29545454545454547,42,0.4772727272727273,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Driver reinstall,17,3.0,2.3529411764705883,6,0.35294117647058826,2,0.11764705882352941,9,0.5294117647058824,0,0.0
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Wi-Fi,0,,,0,,0,,0,,0,
+s17|daily|A4_base|w7|5,daily,5,"daily A4, 7-day (step 17)",Battery / charger,2,3.5,3.5,0,0.0,0,0.0,2,1.0,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",TOTAL,358,3.0,2.7625698324022347,64,0.1787709497206704,114,0.31843575418994413,180,0.5027932960893855,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Slow / unresponsive,241,2.0,2.7012448132780085,47,0.1950207468879668,79,0.3278008298755187,115,0.47717842323651455,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Freezing / hanging,1,0.0,0.0,1,1.0,0,0.0,0,0.0,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Crash / blue screen / restart,1,2.0,2.0,0,0.0,1,1.0,0,0.0,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Boot / power,0,,,0,,0,,0,,0,
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Disk space / storage,90,2.5,2.7111111111111112,14,0.15555555555555556,31,0.34444444444444444,45,0.5,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Driver reinstall,25,4.0,3.68,2,0.08,3,0.12,20,0.8,0,0.0
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Wi-Fi,0,,,0,,0,,0,,0,
+s17|daily|A4_rc|soonest|5,daily,5,"best daily of step 17: A4 + recent-change, soonest of 1/3/7",Battery / charger,0,,,0,,0,,0,,0,
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",TOTAL,346,3.0,2.953757225433526,53,0.1531791907514451,100,0.28901734104046245,193,0.5578034682080925,0,0.0
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Slow / unresponsive,234,2.5,2.7393162393162394,43,0.18376068376068377,74,0.3162393162393162,117,0.5,0,0.0
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Freezing / hanging,0,,,0,,0,,0,,0,
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Boot / power,0,,,0,,0,,0,,0,
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Disk space / storage,86,3.0,3.2790697674418605,10,0.11627906976744186,21,0.2441860465116279,55,0.6395348837209303,0,0.0
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Driver reinstall,25,4.0,3.84,0,0.0,5,0.2,20,0.8,0,0.0
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Wi-Fi,0,,,0,,0,,0,,0,
+m1|5,m1,5,"M1 per-issue cadence (Slow:D, Freez:S, Crash:D, Boot:D, Disk:S, Driver:S, Wi-Fi:D, Batt:D)",Battery / charger,1,3.0,3.0,0,0.0,0,0.0,1,1.0,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,TOTAL,340,3.0,2.9441176470588237,54,0.1588235294117647,98,0.28823529411764703,188,0.5529411764705883,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Slow / unresponsive,222,3.0,2.891891891891892,38,0.17117117117117117,66,0.2972972972972973,118,0.5315315315315315,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Freezing / hanging,2,4.0,4.0,0,0.0,0,0.0,2,1.0,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Boot / power,1,1.0,1.0,0,0.0,1,1.0,0,0.0,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Disk space / storage,89,3.0,2.797752808988764,15,0.16853932584269662,27,0.30337078651685395,47,0.5280898876404494,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Driver reinstall,26,4.0,3.8846153846153846,1,0.038461538461538464,4,0.15384615384615385,21,0.8076923076923077,0,0.0
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Wi-Fi,0,,,0,,0,,0,,0,
+m2|5,m2,5,M2 Saturday 60% + daily top-up,Battery / charger,0,,,0,,0,,0,,0,
+m3|5,m3,5,M3 Saturday 90% + daily jumps,TOTAL,334,3.0,3.407185628742515,29,0.08682634730538923,90,0.2694610778443114,215,0.6437125748502994,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Slow / unresponsive,203,3.0,3.399014778325123,18,0.08866995073891626,58,0.2857142857142857,127,0.625615763546798,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Freezing / hanging,2,3.0,3.0,1,0.5,0,0.0,1,0.5,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Boot / power,1,5.0,5.0,0,0.0,0,0.0,1,1.0,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Disk space / storage,88,3.0,3.3636363636363638,10,0.11363636363636363,21,0.23863636363636365,57,0.6477272727272727,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Driver reinstall,40,3.0,3.525,0,0.0,11,0.275,29,0.725,0,0.0
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Wi-Fi,0,,,0,,0,,0,,0,
+m3|5,m3,5,M3 Saturday 90% + daily jumps,Battery / charger,0,,,0,,0,,0,,0,

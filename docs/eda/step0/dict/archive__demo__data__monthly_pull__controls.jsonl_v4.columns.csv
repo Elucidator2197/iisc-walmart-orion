@@ -1,0 +1,5 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,150,exact,,,19,19,19,True,False,,hidden_id,<id: 150 distinct>
+load_date,TIMESTAMP,0.000000,0.000000,0.000000,60,exact,2026-07-20 06:00:00,2026-09-17 06:00:00,,,,False,False,date,sample,2026-08-15 06:00:00 ; 2026-08-27 06:00:00 ; 2026-09-03 06:00:00 ; 2026-09-16 06:00:00 ; 2026-08-24 06:00:00
+event_category,VARCHAR,0.000000,0.000000,0.000000,4,exact,,,3,6,9,False,False,,top_values,"NetLat (5,160) ; Mem (3,245) ; AppCrash (3,196) ; NetOutage (1,515)"
+event_match_count,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,3,3,4,False,False,,top_values,"1-4 (13,063) ; 5-19 (53)"

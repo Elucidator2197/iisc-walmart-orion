@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,386581,exact,,,1,15,52,True,False,,hidden_id,"<id: 386,581 distinct>"
+wk,VARCHAR,0.000000,0.000000,0.000000,26,exact,,,8,8,8,False,False,weekstr,top_values,"2026-W43 (664,611) ; 2026-W31 (344,804) ; 2026-W32 (344,473) ; 2026-W33 (343,610) ; 2026-W34 (343,362)"
+top_user,VARCHAR,0.000000,0.000000,0.000000,489152,exact,,,1,16,114,True,False,,hidden_id,"<id: 489,152 distinct>"
+top_user_days,BIGINT,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,7 ; 3 ; 5 ; 2 ; 4
+distinct_users,BIGINT,0.000000,0.000000,0.000000,98,exact,1,395,,,,False,False,,sample,1 ; 5 ; 2 ; 3 ; 4
+user_days,BIGINT,0.000000,0.000000,0.000000,209,exact,1,1417,,,,True,False,,hidden_id,<id: 209 distinct>

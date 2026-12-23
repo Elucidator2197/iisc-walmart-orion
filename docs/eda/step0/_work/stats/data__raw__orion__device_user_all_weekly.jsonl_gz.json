@@ -1,0 +1,147 @@
+{
+ "id": "data__raw__orion__device_user_all_weekly.jsonl_gz",
+ "rows": 19642113,
+ "ncols": 7,
+ "primary_date": "wk",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "wk": {
+   "first": "2026-W05",
+   "last": "2026-W43",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 19642113,
+   "rows_nonnull": 19642113,
+   "unparsed": 0,
+   "min_rows_week": 331943,
+   "median_rows_week": 507323,
+   "max_rows_week": 530537,
+   "kind": "weekstr",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + wk (day) + user (all 19,642,113 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 19642113,
+   "distinct": 448957,
+   "surplus": 19193156,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + wk (day)",
+   "rows_tested": 19642113,
+   "distinct": 13199045,
+   "surplus": 6443068,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 19642113,
+   "distinct": 448957,
+   "surplus": 19193156,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + wk (day)",
+   "rows_tested": 19642113,
+   "distinct": 13199045,
+   "surplus": 6443068,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + computer_id",
+   "rows_tested": 19642113,
+   "distinct": 13283983,
+   "surplus": 6358130,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + days",
+   "rows_tested": 19642113,
+   "distinct": 16386417,
+   "surplus": 3255696,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + serial",
+   "rows_tested": 19642113,
+   "distinct": 13277976,
+   "surplus": 6364137,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + host",
+   "rows_tested": 19642113,
+   "distinct": 13199045,
+   "surplus": 6443068,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + user",
+   "rows_tested": 19642113,
+   "distinct": 19642113,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + wk (day)",
+  "groups_with_dups": 2684454,
+  "surplus_rows": 6443068,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 2684454,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_users_all",
+   "rows": 19642113,
+   "files": 39,
+   "distinct_pc": 448957
+  }
+ ],
+ "off_week": null,
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`serial`: 0.0% blank strings (not null)",
+  "`computer_name` and `host` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "user",
+  "computer_id",
+  "serial"
+ ],
+ "seconds": 112.6
+}

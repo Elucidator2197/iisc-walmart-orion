@@ -1,0 +1,8 @@
+{
+ "inputs_checked": 37,
+ "identical_values": 23,
+ "abs_diff_median": 0.0,
+ "abs_diff_max": 1.0,
+ "yes_no_inputs": 7,
+ "yes_no_abs_diff_max": 0.016932087937422957
+}

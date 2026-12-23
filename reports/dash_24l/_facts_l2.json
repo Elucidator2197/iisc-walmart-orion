@@ -1,0 +1,71 @@
+{
+ "n_tied_at_top": 81,
+ "n_tied_on_X": 80,
+ "top_score": 1.0,
+ "X_alerts_on_list": 728,
+ "X_chassis_counts_registry": {
+  "Desktop": 1394
+ },
+ "N_history_days": 216,
+ "same_rows_as_24d": true,
+ "rank_buckets_first_fix_week15_1pct": {
+  "rank 1": 388,
+  "rank 2-3": 520,
+  "rank 4-10": 1913,
+  "none": 69
+ },
+ "buckets_by_issue": {
+  "Slow / unresponsive": {
+   "alerts": 1748,
+   "rank 1": 187,
+   "rank 2-3": 259,
+   "rank 4-10": 1237,
+   "none": 65
+  },
+  "Freezing / hanging": {
+   "alerts": 10,
+   "rank 1": 1,
+   "rank 2-3": 0,
+   "rank 4-10": 5,
+   "none": 4
+  },
+  "Disk space / storage": {
+   "alerts": 894,
+   "rank 1": 32,
+   "rank 2-3": 207,
+   "rank 4-10": 655,
+   "none": 0
+  },
+  "Driver reinstall": {
+   "alerts": 238,
+   "rank 1": 168,
+   "rank 2-3": 54,
+   "rank 4-10": 16,
+   "none": 0
+  }
+ },
+ "first_fix_shown_counts": {
+  "FT16": 1683,
+  "FT10": 860,
+  "FT25": 162,
+  "FT22": 29,
+  "FT23": 27,
+  "FT09": 19,
+  "FT15": 15,
+  "FT19": 12,
+  "FT14": 5,
+  "FT28": 5,
+  "FT29": 2,
+  "FT30": 1,
+  "FT34": 1
+ },
+ "alerts_where_first_fix_differs_from_the_24d_rule": 1681,
+ "n_models_masked": 5,
+ "letters_used": [
+  "Hardware model X",
+  "Model B",
+  "Model C",
+  "Model D",
+  "Model E"
+ ]
+}

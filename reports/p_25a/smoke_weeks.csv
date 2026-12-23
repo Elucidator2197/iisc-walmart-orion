@@ -1,0 +1,19 @@
+page,hash,errors,rows_text,selected_week,region0_first,region0_lines,min_font
+Main_v6.html,#week=11,0,"Rows 1–10 of 2,898",11,Tickets predicted ahead,113,15
+Main_v6.html,#week=11&rows=1971,0,"Rows 1,971–1,980 of 2,898",11,Tickets predicted ahead,113,15
+Main_v6.html,#week=12,0,"Rows 1–10 of 2,896",12,Tickets predicted ahead,117,15
+Main_v6.html,#week=12&rows=1971,0,"Rows 1,971–1,980 of 2,896",12,Tickets predicted ahead,112,15
+Main_v6.html,#week=13,0,"Rows 1–10 of 2,890",13,Tickets predicted ahead,120,15
+Main_v6.html,#week=13&rows=1971,0,"Rows 1,971–1,980 of 2,890",13,Tickets predicted ahead,114,15
+Main_v6.html,#week=14,0,"Rows 1–10 of 2,886",14,Tickets predicted ahead,116,15
+Main_v6.html,#week=14&rows=1971,0,"Rows 1,971–1,980 of 2,886",14,Tickets predicted ahead,115,15
+Main_v6.html,#week=15,0,"Rows 1–10 of 2,890",15,Tickets predicted ahead,117,15
+Main_v6.html,#week=15&rows=1971,0,"Rows 1,971–1,980 of 2,890",15,Tickets predicted ahead,115,15
+PC_v6.html,#week=11,0,,11,Example PC,47,15
+PC_v6.html,#week=12,0,,12,Example PC,47,15
+PC_v6.html,#week=13,0,,13,Example PC,46,15
+PC_v6.html,#week=14,0,,14,Example PC,47,15
+PC_v6.html,#week=15,0,,15,Example PC,46,15
+Main_v6.html,(none),0,"Rows 1–10 of 2,890",15,,117,
+Main_v6.html,#rows=2881,0,"Rows 2,881–2,890 of 2,890",15,,116,
+Main_v6.html,#week=11&rows=99999,0,"Rows 2,891–2,898 of 2,898",11,,100,

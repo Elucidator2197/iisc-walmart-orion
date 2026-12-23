@@ -1,0 +1,165 @@
+{
+ "id": "data__raw__orion__installed_application_daily_detail.jsonl_gz",
+ "rows": 110625433,
+ "profiled_rows": 832737,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 18,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "application_name",
+  "application_version"
+ ],
+ "date_summary": {
+  "load_date": {
+   "error": "not kept in the full-data side table (disk limit); no weekly counts for this column"
+  },
+  "dataproc_processed_ts": {
+   "error": "not kept in the full-data side table (disk limit); no weekly counts for this column"
+  },
+  "tanium_collected_ts": {
+   "error": "not kept in the full-data side table (disk limit); no weekly counts for this column"
+  }
+ },
+ "one_row": "no tested key is unique. Closest: application_version + load_date (day) -> 832,737 rows, 78,173 distinct, 754,564 surplus rows. Rows repeat on that key; one row is NOT one per this key [tested on the 1-in-20 PC sample]",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 832737,
+   "distinct": 138,
+   "surplus": 832599,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 832737,
+   "distinct": 5188,
+   "surplus": 827549,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 832737,
+   "distinct": 5188,
+   "surplus": 827549,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + dataproc_processed_ts (day)",
+   "rows_tested": 0,
+   "distinct": 0,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_name",
+   "rows_tested": 832737,
+   "distinct": 1505,
+   "surplus": 831232,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "application_name + load_date (day)",
+   "rows_tested": 832737,
+   "distinct": 62338,
+   "surplus": 770399,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_name + dataproc_processed_ts (day)",
+   "rows_tested": 832737,
+   "distinct": 62338,
+   "surplus": 770399,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_version",
+   "rows_tested": 832737,
+   "distinct": 2561,
+   "surplus": 830176,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "application_version + load_date (day)",
+   "rows_tested": 832737,
+   "distinct": 78173,
+   "surplus": 754564,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_version + dataproc_processed_ts (day)",
+   "rows_tested": 832737,
+   "distinct": 78173,
+   "surplus": 754564,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 14489,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`host`: all values empty (null)",
+  "`application_version`: 2.4% blank strings (not null)",
+  "`week`: all values empty (null)",
+  "`first_seen`: all values empty (null)",
+  "`last_seen`: all values empty (null)",
+  "`days_seen`: all values empty (null)",
+  "`day`: all values empty (null)",
+  "`n_apps`: all values empty (null)",
+  "`app_new`: all values empty (null)",
+  "`app_removed`: all values empty (null)",
+  "`app_changed`: all values empty (null)",
+  "date column `load_date`: could not be summarised: not kept in the full-data side table (disk limit); no weekly counts for this column",
+  "date column `dataproc_processed_ts`: could not be summarised: not kept in the full-data side table (disk limit); no weekly counts for this column",
+  "date column `tanium_collected_ts`: could not be summarised: not kept in the full-data side table (disk limit); no weekly counts for this column"
+ ],
+ "notes": [
+  "full-data side table kept only the PC column and the first date columns (disk limit): no per-file-name breakdown for this source",
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "host",
+  "application_name",
+  "application_version",
+  "application_vendor",
+  "computer_name",
+  "computer_id"
+ ],
+ "seconds": 42.1
+}

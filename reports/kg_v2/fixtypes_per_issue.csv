@@ -1,0 +1,312 @@
+issue,fixtype,name,words,tickets,share_of_the_issue,issue_tickets_with_a_note
+Battery / charger,30,FT31,charger faulty charging collected cable,125,0.4681647940074906,267
+Battery / charger,6,FT07,serial battery positive opinion negative,40,0.149812734082397,267
+Battery / charger,7,FT08,keyboard battery boot booted class,13,0.04868913857677903,267
+Battery / charger,15,FT16,unnecessary cleanup disk performance clean,12,0.0449438202247191,267
+Battery / charger,16,FT17,caller closed,11,0.04119850187265917,267
+Battery / charger,11,FT12,duplicate recovery said chat confirmation,11,0.04119850187265917,267
+Battery / charger,10,FT11,mouse group stable sent additional,7,0.026217228464419477,267
+Battery / charger,0,FT01,resolved,6,0.02247191011235955,267
+Battery / charger,4,FT05,module training additional service cleanup,6,0.02247191011235955,267
+Battery / charger,20,FT21,gladly haven charger proceed follow,6,0.02247191011235955,267
+Battery / charger,48,FT49,positive negative opinion technician important,5,0.018726591760299626,267
+Battery / charger,3,FT04,chrome browser task ended cache,5,0.018726591760299626,267
+Battery / charger,12,FT13,booting charger button press charging,4,0.0149812734082397,267
+Battery / charger,33,FT34,disconnected task response voice closed,4,0.0149812734082397,267
+Battery / charger,47,FT48,resolved,4,0.0149812734082397,267
+Battery / charger,32,FT33,para hoy favor monitor drive,3,0.011235955056179775,267
+Battery / charger,44,FT45,number serial replacement computer,2,0.00749063670411985,267
+Battery / charger,18,FT19,camera zoom connexus driver meeting,1,0.003745318352059925,267
+Battery / charger,5,FT06,problem related resolved,1,0.003745318352059925,267
+Battery / charger,28,FT29,printer connexus print non correct,1,0.003745318352059925,267
+Boot / power,12,FT13,booting charger button press charging,159,0.15557729941291584,1022
+Boot / power,7,FT08,keyboard battery boot booted class,123,0.12035225048923678,1022
+Boot / power,6,FT07,serial battery positive opinion negative,112,0.1095890410958904,1022
+Boot / power,19,FT20,launch client performance type version,85,0.08317025440313111,1022
+Boot / power,4,FT05,module training additional service cleanup,62,0.060665362035225046,1022
+Boot / power,2,FT03,slack browser license search access,48,0.046966731898238745,1022
+Boot / power,11,FT12,duplicate recovery said chat confirmation,37,0.036203522504892366,1022
+Boot / power,16,FT17,caller closed,36,0.03522504892367906,1022
+Boot / power,47,FT48,resolved,32,0.03131115459882583,1022
+Boot / power,3,FT04,chrome browser task ended cache,31,0.030332681017612523,1022
+Boot / power,20,FT21,gladly haven charger proceed follow,31,0.030332681017612523,1022
+Boot / power,0,FT01,resolved,29,0.02837573385518591,1022
+Boot / power,30,FT31,charger faulty charging collected cable,27,0.026418786692759294,1022
+Boot / power,26,FT27,recovery key booted given login,25,0.02446183953033268,1022
+Boot / power,33,FT34,disconnected task response voice closed,23,0.022504892367906065,1022
+Boot / power,48,FT49,positive negative opinion technician important,22,0.021526418786692758,1022
+Boot / power,32,FT33,para hoy favor monitor drive,21,0.02054794520547945,1022
+Boot / power,10,FT11,mouse group stable sent additional,20,0.019569471624266144,1022
+Boot / power,44,FT45,number serial replacement computer,18,0.01761252446183953,1022
+Boot / power,41,FT42,parent closed resolved,13,0.012720156555772993,1022
+Boot / power,25,FT26,mouse display monitor cable plugged,11,0.010763209393346379,1022
+Boot / power,5,FT06,problem related resolved,10,0.009784735812133072,1022
+Boot / power,37,FT38,missing temporary fix team working,8,0.007827788649706457,1022
+Boot / power,13,FT14,outlined password connect step login,7,0.00684931506849315,1022
+Boot / power,15,FT16,unnecessary cleanup disk performance clean,5,0.004892367906066536,1022
+Boot / power,18,FT19,camera zoom connexus driver meeting,5,0.004892367906066536,1022
+Boot / power,31,FT32,outlined worked resolved perform device,4,0.003913894324853229,1022
+Boot / power,23,FT24,preferred caller lock category password,2,0.0019569471624266144,1022
+Boot / power,27,FT28,outlook meeting add license office,2,0.0019569471624266144,1022
+Boot / power,8,FT09,class registry control value remains,2,0.0019569471624266144,1022
+Boot / power,36,FT37,connexus freezing slow stated login,2,0.0019569471624266144,1022
+Boot / power,28,FT29,printer connexus print non correct,2,0.0019569471624266144,1022
+Boot / power,9,FT10,increase storage disk virtual free,2,0.0019569471624266144,1022
+Boot / power,29,FT30,proxy profile policy login force,1,0.0009784735812133072,1022
+Boot / power,1,FT02,para local,1,0.0009784735812133072,1022
+Boot / power,35,FT36,optimization checker cleanup disk clean,1,0.0009784735812133072,1022
+Boot / power,21,FT22,excel license storage account correct,1,0.0009784735812133072,1022
+Boot / power,17,FT18,double gone setting web open,1,0.0009784735812133072,1022
+Boot / power,39,FT40,configuration change restart memory software,1,0.0009784735812133072,1022
+Crash / blue screen / restart,3,FT04,chrome browser task ended cache,89,0.0791814946619217,1124
+Crash / blue screen / restart,7,FT08,keyboard battery boot booted class,82,0.07295373665480427,1124
+Crash / blue screen / restart,16,FT17,caller closed,81,0.07206405693950178,1124
+Crash / blue screen / restart,21,FT22,excel license storage account correct,69,0.06138790035587188,1124
+Crash / blue screen / restart,0,FT01,resolved,65,0.05782918149466192,1124
+Crash / blue screen / restart,11,FT12,duplicate recovery said chat confirmation,65,0.05782918149466192,1124
+Crash / blue screen / restart,10,FT11,mouse group stable sent additional,61,0.054270462633451956,1124
+Crash / blue screen / restart,2,FT03,slack browser license search access,55,0.04893238434163701,1124
+Crash / blue screen / restart,6,FT07,serial battery positive opinion negative,49,0.04359430604982206,1124
+Crash / blue screen / restart,4,FT05,module training additional service cleanup,45,0.0400355871886121,1124
+Crash / blue screen / restart,41,FT42,parent closed resolved,43,0.03825622775800712,1124
+Crash / blue screen / restart,20,FT21,gladly haven charger proceed follow,42,0.037366548042704624,1124
+Crash / blue screen / restart,17,FT18,double gone setting web open,35,0.03113879003558719,1124
+Crash / blue screen / restart,27,FT28,outlook meeting add license office,32,0.028469750889679714,1124
+Crash / blue screen / restart,15,FT16,unnecessary cleanup disk performance clean,31,0.027580071174377226,1124
+Crash / blue screen / restart,18,FT19,camera zoom connexus driver meeting,31,0.027580071174377226,1124
+Crash / blue screen / restart,19,FT20,launch client performance type version,28,0.02491103202846975,1124
+Crash / blue screen / restart,5,FT06,problem related resolved,28,0.02491103202846975,1124
+Crash / blue screen / restart,26,FT27,recovery key booted given login,22,0.019572953736654804,1124
+Crash / blue screen / restart,12,FT13,booting charger button press charging,21,0.018683274021352312,1124
+Crash / blue screen / restart,40,FT41,chrome browser prompt additionally proxy,21,0.018683274021352312,1124
+Crash / blue screen / restart,39,FT40,configuration change restart memory software,16,0.014234875444839857,1124
+Crash / blue screen / restart,13,FT14,outlined password connect step login,13,0.011565836298932384,1124
+Crash / blue screen / restart,33,FT34,disconnected task response voice closed,13,0.011565836298932384,1124
+Crash / blue screen / restart,25,FT26,mouse display monitor cable plugged,13,0.011565836298932384,1124
+Crash / blue screen / restart,48,FT49,positive negative opinion technician important,10,0.008896797153024912,1124
+Crash / blue screen / restart,36,FT37,connexus freezing slow stated login,10,0.008896797153024912,1124
+Crash / blue screen / restart,47,FT48,resolved,9,0.00800711743772242,1124
+Crash / blue screen / restart,44,FT45,number serial replacement computer,8,0.0071174377224199285,1124
+Crash / blue screen / restart,29,FT30,proxy profile policy login force,7,0.006227758007117438,1124
+Crash / blue screen / restart,9,FT10,increase storage disk virtual free,6,0.005338078291814947,1124
+Crash / blue screen / restart,46,FT47,customer non,5,0.004448398576512456,1124
+Crash / blue screen / restart,8,FT09,class registry control value remains,5,0.004448398576512456,1124
+Crash / blue screen / restart,22,FT23,headset microphone audio sound voice,4,0.0035587188612099642,1124
+Crash / blue screen / restart,23,FT24,preferred caller lock category password,3,0.0026690391459074734,1124
+Crash / blue screen / restart,28,FT29,printer connexus print non correct,2,0.0017793594306049821,1124
+Crash / blue screen / restart,31,FT32,outlined worked resolved perform device,2,0.0017793594306049821,1124
+Crash / blue screen / restart,38,FT39,favor hoy para,1,0.0008896797153024911,1124
+Crash / blue screen / restart,37,FT38,missing temporary fix team working,1,0.0008896797153024911,1124
+Crash / blue screen / restart,1,FT02,para local,1,0.0008896797153024911,1124
+Disk space / storage,1,FT02,para local,532,0.38273381294964026,1390
+Disk space / storage,9,FT10,increase storage disk virtual free,327,0.23525179856115108,1390
+Disk space / storage,38,FT39,favor hoy para,99,0.07122302158273382,1390
+Disk space / storage,32,FT33,para hoy favor monitor drive,81,0.05827338129496403,1390
+Disk space / storage,0,FT01,resolved,37,0.026618705035971222,1390
+Disk space / storage,21,FT22,excel license storage account correct,32,0.02302158273381295,1390
+Disk space / storage,4,FT05,module training additional service cleanup,28,0.02014388489208633,1390
+Disk space / storage,27,FT28,outlook meeting add license office,27,0.019424460431654675,1390
+Disk space / storage,11,FT12,duplicate recovery said chat confirmation,20,0.014388489208633094,1390
+Disk space / storage,3,FT04,chrome browser task ended cache,19,0.013669064748201438,1390
+Disk space / storage,5,FT06,problem related resolved,15,0.01079136690647482,1390
+Disk space / storage,2,FT03,slack browser license search access,15,0.01079136690647482,1390
+Disk space / storage,43,FT44,provided resolved,14,0.010071942446043165,1390
+Disk space / storage,10,FT11,mouse group stable sent additional,14,0.010071942446043165,1390
+Disk space / storage,19,FT20,launch client performance type version,14,0.010071942446043165,1390
+Disk space / storage,16,FT17,caller closed,14,0.010071942446043165,1390
+Disk space / storage,6,FT07,serial battery positive opinion negative,13,0.00935251798561151,1390
+Disk space / storage,48,FT49,positive negative opinion technician important,10,0.007194244604316547,1390
+Disk space / storage,7,FT08,keyboard battery boot booted class,9,0.006474820143884892,1390
+Disk space / storage,47,FT48,resolved,7,0.005035971223021582,1390
+Disk space / storage,13,FT14,outlined password connect step login,6,0.004316546762589928,1390
+Disk space / storage,15,FT16,unnecessary cleanup disk performance clean,6,0.004316546762589928,1390
+Disk space / storage,39,FT40,configuration change restart memory software,6,0.004316546762589928,1390
+Disk space / storage,36,FT37,connexus freezing slow stated login,5,0.0035971223021582736,1390
+Disk space / storage,26,FT27,recovery key booted given login,4,0.0028776978417266188,1390
+Disk space / storage,37,FT38,missing temporary fix team working,4,0.0028776978417266188,1390
+Disk space / storage,12,FT13,booting charger button press charging,4,0.0028776978417266188,1390
+Disk space / storage,33,FT34,disconnected task response voice closed,4,0.0028776978417266188,1390
+Disk space / storage,20,FT21,gladly haven charger proceed follow,3,0.002158273381294964,1390
+Disk space / storage,8,FT09,class registry control value remains,3,0.002158273381294964,1390
+Disk space / storage,17,FT18,double gone setting web open,3,0.002158273381294964,1390
+Disk space / storage,23,FT24,preferred caller lock category password,3,0.002158273381294964,1390
+Disk space / storage,46,FT47,customer non,3,0.002158273381294964,1390
+Disk space / storage,18,FT19,camera zoom connexus driver meeting,2,0.0014388489208633094,1390
+Disk space / storage,31,FT32,outlined worked resolved perform device,2,0.0014388489208633094,1390
+Disk space / storage,44,FT45,number serial replacement computer,1,0.0007194244604316547,1390
+Disk space / storage,28,FT29,printer connexus print non correct,1,0.0007194244604316547,1390
+Disk space / storage,29,FT30,proxy profile policy login force,1,0.0007194244604316547,1390
+Disk space / storage,45,FT46,making export class registry backup,1,0.0007194244604316547,1390
+Disk space / storage,41,FT42,parent closed resolved,1,0.0007194244604316547,1390
+Driver reinstall,5,FT06,problem related resolved,406,0.21769436997319036,1865
+Driver reinstall,0,FT01,resolved,186,0.0997319034852547,1865
+Driver reinstall,24,FT25,live caption learn language voice,171,0.09168900804289544,1865
+Driver reinstall,8,FT09,class registry control value remains,110,0.058981233243967826,1865
+Driver reinstall,18,FT19,camera zoom connexus driver meeting,101,0.05415549597855228,1865
+Driver reinstall,14,FT15,live caption language pack ready,92,0.04932975871313673,1865
+Driver reinstall,22,FT23,headset microphone audio sound voice,79,0.042359249329758715,1865
+Driver reinstall,41,FT42,parent closed resolved,64,0.03431635388739947,1865
+Driver reinstall,13,FT14,outlined password connect step login,61,0.032707774798927614,1865
+Driver reinstall,28,FT29,printer connexus print non correct,61,0.032707774798927614,1865
+Driver reinstall,11,FT12,duplicate recovery said chat confirmation,51,0.027345844504021447,1865
+Driver reinstall,7,FT08,keyboard battery boot booted class,43,0.023056300268096516,1865
+Driver reinstall,31,FT32,outlined worked resolved perform device,41,0.02198391420911528,1865
+Driver reinstall,16,FT17,caller closed,38,0.02037533512064343,1865
+Driver reinstall,10,FT11,mouse group stable sent additional,35,0.01876675603217158,1865
+Driver reinstall,3,FT04,chrome browser task ended cache,32,0.017158176943699734,1865
+Driver reinstall,6,FT07,serial battery positive opinion negative,30,0.0160857908847185,1865
+Driver reinstall,42,FT43,remains path stable registry temporary,27,0.014477211796246649,1865
+Driver reinstall,25,FT26,mouse display monitor cable plugged,26,0.013941018766756031,1865
+Driver reinstall,2,FT03,slack browser license search access,25,0.013404825737265416,1865
+Driver reinstall,4,FT05,module training additional service cleanup,25,0.013404825737265416,1865
+Driver reinstall,45,FT46,making export class registry backup,22,0.011796246648793566,1865
+Driver reinstall,36,FT37,connexus freezing slow stated login,18,0.0096514745308311,1865
+Driver reinstall,49,FT50,survey greatly delete appreciate feedback,17,0.009115281501340482,1865
+Driver reinstall,20,FT21,gladly haven charger proceed follow,17,0.009115281501340482,1865
+Driver reinstall,15,FT16,unnecessary cleanup disk performance clean,17,0.009115281501340482,1865
+Driver reinstall,12,FT13,booting charger button press charging,12,0.006434316353887399,1865
+Driver reinstall,37,FT38,missing temporary fix team working,10,0.005361930294906166,1865
+Driver reinstall,29,FT30,proxy profile policy login force,7,0.0037533512064343165,1865
+Driver reinstall,19,FT20,launch client performance type version,7,0.0037533512064343165,1865
+Driver reinstall,44,FT45,number serial replacement computer,5,0.002680965147453083,1865
+Driver reinstall,32,FT33,para hoy favor monitor drive,5,0.002680965147453083,1865
+Driver reinstall,47,FT48,resolved,3,0.0016085790884718498,1865
+Driver reinstall,35,FT36,optimization checker cleanup disk clean,3,0.0016085790884718498,1865
+Driver reinstall,21,FT22,excel license storage account correct,3,0.0016085790884718498,1865
+Driver reinstall,17,FT18,double gone setting web open,3,0.0016085790884718498,1865
+Driver reinstall,23,FT24,preferred caller lock category password,3,0.0016085790884718498,1865
+Driver reinstall,33,FT34,disconnected task response voice closed,2,0.0010723860589812334,1865
+Driver reinstall,43,FT44,provided resolved,2,0.0010723860589812334,1865
+Driver reinstall,27,FT28,outlook meeting add license office,1,0.0005361930294906167,1865
+Driver reinstall,30,FT31,charger faulty charging collected cable,1,0.0005361930294906167,1865
+Driver reinstall,48,FT49,positive negative opinion technician important,1,0.0005361930294906167,1865
+Driver reinstall,26,FT27,recovery key booted given login,1,0.0005361930294906167,1865
+Driver reinstall,39,FT40,configuration change restart memory software,1,0.0005361930294906167,1865
+Freezing / hanging,34,FT35,module language course reflect progress,155,0.12262658227848101,1264
+Freezing / hanging,29,FT30,proxy profile policy login force,73,0.05775316455696203,1264
+Freezing / hanging,13,FT14,outlined password connect step login,63,0.049841772151898736,1264
+Freezing / hanging,0,FT01,resolved,57,0.04509493670886076,1264
+Freezing / hanging,33,FT34,disconnected task response voice closed,56,0.04430379746835443,1264
+Freezing / hanging,11,FT12,duplicate recovery said chat confirmation,56,0.04430379746835443,1264
+Freezing / hanging,2,FT03,slack browser license search access,53,0.041930379746835444,1264
+Freezing / hanging,3,FT04,chrome browser task ended cache,52,0.04113924050632911,1264
+Freezing / hanging,5,FT06,problem related resolved,51,0.040348101265822785,1264
+Freezing / hanging,7,FT08,keyboard battery boot booted class,50,0.03955696202531646,1264
+Freezing / hanging,10,FT11,mouse group stable sent additional,50,0.03955696202531646,1264
+Freezing / hanging,20,FT21,gladly haven charger proceed follow,43,0.03401898734177215,1264
+Freezing / hanging,16,FT17,caller closed,42,0.03322784810126582,1264
+Freezing / hanging,15,FT16,unnecessary cleanup disk performance clean,41,0.03243670886075949,1264
+Freezing / hanging,4,FT05,module training additional service cleanup,40,0.03164556962025317,1264
+Freezing / hanging,9,FT10,increase storage disk virtual free,39,0.030854430379746837,1264
+Freezing / hanging,36,FT37,connexus freezing slow stated login,38,0.030063291139240507,1264
+Freezing / hanging,6,FT07,serial battery positive opinion negative,38,0.030063291139240507,1264
+Freezing / hanging,27,FT28,outlook meeting add license office,36,0.028481012658227847,1264
+Freezing / hanging,12,FT13,booting charger button press charging,36,0.028481012658227847,1264
+Freezing / hanging,17,FT18,double gone setting web open,32,0.02531645569620253,1264
+Freezing / hanging,37,FT38,missing temporary fix team working,28,0.022151898734177215,1264
+Freezing / hanging,18,FT19,camera zoom connexus driver meeting,26,0.020569620253164556,1264
+Freezing / hanging,21,FT22,excel license storage account correct,19,0.015031645569620253,1264
+Freezing / hanging,19,FT20,launch client performance type version,17,0.013449367088607595,1264
+Freezing / hanging,41,FT42,parent closed resolved,14,0.011075949367088608,1264
+Freezing / hanging,28,FT29,printer connexus print non correct,8,0.006329113924050633,1264
+Freezing / hanging,48,FT49,positive negative opinion technician important,7,0.005537974683544304,1264
+Freezing / hanging,47,FT48,resolved,6,0.004746835443037975,1264
+Freezing / hanging,23,FT24,preferred caller lock category password,5,0.003955696202531646,1264
+Freezing / hanging,39,FT40,configuration change restart memory software,5,0.003955696202531646,1264
+Freezing / hanging,8,FT09,class registry control value remains,4,0.0031645569620253164,1264
+Freezing / hanging,25,FT26,mouse display monitor cable plugged,4,0.0031645569620253164,1264
+Freezing / hanging,26,FT27,recovery key booted given login,3,0.0023734177215189874,1264
+Freezing / hanging,40,FT41,chrome browser prompt additionally proxy,3,0.0023734177215189874,1264
+Freezing / hanging,44,FT45,number serial replacement computer,3,0.0023734177215189874,1264
+Freezing / hanging,46,FT47,customer non,2,0.0015822784810126582,1264
+Freezing / hanging,22,FT23,headset microphone audio sound voice,2,0.0015822784810126582,1264
+Freezing / hanging,43,FT44,provided resolved,2,0.0015822784810126582,1264
+Freezing / hanging,30,FT31,charger faulty charging collected cable,1,0.0007911392405063291,1264
+Freezing / hanging,31,FT32,outlined worked resolved perform device,1,0.0007911392405063291,1264
+Freezing / hanging,32,FT33,para hoy favor monitor drive,1,0.0007911392405063291,1264
+Freezing / hanging,14,FT15,live caption language pack ready,1,0.0007911392405063291,1264
+Freezing / hanging,35,FT36,optimization checker cleanup disk clean,1,0.0007911392405063291,1264
+Slow / unresponsive,0,FT01,resolved,360,0.06193015654567349,5813
+Slow / unresponsive,15,FT16,unnecessary cleanup disk performance clean,349,0.06003784620677791,5813
+Slow / unresponsive,3,FT04,chrome browser task ended cache,289,0.04971615344916566,5813
+Slow / unresponsive,6,FT07,serial battery positive opinion negative,236,0.04059865817994151,5813
+Slow / unresponsive,9,FT10,increase storage disk virtual free,232,0.03991054532943403,5813
+Slow / unresponsive,28,FT29,printer connexus print non correct,227,0.039050404266299674,5813
+Slow / unresponsive,2,FT03,slack browser license search access,226,0.0388783760536728,5813
+Slow / unresponsive,10,FT11,mouse group stable sent additional,226,0.0388783760536728,5813
+Slow / unresponsive,7,FT08,keyboard battery boot booted class,220,0.037846206777911576,5813
+Slow / unresponsive,11,FT12,duplicate recovery said chat confirmation,215,0.03698606571477722,5813
+Slow / unresponsive,17,FT18,double gone setting web open,204,0.03509375537588164,5813
+Slow / unresponsive,4,FT05,module training additional service cleanup,202,0.034749698950627905,5813
+Slow / unresponsive,23,FT24,preferred caller lock category password,191,0.032857388611732326,5813
+Slow / unresponsive,22,FT23,headset microphone audio sound voice,163,0.02804059865817994,5813
+Slow / unresponsive,20,FT21,gladly haven charger proceed follow,152,0.02614828831928436,5813
+Slow / unresponsive,12,FT13,booting charger button press charging,149,0.02563220368140375,5813
+Slow / unresponsive,41,FT42,parent closed resolved,147,0.025288147256150008,5813
+Slow / unresponsive,25,FT26,mouse display monitor cable plugged,132,0.022707724066746947,5813
+Slow / unresponsive,13,FT14,outlined password connect step login,132,0.022707724066746947,5813
+Slow / unresponsive,5,FT06,problem related resolved,129,0.022191639428866334,5813
+Slow / unresponsive,18,FT19,camera zoom connexus driver meeting,128,0.022019611216239462,5813
+Slow / unresponsive,19,FT20,launch client performance type version,126,0.02167555479098572,5813
+Slow / unresponsive,21,FT22,excel license storage account correct,124,0.02133149836573198,5813
+Slow / unresponsive,37,FT38,missing temporary fix team working,110,0.018923103388955788,5813
+Slow / unresponsive,27,FT28,outlook meeting add license office,100,0.01720282126268708,5813
+Slow / unresponsive,40,FT41,chrome browser prompt additionally proxy,94,0.016170651986925855,5813
+Slow / unresponsive,39,FT40,configuration change restart memory software,87,0.01496645449853776,5813
+Slow / unresponsive,36,FT37,connexus freezing slow stated login,85,0.014622398073284018,5813
+Slow / unresponsive,16,FT17,caller closed,82,0.014106313435403407,5813
+Slow / unresponsive,32,FT33,para hoy favor monitor drive,77,0.013246172372269053,5813
+Slow / unresponsive,35,FT36,optimization checker cleanup disk clean,70,0.012041974883880957,5813
+Slow / unresponsive,43,FT44,provided resolved,67,0.011525890246000344,5813
+Slow / unresponsive,26,FT27,recovery key booted given login,64,0.011009805608119731,5813
+Slow / unresponsive,29,FT30,proxy profile policy login force,59,0.010149664544985377,5813
+Slow / unresponsive,14,FT15,live caption language pack ready,56,0.009633579907104764,5813
+Slow / unresponsive,8,FT09,class registry control value remains,55,0.009461551694477894,5813
+Slow / unresponsive,46,FT47,customer non,52,0.008945467056597283,5813
+Slow / unresponsive,44,FT45,number serial replacement computer,46,0.007913297780836057,5813
+Slow / unresponsive,24,FT25,live caption learn language voice,35,0.006020987441940478,5813
+Slow / unresponsive,47,FT48,resolved,30,0.005160846378806124,5813
+Slow / unresponsive,33,FT34,disconnected task response voice closed,26,0.004472733528298641,5813
+Slow / unresponsive,30,FT31,charger faulty charging collected cable,24,0.0041286771030449,5813
+Slow / unresponsive,48,FT49,positive negative opinion technician important,19,0.003268536039910545,5813
+Slow / unresponsive,1,FT02,para local,5,0.000860141063134354,5813
+Slow / unresponsive,31,FT32,outlined worked resolved perform device,4,0.0006881128505074832,5813
+Slow / unresponsive,38,FT39,favor hoy para,3,0.0005160846378806125,5813
+Slow / unresponsive,34,FT35,module language course reflect progress,2,0.0003440564252537416,5813
+Slow / unresponsive,49,FT50,survey greatly delete appreciate feedback,2,0.0003440564252537416,5813
+Wi-Fi,8,FT09,class registry control value remains,218,0.19854280510018216,1098
+Wi-Fi,13,FT14,outlined password connect step login,101,0.09198542805100182,1098
+Wi-Fi,5,FT06,problem related resolved,80,0.07285974499089254,1098
+Wi-Fi,29,FT30,proxy profile policy login force,58,0.052823315118397086,1098
+Wi-Fi,11,FT12,duplicate recovery said chat confirmation,58,0.052823315118397086,1098
+Wi-Fi,41,FT42,parent closed resolved,55,0.05009107468123861,1098
+Wi-Fi,16,FT17,caller closed,51,0.04644808743169399,1098
+Wi-Fi,6,FT07,serial battery positive opinion negative,46,0.04189435336976321,1098
+Wi-Fi,3,FT04,chrome browser task ended cache,46,0.04189435336976321,1098
+Wi-Fi,31,FT32,outlined worked resolved perform device,43,0.039162112932604735,1098
+Wi-Fi,20,FT21,gladly haven charger proceed follow,36,0.03278688524590164,1098
+Wi-Fi,10,FT11,mouse group stable sent additional,35,0.031876138433515486,1098
+Wi-Fi,42,FT43,remains path stable registry temporary,29,0.026411657559198543,1098
+Wi-Fi,45,FT46,making export class registry backup,29,0.026411657559198543,1098
+Wi-Fi,0,FT01,resolved,25,0.022768670309653915,1098
+Wi-Fi,32,FT33,para hoy favor monitor drive,23,0.020947176684881604,1098
+Wi-Fi,7,FT08,keyboard battery boot booted class,23,0.020947176684881604,1098
+Wi-Fi,18,FT19,camera zoom connexus driver meeting,18,0.01639344262295082,1098
+Wi-Fi,49,FT50,survey greatly delete appreciate feedback,17,0.015482695810564663,1098
+Wi-Fi,2,FT03,slack browser license search access,14,0.012750455373406194,1098
+Wi-Fi,4,FT05,module training additional service cleanup,14,0.012750455373406194,1098
+Wi-Fi,33,FT34,disconnected task response voice closed,11,0.010018214936247723,1098
+Wi-Fi,12,FT13,booting charger button press charging,10,0.009107468123861567,1098
+Wi-Fi,47,FT48,resolved,10,0.009107468123861567,1098
+Wi-Fi,23,FT24,preferred caller lock category password,9,0.00819672131147541,1098
+Wi-Fi,15,FT16,unnecessary cleanup disk performance clean,9,0.00819672131147541,1098
+Wi-Fi,25,FT26,mouse display monitor cable plugged,6,0.00546448087431694,1098
+Wi-Fi,19,FT20,launch client performance type version,6,0.00546448087431694,1098
+Wi-Fi,44,FT45,number serial replacement computer,5,0.004553734061930784,1098
+Wi-Fi,22,FT23,headset microphone audio sound voice,4,0.0036429872495446266,1098
+Wi-Fi,46,FT47,customer non,2,0.0018214936247723133,1098
+Wi-Fi,17,FT18,double gone setting web open,2,0.0018214936247723133,1098
+Wi-Fi,48,FT49,positive negative opinion technician important,2,0.0018214936247723133,1098
+Wi-Fi,27,FT28,outlook meeting add license office,1,0.0009107468123861566,1098
+Wi-Fi,21,FT22,excel license storage account correct,1,0.0009107468123861566,1098
+Wi-Fi,38,FT39,favor hoy para,1,0.0009107468123861566,1098

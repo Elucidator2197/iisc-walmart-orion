@@ -1,0 +1,10 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,17241,exact,,,5,15,15,True,False,,hidden_id,"<id: 17,241 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-08-18 00:00:00 ; 2026-08-12 00:00:00 ; 2026-10-10 00:00:00 ; 2026-10-03 00:00:00 ; 2026-09-23 00:00:00
+check_type,VARCHAR,0.012496,0.000000,0.012496,3,exact,,,18,20,24,False,False,,top_values,"Hard Disk SMART Failures (1,389,047) ; Hard Disk Bad Blocks (1,389,046) ; Hard Disk Failures (1,389,046)"
+status,VARCHAR,0.000095,0.000000,0.000095,29,exact,,,6,10,245,False,False,,top_values,"Compliant  (3,809,510) ; Error  (359,698) ; Non-Compliant  (30,851) ; Not-Applicable  (17,260) ; TSE-Error: Sensor evaluation timed out (1,672)"
+status_message,VARCHAR,0.012589,0.000497,0.013086,14,exact,,,0,28,36,False,True,,length_only,<text/list: length min 0 / median 28 / max 36>
+additional_data,VARCHAR,0.000095,0.089831,0.089926,309,exact,,,0,22,185,False,False,,hidden_hicard,<string: 309 distinct>
+computer_id,VARCHAR,0.997132,0.000000,0.997132,108,exact,,,10,10,10,True,False,,hidden_id,<id: 108 distinct>
+dataproc_processed_ts,VARCHAR,0.997132,0.000000,0.997132,49,exact,,,32,32,32,False,False,str,sample,2026-09-04 13:02:13.750189+00:00 ; 2026-08-02 13:01:10.588925+00:00 ; 2026-08-19 13:08:48.400867+00:00 ; 2026-08-31 13:04:35.414194+00:00 ; 2026-08-25 13:04:30.395498+00:00
+tanium_collected_ts,VARCHAR,0.997132,0.000000,0.997132,49,exact,,,25,25,25,False,False,str,sample,2026-09-04 12:00:30+00:00 ; 2026-08-02 11:15:56+00:00 ; 2026-08-19 12:10:42+00:00 ; 2026-08-31 12:00:27+00:00 ; 2026-08-25 12:00:54+00:00

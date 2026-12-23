@@ -1,0 +1,49 @@
+setup,budget,family,issue_named,alerts,tickets_caught,hours_caught,tickets_caught_per_1000_alerts
+triggers alone (20% of the budget),1,cpu_kernel,Freezing / hanging,172,0,0.0,0.0
+triggers alone (20% of the budget),1,memory,Slow / unresponsive,146,0,0.0,0.0
+triggers alone (20% of the budget),1,disk_space,Disk space / storage,389,0,0.0,0.0
+triggers alone (20% of the budget),1,disk_health,Disk space / storage,668,0,0.0,0.0
+triggers alone (20% of the budget),1,restarts_uptime,Crash / blue screen / restart,179,0,0.0,0.0
+triggers alone (20% of the budget),1,app_crash_perf,Disk space / storage,109,0,0.0,0.0
+triggers alone (20% of the budget),1,orion_winlog,Crash / blue screen / restart,205,0,0.0,0.0
+triggers alone (20% of the budget),1,battery,Battery / charger,144,0,0.0,0.0
+triggers alone (20% of the budget),1,network,Wi-Fi,188,0,0.0,0.0
+triggers alone (20% of the budget),1,drivers,Driver reinstall,252,0,0.0,0.0
+triggers alone (20% of the budget),1,gpu,Disk space / storage,167,0,0.0,0.0
+triggers alone (20% of the budget),1,top_processes,Disk space / storage,273,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,cpu_kernel,Freezing / hanging,174,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,memory,Slow / unresponsive,146,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,disk_space,Disk space / storage,389,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,disk_health,Disk space / storage,668,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,restarts_uptime,Crash / blue screen / restart,179,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,app_crash_perf,Disk space / storage,109,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,orion_winlog,Crash / blue screen / restart,205,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,battery,Battery / charger,143,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,network,Wi-Fi,188,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,drivers,Driver reinstall,252,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,gpu,Disk space / storage,165,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),1,top_processes,Disk space / storage,274,0,0.0,0.0
+triggers alone (20% of the budget),5,cpu_kernel,Freezing / hanging,1207,0,0.0,0.0
+triggers alone (20% of the budget),5,memory,Slow / unresponsive,909,0,0.0,0.0
+triggers alone (20% of the budget),5,disk_space,Disk space / storage,1805,0,0.0,0.0
+triggers alone (20% of the budget),5,disk_health,Disk space / storage,2581,0,0.0,0.0
+triggers alone (20% of the budget),5,restarts_uptime,Crash / blue screen / restart,404,0,0.0,0.0
+triggers alone (20% of the budget),5,app_crash_perf,Disk space / storage,675,0,0.0,0.0
+triggers alone (20% of the budget),5,orion_winlog,Crash / blue screen / restart,1132,0,0.0,0.0
+triggers alone (20% of the budget),5,battery,Battery / charger,820,0,0.0,0.0
+triggers alone (20% of the budget),5,network,Wi-Fi,1000,0,0.0,0.0
+triggers alone (20% of the budget),5,drivers,Driver reinstall,1252,2,0.21638888888888888,1.5974440894568689
+triggers alone (20% of the budget),5,gpu,Disk space / storage,991,0,0.0,0.0
+triggers alone (20% of the budget),5,top_processes,Disk space / storage,1684,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,cpu_kernel,Freezing / hanging,1208,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,memory,Slow / unresponsive,922,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,disk_space,Disk space / storage,1809,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,disk_health,Disk space / storage,2596,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,restarts_uptime,Crash / blue screen / restart,386,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,app_crash_perf,Disk space / storage,672,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,orion_winlog,Crash / blue screen / restart,1152,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,battery,Battery / charger,781,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,network,Wi-Fi,999,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,drivers,Driver reinstall,1215,2,0.21638888888888888,1.646090534979424
+F3 list (80%) + daily triggers (20%),5,gpu,Disk space / storage,985,0,0.0,0.0
+F3 list (80%) + daily triggers (20%),5,top_processes,Disk space / storage,1698,0,0.0,0.0

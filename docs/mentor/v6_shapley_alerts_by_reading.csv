@@ -1,0 +1,16 @@
+reading (column of shap_alerts.parquet),mean absolute Shapley value over the 50 alerts of 21 Oct
+disk_pct,0.0648
+disk_free,0.05875
+perf_score,0.04859
+uptime,0.03821
+cpu_util,0.02413
+event_total,0.01911
+event_netlat,0.0178
+cpu_queue,0.01728
+mem_util,0.017
+cpu_kernel,0.01429
+event_netoutage,0.01194
+crash_count,0.01039
+event_appcrash,0.00823
+event_mem,0.00477
+mem_pressure,0.00015

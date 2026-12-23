@@ -1,0 +1,18 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,420305,exact,,,15,15,15,True,False,,hidden_id,"<id: 420,305 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,420305,exact,,,1,15,52,True,False,,hidden_id,"<id: 420,305 distinct>"
+case_variants,BIGINT,0.000000,0.000000,0.000000,2,exact,1,2,,,,False,False,,sample,1 ; 2
+ambiguous,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=10 ; false=420,295"
+serials,VARCHAR[],0.000000,0.000000,0.000000,369807,exact,,,0,1,686,True,False,,hidden_id,"<id: 369,807 distinct>"
+first_day,VARCHAR,0.000000,0.000000,0.000000,237,exact,,,10,10,10,False,False,str,sample,2026-07-27 ; 2026-09-09 ; 2026-02-01 ; 2026-08-18 ; 2026-08-05
+last_day,VARCHAR,0.000000,0.000000,0.000000,239,exact,,,10,10,10,False,False,str,sample,2026-09-27 ; 2026-03-06 ; 2026-08-30 ; 2026-08-31 ; 2026-09-12
+is_virtual,VARCHAR,0.000000,0.110546,0.110546,11,exact,,,0,2,120,False,False,,top_values,"No (344,329) ;  (46,463) ; Yes (29,380) ; TSE-Error: Sensor evaluation timed out (55) ; [no results] (41)"
+model,VARCHAR,0.000000,0.107417,0.107417,583,exact,,,0,13,135,False,False,,hidden_hicard,<string: 583 distinct>
+manufacturer,VARCHAR,0.000000,0.107374,0.107374,28,exact,,,0,9,105,False,False,,top_values,"Dell Inc. (210,491) ; HP (65,496) ;  (45,130) ; Apple (39,983) ; LENOVO (28,457)"
+chassis_type,VARCHAR,0.000000,0.000076,0.000076,88,exact,,,0,7,120,False,False,,sample,"Virtual ; Desktop ; Mac15,7 ; Notebook ; Mac14,10"
+operating_system,VARCHAR,0.000000,0.110446,0.110446,26,exact,,,0,21,77,False,False,,top_values,"Windows 11 Enterprise (291,973) ;  (46,421) ; macOS (39,914) ; Windows 10 Enterprise (29,004) ; Windows 11 企业版 (8,594)"
+names_for_short_host,BIGINT,0.000000,0.000000,0.000000,1,exact,1,1,,,,False,False,,sample,1
+exclusion,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,2,2,52,False,False,,top_values,"in (303,299) ; retired (46,421) ; Mac (39,996) ; virtual machine (29,380) ; chassis type not among store PCs (1,086)"
+in_population,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=349,720 ; false=70,585"
+country,VARCHAR,0.107353,0.840775,0.948128,14,exact,,,0,0,9,False,False,,top_values," (353,382) ; US (19,398) ; IN (1,901) ; CL (263) ; MX (69)"
+device_role_type,VARCHAR,0.107353,0.133061,0.240414,8,exact,,,0,8,12,False,False,,top_values,"Standard (225,465) ; Kiosk (91,538) ;  (55,926) ; Vendor (2,077) ; Kiosk1809 (139)"

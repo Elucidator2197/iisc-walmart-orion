@@ -1,0 +1,7 @@
+what,n
+tickets of the 8 issues opened Sat 1 .. Sun 2 Aug (ISO week 31),28.0
+"tickets of the 8 issues opened Mon 3 .. Fri 7 Aug (ISO week 32 = first validation week by the calendar), inside the label window of the last training Saturday (W31)",389.0
+W31 training rows with label 1 (cases),282.0
+of them positive only because of a ticket opened 3-7 Aug,255.0
+W31 training rows in all,5922.0
+weighted share of W31 rows whose label comes only from 3-7 Aug tickets,0.000917493910359046

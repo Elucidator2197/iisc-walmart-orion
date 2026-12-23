@@ -1,0 +1,4 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,355726,exact,,,1,15,52,True,False,,hidden_id,"<id: 355,726 distinct>"
+date,VARCHAR,0.000000,0.000000,0.000000,86,exact,,,10,10,10,False,False,str,sample,2026-10-15 ; 2026-10-01 ; 2026-09-20 ; 2026-08-21 ; 2026-09-07
+changed_names,VARCHAR,0.000000,0.000000,0.000000,1384946,exact (64-bit hash),,,2,48,16855,False,True,,length_only,<text/list: length min 2 / median 48 / max 16855>

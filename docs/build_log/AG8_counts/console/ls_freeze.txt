@@ -1,0 +1,129 @@
+src/ew/cases:
+__init__.py
+__pycache__
+addons.py
+compare.py
+features.py
+folds.py
+frame.py
+labels.py
+link.py
+locked.py
+provider.py
+reproduce.py
+
+src/ew/freeze:
+__init__.py
+__pycache__
+calibrate.py
+command.py
+detector_fit.py
+g6.py
+locked_command.py
+locked_metrics.py
+locked_rows.py
+locked_text.py
+manifest.py
+model_a.py
+model_ab.py
+model_b.py
+training_rows.py
+winners.py
+
+src/ew/serving:
+__init__.py
+__pycache__
+api.py
+frozen.py
+pipeline.py
+predict.py
+version.py
+
+tests/fixtures:
+__init__.py
+__pycache__
+locked_root.py
+raw.py
+smoke_root.py
+store.py
+tables.py
+
+tests/gates:
+__init__.py
+__pycache__
+test_g1_data.py
+test_g2_cases.py
+test_g3_reproduction.py
+test_g4_predictor.py
+test_g5_detectors.py
+test_g6_ticket_side.py
+test_g7_smoke_chain.py
+test_gate_g5.py
+test_gate_g6_freeze.py
+
+tests/unit:
+__init__.py
+__pycache__
+test_cases_addons.py
+test_cases_features.py
+test_cases_frame.py
+test_cases_labels.py
+test_cases_link.py
+test_cli.py
+test_config.py
+test_contest_rules.py
+test_contest_store.py
+test_core_ag2.py
+test_core_utils.py
+test_counts_sensitivity.py
+test_data_build.py
+test_data_gate.py
+test_detector_contests.py
+test_detector_scores.py
+test_detectors_log_fusion.py
+test_detectors_metric.py
+test_disk.py
+test_evaluation.py
+test_explain.py
+test_freeze_g6.py
+test_freeze_modules.py
+test_hashing.py
+test_import.py
+test_index_library.py
+test_kg.py
+test_layout.py
+test_locked_reading.py
+test_locked_rows.py
+test_log_availability.py
+test_moves.py
+test_no_availability_features.py
+test_orchestrate.py
+test_paths.py
+test_predictor_contests.py
+test_predictor_families.py
+test_predictor_post.py
+test_real_folders_refused.py
+test_results_guard.py
+test_row_hashes.py
+test_score_locked.py
+test_serving.py
+test_snapshot.py
+test_ticket_side.py
+test_variants.py
+       3 src/ew/freeze/__init__.py
+      54 src/ew/freeze/calibrate.py
+     136 src/ew/freeze/command.py
+      76 src/ew/freeze/detector_fit.py
+     126 src/ew/freeze/g6.py
+     186 src/ew/freeze/locked_command.py
+      53 src/ew/freeze/locked_metrics.py
+      97 src/ew/freeze/locked_rows.py
+      72 src/ew/freeze/locked_text.py
+     108 src/ew/freeze/manifest.py
+      32 src/ew/freeze/model_a.py
+      29 src/ew/freeze/model_ab.py
+      56 src/ew/freeze/model_b.py
+      37 src/ew/freeze/training_rows.py
+     127 src/ew/freeze/winners.py
+     178 src/ew/cases/locked.py
+    1370 total

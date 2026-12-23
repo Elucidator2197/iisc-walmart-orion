@@ -1,0 +1,160 @@
+{
+ "id": "archive__demo__data__monthly_pull.jsonl",
+ "rows": 2000,
+ "profiled_rows": 2000,
+ "sample": null,
+ "ncols": 16,
+ "primary_date": "opened_at",
+ "pc_cols": [
+  "cmdb_ci",
+  "u_serial_number"
+ ],
+ "ticket_cols": [
+  "number",
+  "parent_incident"
+ ],
+ "other_id_cols": [
+  "resolved_at",
+  "closed_at"
+ ],
+ "date_summary": {
+  "opened_at": {
+   "first": "2026-08-12 00:46:10",
+   "last": "2026-09-16 23:19:29",
+   "weeks_total": 6,
+   "weeks_with_rows": 6,
+   "missing_weeks": [],
+   "rows_parsed": 2000,
+   "rows_nonnull": 2000,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 169,
+   "median_rows_week": 376,
+   "max_rows_week": 423,
+   "kind": "date",
+   "is_primary": true
+  },
+  "closed_at": {
+   "first": "2026-08-13 06:43:24",
+   "last": "2026-09-18 22:48:55",
+   "weeks_total": 6,
+   "weeks_with_rows": 6,
+   "missing_weeks": [],
+   "rows_parsed": 1887,
+   "rows_nonnull": 2000,
+   "unparsed": 0,
+   "blank_strings": 113,
+   "min_rows_week": 90,
+   "median_rows_week": 364,
+   "max_rows_week": 463,
+   "kind": "str",
+   "is_primary": false
+  },
+  "resolved_at": {
+   "first": "2026-08-12 06:43:24",
+   "last": "2026-09-17 22:48:55",
+   "weeks_total": 6,
+   "weeks_with_rows": 6,
+   "missing_weeks": [],
+   "rows_parsed": 1887,
+   "rows_nonnull": 2000,
+   "unparsed": 0,
+   "blank_strings": 113,
+   "min_rows_week": 134,
+   "median_rows_week": 367,
+   "max_rows_week": 456,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `number` (distinct = rows = 2,000, no nulls)",
+ "key_tests": [
+  {
+   "key": "number",
+   "rows_tested": 2000,
+   "distinct": 2000,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "snow_incidents_week_34",
+   "rows": 423,
+   "files": 1,
+   "first": "2026-08-17 01:15:16",
+   "last": "2026-08-23 23:39:53",
+   "distinct_pc": 370
+  },
+  {
+   "pull": "snow_incidents_week_35",
+   "rows": 386,
+   "files": 1,
+   "first": "2026-08-24 00:59:06",
+   "last": "2026-08-30 23:51:07",
+   "distinct_pc": 336
+  },
+  {
+   "pull": "snow_incidents_week_36",
+   "rows": 376,
+   "files": 1,
+   "first": "2026-08-31 00:09:46",
+   "last": "2026-09-06 23:21:17",
+   "distinct_pc": 326
+  },
+  {
+   "pull": "snow_incidents_week_37",
+   "rows": 372,
+   "files": 1,
+   "first": "2026-09-07 01:05:36",
+   "last": "2026-09-13 23:30:54",
+   "distinct_pc": 319
+  },
+  {
+   "pull": "snow_incidents_week_33",
+   "rows": 274,
+   "files": 1,
+   "first": "2026-08-12 00:46:10",
+   "last": "2026-08-16 23:28:48",
+   "distinct_pc": 245
+  },
+  {
+   "pull": "snow_incidents_week_38",
+   "rows": 169,
+   "files": 1,
+   "first": "2026-09-14 00:03:49",
+   "last": "2026-09-16 23:19:29",
+   "distinct_pc": 159
+  }
+ ],
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`resolved_at`: 5.7% blank strings (not null)",
+  "`closed_at`: 5.7% blank strings (not null)",
+  "`close_code`: 5.7% blank strings (not null)",
+  "`u_serial_number`: 67.0% blank strings (not null)",
+  "`parent_incident`: 61.7% blank strings (not null)",
+  "`problem_id`: constant column (one distinct value, 0.0% null)",
+  "`problem_id`: 100.0% blank strings (not null)",
+  "`close_notes`: 5.7% blank strings (not null)"
+ ],
+ "notes": [
+  "source was loaded once into a temporary table (free-text columns excluded and replaced by one row hash) so that all statistics run on the full data without re-parsing the files; text columns are summarised in their own single scan"
+ ],
+ "id_stored": [
+  "number",
+  "resolved_at",
+  "closed_at",
+  "u_serial_number",
+  "cmdb_ci",
+  "parent_incident"
+ ],
+ "seconds": 0.7
+}

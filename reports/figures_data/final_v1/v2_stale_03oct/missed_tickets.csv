@@ -1,0 +1,11 @@
+method,pct_pcs_alerted,stage,tickets,pct_of_all_tickets,hours,pct_of_all_hours,tickets_without_resolved_time
+direct,1.0,1 all tickets of the 8 issues (day 1-7 after the Saturday),356,100.0,15091.955,100.0,25
+direct,1.0,2 scorable: the PC was scored that Saturday (the base),269,75.56179775280899,13557.835833333334,89.83485461845953,16
+direct,1.0,3 the PC is on the list,60,16.853932584269664,1380.6911111111115,9.148523906353494,0
+direct,1.0,4 predicted: on the list and the issue is in the PC's top 3,57,16.01123595505618,871.0788888888889,5.7718094765647585,0
+direct,1.0,"5 of those, the issue is the first choice",53,14.887640449438202,867.8611111111112,5.750488330445666,0
+direct,5.0,1 all tickets of the 8 issues (day 1-7 after the Saturday),356,100.0,15091.955,100.0,25
+direct,5.0,2 scorable: the PC was scored that Saturday (the base),269,75.56179775280899,13557.835833333334,89.83485461845953,16
+direct,5.0,3 the PC is on the list,112,31.46067415730337,3565.1980555555556,23.6231691358446,2
+direct,5.0,4 predicted: on the list and the issue is in the PC's top 3,101,28.370786516853933,2715.839166666666,17.995277395583717,2
+direct,5.0,"5 of those, the issue is the first choice",90,25.280898876404493,2542.3299999999995,16.845597538556135,1

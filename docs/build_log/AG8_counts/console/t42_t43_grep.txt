@@ -1,0 +1,14 @@
+_archive/old_root/THESIS_GAPS.md:118:| T42 | Figure generation | High | T15–T36 |
+_archive/old_root/THESIS_GAPS.md:119:| T43 | Table generation | High | T15–T36 |
+_archive/old_root/THESIS_GAPS.md:120:| T44 | `run_thesis.py` single entry point | Critical | T42, T43 |
+_archive/old_root/THESIS_GAPS.md:320:- **Done when:** `outputs/thesis/results/capacity.csv` exists and the figure is generated (T42).
+_archive/old_root/THESIS_GAPS.md:557:### T42 Figure generation
+_archive/old_root/THESIS_GAPS.md:578:### T43 Table generation
+_archive/old_root/THESIS_GAPS.md:596:- **Build:** runs T15–T36 analyses, then T42–T43, in order. Writes
+_archive/old_root/THESIS_STATUS.md:33:| T18 | Capacity curve | Done, gaps | `results/capacity.csv` (sample + fleet, CIs) | Figure waits for T42. |
+_archive/old_root/THESIS_STATUS.md:41:| T26 | Learning curve | Done, gaps | `reports.learning_curve()`, `results/learning_curve.csv` (+ `_runs.csv`, `.md`), full model and telemetry only | Subsets mix both training weeks, so this shows "less data", not "fewer weeks". Figure waits for T42. |
+_archive/old_root/THESIS_STATUS.md:50:| T35 | Knowledge-graph evaluation | Done, gaps | `orion_ew/kg_eval.py`, `results/kg.md` (schema as a mermaid diagram, node / edge tables, pattern strength, coverage, replication), `kg_nodes.csv`, `kg_edges.csv`, `kg_replication.csv` | Added a replication test the plan did not ask for: production patterns are mined on all weeks including W37, so they were re-mined on W35+W36 and re-measured on W37. Schema figure (PNG/PDF) waits for T42. |
+_archive/old_root/THESIS_STATUS.md:57:| T42 | Figures | Deferred | — | 15 figures. Deferred: product first, thesis output later. |
+_archive/old_root/THESIS_STATUS.md:58:| T43 | Tables | Deferred | — | 12 tables. Deferred. |
+_archive/old_root/THESIS_STATUS.md:203:| 2026-10-09 | — | Thesis outputs (T42-T47) deferred; focus switched to product improvements (section 6). |
+     665 _archive/old_root/THESIS_GAPS.md

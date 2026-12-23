@@ -1,0 +1,106 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+number,VARCHAR,0.000000,0.000000,0.000000,16728,exact,,,11,11,11,True,False,,hidden_id,"<id: 16,728 distinct>"
+state,VARCHAR,0.000000,0.000000,0.000000,6,exact,,,6,6,16,False,False,,top_values,"Closed (15,164) ; Assigned (736) ; Canceled (640) ; Resolved (87) ; Work in Progress (68)"
+contact_type,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,4,11,12,False,False,,hidden_id,<id: 7 distinct>
+impact,VARCHAR,0.000000,0.000000,0.000000,4,exact,,,9,12,15,False,False,,top_values,"3 - Moderate (6,829) ; 4 - Minor (5,556) ; 2 - Significant (3,679) ; 1 - Extensive (664)"
+urgency,VARCHAR,0.000000,0.000000,0.000000,4,exact,,,7,8,12,False,False,,top_values,"3 - Medium (6,453) ; 4 - Low (5,652) ; 2 - High (3,837) ; 1 - Critical (786)"
+priority,VARCHAR,0.000000,0.000000,0.000000,5,exact,,,7,10,12,False,False,,top_values,"5 - Very Low (5,717) ; 4 - Low (4,697) ; 3 - Medium (4,680) ; 2 - High (1,089) ; 1 - Critical (545)"
+caller_id,VARCHAR,0.000000,0.000000,0.000000,8489,exact,,,4,14,38,True,False,,hidden_id,"<id: 8,489 distinct>"
+u_on_behalf_of,VARCHAR,0.000000,0.794177,0.794177,2591,exact,,,0,0,37,True,False,,hidden_id,"<id: 2,591 distinct>"
+assignment_group,VARCHAR,0.000000,0.000000,0.000000,983,exact,,,3,21,63,False,False,,hidden_hicard,<string: 983 distinct>
+assigned_to,VARCHAR,0.000000,0.367527,0.367527,2004,exact,,,0,24,60,True,False,,hidden_id,"<id: 2,004 distinct>"
+category,VARCHAR,0.000299,0.000000,0.000299,23,exact,,,3,11,18,False,False,,top_values,"Application (7,596) ; Hardware (3,567) ; Monitoring (3,012) ; Access (844) ; AV / Conf room (373)"
+subcategory,VARCHAR,0.360055,0.000000,0.360055,95,exact,,,2,6,28,False,False,,sample,Error/Failure ; Backup failure ; Component Failure ; Alert ; Data
+cmdb_ci,VARCHAR,0.000000,0.601985,0.601985,3215,exact,,,0,0,138,True,False,,hidden_id,"<id: 3,215 distinct>"
+u_ci_class_name,VARCHAR,0.000897,0.000000,0.000897,94,exact,,,3,20,36,True,False,,hidden_id,<id: 94 distinct>
+affected_application,VARCHAR,0.000000,0.684302,0.684302,506,exact,,,0,0,80,False,False,,hidden_hicard,<string: 506 distinct>
+sys_updated_by,VARCHAR,0.000000,0.000000,0.000000,1551,exact,,,4,6,37,True,False,,hidden_id,"<id: 1,551 distinct>"
+sys_updated_on,TIMESTAMP,0.000000,0.000000,0.000000,16286,exact,2026-08-26 00:00:15,2026-10-23 21:37:16,,,,False,False,date,sample,2026-09-03 16:04:41 ; 2026-09-03 22:31:05 ; 2026-09-04 19:33:57 ; 2026-09-03 12:49:34 ; 2026-09-07 16:35:44
+sys_created_by,VARCHAR,0.000000,0.000000,0.000000,3028,exact,,,4,7,31,True,False,,hidden_id,"<id: 3,028 distinct>"
+sys_created_on,TIMESTAMP,0.000000,0.000000,0.000000,14133,exact,2026-08-26 00:00:00,2026-08-26 23:59:55,,,,False,False,date,sample,2026-08-26 21:01:31 ; 2026-08-26 21:00:04 ; 2026-08-26 21:54:06 ; 2026-08-26 22:02:55 ; 2026-08-26 20:59:56
+opened_by,VARCHAR,0.000000,0.218735,0.218735,3028,exact,,,0,7,31,True,False,,hidden_id,"<id: 3,028 distinct>"
+u_knowledge_id,VARCHAR,0.000000,0.254125,0.254125,2200,exact,,,0,14,16,True,False,,hidden_id,"<id: 2,200 distinct>"
+u_major_incident,VARCHAR,0.000000,1.000000,1.000000,1,exact,,,0,0,0,True,False,,hidden_id,<id: 1 distinct>
+u_department_id,VARCHAR,0.000000,0.164096,0.164096,5595,exact,,,0,7,10,True,False,,hidden_id,"<id: 5,595 distinct>"
+u_department_street,VARCHAR,0.000000,0.170732,0.170732,5304,exact,,,0,18,137,True,False,,hidden_id,"<id: 5,304 distinct>"
+u_department_state,VARCHAR,0.000000,0.170732,0.170732,186,exact,,,0,2,3,False,False,,sample,FL ; ON ; MEX ; WV ; CMX
+u_department_zip,VARCHAR,0.000000,0.170732,0.170732,4786,exact,,,0,10,10,True,False,,hidden_id,"<id: 4,786 distinct>"
+u_department_city,VARCHAR,0.000000,0.170732,0.170732,2792,exact,,,0,8,31,True,False,,hidden_id,"<id: 2,792 distinct>"
+u_department_contact,VARCHAR,0.000000,0.351925,0.351925,3891,exact,,,0,12,50,True,False,,hidden_id,"<id: 3,891 distinct>"
+u_department_phone,VARCHAR,0.000000,0.170732,0.170732,4421,exact,,,0,10,14,True,False,,hidden_id,"<id: 4,421 distinct>"
+u_serial_number,VARCHAR,0.000000,0.744201,0.744201,3007,exact,,,0,0,100,True,False,,hidden_id,"<id: 3,007 distinct>"
+rfc,VARCHAR,0.000000,0.999582,0.999582,7,exact,,,0,0,10,True,False,,hidden_id,<id: 7 distinct>
+caused_by,VARCHAR,0.000000,0.996593,0.996593,12,exact,,,0,0,10,True,False,,hidden_id,<id: 12 distinct>
+parent_incident,VARCHAR,0.000000,0.985175,0.985175,67,exact,,,0,0,11,True,False,,hidden_id,<id: 67 distinct>
+problem_id,VARCHAR,0.000000,0.919955,0.919955,349,exact,,,0,0,10,False,False,,hidden_hicard,<string: 349 distinct>
+record_url,VARCHAR,0.000000,0.000000,0.000000,16728,exact (64-bit hash),,,146,146,146,False,True,,length_only,<text/list: length min 146 / median 146 / max 146>
+correlation_id,VARCHAR,0.000000,0.598278,0.598278,6721,exact,,,0,0,38,True,False,,hidden_id,"<id: 6,721 distinct>"
+u_issue_start,VARCHAR,0.000000,0.795253,0.795253,1034,exact,,,0,0,19,False,False,str,sample, ; 2026-08-26 05:00:00 ; 2026-08-26 22:00:44 ; 2026-08-26 21:58:18 ; 2026-08-26 21:22:35
+u_mitigation_time,VARCHAR,0.000000,0.996174,0.996174,65,exact,,,0,0,19,False,False,str,sample, ; 2026-08-26 13:00:00 ; 2026-08-27 06:40:11 ; 2026-08-27 01:54:00 ; 2026-08-26 21:00:00
+opened_at,TIMESTAMP,0.000000,0.000000,0.000000,14120,exact,2026-08-25 18:07:13,2026-08-26 23:59:55,,,,False,False,date,sample,2026-08-26 21:00:59 ; 2026-08-26 20:58:09 ; 2026-08-26 21:54:06 ; 2026-08-26 22:02:54 ; 2026-08-26 20:59:56
+major_incident_state,VARCHAR,0.999821,0.000000,0.999821,2,exact,,,8,8,8,True,False,,hidden_id,<id: 2 distinct>
+business_impact,VARCHAR,0.000000,0.998446,0.998446,18,exact,,,0,0,428,False,True,,length_only,<text/list: length min 0 / median 0 / max 428>
+business_service,VARCHAR,0.000000,0.999821,0.999821,2,exact,,,0,0,3,False,False,,top_values," (16,725) ; All (3)"
+close_code,VARCHAR,0.052666,0.000000,0.052666,13,exact,,,6,11,31,False,False,,top_values,"Solved (5,689) ; Integration (5,449) ; Solved Remotely (Permanently) (2,591) ; Solved Remotely (1,312) ; Closed/Resolved by Caller (555)"
+closed_at,VARCHAR,0.000000,0.055177,0.055177,15393,exact,,,0,19,19,True,False,str,hidden_id,"<id: 15,393 distinct>"
+closed_by,VARCHAR,0.000000,0.101148,0.101148,2676,exact,,,0,32,65,True,False,,hidden_id,"<id: 2,676 distinct>"
+cmdb_ci_business_app,VARCHAR,0.000000,1.000000,1.000000,1,exact,,,0,0,0,True,False,,hidden_id,<id: 1 distinct>
+company,VARCHAR,0.000000,0.885760,0.885760,233,exact,,,0,0,39,False,False,,hidden_hicard,<string: 233 distinct>
+hold_reason,VARCHAR,0.000000,0.998027,0.998027,4,exact,,,0,0,18,False,False,,top_values," (16,695) ; Awaiting Problem (26) ; Awaiting Vendor (4) ; Awaiting User Info (3)"
+promoted_by,VARCHAR,0.000000,0.999821,0.999821,3,exact,,,0,0,42,True,False,,hidden_id,<id: 3 distinct>
+promoted_on,VARCHAR,0.000000,0.999821,0.999821,4,exact,,,0,0,19,False,False,str,top_values," (16,725) ; 2026-08-26 17:11:39 (1) ; 2026-08-26 20:56:57 (1) ; 2026-08-26 21:07:50 (1)"
+proposed_by,VARCHAR,0.000000,0.999940,0.999940,2,exact,,,0,0,32,True,False,,hidden_id,<id: 2 distinct>
+proposed_on,VARCHAR,0.000000,0.999821,0.999821,4,exact,,,0,0,19,False,False,str,top_values," (16,725) ; 2026-08-26 17:11:39 (1) ; 2026-08-26 20:56:57 (1) ; 2026-08-26 21:07:50 (1)"
+reopened_by,VARCHAR,0.000000,0.975191,0.975191,273,exact,,,0,0,65,True,False,,hidden_id,<id: 273 distinct>
+reopened_time,VARCHAR,0.000000,0.974773,0.974773,421,exact,,,0,0,19,False,False,str,sample, ; 2026-08-28 15:18:59 ; 2026-08-29 12:36:42 ; 2026-08-30 11:27:52 ; 2026-08-27 14:52:32
+resolved_at,VARCHAR,0.000000,0.091045,0.091045,14259,exact,,,0,19,19,True,False,str,hidden_id,"<id: 14,259 distinct>"
+resolved_by,VARCHAR,0.000000,0.254364,0.254364,2191,exact,,,0,30,65,True,False,,hidden_id,"<id: 2,191 distinct>"
+u_create_kb_article,VARCHAR,0.000120,0.000000,0.000120,2,exact,,,2,2,3,False,False,,top_values,"No (16,724) ; Yes (2)"
+u_ext_supplier,VARCHAR,0.000000,0.990196,0.990196,18,exact,,,0,0,30,False,False,,top_values," (16,564) ; Century Link (59) ; AT&T (35) ; Comcast (21) ; Spectrum (14)"
+u_ext_supplier_rltd,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,4,5,5,False,False,,top_values,"false (16,564) ; true (164)"
+u_function_last_worked,VARCHAR,0.000000,0.992288,0.992288,125,exact,,,0,0,19,False,False,str,sample, ; 2026-08-26 22:37:38 ; 2026-08-20 13:12:39 ; 2026-08-27 06:37:11 ; 2026-08-26 22:38:38
+u_mi_manager,VARCHAR,0.000000,0.998745,0.998745,13,exact,,,0,0,38,True,False,,hidden_id,<id: 13 distinct>
+u_mi_manager_group,VARCHAR,0.000000,0.998804,0.998804,8,exact,,,0,0,37,True,False,,hidden_id,<id: 8 distinct>
+u_pending_reason,JSON,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,type_only,<nested>
+u_record_producer,VARCHAR,0.000000,0.867707,0.867707,131,exact,,,0,0,73,False,False,,hidden_hicard,<string: 131 distinct>
+u_request,VARCHAR,0.000000,0.992408,0.992408,128,exact,,,0,0,11,False,False,,hidden_hicard,<string: 128 distinct>
+u_requested_item,VARCHAR,0.000000,0.992408,0.992408,128,exact,,,0,0,12,False,False,,hidden_hicard,<string: 128 distinct>
+watch_list,VARCHAR,0.000000,0.956779,0.956779,589,exact,,,0,0,295,True,False,,hidden_id,<id: 589 distinct>
+u_reconvene_start,VARCHAR,0.000000,1.000000,1.000000,1,exact,,,0,0,0,False,False,,top_values," (16,728)"
+u_reconvene_approved,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,5,5,5,False,False,,top_values,"false (16,728)"
+u_service_restored_time,VARCHAR,0.000000,0.802965,0.802965,1319,exact,,,0,0,14,False,False,,hidden_hicard,"<string: 1,319 distinct>"
+u_time_to_engage,VARCHAR,0.000000,0.997609,0.997609,32,exact,,,0,0,13,False,False,,hidden_hicard,<string: 32 distinct>
+u_time_to_alert,VARCHAR,0.000000,0.994560,0.994560,34,exact,,,0,0,13,False,False,,hidden_hicard,<string: 34 distinct>
+u_time_to_confirm,VARCHAR,0.000000,0.999821,0.999821,2,exact,,,0,0,9,False,False,,top_values," (16,725) ; 0 Seconds (3)"
+u_time_to_mitigate,VARCHAR,0.000000,0.999701,0.999701,5,exact,,,0,0,10,False,False,,top_values," (16,723) ; 13 Minutes (2) ; 33 Minutes (1) ; 40 Minutes (1) ; 70 Minutes (1)"
+correlation_display,VARCHAR,0.000000,0.986490,0.986490,225,exact,,,0,0,22,False,False,,hidden_hicard,<string: 225 distinct>
+u_reconvene_requested,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,5,5,5,False,False,,top_values,"false (16,728)"
+u_business_sign_off_poc,VARCHAR,0.000000,1.000000,1.000000,1,exact,,,0,0,0,True,False,,hidden_id,<id: 1 distinct>
+u_major_incident_completion_time,VARCHAR,0.000000,0.999821,0.999821,4,exact,,,0,0,11,True,False,,hidden_id,<id: 4 distinct>
+u_time_to_escalate,VARCHAR,0.000000,0.999821,0.999821,4,exact,,,0,0,10,False,False,,top_values," (16,725) ; 11 Minutes (1) ; 2 Minutes (1) ; 6 Minutes (1)"
+u_opened_from,VARCHAR,0.000000,0.917205,0.917205,1379,exact,,,0,0,13,False,False,,hidden_hicard,"<string: 1,379 distinct>"
+u_corporate_impacting_incident,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,4,5,5,True,False,,hidden_id,<id: 2 distinct>
+attached_knowledge,JSON,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,type_only,<nested>
+u_confidential,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,4,5,5,False,False,,top_values,"false (16,726) ; true (2)"
+additional_assignee_list,VARCHAR,0.000000,0.981349,0.981349,209,exact,,,0,0,199,True,False,,hidden_id,<id: 209 distinct>
+group_list,VARCHAR,0.000000,1.000000,1.000000,1,exact,,,0,0,0,True,False,,hidden_id,<id: 1 distinct>
+user_input,VARCHAR,0.000000,0.999880,0.999880,2,exact,,,0,0,3,True,False,,hidden_id,<id: 2 distinct>
+u_function_impact_type,VARCHAR,0.999821,0.000000,0.999821,1,exact,,,4,4,4,False,False,,top_values,Down (3)
+sys_id,VARCHAR,0.000000,0.000000,0.000000,16728,exact,,,32,32,32,True,False,,hidden_id,"<id: 16,728 distinct>"
+short_description,VARCHAR,0.000000,0.000000,0.000000,10327,exact (64-bit hash),,,3,62,160,False,True,,length_only,<text/list: length min 3 / median 62 / max 160>
+description,VARCHAR,0.000000,0.047704,0.047704,15613,exact (64-bit hash),,,0,256,851729,False,True,,length_only,<text/list: length min 0 / median 256 / max 851729>
+close_notes,VARCHAR,0.000000,0.107126,0.107126,11021,exact (64-bit hash),,,0,53,48538,False,True,,length_only,<text/list: length min 0 / median 53 / max 48538>
+cause,VARCHAR,0.000000,0.947453,0.947453,515,exact (64-bit hash),,,0,0,5380,False,True,,length_only,<text/list: length min 0 / median 0 / max 5380>
+work_notes,VARCHAR,0.000000,0.073529,0.073529,15456,exact (64-bit hash),,,0,159,51181,False,True,,length_only,<text/list: length min 0 / median 159 / max 51181>
+comments,VARCHAR,0.000000,0.062470,0.062470,15642,exact (64-bit hash),,,0,107,34100,False,True,,length_only,<text/list: length min 0 / median 107 / max 34100>
+u_business_impact_statement,VARCHAR,0.000000,0.998505,0.998505,21,exact (64-bit hash),,,0,0,294,False,True,,length_only,<text/list: length min 0 / median 0 / max 294>
+u_callback_info,VARCHAR,0.000000,0.928025,0.928025,1081,exact (64-bit hash),,,0,0,40,False,True,,length_only,<text/list: length min 0 / median 0 / max 40>
+u_conference_info,VARCHAR,0.000000,0.999880,0.999880,3,exact (64-bit hash),,,0,0,356,False,True,,length_only,<text/list: length min 0 / median 0 / max 356>
+u_mim_notes,VARCHAR,0.000000,0.999940,0.999940,2,exact (64-bit hash),,,0,0,1431,False,True,,length_only,<text/list: length min 0 / median 0 / max 1431>
+u_possible_root_cause,VARCHAR,0.000000,1.000000,1.000000,1,exact (64-bit hash),,,0,0,0,False,True,,length_only,<text/list: length min 0 / median 0 / max 0>
+u_resolution_type,VARCHAR,0.075622,0.000000,0.075622,29,exact (64-bit hash),,,6,11,25,False,True,,length_only,<text/list: length min 6 / median 11 / max 25>
+u_time_resolution_team_assembled,VARCHAR,0.000000,0.995576,0.995576,74,exact (64-bit hash),,,0,0,19,False,True,,length_only,<text/list: length min 0 / median 0 / max 19>
+u_workaround_provided_ind,VARCHAR,0.000000,0.000000,0.000000,2,exact (64-bit hash),,,4,5,5,False,True,,length_only,<text/list: length min 4 / median 5 / max 5>
+u_workaround_provided_dtm,VARCHAR,0.000000,0.996712,0.996712,56,exact (64-bit hash),,,0,0,19,False,True,,length_only,<text/list: length min 0 / median 0 / max 19>
+u_workaround,VARCHAR,0.000000,0.996712,0.996712,51,exact (64-bit hash),,,0,0,1830,False,True,,length_only,<text/list: length min 0 / median 0 / max 1830>
+u_steps_to_replicate,VARCHAR,0.000000,0.999821,0.999821,4,exact (64-bit hash),,,0,0,83,False,True,,length_only,<text/list: length min 0 / median 0 / max 83>

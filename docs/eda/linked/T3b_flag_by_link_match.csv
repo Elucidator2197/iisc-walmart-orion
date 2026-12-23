@@ -1,0 +1,7 @@
+linked,link_match,L1,tickets
+False,none,False,3814795
+False,none,True,105076
+True,hostname,False,2
+True,hostname,True,20699
+True,serial,False,133
+True,serial,True,14212

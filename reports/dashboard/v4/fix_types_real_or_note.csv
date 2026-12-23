@@ -1,0 +1,42 @@
+code,name,decision,tickets,top_words,share_of_tickets_with_a_known_solution_class,why
+FT02,Notes in Spanish (local fixes),"note only, skipped",536,"para, local",0.0,"Spanish-language notes ('para', 'local'); no fix is described (0% of its tickets map to a solution class)"
+FT03,Application access or licence fixed,"real fix, kept",401,"chat app, browser, license, search, access",0.67,
+FT04,Stuck task ended and browser cache cleared,"real fix, kept",486,"browser, task, ended, cache",0.57,
+FT05,Service clean-up with user guidance,"real fix, kept",365,"module, training, additional, service, cleanup",0.41,
+FT06,Problem resolved (general note),"note only, skipped",620,"problem, related, resolved",0.93,"closing phrase ('problem related resolved'): says the ticket is closed, not what was done"
+FT08,"Keyboard, battery or boot checked","real fix, kept",454,"keyboard, battery, boot, booted, class",0.81,
+FT09,Device configuration setting corrected,"real fix, kept",272,"class, registry, control, value, remains",0.96,
+FT10,Storage increased or disk space freed,"real fix, kept",404,"increase, storage, disk, virtual, free",0.62,
+FT11,Mouse or peripheral fixed,"real fix, kept",380,"mouse, group, stable, sent, additional",0.49,
+FT12,Duplicate ticket or recovery confirmed over chat,"note only, skipped",434,"duplicate, recovery, said, chat, confirmation",0.46,"duplicate-ticket and chat-confirmation wording: administrative, not a fix; 46% map to a solution class"
+FT13,Power button reset or charger checked,"real fix, kept",340,"booting, charger, button, press, charging",0.8,
+FT14,Reconnected by following the sign-in steps,"real fix, kept",313,"outlined, password, connect, step, login",0.93,
+FT15,Language pack reinstalled,"real fix, kept",139,"live, caption, language, pack, ready",0.99,
+FT16,Unneeded files cleaned up,"real fix, kept",387,"unnecessary, cleanup, disk, performance, clean",0.83,
+FT18,Web setting reset,"real fix, kept",255,"double, gone, setting, web, open",0.64,
+FT19,Camera driver fixed for meetings,"real fix, kept",283,"camera, video app, internal tool, driver, meeting",0.89,
+FT20,Client app relaunched or updated,"real fix, kept",262,"launch, client, performance, type, version",0.77,
+FT21,Charger follow-up with the user,"note only, skipped",287,"gladly, haven, charger, proceed, follow",0.43,"follow-up message wording ('gladly, haven't, proceed, follow'): contact with the user, not a fix; 43% map to a solution class"
+FT22,Office app licence or storage fixed,"real fix, kept",205,"spreadsheet app, license, storage, account, correct",0.68,
+FT23,Headset or microphone fixed,"real fix, kept",240,"headset, microphone, audio, sound, voice",0.89,
+FT24,Account lock or password reset,"real fix, kept",211,"preferred, caller, lock, category, password",0.9,
+FT25,Live-caption or language feature reinstalled,"real fix, kept",193,"live, caption, learn, language, voice",0.99,
+FT26,Display or cable reconnected,"real fix, kept",178,"mouse, display, monitor, cable, plugged",0.83,
+FT27,Recovery key used to start the PC,"real fix, kept",115,"recovery, key, booted, given, login",0.67,
+FT28,Mail or meeting app licence fixed,"real fix, kept",164,"mail app, meeting, add, license, office suite",0.65,
+FT29,Printer fixed,"real fix, kept",296,"printer, internal tool, print, non, correct",0.73,
+FT30,Profile or proxy policy reset,"real fix, kept",190,"proxy, profile, policy, login, force",0.95,
+FT31,Faulty charger or cable replaced,"real fix, kept",169,"charger, faulty, charging, collected, cable",0.72,
+FT32,Device fixed and working,"note only, skipped",59,"outlined, worked, resolved, perform, device",0.2,"closing phrase ('outlined, worked, resolved, perform, device'): no action named; 20% map to a solution class"
+FT33,Notes in Spanish (monitor or drive),"note only, skipped",204,"para, hoy, favor, monitor, drive",0.11,"Spanish-language notes ('para', 'hoy', 'favor', monitor / drive); no fix is described (11% map to a solution class)"
+FT34,Unresponsive task closed,"real fix, kept",131,"disconnected, task, response, voice, closed",0.25,
+FT35,Learning-module guidance,"note only, skipped",157,"module, language, course, reflect, progress",0.22,"learning-module notes (module, language, course, progress): a training-platform message, not a fix; 22% map to a solution class"
+FT36,Disk optimisation and clean-up,"real fix, kept",72,"optimization, checker, cleanup, disk, clean",0.93,
+FT37,"Slow internal tool, signed in again","real fix, kept",130,"internal tool, freezing, slow, stated, login",0.96,
+FT38,Temporary fix by the team,"note only, skipped",126,"missing, temporary, fix, team, working",0.44,"hand-off phrase ('temporary fix, team, working'): no action named; 44% map to a solution class, spread over several"
+FT39,Notes in Spanish (short notes),"note only, skipped",103,"favor, hoy, para",0.0,"Spanish-language short notes ('favor', 'hoy', 'para'); no solution class at all"
+FT40,Configuration changed and PC restarted,"real fix, kept",103,"configuration, change, restart, memory, software",0.56,
+FT41,Browser proxy prompt fixed,"real fix, kept",112,"browser, prompt, additionally, proxy",0.84,
+FT43,Path setting fixed,"real fix, kept",29,"remains, path, stable, registry, temporary",1.0,
+FT45,PC replaced,"real fix, kept",68,"number, serial, replacement, computer",0.13,
+FT46,Settings backed up and reset,"real fix, kept",32,"making, export, class, registry, backup",1.0,

@@ -1,0 +1,11 @@
+reading,sum_mean_abs_shap,n_inputs,top_input,share_of_total
+disk errors,0.5009018608652522,5,nw_hygiene__hyg_disk_errors_last,0.11216898447804188
+event 219,0.2368509517110073,3,se__evid_219_mean,0.053038993866362
+events: slow network response,0.1799922198039002,17,nw_perfevent__pe_netlat_mean,0.04030638751167103
+disk free,0.1586629621737152,9,core__disk_free_max,0.03553004037669407
+Wi-Fi interfaces (DHCP),0.1571578775138269,4,nw_dhcp__dh_wifi_mean,0.035193000666836484
+event 1010,0.1304177844984388,3,se__evid_1010_mean,0.029204983227245983
+memory use,0.1108279199793531,9,core__mem_util_min,0.0248181454435481
+uptime,0.1050836138940738,9,core__uptime_mean,0.0235317996930975
+disk used,0.0997508232511011,9,core__disk_pct_max,0.022337606264023445
+event categories reported,0.09966892030794461,5,nw_perfevent__pe_rows_ndays,0.02231926540590853

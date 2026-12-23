@@ -1,0 +1,11 @@
+contest,stored,counted,ok,failed,skipped,trimmed,other_hashes
+gap,2,-,2,-,-,-,2
+window,2,-,2,-,-,-,2
+metric_detectors,20,-,20,-,-,-,20
+log_detectors,16,-,16,-,-,-,16
+seq_detectors,4,-,4,-,-,-,4
+fusion,17,-,-,17,-,-,-
+predictor,11,-,11,-,-,-,11
+addons,1,-,-,1,-,-,-
+learning_curve,1,-,1,-,-,-,1
+a_plus_b,12,-,12,-,-,-,12

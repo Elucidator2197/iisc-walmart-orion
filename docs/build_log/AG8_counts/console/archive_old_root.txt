@@ -1,0 +1,17 @@
+total 392
+drwxr-xr-x@ 13 <user>  staff    416 Oct 25 16:03 .
+drwxr-xr-x@ 23 <user>  staff    736 Oct 26 01:08 ..
+-rw-r--r--@  1 <user>  staff   1183 Oct 14 19:45 .gitignore
+-rw-r--r--@  1 <user>  staff   7120 Oct 22 23:13 README.md
+-rw-r--r--@  1 <user>  staff   5448 Oct 12 10:57 THESIS_BUILD_GAPS.md
+-rw-r--r--@  1 <user>  staff  30686 Oct 10 15:31 THESIS_GAPS.md
+-rw-r--r--@  1 <user>  staff   9862 Oct 12 10:57 THESIS_GAPS_v4.md
+-rw-r--r--@  1 <user>  staff  85355 Oct 13 12:11 THESIS_STATUS.md
+-rw-r--r--@  1 <user>  staff   1831 Oct 15 01:11 requirements.lock.txt
+-rw-r--r--@  1 <user>  staff   1683 Oct 15 01:11 requirements.txt
+-rw-r--r--@  1 <user>  staff  30689 Oct 23 22:00 run_all.py
+-rw-r--r--@  1 <user>  staff    632 Oct 14 18:43 run_pipeline.py
+-rw-r--r--@  1 <user>  staff    707 Oct 14 18:43 run_tuning.py
+      68 _archive/old_root/THESIS_BUILD_GAPS.md
+     665 _archive/old_root/THESIS_GAPS.md
+     733 total

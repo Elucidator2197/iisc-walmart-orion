@@ -1,0 +1,27 @@
+{
+ "modelA": {
+  "model_a_pcs_distinct": 802,
+  "pcs_distinct": 299172,
+  "model_a_pc_saturdays": 3869,
+  "pc_saturdays": 1446092,
+  "tickets_model_a": 171,
+  "tickets": 1346,
+  "driver_tickets_model_a": 87,
+  "driver_tickets": 234,
+  "hours_model_a_tickets": 68.96222222222224,
+  "hours_base": 107866.30972222221
+ },
+ "a": {
+  "outside_slow": 713,
+  "model_top3": 516,
+  "own_last_three": 353
+ },
+ "b": {
+  "test_base": 747,
+  "model_top3": 640,
+  "own_last_three": 591,
+  "outside_slow": 292,
+  "outside_model_top3": 189,
+  "outside_own_last_three": 139
+ }
+}

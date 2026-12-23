@@ -1,0 +1,11 @@
+key_path,occurrences,types,array_length_min_max,id_like_name
+<root>,1,object:1,,False
+covered_pc_days,1,int:1,,True
+example_pcs,1,int:1,,False
+missing_pc_days,1,int:1,,True
+needed_pc_days,1,int:1,,True
+pcs_no_short_host,1,int:1,,True
+pcs_with_missing_days,1,int:1,,False
+pcs_with_zero_extra_coverage_in_needed_days,1,int:1,,False
+runs,1,int:1,,False
+v5_examples,1,int:1,,False

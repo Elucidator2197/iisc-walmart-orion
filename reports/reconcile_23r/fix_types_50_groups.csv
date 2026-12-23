@@ -1,0 +1,51 @@
+id,generic_name,category,notes_used_to_form_groups_training_weeks,all_assigned_notes_W05_W36,training_week_tickets_of_the_8_issues_with_this_type,top_issue_first_issue,top_issue_share,top_issue_carrying,top_issue_carrying_share
+FT01,Single closing word,dropped (generic),429,711,489,Slow,0.5173824130879345,Slow,0.5173824130879345
+FT02,"Short note, no fix described (disk)","note-only (kept, not a fix)",206,536,220,Disk,1.0,Disk,1.0
+FT03,Licence or access request fixed,real fix,138,401,144,Slow,0.5208333333333334,Slow,0.5208333333333334
+FT04,Browser cache or stuck task cleared,real fix,153,486,153,Slow,0.5424836601307189,Slow,0.5424836601307189
+FT05,Training module or service cleanup,real fix,110,365,116,Slow,0.49137931034482757,Slow,0.49137931034482757
+FT06,Templated 'problem resolved' note,"note-only (kept, not a fix)",193,620,229,Driver,0.6637554585152838,Driver,0.6637554585152838
+FT07,Survey-feedback template,dropped (generic),155,474,145,Slow,0.4896551724137931,Slow,0.4896551724137931
+FT08,Boot or input-device check,real fix,142,454,143,Slow,0.5524475524475524,Slow,0.5524475524475524
+FT09,Registry or control value set,real fix,139,272,133,Driver,0.5939849624060151,Wi-Fi,0.9022556390977443
+FT10,Disk storage increased,real fix,142,404,126,Slow,0.626984126984127,Disk,0.7619047619047619
+FT11,Peripheral or group setting changed,real fix,108,380,103,Slow,0.5048543689320388,Slow,0.5048543689320388
+FT12,Duplicate ticket confirmation,"note-only (kept, not a fix)",159,434,170,Slow,0.4235294117647059,Slow,0.4235294117647059
+FT13,Charging or power-button procedure,real fix,124,340,124,Boot,0.4032258064516129,Boot,0.5
+FT14,Password or login steps,real fix,137,313,149,Driver,0.35570469798657717,Wi-Fi,0.4899328859060403
+FT15,Accessibility feature pack ready,real fix,118,139,119,Driver,0.5966386554621849,Driver,0.680672268907563
+FT16,Disk cleanup for performance,real fix,121,387,125,Slow,0.944,Slow,0.944
+FT17,Caller closed ticket,dropped (generic),109,307,113,Slow,0.26548672566371684,Slow,0.26548672566371684
+FT18,Web or setting reset,real fix,117,255,125,Slow,0.856,Slow,0.856
+FT19,Camera or meeting-app driver,real fix,77,283,68,Slow,0.5147058823529411,Slow,0.5147058823529411
+FT20,Application launch or version fix,real fix,79,262,76,Slow,0.7236842105263158,Slow,0.7236842105263158
+FT21,Templated follow-up note (charger),"note-only (kept, not a fix)",90,287,92,Slow,0.5543478260869565,Slow,0.5543478260869565
+FT22,Office licence or storage account,real fix,69,205,66,Slow,0.696969696969697,Slow,0.696969696969697
+FT23,Headset or audio device,real fix,73,240,87,Slow,0.7701149425287356,Slow,0.7701149425287356
+FT24,Account lock or password category,real fix,81,211,88,Slow,0.9545454545454546,Slow,0.9545454545454546
+FT25,Accessibility feature reinstalled,real fix,66,193,86,Driver,0.8837209302325582,Driver,0.9534883720930233
+FT26,Monitor or cable reconnected,real fix,65,178,64,Slow,0.8125,Slow,0.8125
+FT27,Recovery key or login,real fix,63,115,63,Slow,0.5555555555555556,Slow,0.5555555555555556
+FT28,Mail or meeting licence,real fix,55,164,55,Slow,0.5636363636363636,Slow,0.5636363636363636
+FT29,Printer driver or printing,real fix,60,296,55,Slow,0.8181818181818182,Slow,0.8181818181818182
+FT30,Proxy or policy login,real fix,67,190,60,Freezing,0.36666666666666664,Freezing,0.4
+FT31,Faulty charger or cable replaced,real fix,64,169,63,Battery,0.746031746031746,Battery,0.7619047619047619
+FT32,"Templated 'worked, resolved' note","note-only (kept, not a fix)",51,59,52,Driver,0.75,Wi-Fi,0.8076923076923077
+FT33,"Short note, no fix described (monitor or drive)","note-only (kept, not a fix)",47,204,55,Slow,0.509090909090909,Slow,0.509090909090909
+FT34,"Disconnected task, voice response",real fix,45,131,48,Freezing,0.3958333333333333,Freezing,0.3958333333333333
+FT35,Training-course progress note,"note-only (kept, not a fix)",45,157,51,Freezing,1.0,Freezing,1.0
+FT36,Optimisation or cleanup checker,real fix,40,72,40,Slow,1.0,Slow,1.0
+FT37,"Application freezing, login fix",real fix,40,130,40,Slow,0.675,Slow,0.675
+FT38,Temporary-fix team note,"note-only (kept, not a fix)",36,126,26,Slow,0.6923076923076923,Slow,0.6923076923076923
+FT39,"Very short note, no fix described","note-only (kept, not a fix)",35,103,35,Disk,1.0,Disk,1.0
+FT40,Configuration change and restart (memory),real fix,36,103,35,Slow,0.8571428571428571,Slow,0.8571428571428571
+FT41,Browser proxy prompt,real fix,33,112,33,Slow,0.9393939393939394,Slow,0.9393939393939394
+FT42,Parent ticket closed,dropped (generic),32,304,31,Driver,0.5806451612903226,Driver,0.5806451612903226
+FT43,Registry path change (temporary),real fix,29,29,29,Driver,0.9310344827586207,Wi-Fi,1.0
+FT44,Closure wording ('provided'),dropped (generic),31,84,29,Slow,0.7241379310344828,Slow,0.7241379310344828
+FT45,Computer replacement note,real fix,30,68,30,Slow,0.7333333333333333,Slow,0.7333333333333333
+FT46,Registry export or backup,real fix,30,32,30,Driver,0.7,Wi-Fi,0.9333333333333333
+FT47,Contact wording (customer),dropped (generic),24,59,26,Slow,0.8461538461538461,Slow,0.8461538461538461
+FT48,Second single closing word,dropped (generic),30,91,30,Boot,0.4,Boot,0.43333333333333335
+FT49,Survey template (technician),dropped (generic),19,70,19,Boot,0.5263157894736842,Boot,0.5263157894736842
+FT50,Survey template (feedback),dropped (generic),17,20,17,Driver,0.9411764705882353,Wi-Fi,1.0

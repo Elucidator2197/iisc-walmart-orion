@@ -1,0 +1,93 @@
+{
+ "id": "archive__data_old__daily__telemetry.parquet",
+ "rows": 2792664,
+ "ncols": 19,
+ "primary_date": "date",
+ "pc_cols": [
+  "host",
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 2792664,
+   "rows_nonnull": 2792664,
+   "unparsed": 0,
+   "min_rows_week": 1143,
+   "median_rows_week": 220652,
+   "max_rows_week": 236841,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per host + date (day) (all 2,792,664 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 2792664,
+   "distinct": 37228,
+   "surplus": 2755436,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + date (day)",
+   "rows_tested": 2792664,
+   "distinct": 2792664,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key",
+   "rows_tested": 2792664,
+   "distinct": 37228,
+   "surplus": 2755436,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 2792664,
+   "distinct": 2792664,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 2792664,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 37228
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 2792664
+ },
+ "copies": [],
+ "odd": [
+  "`cpu_util`: max 158 is above 100 in a percentage-named column"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "pc_key"
+ ],
+ "seconds": 1.5
+}

@@ -1,0 +1,6 @@
+definition,tickets_in_base,hours_in_base,predicted_1pct_list,pct_of_base,hours_predicted
+"21-D (direct_daily_v1): tickets 9 Aug-6 Sep, list names the ticket's issue (first choice)",1127,97586.14694444445,210,18.633540372670808,4295.574166666666
+"21-D window, issue in the PC's top 3",1127,97586.14694444445,284,25.199645075421472,5120.1525
+"21-P: gap day to day 6 of each week, list names the ticket's issue (first choice)",1359,108181.25027777777,259,19.05813097866078,5041.026944444445
+"21-P window, issue in the PC's top 3",1359,108181.25027777777,342,25.165562913907284,6209.558333333334
+"21-R (new): day 1 to day 7 after the gap day, issue in the PC's top 3",1346,107866.30972222221,341,25.334323922734026,6038.660555555556

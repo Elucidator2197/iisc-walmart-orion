@@ -1,0 +1,115 @@
+period,list_pct,method,measure,count,of,denominator,hours
+validation (weeks 11-15),0.1,-,a1 PCs alerted a week (mean of the Saturdays),289.4,289218,mean scored PCs a week,
+validation (weeks 11-15),0.1,-,a2 alerted PC-Saturdays,1447.0,1446092,scored PC-Saturdays,
+validation (weeks 11-15),0.1,-,b tickets whose PC was on the list (any issue),73.0,1346,scorable tickets (hours of base in 'hours_base'),569.1052777777777
+validation (weeks 11-15),0.1,-,"c predicted tickets (PC on list, ticket issue in top 3)",71.0,1346,scorable tickets,565.9263888888889
+validation (weeks 11-15),0.1,-,d1 predicted with any recorded fix type (50 types),71.0,71,predicted,565.9263888888889
+validation (weeks 11-15),0.1,-,d2 predicted with a real fix type (32 types),50.0,71,predicted,25.169999999999998
+validation (weeks 11-15),0.1,-,d2b predicted with a note-only type (9 types),20.0,71,predicted,540.3797222222222
+validation (weeks 11-15),0.1,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",1.0,71,predicted,0.37666666666666665
+validation (weeks 11-15),0.1,-,d3 predicted with no fix label,0.0,71,predicted,0.0
+validation (weeks 11-15),0.1,-,d4 predicted with a known team,71.0,71,predicted,565.9263888888889
+validation (weeks 11-15),0.1,ranker,e1 right fix in top 3 (41 types in the choices),56.0,71,predicted,558.9533333333334
+validation (weeks 11-15),0.1,ranker,e2 right fix among predicted with a real fix type (41 in the choices),36.0,50,predicted with a real fix type,18.573611111111113
+validation (weeks 11-15),0.1,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),36.0,50,predicted with a real fix type,18.573611111111113
+validation (weeks 11-15),0.1,ranker,f1 right team in top 3,71.0,71,predicted,565.9263888888889
+validation (weeks 11-15),0.1,ranker,f2 right team among predicted with a known team,71.0,71,predicted with a known team,565.9263888888889
+validation (weeks 11-15),0.1,ranker,g1 right fix AND right team (41 in the choices),56.0,71,predicted,558.9533333333334
+validation (weeks 11-15),0.1,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",36.0,50,predicted with a real fix type,18.573611111111113
+validation (weeks 11-15),0.1,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",36.0,50,predicted with a real fix type,18.573611111111113
+validation (weeks 11-15),0.1,B3,e1 right fix in top 3 (41 types in the choices),58.0,71,predicted,560.4897222222222
+validation (weeks 11-15),0.1,B3,e2 right fix among predicted with a real fix type (41 in the choices),38.0,50,predicted with a real fix type,20.11
+validation (weeks 11-15),0.1,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),38.0,50,predicted with a real fix type,20.11
+validation (weeks 11-15),0.1,B3,f1 right team in top 3,71.0,71,predicted,565.9263888888889
+validation (weeks 11-15),0.1,B3,f2 right team among predicted with a known team,71.0,71,predicted with a known team,565.9263888888889
+validation (weeks 11-15),0.1,B3,g1 right fix AND right team (41 in the choices),58.0,71,predicted,560.4897222222222
+validation (weeks 11-15),0.1,B3,"g2 right fix AND right team, real fix type (41 in the choices)",38.0,50,predicted with a real fix type,20.11
+validation (weeks 11-15),0.1,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",38.0,50,predicted with a real fix type,20.11
+validation (weeks 11-15),0.1,random,"i random list of the same size, predicted tickets (seed 0 draw)",0.0,1346,scorable tickets,0.0
+validation (weeks 11-15),0.1,random,"i random list, expected predicted tickets (exact)",0.54,1346,scorable tickets,43.3
+validation (weeks 11-15),0.25,-,a1 PCs alerted a week (mean of the Saturdays),723.4,289218,mean scored PCs a week,
+validation (weeks 11-15),0.25,-,a2 alerted PC-Saturdays,3617.0,1446092,scored PC-Saturdays,
+validation (weeks 11-15),0.25,-,b tickets whose PC was on the list (any issue),151.0,1346,scorable tickets (hours of base in 'hours_base'),1375.0569444444445
+validation (weeks 11-15),0.25,-,"c predicted tickets (PC on list, ticket issue in top 3)",145.0,1346,scorable tickets,1370.0658333333336
+validation (weeks 11-15),0.25,-,d1 predicted with any recorded fix type (50 types),144.0,145,predicted,1370.0658333333333
+validation (weeks 11-15),0.25,-,d2 predicted with a real fix type (32 types),95.0,145,predicted,51.51972222222222
+validation (weeks 11-15),0.25,-,d2b predicted with a note-only type (9 types),47.0,145,predicted,1318.0700000000002
+validation (weeks 11-15),0.25,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",2.0,145,predicted,0.4761111111111111
+validation (weeks 11-15),0.25,-,d3 predicted with no fix label,1.0,145,predicted,0.0
+validation (weeks 11-15),0.25,-,d4 predicted with a known team,144.0,145,predicted,1370.0658333333333
+validation (weeks 11-15),0.25,ranker,e1 right fix in top 3 (41 types in the choices),109.0,145,predicted,1349.7322222222222
+validation (weeks 11-15),0.25,ranker,e2 right fix among predicted with a real fix type (41 in the choices),62.0,95,predicted with a real fix type,31.662222222222223
+validation (weeks 11-15),0.25,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),63.0,95,predicted with a real fix type,32.19972222222223
+validation (weeks 11-15),0.25,ranker,f1 right team in top 3,144.0,145,predicted,1370.0658333333333
+validation (weeks 11-15),0.25,ranker,f2 right team among predicted with a known team,144.0,144,predicted with a known team,1370.0658333333333
+validation (weeks 11-15),0.25,ranker,g1 right fix AND right team (41 in the choices),109.0,145,predicted,1349.7322222222222
+validation (weeks 11-15),0.25,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",62.0,95,predicted with a real fix type,31.662222222222223
+validation (weeks 11-15),0.25,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",63.0,95,predicted with a real fix type,32.19972222222223
+validation (weeks 11-15),0.25,B3,e1 right fix in top 3 (41 types in the choices),107.0,145,predicted,1348.9841666666664
+validation (weeks 11-15),0.25,B3,e2 right fix among predicted with a real fix type (41 in the choices),60.0,95,predicted with a real fix type,30.914166666666667
+validation (weeks 11-15),0.25,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),61.0,95,predicted with a real fix type,31.451666666666668
+validation (weeks 11-15),0.25,B3,f1 right team in top 3,144.0,145,predicted,1370.0658333333333
+validation (weeks 11-15),0.25,B3,f2 right team among predicted with a known team,144.0,144,predicted with a known team,1370.0658333333333
+validation (weeks 11-15),0.25,B3,g1 right fix AND right team (41 in the choices),107.0,145,predicted,1348.9841666666664
+validation (weeks 11-15),0.25,B3,"g2 right fix AND right team, real fix type (41 in the choices)",60.0,95,predicted with a real fix type,30.914166666666667
+validation (weeks 11-15),0.25,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",61.0,95,predicted with a real fix type,31.451666666666668
+validation (weeks 11-15),0.25,random,"i random list of the same size, predicted tickets (seed 0 draw)",2.0,1346,scorable tickets,101.68527777777777
+validation (weeks 11-15),0.25,random,"i random list, expected predicted tickets (exact)",1.35,1346,scorable tickets,108.4
+validation (weeks 11-15),1.0,-,a1 PCs alerted a week (mean of the Saturdays),2892.0,289218,mean scored PCs a week,
+validation (weeks 11-15),1.0,-,a2 alerted PC-Saturdays,14460.0,1446092,scored PC-Saturdays,
+validation (weeks 11-15),1.0,-,b tickets whose PC was on the list (any issue),360.0,1346,scorable tickets (hours of base in 'hours_base'),7719.490277777777
+validation (weeks 11-15),1.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",341.0,1346,scorable tickets,6038.660555555556
+validation (weeks 11-15),1.0,-,d1 predicted with any recorded fix type (50 types),334.0,341,predicted,4751.558055555556
+validation (weeks 11-15),1.0,-,d2 predicted with a real fix type (32 types),242.0,341,predicted,1685.6452777777777
+validation (weeks 11-15),1.0,-,d2b predicted with a note-only type (9 types),78.0,341,predicted,2118.541111111111
+validation (weeks 11-15),1.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",14.0,341,predicted,947.3716666666668
+validation (weeks 11-15),1.0,-,d3 predicted with no fix label,7.0,341,predicted,1287.1025
+validation (weeks 11-15),1.0,-,d4 predicted with a known team,339.0,341,predicted,6038.660555555556
+validation (weeks 11-15),1.0,ranker,e1 right fix in top 3 (41 types in the choices),225.0,341,predicted,2858.1722222222224
+validation (weeks 11-15),1.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),153.0,242,predicted with a real fix type,853.4391666666668
+validation (weeks 11-15),1.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),155.0,242,predicted with a real fix type,875.3402777777779
+validation (weeks 11-15),1.0,ranker,f1 right team in top 3,332.0,341,predicted,5408.7525000000005
+validation (weeks 11-15),1.0,ranker,f2 right team among predicted with a known team,332.0,339,predicted with a known team,5408.7525000000005
+validation (weeks 11-15),1.0,ranker,g1 right fix AND right team (41 in the choices),223.0,341,predicted,2570.873888888889
+validation (weeks 11-15),1.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",151.0,242,predicted with a real fix type,566.1408333333334
+validation (weeks 11-15),1.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",153.0,242,predicted with a real fix type,588.0419444444444
+validation (weeks 11-15),1.0,B3,e1 right fix in top 3 (41 types in the choices),216.0,341,predicted,2831.313888888889
+validation (weeks 11-15),1.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),145.0,242,predicted with a real fix type,849.6869444444444
+validation (weeks 11-15),1.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),147.0,242,predicted with a real fix type,899.285277777778
+validation (weeks 11-15),1.0,B3,f1 right team in top 3,329.0,341,predicted,5387.388888888889
+validation (weeks 11-15),1.0,B3,f2 right team among predicted with a known team,329.0,339,predicted with a known team,5387.388888888889
+validation (weeks 11-15),1.0,B3,g1 right fix AND right team (41 in the choices),213.0,341,predicted,2539.596388888889
+validation (weeks 11-15),1.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",142.0,242,predicted with a real fix type,557.9694444444444
+validation (weeks 11-15),1.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",144.0,242,predicted with a real fix type,607.5677777777778
+validation (weeks 11-15),1.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",5.0,1346,scorable tickets,177.685
+validation (weeks 11-15),1.0,random,"i random list, expected predicted tickets (exact)",5.39,1346,scorable tickets,433.5
+validation (weeks 11-15),5.0,-,a1 PCs alerted a week (mean of the Saturdays),14461.0,289218,mean scored PCs a week,
+validation (weeks 11-15),5.0,-,a2 alerted PC-Saturdays,72305.0,1446092,scored PC-Saturdays,
+validation (weeks 11-15),5.0,-,b tickets whose PC was on the list (any issue),618.0,1346,scorable tickets (hours of base in 'hours_base'),24750.946666666663
+validation (weeks 11-15),5.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",561.0,1346,scorable tickets,19404.164444444443
+validation (weeks 11-15),5.0,-,d1 predicted with any recorded fix type (50 types),543.0,561,predicted,16690.02805555556
+validation (weeks 11-15),5.0,-,d2 predicted with a real fix type (32 types),364.0,561,predicted,6532.373611111111
+validation (weeks 11-15),5.0,-,d2b predicted with a note-only type (9 types),113.0,561,predicted,6234.567777777778
+validation (weeks 11-15),5.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",66.0,561,predicted,3923.0866666666666
+validation (weeks 11-15),5.0,-,d3 predicted with no fix label,18.0,561,predicted,2714.1363888888886
+validation (weeks 11-15),5.0,-,d4 predicted with a known team,554.0,561,predicted,19404.164444444446
+validation (weeks 11-15),5.0,ranker,e1 right fix in top 3 (41 types in the choices),303.0,561,predicted,6820.846388888889
+validation (weeks 11-15),5.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),209.0,364,predicted with a real fix type,2861.800277777778
+validation (weeks 11-15),5.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),213.0,364,predicted with a real fix type,3034.8744444444446
+validation (weeks 11-15),5.0,ranker,f1 right team in top 3,486.0,561,predicted,14035.053333333333
+validation (weeks 11-15),5.0,ranker,f2 right team among predicted with a known team,486.0,554,predicted with a known team,14035.053333333333
+validation (weeks 11-15),5.0,ranker,g1 right fix AND right team (41 in the choices),295.0,561,predicted,6223.546111111111
+validation (weeks 11-15),5.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",201.0,364,predicted with a real fix type,2264.4999999999995
+validation (weeks 11-15),5.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",205.0,364,predicted with a real fix type,2437.5741666666668
+validation (weeks 11-15),5.0,B3,e1 right fix in top 3 (41 types in the choices),285.0,561,predicted,6251.296666666667
+validation (weeks 11-15),5.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),194.0,364,predicted with a real fix type,2317.9375
+validation (weeks 11-15),5.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),197.0,364,predicted with a real fix type,2772.4288888888887
+validation (weeks 11-15),5.0,B3,f1 right team in top 3,482.0,561,predicted,14431.474999999999
+validation (weeks 11-15),5.0,B3,f2 right team among predicted with a known team,482.0,554,predicted with a known team,14431.474999999999
+validation (weeks 11-15),5.0,B3,g1 right fix AND right team (41 in the choices),275.0,561,predicted,5632.511944444444
+validation (weeks 11-15),5.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",184.0,364,predicted with a real fix type,1699.1527777777778
+validation (weeks 11-15),5.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",187.0,364,predicted with a real fix type,2153.6441666666665
+validation (weeks 11-15),5.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",35.0,1346,scorable tickets,1531.9191666666663
+validation (weeks 11-15),5.0,random,"i random list, expected predicted tickets (exact)",26.97,1346,scorable tickets,2167.4
+validation (weeks 11-15),,-,base: scorable tickets,1346.0,1346,scorable tickets,107866.30972222221
+validation (weeks 11-15),,-,base: scorable tickets with no resolved time,38.0,1346,scorable tickets,

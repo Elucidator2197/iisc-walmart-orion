@@ -1,0 +1,9 @@
+frame,group,scorable_tickets,known_fix_all,real_fix,known_team
+validation,all,1346,1000,713,1308
+validation,A,275,240,165,270
+validation,B,84,62,56,82
+validation,C,987,698,492,956
+test,all,747,542,411,722
+test,A,156,140,102,155
+test,B,62,45,40,62
+test,C,529,357,269,505

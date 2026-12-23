@@ -1,0 +1,13 @@
+candidate,family,setting,reference,mean_metric,folds,seeds,fold_scores,label
+lightgbm,lightgbm,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7711156424483225,1,1,"{""2026-W36"": 0.7711156424483225}","selecting: all weeks, fold W36, full"
+hist_gradient_boosting,hist_gradient_boosting,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7557339891131221,1,1,"{""2026-W36"": 0.7557339891131221}","selecting: all weeks, fold W36, full"
+extra_trees,extra_trees,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7495042269791539,1,1,"{""2026-W36"": 0.7495042269791539}","selecting: all weeks, fold W36, full"
+random_forest,random_forest,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7476130257469412,1,1,"{""2026-W36"": 0.7476130257469412}","selecting: all weeks, fold W36, full"
+linear_svm,linear_svm,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7342569093168572,1,1,"{""2026-W36"": 0.7342569093168572}","selecting: all weeks, fold W36, full"
+xgboost,xgboost,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7315264383106085,1,1,"{""2026-W36"": 0.7315264383106085}","selecting: all weeks, fold W36, full"
+logistic_regression,logistic_regression,"{""part"": ""test"", ""score_set"": ""none""}",False,0.7278551800185532,1,1,"{""2026-W36"": 0.7278551800185532}","selecting: all weeks, fold W36, full"
+gaussian_nb,gaussian_nb,"{""part"": ""test"", ""score_set"": ""none""}",False,0.6807427406227574,1,1,"{""2026-W36"": 0.6807427406227574}","selecting: all weeks, fold W36, full"
+knn,knn,"{""part"": ""test"", ""score_set"": ""none""}",False,0.5897371046505523,1,1,"{""2026-W36"": 0.5897371046505523}","selecting: all weeks, fold W36, full"
+decision_tree,decision_tree,"{""part"": ""test"", ""score_set"": ""none""}",False,0.5224716888663294,1,1,"{""2026-W36"": 0.5224716888663294}","selecting: all weeks, fold W36, full"
+sgd,sgd,"{""part"": ""test"", ""score_set"": ""none""}",False,0.5124954054574413,1,1,"{""2026-W36"": 0.5124954054574413}","selecting: all weeks, fold W36, full"
+dummy_prior,dummy_prior,"{""part"": ""test"", ""score_set"": ""none""}",False,0.5,1,1,"{""2026-W36"": 0.5}","selecting: all weeks, fold W36, full"

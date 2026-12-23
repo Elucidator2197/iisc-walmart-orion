@@ -1,0 +1,10 @@
+candidate,family,setting,reference,mean_metric,folds,seeds,fold_scores,label
+random_forest,random_forest,"{""class_weight"": ""balanced"", ""max_depth"": 10, ""max_features"": 0.3, ""min_samples_leaf"": 1, ""n_estimators"": 400, ""profile_codes"": false}",False,0.7693504629548596,1,1,"{""2026-W36"": 0.7693504629548596}","selecting: all weeks, fold W36, full"
+random_forest,random_forest,"{""class_weight"": ""balanced"", ""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 400, ""profile_codes"": false}",False,0.7606829678119477,1,1,"{""2026-W36"": 0.7606829678119477}","selecting: all weeks, fold W36, full"
+logistic_regression,logistic_regression,"{""C"": 0.1, ""class_weight"": ""balanced"", ""penalty"": ""l1"", ""profile_codes"": false}",False,0.7399007578807343,1,1,"{""2026-W36"": 0.7399007578807343}","selecting: all weeks, fold W36, full"
+linear_svm,linear_svm,"{""C"": 0.03, ""class_weight"": ""balanced"", ""profile_codes"": false}",False,0.7384357551677664,1,1,"{""2026-W36"": 0.7384357551677664}","selecting: all weeks, fold W36, full"
+decision_tree,decision_tree,"{""class_weight"": ""balanced"", ""criterion"": ""entropy"", ""max_depth"": 5, ""min_samples_leaf"": 5, ""profile_codes"": false}",False,0.7304885092678486,1,1,"{""2026-W36"": 0.7304885092678486}","selecting: all weeks, fold W36, full"
+gaussian_nb,gaussian_nb,"{""profile_codes"": false, ""var_smoothing"": 1e-09}",False,0.6807427406227574,1,1,"{""2026-W36"": 0.6807427406227574}","selecting: all weeks, fold W36, full"
+sgd,sgd,"{""alpha"": 1e-05, ""class_weight"": ""balanced"", ""loss"": ""log_loss"", ""penalty"": ""l2"", ""profile_codes"": false}",False,0.6528267376122381,1,1,"{""2026-W36"": 0.6528267376122381}","selecting: all weeks, fold W36, full"
+knn,knn,"{""metric"": ""euclidean"", ""n_neighbors"": 15, ""profile_codes"": false, ""train_sample"": 50000, ""weights"": ""distance""}",False,0.6493440743528258,1,1,"{""2026-W36"": 0.6493440743528258}","selecting: all weeks, fold W36, full"
+dummy_prior,most_frequent,"{""profile_codes"": false, ""strategy"": ""prior""}",False,0.5,1,1,"{""2026-W36"": 0.5}","selecting: all weeks, fold W36, full"

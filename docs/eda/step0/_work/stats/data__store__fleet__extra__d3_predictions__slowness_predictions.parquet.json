@@ -1,0 +1,214 @@
+{
+ "id": "data__store__fleet__extra__d3_predictions__slowness_predictions.parquet",
+ "rows": 2386344,
+ "profiled_rows": 2386344,
+ "sample": null,
+ "ncols": 65,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key",
+  "serial",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-09-09 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 2386344,
+   "rows_nonnull": 2386344,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 252737,
+   "median_rows_week": 351478,
+   "max_rows_week": 401501,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-09-09 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 2386344,
+   "rows_nonnull": 2386344,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 252737,
+   "median_rows_week": 351478,
+   "max_rows_week": 401501,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: pc_key + date (day) + computer_id -> 1,946,568 rows, 1,946,568 distinct, 0 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 1946568,
+   "distinct": 132767,
+   "surplus": 1813801,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 1946568,
+   "distinct": 1944424,
+   "surplus": 2144,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 1946568,
+   "distinct": 1944424,
+   "surplus": 2144,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial",
+   "rows_tested": 2293714,
+   "distinct": 209998,
+   "surplus": 2083716,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "serial + date (day)",
+   "rows_tested": 2293714,
+   "distinct": 2289778,
+   "surplus": 3936,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + day (day)",
+   "rows_tested": 2293714,
+   "distinct": 2289778,
+   "surplus": 3936,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + date (day) + reason_n_codes",
+   "rows_tested": 1946568,
+   "distinct": 1944439,
+   "surplus": 2129,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + date (day) + computer_id",
+   "rows_tested": 1946568,
+   "distinct": 1946568,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + date (day) + is_newly_flagged",
+   "rows_tested": 1946568,
+   "distinct": 1944734,
+   "surplus": 1834,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "pc_key + date (day)",
+  "groups_with_dups": 665,
+  "surplus_rows": 2144,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 665,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 2386344,
+   "files": 7,
+   "first": "2026-09-09 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 132767
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 2386344
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "load_lag_days",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "data_is_stale",
+   "rows_differ": 0
+  },
+  {
+   "a": "ctx_raw_kernel_power_error_count_7d",
+   "b": "ctx_raw_service_crash_count_7d",
+   "rows_differ": 18
+  },
+  {
+   "a": "ctx_raw_kernel_power_error_count_7d",
+   "b": "ctx_raw_whea_error_count_7d",
+   "rows_differ": 20
+  },
+  {
+   "a": "ctx_raw_service_crash_count_ewma",
+   "b": "ctx_raw_whea_error_count_ewma",
+   "rows_differ": 10
+  }
+ ],
+ "odd": [
+  "`serial`: 0.0% blank strings (not null)",
+  "`model`: constant column (one distinct value, 0.0% null)",
+  "`risk_level`: constant column (one distinct value, 0.0% null)",
+  "`source_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`load_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`data_is_stale`: constant column (one distinct value, 0.0% null)",
+  "`reason_score`: constant column (one distinct value, 0.0% null)",
+  "`ctx_raw_avg_cpu_pct_7d_avg`: max 159 is above 100 in a percentage-named column",
+  "`ctx_raw_avg_cpu_pct_ewma`: max 125 is above 100 in a percentage-named column",
+  "`ctx_raw_avg_cpu_pct_zscore`: 1,082,668 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_avg_kernel_pct_zscore`: 1,054,954 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_avg_memory_pct_zscore`: 918,521 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_battery_health_pct`: max 137.1 is above 100 in a percentage-named column",
+  "`ctx_raw_service_crash_count_7d`: constant column (one distinct value, 0.3% null)",
+  "`ctx_raw_service_crash_count_ewma`: constant column (one distinct value, 0.3% null)",
+  "`date` and `day` are identical in every row",
+  "`source_lag_days` and `load_lag_days` are identical in every row",
+  "`source_lag_days` and `data_is_stale` are identical in every row",
+  "`ctx_raw_kernel_power_error_count_7d` and `ctx_raw_service_crash_count_7d` are identical in the sample but differ in 18 rows",
+  "`ctx_raw_kernel_power_error_count_7d` and `ctx_raw_whea_error_count_7d` are identical in the sample but differ in 20 rows",
+  "`ctx_raw_service_crash_count_ewma` and `ctx_raw_whea_error_count_ewma` are identical in the sample but differ in 10 rows"
+ ],
+ "notes": [
+  "file read with the fallback reader (mixed-type columns cast to text per file); first error was: columns typed differently in different weekly files (text in some, JSON in others); read with the fallback from the start"
+ ],
+ "id_stored": [
+  "pc_key",
+  "serial",
+  "computer_id"
+ ],
+ "seconds": 6.6
+}

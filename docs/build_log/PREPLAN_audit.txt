@@ -1,0 +1,26 @@
+.venv/bin/python -m ew audit
+audit: FAILED (22 contests checked) -> results/_audit.json
+  gap                rows    24  46 job(s) with no row
+  window             rows    18  38 job(s) with no row
+  metric_detectors   rows    90  142 job(s) with no row
+  log_detectors      rows    57  93 job(s) with no row
+  seq_detectors      rows    18  46 job(s) with no row
+  fusion             rows   145  262 job(s) with no row
+  predictor          rows   256  486 job(s) with no row  (not checked: full)
+  addons             rows    16  78 job(s) with no row
+  learning_curve     rows    15  23 job(s) with no row
+  a_plus_b           rows    59  complete  (not checked: dev, full, smoke)
+  calibration        rows   122  complete
+  lists              rows   132  complete
+  macs               rows    21  complete  (not checked: smoke)
+  extras             rows     7  complete
+  label_classifier   rows    49  complete
+  fix_classifier     rows    39  complete
+  issue_type         rows    16  complete
+  vectordb           rows    13  complete
+  retrieval          rows    18  complete
+  duplicates         rows    18  complete
+  kg                 rows    42  complete
+  variants           rows    12  complete
+make: *** [audit] Error 1
+exit code: 2

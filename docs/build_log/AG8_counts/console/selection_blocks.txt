@@ -1,0 +1,143 @@
+configs/contests/a_plus_b.yaml:13:selection:
+configs/contests/a_plus_b.yaml-14-  metric: roc_auc
+configs/contests/a_plus_b.yaml-15-  margin: 0.006
+configs/contests/a_plus_b.yaml-16-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/a_plus_b.yaml-17-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/addons.yaml:11:selection:
+configs/contests/addons.yaml-12-  metric: roc_auc
+configs/contests/addons.yaml-13-  margin: 0.006
+configs/contests/addons.yaml-14-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/addons.yaml-15-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/calibration.yaml:7:selection:
+configs/contests/calibration.yaml-8-  metric: neg_brier
+configs/contests/calibration.yaml-9-  margin: 0.01               # the simpler method wins within 0.01 of the best Brier score
+configs/contests/calibration.yaml-10-  switching: {min_gain: 0.01, folds_better: 3}
+configs/contests/calibration.yaml-11-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/duplicates.yaml:11:selection:
+configs/contests/duplicates.yaml-12-  metric: pair_f1
+configs/contests/duplicates.yaml-13-  margin: 0.006
+configs/contests/duplicates.yaml-14-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/duplicates.yaml-15-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/extras.yaml:10:selection:
+configs/contests/extras.yaml-11-  metric: roc_auc
+configs/contests/extras.yaml-12-  margin: 0.006
+configs/contests/extras.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/extras.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/fix_classifier.yaml:10:selection:
+configs/contests/fix_classifier.yaml-11-  metric: f1_macro
+configs/contests/fix_classifier.yaml-12-  margin: 0.006
+configs/contests/fix_classifier.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/fix_classifier.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/fusion.yaml:11:selection:
+configs/contests/fusion.yaml-12-  metric: roc_auc
+configs/contests/fusion.yaml-13-  margin: 0.006
+configs/contests/fusion.yaml-14-  switching: {min_gain: 0.02, folds_better: 3}
+configs/contests/fusion.yaml-15-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/g3_reproduction.yaml:7:selection:
+configs/contests/g3_reproduction.yaml-8-  metric: roc_auc
+configs/contests/g3_reproduction.yaml-9-  margin: 0.006
+configs/contests/g3_reproduction.yaml-10-  switching:
+configs/contests/g3_reproduction.yaml-11-    min_gain: 0.008
+--
+configs/contests/gap.yaml:7:selection:
+configs/contests/gap.yaml-8-  metric: roc_auc
+configs/contests/gap.yaml-9-  margin: 0.006
+configs/contests/gap.yaml-10-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/gap.yaml-11-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/issue_type.yaml:9:selection:
+configs/contests/issue_type.yaml-10-  metric: f1_macro
+configs/contests/issue_type.yaml-11-  margin: 0.006
+configs/contests/issue_type.yaml-12-  switching: {min_gain: 0.02, folds_better: 3}
+configs/contests/issue_type.yaml-13-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/kg.yaml:13:selection:
+configs/contests/kg.yaml-14-  metric: top1
+configs/contests/kg.yaml-15-  margin: 0.006
+configs/contests/kg.yaml-16-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/kg.yaml-17-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/label_classifier.yaml:10:selection:
+configs/contests/label_classifier.yaml-11-  metric: roc_auc
+configs/contests/label_classifier.yaml-12-  margin: 0.006
+configs/contests/label_classifier.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/label_classifier.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/learning_curve.yaml:6:selection:
+configs/contests/learning_curve.yaml-7-  metric: roc_auc
+configs/contests/learning_curve.yaml-8-  margin: 0.006
+configs/contests/learning_curve.yaml-9-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/learning_curve.yaml-10-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/lists.yaml:7:selection:
+configs/contests/lists.yaml-8-  metric: precision
+configs/contests/lists.yaml-9-  margin: 0.006
+configs/contests/lists.yaml-10-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/lists.yaml-11-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/log_detectors.yaml:13:selection:
+configs/contests/log_detectors.yaml-14-  metric: roc_auc
+configs/contests/log_detectors.yaml-15-  margin: 0.006
+configs/contests/log_detectors.yaml-16-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/log_detectors.yaml-17-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/macs.yaml:7:selection:
+configs/contests/macs.yaml-8-  metric: roc_auc
+configs/contests/macs.yaml-9-  margin: 0.006
+configs/contests/macs.yaml-10-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/macs.yaml-11-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/metric_detectors.yaml:10:selection:
+configs/contests/metric_detectors.yaml-11-  metric: roc_auc
+configs/contests/metric_detectors.yaml-12-  margin: 0.006
+configs/contests/metric_detectors.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/metric_detectors.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/predictor.yaml:9:selection:
+configs/contests/predictor.yaml-10-  metric: roc_auc
+configs/contests/predictor.yaml-11-  margin: 0.006
+configs/contests/predictor.yaml-12-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/predictor.yaml-13-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/retrieval.yaml:9:selection:
+configs/contests/retrieval.yaml-10-  metric: mrr
+configs/contests/retrieval.yaml-11-  margin: 0.006
+configs/contests/retrieval.yaml-12-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/retrieval.yaml-13-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/seq_detectors.yaml:10:selection:
+configs/contests/seq_detectors.yaml-11-  metric: roc_auc
+configs/contests/seq_detectors.yaml-12-  margin: 0.006
+configs/contests/seq_detectors.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/seq_detectors.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/toy.yaml:7:selection:
+configs/contests/toy.yaml-8-  metric: roc_auc
+configs/contests/toy.yaml-9-  margin: 0.006
+configs/contests/toy.yaml-10-  switching:
+configs/contests/toy.yaml-11-    min_gain: 0.008
+--
+configs/contests/variants.yaml:10:selection:
+configs/contests/variants.yaml-11-  metric: roc_auc
+configs/contests/variants.yaml-12-  margin: 0.006
+configs/contests/variants.yaml-13-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/variants.yaml-14-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/vectordb.yaml:11:selection:
+configs/contests/vectordb.yaml-12-  metric: recall_at_10
+configs/contests/vectordb.yaml-13-  margin: 0.006
+configs/contests/vectordb.yaml-14-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/vectordb.yaml-15-  addon: {min_gain: 0.02, folds_better: 3}
+--
+configs/contests/window.yaml:8:selection:
+configs/contests/window.yaml-9-  metric: roc_auc
+configs/contests/window.yaml-10-  margin: 0.006
+configs/contests/window.yaml-11-  switching: {min_gain: 0.008, folds_better: 3}
+configs/contests/window.yaml-12-  addon: {min_gain: 0.02, folds_better: 3}

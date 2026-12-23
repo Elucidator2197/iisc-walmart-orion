@@ -1,0 +1,9 @@
+issues,training_tickets_outside_slow,covered,pct
+"Boot, Disk, Driver",2557,1682,65.7802111849824
+"Crash, Disk, Driver",2557,1644,64.29409464215878
+"Disk, Driver, Wi-Fi",2557,1639,64.09855299178724
+"Freezing, Disk, Driver",2557,1622,63.43371138052405
+"Boot, Driver, Wi-Fi",2557,1510,59.0535784122018
+"Crash, Boot, Driver",2557,1507,58.93625342197888
+"Freezing, Boot, Driver",2557,1492,58.349628470864296
+"Crash, Driver, Wi-Fi",2557,1468,57.41102854908095

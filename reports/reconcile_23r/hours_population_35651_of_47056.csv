@@ -1,0 +1,7 @@
+set,tickets,with_resolved_time,hours,mean_hours,median_hours,note
+"KG validation set: first issue, PC has a ticket record (8 Aug - 11 Sep, Sat..Fri windows)",1578,1524.0,120649.10444444444,79.16607903178769,1.6724999999999999,
+"  with a team label (resolved before 7 Sep): the 1,305",1305,1305.0,47055.788888888885,36.05807577692635,0.97,
+  without a team label (resolved on/after 7 Sep or never),273,219.0,73593.31555555556,336.0425367833587,196.00555555555556,
+  with a fix type: the 970,970,970.0,36008.169444444444,37.121824169530356,1.5727777777777776,
+"all validation tickets of the 8 issues, any PC (Sat..Fri windows)",1798,1741.0,131373.68666666668,75.45875167528241,1.4233333333333333,
+first-issue KG tickets resolved on/after 7 Sep,219,,73593.31555555556,,,

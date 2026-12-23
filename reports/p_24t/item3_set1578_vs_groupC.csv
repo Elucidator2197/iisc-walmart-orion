@@ -1,0 +1,8 @@
+measure,value,of
+"tickets in the 1,578 set",1578,1578
+... that are themselves in the KG ticket table (opened before 7 Sep),1504,1578
+... PC has NO other ticket of the 8 issues in the table at all (the only table ticket is the ticket itself or none),1031,1578
+... PC has another table ticket opened BEFORE this ticket,478,1578
+... PC has another table ticket resolved before the alert Saturday (group A or B of Table C.6),412,1578
+... group C by that rule (no ticket of the 8 issues resolved before the Saturday),1166,1578
+... PC's only other table tickets were opened AFTER this ticket,69,1578

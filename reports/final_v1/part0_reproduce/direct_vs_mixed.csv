@@ -1,0 +1,29 @@
+measure,unit,direct,mixed,difference,diff_lo,diff_hi
+right issue in top 3,tickets,1143.0,1131.0,12.0,-10.024999618530273,36.0250244140625
+right issue in top 3,hours,86771.94222222222,84332.48916666667,2439.4530555555552,-1743.2586669921875,6345.37548828125
+right issue first,tickets,773.0,754.0,19.0,-11.0,50.0250244140625
+right issue first,hours,49544.889444444445,47751.73222222222,1793.1572222222228,-3592.236083984375,7746.7509765625
+"predicted, 0.1% list",tickets,71.0,65.0,6.0,-10.0,22.0
+"predicted, 0.1% list",hours,565.9263888888888,1102.3280555555557,-536.4016666666666,-1005.4221801757812,-144.80906677246094
+"predicted, 0.25% list",tickets,145.0,152.0,-7.0,-25.0,10.0
+"predicted, 0.25% list",hours,1370.065833333333,2166.133611111111,-796.0677777777778,-1979.533447265625,-83.87127685546875
+"predicted, 1% list",tickets,341.0,270.0,71.0,44.0,99.0
+"predicted, 1% list",hours,6038.660555555556,7950.858888888889,-1912.1983333333333,-4062.4365234375,116.49237060546875
+"predicted, 5% list",tickets,561.0,523.0,38.0,7.0,69.0
+"predicted, 5% list",hours,19404.164444444446,16298.327222222222,3105.8372222222215,-1210.951416015625,7514.65673828125
+"0.1% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",tickets,71.0,29.0,42.0,21.0,66.0250244140625
+"0.1% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",hours,565.9263888888888,957.2480555555555,-391.3216666666666,-1231.1658935546875,274.6832580566406
+"0.1% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",tickets,71.0,3.0,68.0,48.974998474121094,92.0
+"0.1% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",hours,565.9263888888888,655.9097222222222,-89.98333333333335,-1147.12841796875,699.5264282226562
+"0.25% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",tickets,145.0,64.0,81.0,53.974998474121094,110.0250244140625
+"0.25% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",hours,1370.065833333333,1232.1477777777777,137.91805555555558,-827.8623046875,1045.486328125
+"0.25% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",tickets,145.0,7.0,138.0,110.0,168.0250244140625
+"0.25% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",hours,1370.065833333333,933.7466666666667,436.31916666666655,-714.6589965820312,1390.0068359375
+"1% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",tickets,341.0,159.0,182.0,145.0,224.0
+"1% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",hours,6038.660555555556,4302.552777777778,1736.1077777777778,-470.0230712890625,4318.951171875
+"1% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",tickets,341.0,26.0,315.0,271.0,360.0250244140625
+"1% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",hours,6038.660555555556,1781.205,4257.455555555556,2117.806640625,7020.203125
+"5% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",tickets,561.0,395.0,166.0,125.9749984741211,210.0
+"5% list: model top 3 vs rule 'most tickets in the last 90 days' (rule list, model naming)",hours,19404.164444444446,18464.854166666664,939.3102777777776,-5887.623046875,7538.17431640625
+"5% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",tickets,561.0,95.0,466.0,418.0,519.0250244140625
+"5% list: model top 3 vs rule 'lowest free disk share' (rule list, model naming)",hours,19404.164444444446,5410.109722222222,13994.054722222223,8860.78125,19676.375

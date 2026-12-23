@@ -1,0 +1,97 @@
+{
+ "id": "data__store__fleet__telemetry__W.parquet",
+ "rows": 126382143,
+ "profiled_rows": 6340287,
+ "sample": "PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 19,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key",
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2025-09-08 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 59,
+   "weeks_with_rows": 59,
+   "missing_weeks": [],
+   "rows_parsed": 126382143,
+   "rows_nonnull": 126382143,
+   "unparsed": null,
+   "min_rows_week": 1653895,
+   "median_rows_week": 2292129,
+   "max_rows_week": 2385733,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per pc_key + date (day) (all 6,340,287 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 6340287,
+   "distinct": 21978,
+   "surplus": 6318309,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 6340287,
+   "distinct": 6340287,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 6340287,
+   "distinct": 21978,
+   "surplus": 6318309,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + date (day)",
+   "rows_tested": 6340287,
+   "distinct": 6340287,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 126382143,
+   "files": 59,
+   "first": "2025-09-08 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 439223
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 126382143
+ },
+ "copies": [],
+ "odd": [
+  "`cpu_util`: max 158 is above 100 in a percentage-named column"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "pc_key",
+  "host"
+ ],
+ "seconds": 16.7
+}

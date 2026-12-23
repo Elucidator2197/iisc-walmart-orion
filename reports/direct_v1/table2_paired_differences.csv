@@ -1,0 +1,289 @@
+contrast,issue,group,measure,a_minus_b,lo,hi,scope
+A3 minus A1,TOTAL,top3,tickets,44.0,20.0,67.0,all tickets
+A3 minus A1,TOTAL,top3,hours,-1177.2466666666667,-6026.578048611112,3074.1185416666635,all tickets
+A3 minus A1,Slow / unresponsive,top3,tickets,5.0,-0.02499999999999858,12.024999999999977,all tickets
+A3 minus A1,Slow / unresponsive,top3,hours,79.54527777777777,0.2918611111111111,236.984375,all tickets
+A3 minus A1,Freezing / hanging,top3,tickets,-9.0,-16.0,-3.0,all tickets
+A3 minus A1,Freezing / hanging,top3,hours,-3057.5127777777775,-6404.265451388889,-653.8911527777782,all tickets
+A3 minus A1,Crash / blue screen / restart,top3,tickets,21.0,9.0,33.0,all tickets
+A3 minus A1,Crash / blue screen / restart,top3,hours,1174.5686111111113,-989.0167430555551,3327.282715277777,all tickets
+A3 minus A1,Boot / power,top3,tickets,5.0,-5.0,15.0,all tickets
+A3 minus A1,Boot / power,top3,hours,1015.1155555555556,-448.9195555555556,3028.3065138888883,all tickets
+A3 minus A1,Disk space / storage,top3,tickets,18.0,9.0,27.0,all tickets
+A3 minus A1,Disk space / storage,top3,hours,196.89194444444448,-880.8795486111113,1151.467305555555,all tickets
+A3 minus A1,Driver reinstall,top3,tickets,3.0,-5.0,10.0,all tickets
+A3 minus A1,Driver reinstall,top3,hours,305.4538888888889,-36.24565277777778,940.786548611111,all tickets
+A3 minus A1,Wi-Fi,top3,tickets,-11.0,-21.0,-2.0,all tickets
+A3 minus A1,Wi-Fi,top3,hours,-1111.3644444444444,-2560.2959652777777,101.24916666666627,all tickets
+A3 minus A1,Battery / charger,top3,tickets,12.0,6.0,19.0,all tickets
+A3 minus A1,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,all tickets
+A3 minus A1,TOTAL,top1,tickets,33.0,4.0,58.0,all tickets
+A3 minus A1,TOTAL,top1,hours,4674.591111111109,-751.1074930555557,10891.319652777775,all tickets
+A3 minus A1,Slow / unresponsive,top1,tickets,-10.0,-31.0,10.0,all tickets
+A3 minus A1,Slow / unresponsive,top1,hours,-1406.7469444444444,-4537.966548611111,1780.3014513888884,all tickets
+A3 minus A1,Freezing / hanging,top1,tickets,7.0,-1.0,15.024999999999977,all tickets
+A3 minus A1,Freezing / hanging,top1,hours,3376.8216666666663,-757.4510208333334,8148.4319027777765,all tickets
+A3 minus A1,Crash / blue screen / restart,top1,tickets,2.0,0.0,5.0,all tickets
+A3 minus A1,Crash / blue screen / restart,top1,hours,909.4966666666667,0.0,2484.6186111111115,all tickets
+A3 minus A1,Boot / power,top1,tickets,1.0,0.0,3.0,all tickets
+A3 minus A1,Boot / power,top1,hours,92.05472222222222,0.0,276.1641666666667,all tickets
+A3 minus A1,Disk space / storage,top1,tickets,22.0,12.0,31.0,all tickets
+A3 minus A1,Disk space / storage,top1,hours,1100.7966666666669,-97.8161388888888,2258.989777777778,all tickets
+A3 minus A1,Driver reinstall,top1,tickets,11.0,-2.0,23.0,all tickets
+A3 minus A1,Driver reinstall,top1,hours,602.9908333333333,-205.37231944444449,1639.1241666666667,all tickets
+A3 minus A1,Wi-Fi,top1,tickets,-1.0,-5.0,3.0,all tickets
+A3 minus A1,Wi-Fi,top1,hours,-2.1097222222222207,-57.572895833333334,38.69279861111082,all tickets
+A3 minus A1,Battery / charger,top1,tickets,1.0,0.0,3.0,all tickets
+A3 minus A1,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,all tickets
+A3 minus A1,TOTAL,top3,tickets,45.0,21.975,69.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,TOTAL,top3,hours,40.223611111110955,-3848.7070486111106,3642.0685069444444,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Slow / unresponsive,top3,tickets,5.0,-0.02499999999999858,12.024999999999977,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Slow / unresponsive,top3,hours,79.54527777777777,0.2918611111111111,236.984375,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Freezing / hanging,top3,tickets,-8.0,-14.024999999999999,-2.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Freezing / hanging,top3,hours,-1840.0425,-4076.5076458333338,-441.91981944444444,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Crash / blue screen / restart,top3,tickets,21.0,9.0,33.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Crash / blue screen / restart,top3,hours,1174.5686111111113,-989.0167430555551,3327.282715277777,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Boot / power,top3,tickets,5.0,-5.0,15.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Boot / power,top3,hours,1015.1155555555556,-448.9195555555556,3028.3065138888883,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Disk space / storage,top3,tickets,18.0,9.0,27.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Disk space / storage,top3,hours,196.89194444444448,-880.8795486111113,1151.467305555555,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Driver reinstall,top3,tickets,3.0,-5.0,10.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Driver reinstall,top3,hours,305.4538888888889,-36.24565277777778,940.786548611111,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Wi-Fi,top3,tickets,-11.0,-21.0,-2.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Wi-Fi,top3,hours,-1111.3644444444444,-2560.2959652777777,101.24916666666627,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Battery / charger,top3,tickets,12.0,6.0,19.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,without the 15 bulk-closed Freezing tickets
+A3 minus A1,TOTAL,top1,tickets,30.0,1.0,54.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,TOTAL,top1,hours,1114.3111111111118,-3164.984,5393.418708333329,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Slow / unresponsive,top1,tickets,-10.0,-31.0,10.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Slow / unresponsive,top1,hours,-1406.7469444444444,-4537.966548611111,1780.3014513888884,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Freezing / hanging,top1,tickets,4.0,-3.0,12.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Freezing / hanging,top1,hours,-183.45833333333354,-2240.543319444444,1839.6780486111102,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Crash / blue screen / restart,top1,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Crash / blue screen / restart,top1,hours,909.4966666666667,0.0,2484.6186111111115,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Boot / power,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Boot / power,top1,hours,92.05472222222222,0.0,276.1641666666667,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Disk space / storage,top1,tickets,22.0,12.0,31.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Disk space / storage,top1,hours,1100.7966666666669,-97.8161388888888,2258.989777777778,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Driver reinstall,top1,tickets,11.0,-2.0,23.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Driver reinstall,top1,hours,602.9908333333333,-205.37231944444449,1639.1241666666667,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Wi-Fi,top1,tickets,-1.0,-5.0,3.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Wi-Fi,top1,hours,-2.1097222222222207,-57.572895833333334,38.69279861111082,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Battery / charger,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A3 minus A1,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,without the 15 bulk-closed Freezing tickets
+A3r minus A1,TOTAL,top3,tickets,45.0,22.0,67.0,all tickets
+A3r minus A1,TOTAL,top3,hours,383.4175000000005,-3886.4075000000007,4184.052493055556,all tickets
+A3r minus A1,Slow / unresponsive,top3,tickets,5.0,-0.02499999999999858,12.024999999999977,all tickets
+A3r minus A1,Slow / unresponsive,top3,hours,79.54527777777777,0.2918611111111111,236.984375,all tickets
+A3r minus A1,Freezing / hanging,top3,tickets,-7.0,-13.0,-1.0,all tickets
+A3r minus A1,Freezing / hanging,top3,hours,-1991.6597222222224,-4868.946770833334,-300.97946527777805,all tickets
+A3r minus A1,Crash / blue screen / restart,top3,tickets,13.0,2.9750000000000014,24.0,all tickets
+A3r minus A1,Crash / blue screen / restart,top3,hours,1194.6275,-1423.4843333333329,3709.2828194444423,all tickets
+A3r minus A1,Boot / power,top3,tickets,2.0,-7.0,12.0,all tickets
+A3r minus A1,Boot / power,top3,hours,673.153888888889,-782.1146319444445,2748.540305555555,all tickets
+A3r minus A1,Disk space / storage,top3,tickets,17.0,8.0,26.0,all tickets
+A3r minus A1,Disk space / storage,top3,hours,160.38583333333335,-904.0002916666668,1061.4925624999998,all tickets
+A3r minus A1,Driver reinstall,top3,tickets,2.0,-9.0,11.0,all tickets
+A3r minus A1,Driver reinstall,top3,hours,-27.69166666666667,-89.10634722222221,12.33996527777777,all tickets
+A3r minus A1,Wi-Fi,top3,tickets,1.0,-6.0,8.0,all tickets
+A3r minus A1,Wi-Fi,top3,hours,75.00111111111113,-753.9307638888888,883.3594513888889,all tickets
+A3r minus A1,Battery / charger,top3,tickets,12.0,6.0,19.0,all tickets
+A3r minus A1,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,all tickets
+A3r minus A1,TOTAL,top1,tickets,53.0,25.0,79.0,all tickets
+A3r minus A1,TOTAL,top1,hours,4717.89194444444,-2010.5938472222217,11174.679666666665,all tickets
+A3r minus A1,Slow / unresponsive,top1,tickets,6.0,-14.0,27.0,all tickets
+A3r minus A1,Slow / unresponsive,top1,hours,-3036.2850000000003,-6316.14575,-151.49047916666677,all tickets
+A3r minus A1,Freezing / hanging,top1,tickets,9.0,1.0,18.0,all tickets
+A3r minus A1,Freezing / hanging,top1,hours,4911.587499999999,295.4566944444443,10365.254805555556,all tickets
+A3r minus A1,Crash / blue screen / restart,top1,tickets,1.0,0.0,3.0,all tickets
+A3r minus A1,Crash / blue screen / restart,top1,hours,665.6252777777778,0.0,1996.8758333333335,all tickets
+A3r minus A1,Boot / power,top1,tickets,2.0,0.0,5.0,all tickets
+A3r minus A1,Boot / power,top1,hours,123.0175,0.0,338.08972222222224,all tickets
+A3r minus A1,Disk space / storage,top1,tickets,22.0,11.0,32.0,all tickets
+A3r minus A1,Disk space / storage,top1,hours,1107.498333333334,-103.7771805555555,2244.9816041666663,all tickets
+A3r minus A1,Driver reinstall,top1,tickets,11.0,-3.0,24.0,all tickets
+A3r minus A1,Driver reinstall,top1,hours,927.3083333333328,-543.5792916666669,2633.1273263888884,all tickets
+A3r minus A1,Wi-Fi,top1,tickets,0.0,-5.0,4.0,all tickets
+A3r minus A1,Wi-Fi,top1,hours,17.273611111111112,-41.11652777777778,91.65336805555555,all tickets
+A3r minus A1,Battery / charger,top1,tickets,2.0,0.0,5.0,all tickets
+A3r minus A1,Battery / charger,top1,hours,1.8663888888888889,0.0,5.156923611111104,all tickets
+A3r minus A1,TOTAL,top3,tickets,46.0,23.975,69.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,TOTAL,top3,hours,1585.1163888888887,-1764.3435277777774,4999.435444444443,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Slow / unresponsive,top3,tickets,5.0,-0.02499999999999858,12.024999999999977,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Slow / unresponsive,top3,hours,79.54527777777777,0.2918611111111111,236.984375,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Freezing / hanging,top3,tickets,-6.0,-12.0,-1.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Freezing / hanging,top3,hours,-789.9608333333333,-1661.9783541666668,-151.01454861111114,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Crash / blue screen / restart,top3,tickets,13.0,2.9750000000000014,24.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Crash / blue screen / restart,top3,hours,1194.6275,-1423.4843333333329,3709.2828194444423,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Boot / power,top3,tickets,2.0,-7.0,12.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Boot / power,top3,hours,673.153888888889,-782.1146319444445,2748.540305555555,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Disk space / storage,top3,tickets,17.0,8.0,26.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Disk space / storage,top3,hours,160.38583333333335,-904.0002916666668,1061.4925624999998,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Driver reinstall,top3,tickets,2.0,-9.0,11.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Driver reinstall,top3,hours,-27.69166666666667,-89.10634722222221,12.33996527777777,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Wi-Fi,top3,tickets,1.0,-6.0,8.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Wi-Fi,top3,hours,75.00111111111113,-753.9307638888888,883.3594513888889,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Battery / charger,top3,tickets,12.0,6.0,19.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,without the 15 bulk-closed Freezing tickets
+A3r minus A1,TOTAL,top1,tickets,49.0,21.0,74.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,TOTAL,top1,hours,-86.51916666666693,-4682.482902777778,4176.577944444442,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Slow / unresponsive,top1,tickets,6.0,-14.0,27.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Slow / unresponsive,top1,hours,-3036.2850000000003,-6316.14575,-151.49047916666677,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Freezing / hanging,top1,tickets,5.0,-3.0,13.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Freezing / hanging,top1,hours,107.17638888888881,-2012.662513888889,2096.5186319444438,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Crash / blue screen / restart,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Crash / blue screen / restart,top1,hours,665.6252777777778,0.0,1996.8758333333335,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Boot / power,top1,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Boot / power,top1,hours,123.0175,0.0,338.08972222222224,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Disk space / storage,top1,tickets,22.0,11.0,32.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Disk space / storage,top1,hours,1107.498333333334,-103.7771805555555,2244.9816041666663,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Driver reinstall,top1,tickets,11.0,-3.0,24.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Driver reinstall,top1,hours,927.3083333333328,-543.5792916666669,2633.1273263888884,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Wi-Fi,top1,tickets,0.0,-5.0,4.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Wi-Fi,top1,hours,17.273611111111112,-41.11652777777778,91.65336805555555,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Battery / charger,top1,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets
+A3r minus A1,Battery / charger,top1,hours,1.8663888888888889,0.0,5.156923611111104,without the 15 bulk-closed Freezing tickets
+A4 minus A2,TOTAL,top3,tickets,179.0,148.975,210.02499999999998,all tickets
+A4 minus A2,TOTAL,top3,hours,37735.387777777774,27808.075881944453,47819.36796527777,all tickets
+A4 minus A2,Slow / unresponsive,top3,tickets,-2.0,-5.0,0.0,all tickets
+A4 minus A2,Slow / unresponsive,top3,hours,-2.6594444444444445,-7.893833333333332,0.0,all tickets
+A4 minus A2,Freezing / hanging,top3,tickets,67.0,50.0,85.0,all tickets
+A4 minus A2,Freezing / hanging,top3,hours,25080.881666666664,16578.472124999997,34030.34640972222,all tickets
+A4 minus A2,Crash / blue screen / restart,top3,tickets,35.0,22.0,47.0,all tickets
+A4 minus A2,Crash / blue screen / restart,top3,hours,8853.369166666665,4784.886416666666,12769.776277777775,all tickets
+A4 minus A2,Boot / power,top3,tickets,18.0,9.0,28.0,all tickets
+A4 minus A2,Boot / power,top3,hours,2149.9533333333334,633.4403333333335,4231.702347222222,all tickets
+A4 minus A2,Disk space / storage,top3,tickets,72.0,56.0,90.0,all tickets
+A4 minus A2,Disk space / storage,top3,hours,3596.8541666666665,2382.0596874999997,4994.007979166665,all tickets
+A4 minus A2,Driver reinstall,top3,tickets,-5.0,-11.0,0.0,all tickets
+A4 minus A2,Driver reinstall,top3,hours,-891.2141666666665,-2324.6692638888885,-0.8236111111111111,all tickets
+A4 minus A2,Wi-Fi,top3,tickets,-18.0,-28.0,-10.0,all tickets
+A4 minus A2,Wi-Fi,top3,hours,-1271.852222222222,-2275.3130138888887,-485.5186388888891,all tickets
+A4 minus A2,Battery / charger,top3,tickets,12.0,6.0,19.0,all tickets
+A4 minus A2,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,all tickets
+A4 minus A2,TOTAL,top1,tickets,67.0,31.0,101.0,all tickets
+A4 minus A2,TOTAL,top1,hours,13491.412500000013,5136.694652777779,20948.50126388888,all tickets
+A4 minus A2,Slow / unresponsive,top1,tickets,-64.0,-83.0,-47.0,all tickets
+A4 minus A2,Slow / unresponsive,top1,hours,-6036.456944444444,-9525.981763888889,-3320.266736111112,all tickets
+A4 minus A2,Freezing / hanging,top1,tickets,38.0,26.0,50.0,all tickets
+A4 minus A2,Freezing / hanging,top1,hours,11964.443888888887,6191.755270833333,18890.03695833333,all tickets
+A4 minus A2,Crash / blue screen / restart,top1,tickets,4.0,0.0,8.0,all tickets
+A4 minus A2,Crash / blue screen / restart,top1,hours,2567.005,0.0,5501.891076388887,all tickets
+A4 minus A2,Boot / power,top1,tickets,0.0,0.0,0.0,all tickets
+A4 minus A2,Boot / power,top1,hours,0.0,0.0,0.0,all tickets
+A4 minus A2,Disk space / storage,top1,tickets,62.0,46.975,78.02499999999998,all tickets
+A4 minus A2,Disk space / storage,top1,hours,2800.232777777777,1471.2023749999996,4288.578972222223,all tickets
+A4 minus A2,Driver reinstall,top1,tickets,24.0,3.9750000000000014,42.0,all tickets
+A4 minus A2,Driver reinstall,top1,hours,2126.608333333333,428.2068333333334,4305.951034722221,all tickets
+A4 minus A2,Wi-Fi,top1,tickets,2.0,-2.0,6.0,all tickets
+A4 minus A2,Wi-Fi,top1,hours,68.29222222222222,-0.8555555555555554,187.21127083333334,all tickets
+A4 minus A2,Battery / charger,top1,tickets,1.0,0.0,3.0,all tickets
+A4 minus A2,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,all tickets
+A4 minus A2,TOTAL,top3,tickets,165.0,136.0,195.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,TOTAL,top3,hours,21082.40722222223,15256.282708333334,27195.147548611112,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Slow / unresponsive,top3,tickets,-2.0,-5.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Slow / unresponsive,top3,hours,-2.6594444444444445,-7.893833333333332,0.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Freezing / hanging,top3,tickets,53.0,37.975,68.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Freezing / hanging,top3,hours,8427.90111111111,4856.445722222222,12519.517715277776,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Crash / blue screen / restart,top3,tickets,35.0,22.0,47.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Crash / blue screen / restart,top3,hours,8853.369166666665,4784.886416666666,12769.776277777775,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Boot / power,top3,tickets,18.0,9.0,28.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Boot / power,top3,hours,2149.9533333333334,633.4403333333335,4231.702347222222,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Disk space / storage,top3,tickets,72.0,56.0,90.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Disk space / storage,top3,hours,3596.8541666666665,2382.0596874999997,4994.007979166665,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Driver reinstall,top3,tickets,-5.0,-11.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Driver reinstall,top3,hours,-891.2141666666665,-2324.6692638888885,-0.8236111111111111,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Wi-Fi,top3,tickets,-18.0,-28.0,-10.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Wi-Fi,top3,hours,-1271.852222222222,-2275.3130138888887,-485.5186388888891,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Battery / charger,top3,tickets,12.0,6.0,19.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Battery / charger,top3,hours,220.05527777777775,2.341826388888889,650.1991180555555,without the 15 bulk-closed Freezing tickets
+A4 minus A2,TOTAL,top1,tickets,59.0,23.0,92.02499999999998,without the 15 bulk-closed Freezing tickets
+A4 minus A2,TOTAL,top1,hours,4110.837222222221,-997.3074305555544,9522.42277777778,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Slow / unresponsive,top1,tickets,-64.0,-83.0,-47.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Slow / unresponsive,top1,hours,-6036.456944444444,-9525.981763888889,-3320.266736111112,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Freezing / hanging,top1,tickets,30.0,19.0,42.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Freezing / hanging,top1,hours,2583.8686111111106,1077.165326388889,4290.284972222222,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Crash / blue screen / restart,top1,tickets,4.0,0.0,8.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Crash / blue screen / restart,top1,hours,2567.005,0.0,5501.891076388887,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Boot / power,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Boot / power,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Disk space / storage,top1,tickets,62.0,46.975,78.02499999999998,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Disk space / storage,top1,hours,2800.232777777777,1471.2023749999996,4288.578972222223,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Driver reinstall,top1,tickets,24.0,3.9750000000000014,42.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Driver reinstall,top1,hours,2126.608333333333,428.2068333333334,4305.951034722221,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Wi-Fi,top1,tickets,2.0,-2.0,6.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Wi-Fi,top1,hours,68.29222222222222,-0.8555555555555554,187.21127083333334,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Battery / charger,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 minus A2,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,TOTAL,top3,tickets,10.0,-8.0,29.0,all tickets
+A3 minus A3_noNEW,TOTAL,top3,hours,-282.98638888888894,-5146.299555555556,4167.550937499997,all tickets
+A3 minus A3_noNEW,Slow / unresponsive,top3,tickets,-1.0,-3.0,0.0,all tickets
+A3 minus A3_noNEW,Slow / unresponsive,top3,hours,-0.08666666666666667,-0.26,0.0,all tickets
+A3 minus A3_noNEW,Freezing / hanging,top3,tickets,-5.0,-10.0,-1.0,all tickets
+A3 minus A3_noNEW,Freezing / hanging,top3,hours,-1494.8827777777778,-3631.411826388889,-214.55635416666672,all tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top3,tickets,-4.0,-13.0,4.024999999999977,all tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top3,hours,-1541.253888888889,-4795.6885,1115.572340277776,all tickets
+A3 minus A3_noNEW,Boot / power,top3,tickets,4.0,-2.0,10.024999999999977,all tickets
+A3 minus A3_noNEW,Boot / power,top3,hours,732.208888888889,-299.39075,2621.079583333331,all tickets
+A3 minus A3_noNEW,Disk space / storage,top3,tickets,2.0,-3.0,8.0,all tickets
+A3 minus A3_noNEW,Disk space / storage,top3,hours,-23.622777777777824,-837.5855069444447,765.9252291666663,all tickets
+A3 minus A3_noNEW,Driver reinstall,top3,tickets,3.0,-5.0,12.024999999999977,all tickets
+A3 minus A3_noNEW,Driver reinstall,top3,hours,311.2033333333334,-1.538333333333333,934.987263888889,all tickets
+A3 minus A3_noNEW,Wi-Fi,top3,tickets,7.0,0.0,15.0,all tickets
+A3 minus A3_noNEW,Wi-Fi,top3,hours,1730.5577777777778,-157.8225069444444,4325.6439375,all tickets
+A3 minus A3_noNEW,Battery / charger,top3,tickets,4.0,0.0,9.0,all tickets
+A3 minus A3_noNEW,Battery / charger,top3,hours,2.8897222222222223,-0.5364236111111111,8.191374999999999,all tickets
+A3 minus A3_noNEW,TOTAL,top1,tickets,17.0,-4.024999999999999,38.0,all tickets
+A3 minus A3_noNEW,TOTAL,top1,hours,-2034.5891666666669,-5110.946069444443,1029.534472222222,all tickets
+A3 minus A3_noNEW,Slow / unresponsive,top1,tickets,-7.0,-23.0,9.0,all tickets
+A3 minus A3_noNEW,Slow / unresponsive,top1,hours,-1477.544722222222,-2596.5670833333334,-508.20751388888914,all tickets
+A3 minus A3_noNEW,Freezing / hanging,top1,tickets,3.0,-2.0,8.0,all tickets
+A3 minus A3_noNEW,Freezing / hanging,top1,hours,809.1202777777777,-592.8543819444444,2499.1478055555544,all tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top1,tickets,-2.0,-6.0,2.0,all tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top1,hours,-1590.5149999999999,-3853.907222222222,243.8713888888889,all tickets
+A3 minus A3_noNEW,Boot / power,top1,tickets,0.0,0.0,0.0,all tickets
+A3 minus A3_noNEW,Boot / power,top1,hours,0.0,0.0,0.0,all tickets
+A3 minus A3_noNEW,Disk space / storage,top1,tickets,2.0,-4.0,7.0,all tickets
+A3 minus A3_noNEW,Disk space / storage,top1,hours,-169.83777777777777,-980.3160972222221,576.2787569444445,all tickets
+A3 minus A3_noNEW,Driver reinstall,top1,tickets,20.0,10.0,30.0,all tickets
+A3 minus A3_noNEW,Driver reinstall,top1,hours,442.2902777777778,10.917472222222223,1190.1902847222223,all tickets
+A3 minus A3_noNEW,Wi-Fi,top1,tickets,0.0,-3.0,3.0,all tickets
+A3 minus A3_noNEW,Wi-Fi,top1,hours,-49.38944444444445,-149.30333333333334,1.135,all tickets
+A3 minus A3_noNEW,Battery / charger,top1,tickets,1.0,0.0,3.0,all tickets
+A3 minus A3_noNEW,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,all tickets
+A3 minus A3_noNEW,TOTAL,top3,tickets,10.0,-8.0,29.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,TOTAL,top3,hours,-282.98638888888894,-5146.299555555556,4167.550937499997,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Slow / unresponsive,top3,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Slow / unresponsive,top3,hours,-0.08666666666666667,-0.26,0.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Freezing / hanging,top3,tickets,-5.0,-10.0,-1.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Freezing / hanging,top3,hours,-1494.8827777777778,-3631.411826388889,-214.55635416666672,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top3,tickets,-4.0,-13.0,4.024999999999977,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top3,hours,-1541.253888888889,-4795.6885,1115.572340277776,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Boot / power,top3,tickets,4.0,-2.0,10.024999999999977,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Boot / power,top3,hours,732.208888888889,-299.39075,2621.079583333331,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Disk space / storage,top3,tickets,2.0,-3.0,8.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Disk space / storage,top3,hours,-23.622777777777824,-837.5855069444447,765.9252291666663,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Driver reinstall,top3,tickets,3.0,-5.0,12.024999999999977,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Driver reinstall,top3,hours,311.2033333333334,-1.538333333333333,934.987263888889,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Wi-Fi,top3,tickets,7.0,0.0,15.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Wi-Fi,top3,hours,1730.5577777777778,-157.8225069444444,4325.6439375,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Battery / charger,top3,tickets,4.0,0.0,9.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Battery / charger,top3,hours,2.8897222222222223,-0.5364236111111111,8.191374999999999,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,TOTAL,top1,tickets,17.0,-4.024999999999999,38.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,TOTAL,top1,hours,-2034.5891666666669,-5110.946069444443,1029.534472222222,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Slow / unresponsive,top1,tickets,-7.0,-23.0,9.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Slow / unresponsive,top1,hours,-1477.544722222222,-2596.5670833333334,-508.20751388888914,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Freezing / hanging,top1,tickets,3.0,-2.0,8.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Freezing / hanging,top1,hours,809.1202777777777,-592.8543819444444,2499.1478055555544,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top1,tickets,-2.0,-6.0,2.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Crash / blue screen / restart,top1,hours,-1590.5149999999999,-3853.907222222222,243.8713888888889,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Boot / power,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Boot / power,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Disk space / storage,top1,tickets,2.0,-4.0,7.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Disk space / storage,top1,hours,-169.83777777777777,-980.3160972222221,576.2787569444445,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Driver reinstall,top1,tickets,20.0,10.0,30.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Driver reinstall,top1,hours,442.2902777777778,10.917472222222223,1190.1902847222223,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Wi-Fi,top1,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Wi-Fi,top1,hours,-49.38944444444445,-149.30333333333334,1.135,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Battery / charger,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A3 minus A3_noNEW,Battery / charger,top1,hours,1.2872222222222223,0.0,3.861666666666667,without the 15 bulk-closed Freezing tickets

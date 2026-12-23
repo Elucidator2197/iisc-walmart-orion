@@ -1,0 +1,31 @@
+item,tickets,of
+"1,578 vs 1,346: in both",1189,"1,578 1578 / 1,346 1346"
+"1,578 vs 1,346: only in 1,578",389,
+"1,578 vs 1,346: only in 1,346",157,
+"only in 1,578: opened on the week-11 Saturday itself (the weekly window would belong to the week-10 Saturday, no list)",14,
+"only in 1,578: opened on a Saturday, PC not scored on the Saturday before",6,
+"only in 1,578: other day, PC not scored on the Saturday before",369,
+"only in 1,578: not in the 1,784 weekly-frame tickets, other",0,
+"only in 1,346: opened on the week-16 Saturday (day 7 of the last window, after the 1,578 window)",0,
+"only in 1,346: opened after the week-15 Saturday (Monday to Friday), PC has no earlier ticket in the KG ticket table",157,
+"only in 1,346: in the 1,798 block tickets and PC in the KG table (other)",0,
+"only in 1,346: PC has no ticket in the KG ticket table, opened up to the week-15 Saturday",0,
+in both: opened on a Saturday (list Saturday differs by one week between the two sets),57,of 1189
+"1,359 vs 1,346: in both",1346,"1,359 1359 / 1,346 1346"
+"1,359 vs 1,346: only in 1,359",13,
+"1,359 vs 1,346: only in 1,346",0,
+"1,359 vs 1,578: in both",1202,"1,359 inside the 1,578?"
+"1,359 only (not in 1,578)",157,
+"only in 1,359: opened on the week-11 Saturday itself (no list Saturday before it in the weekly frame)",13,
+"only in 1,359: PC not scored on the Saturday before (weekly frame; in 1,784, scor False)",0,
+"only in 1,359: other",0,
+"only in 1,346: opened on the week-16 Saturday (outside the 1,798 block windows)",0,
+"only in 1,346: in the 1,798 block tickets but not on a sampled-frame row (PC not sampled that Saturday, or not scored there)",0,
+"only in 1,346: other",0,
+"1,359 vs 1,578: only in 1,359 (PC has no earlier ticket in the KG table; opened after the week-15 Saturday)",157,157 opened after the week-15 Saturday
+"1,359 vs 1,578: only in 1,578 (PC in the KG set but no sampled-frame row)",376,
+"1,359: opened on a Saturday",70,"of 1,359"
+"1,346: opened on a Saturday",57,"of 1,346"
+"1,578: opened on a Saturday",77,"of 1,578"
+"1,798 block tickets",1798,
+"1,784 weekly-frame tickets (day 1-7)",1784,

@@ -1,0 +1,82 @@
+table,pull,group,files,rows,pcs_max,first_day,last_day,what
+application_crash_daily_log,fleet_uniform,all,13,32387635,344973,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+application_crash_daily_log,new_pcs,B,14,157038,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+application_crash_daily_log,oct_extend,A,3,466867,30671,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+application_crash_daily_log,text_pcs,C,14,38705,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+application_performance_daily_summary,backfill_extra,BF,11,20963389,15327,2026-07-27,2026-10-07,columns: computer_name load_date application_name metric_name metric_value; scan cost split by row share (one 
+application_performance_daily_summary,fleet_uniform,all,13,172592801,51281,2026-07-27,2026-10-21,uniform subset: hash bucket < 150 of 1000 (FARM_FINGERPRINT of short host name); scan cost split by row share
+application_performance_daily_summary,new_pcs,B,14,6299809,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+application_performance_daily_summary,oct_extend,A,3,18467858,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+application_performance_daily_summary,text_pcs,C,14,1011486,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+battery_daily_detail,backfill_extra,BF,11,493347,15326,2026-07-27,2026-10-07,columns: computer_name load_date current_full_charge_capacity_mwh designed_capacity_mwh battery_cycle_count; s
+battery_daily_detail,fleet_uniform,all,13,29479134,344965,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+battery_daily_detail,new_pcs,B,14,144697,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+battery_daily_detail,oct_extend,A,3,430485,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+battery_daily_detail,text_pcs,C,14,28575,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+core_readings_daily,fleet_history,all,13,27661074,341724,2026-05-01,2026-07-26,"one row per PC per day, 15 readings cleaned in BigQuery (ingest.parse_value as SQL), event counts max per cate"
+device_daily_detail,backfill_extra,BF,13,2520425,29677,2026-07-27,2026-10-21,"columns: computer_name load_date last_logged_in_user only (all example PCs, 27 Jul-21 Oct); scan cost split by"
+device_daily_detail,fleet_uniform,all,13,29467669,344925,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+device_daily_detail,new_pcs,B,14,144687,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_daily_detail,oct_extend,A,3,430336,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_daily_detail,text_pcs,C,14,28577,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_daily_detail:last_logged_in_user,fleet_users,all,26,8582101,344804,,,"per PC and ISO week: most frequent logged-in user, its days, distinct users, user-days (BigQuery); sentinel / "
+device_driver_errors_daily_detail,backfill_extra,BF,11,449370,12050,2026-07-27,2026-10-07,columns: computer_name load_date driver_id; scan cost split by row share (one query serves all weeks)
+device_driver_errors_daily_detail,fleet_uniform,all,13,31329707,307841,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+device_driver_errors_daily_detail,new_pcs,B,14,119025,2008,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_driver_errors_daily_detail,oct_extend,A,3,406418,24397,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_driver_errors_daily_detail,text_pcs,C,14,31208,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_drivers_daily_detail,fleet_agg,all,13,26002467,307839,2026-07-27,2026-10-21,daily counts per PC aggregated in BigQuery (fleet_uniform PCs); scan cost split by row share
+device_drivers_daily_detail,new_pcs,B,14,809360,2008,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_drivers_daily_detail,oct_extend,A,3,3195122,24398,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_drivers_daily_detail,text_pcs,C,14,208687,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_category_daily_detail,backfill_extra,BF,11,5745799,15327,2026-07-27,2026-10-07,columns: computer_name load_date performance_key health_status; scan cost split by row share (one query serves
+device_performance_category_daily_detail,new_pcs,B,14,2506224,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_category_daily_detail,oct_extend,A,3,10021947,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_category_daily_detail,text_pcs,C,5,151984,454,2026-09-21,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_daily_summary,fleet_uniform,all,13,29467976,344950,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+device_performance_daily_summary,new_pcs,B,14,144686,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_daily_summary,oct_extend,A,3,430335,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_daily_summary,text_pcs,C,14,28576,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_event_daily_summary,fleet_uniform,all,13,55071490,344837,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+device_performance_event_daily_summary,new_pcs,B,14,326984,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_event_daily_summary,oct_extend,A,3,849136,30671,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+device_performance_event_daily_summary,text_pcs,C,14,58885,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+dhcp_interface_daily_detail,backfill_extra,BF,11,422036,12050,2026-07-27,2026-10-07,columns: computer_name load_date interface_alias ip_address dhcp_server; scan cost split by row share (one que
+dhcp_interface_daily_detail,fleet_uniform,all,13,28675179,307880,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+dhcp_interface_daily_detail,new_pcs,B,14,111286,2008,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+dhcp_interface_daily_detail,oct_extend,A,3,376446,24398,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+dhcp_interface_daily_detail,text_pcs,C,14,33671,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+event_details_daily_log,backfill_extra,BF,11,29566653,15327,2026-07-27,2026-10-07,columns: computer_name load_date event_category start_time_utc; scan cost split by row share (one query serves
+event_details_daily_log,fleet_uniform,all,13,255123677,51281,2026-07-27,2026-10-21,uniform subset: hash bucket < 150 of 1000 (FARM_FINGERPRINT of short host name); scan cost split by row share
+event_details_daily_log,new_pcs,B,14,8091334,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+event_details_daily_log,oct_extend,A,3,26226006,30673,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+event_details_daily_log,text_pcs,C,14,1415999,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+hygiene_checks_daily_summary,backfill_extra,BF,11,1123851,12050,2026-07-27,2026-10-07,columns: computer_name load_date status additional_data; scan cost split by row share (one query serves all we
+hygiene_checks_daily_summary,fleet_uniform,all,13,78684881,307816,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+hygiene_checks_daily_summary,new_pcs,B,14,289945,2008,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+hygiene_checks_daily_summary,oct_extend,A,3,1010966,24398,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+hygiene_checks_daily_summary,text_pcs,C,14,85725,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+installed_application_daily_detail,fleet_agg,all,13,30750619,369943,2026-07-27,2026-10-21,daily counts per PC aggregated in BigQuery (fleet_uniform PCs); scan cost split by row share
+installed_application_daily_detail,new_pcs,B,14,4953752,3155,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+installed_application_daily_detail,oct_extend,A,3,19444492,32135,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+installed_application_daily_detail,text_pcs,C,14,893938,570,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+network_adapter_daily_detail,backfill_extra,BF,11,1908400,15327,2026-07-27,2026-10-07,columns: computer_name load_date adapter_name adapter_type adapter_speed mac_address; scan cost split by row s
+network_adapter_daily_detail,fleet_uniform,all,13,114246109,344950,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+network_adapter_daily_detail,new_pcs,B,14,534013,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+network_adapter_daily_detail,oct_extend,A,3,1633488,30672,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+network_adapter_daily_detail,text_pcs,C,14,147761,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+system_events_daily_log,backfill_extra,BF,11,68268081,10375,2026-07-27,2026-10-07,columns: computer_name load_date time_created level source event_id message; scan cost split by row share (one
+system_events_daily_log,fleet_agg,all,13,17949527,253907,2026-07-27,2026-10-21,daily counts per PC aggregated in BigQuery (fleet_uniform PCs); scan cost split by row share
+system_events_daily_log,new_pcs,B,14,12070343,1850,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+system_events_daily_log,oct_extend,A,3,58319510,20630,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+system_events_daily_log,text_pcs,C,14,3459631,456,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+top_process_metric_daily_detail,backfill_extra,BF,11,2382921,15327,2026-07-27,2026-10-07,columns: computer_name load_date metric_category metric; scan cost split by row share (one query serves all we
+top_process_metric_daily_detail,fleet_uniform,all,13,142763092,344969,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+top_process_metric_daily_detail,new_pcs,B,14,700483,3027,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+top_process_metric_daily_detail,oct_extend,A,3,2091139,30673,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+top_process_metric_daily_detail,text_pcs,C,14,128591,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+wireless_network_daily_detail,backfill_extra,BF,11,374620,12050,2026-07-27,2026-10-07,columns: computer_name load_date ssid signal_strength; scan cost split by row share (one query serves all week
+wireless_network_daily_detail,fleet_uniform,all,13,26229032,307865,2026-07-27,2026-10-21,all PCs; scan cost split by row share
+wireless_network_daily_detail,new_pcs,B,14,96648,2008,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)
+wireless_network_daily_detail,oct_extend,A,3,336989,24398,2026-10-08,2026-10-21,scan cost split by row share (one query serves all groups)
+wireless_network_daily_detail,text_pcs,C,14,28575,579,2026-07-25,2026-10-21,scan cost split by row share (one query serves all groups)

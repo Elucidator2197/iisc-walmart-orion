@@ -1,0 +1,6 @@
+order,rule,name_in_ticket_links,matches_on,free_text,tickets_credited_in_ticket_links,fires_on_its_own_evaluation,linked_by_it_alone,linked_by_it_and_at_least_one_other,tickets_where_it_points_to_a_different_pc_than_another_rule,credited_but_a_later_rule_disagrees
+0,any,(all four rules),,,139987,140445,73460,66985,1668,1668
+1,R1,full name,"cmdb_ci (CI name) equals a registry PC name, salted-hash match, PC not ambiguous",no,57925,57925,0,57925,1239,1239
+2,R2,short name,cmdb_ci text before the first dot equals exactly one registry short host name,no,5658,63583,5656,57927,1239,0
+3,R3,serial,u_serial_number (not a junk value) belongs to exactly one registry machine,no,35986,84566,26928,57638,1381,429
+4,R4,text name,"a PC name (>=6 chars, has a digit, unique in registry) found in short_description + description",YES: free text,40418,84235,40876,43359,1174,0

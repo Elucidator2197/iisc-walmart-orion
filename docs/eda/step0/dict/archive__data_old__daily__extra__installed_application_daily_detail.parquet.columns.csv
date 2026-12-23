@@ -1,0 +1,11 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+application_name,VARCHAR,0.000000,0.000000,0.000000,26907,exact,,,1,21,370,False,True,,length_only,<text/list: length min 1 / median 21 / max 370>
+application_version,VARCHAR,0.000000,0.018228,0.018228,34433,exact,,,0,11,276,True,False,,hidden_id,"<id: 34,433 distinct>"
+application_vendor,VARCHAR,0.000000,0.000000,0.000000,14555,exact,,,1,9,205,True,False,,hidden_id,"<id: 14,555 distinct>"
+first_seen,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-07 ; 2026-09-17 ; 2026-09-21 ; 2026-08-03 ; 2026-09-28
+last_seen,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-13 ; 2026-09-20 ; 2026-09-27 ; 2026-08-09 ; 2026-10-04
+days_seen,INTEGER,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,7 ; 4 ; 3 ; 6 ; 1
+n_raw,BIGINT,0.000000,0.000000,0.000000,9,exact,1,14,,,,False,False,,sample,1 ; 2 ; 7
+host,VARCHAR,0.000000,0.000000,0.000000,36513,exact,,,2,15,52,True,False,,hidden_id,"<id: 36,513 distinct>"
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (25,366,043) ; oct_extend (16,433,837) ; new_pcs (4,953,752) ; option_a+sep_incident_pull (3,080,125) ; option_a+oct_extend (1,506,037)"
+pc_key,VARCHAR,0.001124,0.000000,0.001124,36440,exact,,,15,15,15,True,False,,hidden_id,"<id: 36,440 distinct>"

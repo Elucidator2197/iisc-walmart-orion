@@ -1,0 +1,37 @@
+reading,field,sql,numpy,abs_diff
+CPU use,n_sample,293495.0,293495.0,0.0
+CPU use,normal,9.714285714285714,9.714285714285714,0.0
+CPU use,p25,4.857142857142857,4.857142857142857,0.0
+CPU use,p75,19.428571428571427,19.428571428571427,0.0
+CPU use,unusual,35.142857142857146,35.142857142857146,0.0
+CPU use,no_ticket_median,9.714285714285714,9.714285714285714,0.0
+CPU use,n_no_ticket,293227.0,293227.0,0.0
+CPU use,n_before,887.0,887.0,0.0
+CPU use,before_median,15.571428571428571,15.571428571428571,0.0
+Free disk share,n_sample,304328.0,304328.0,0.0
+Free disk share,normal,60.0,60.0,0.0
+Free disk share,p25,40.285714285714285,40.285714285714285,0.0
+Free disk share,p75,69.71428571428571,69.71428571428571,0.0
+Free disk share,unusual,8.571428571428571,8.571428571428571,0.0
+Free disk share,no_ticket_median,60.0,60.0,0.0
+Free disk share,n_no_ticket,304048.0,304048.0,0.0
+Free disk share,n_before,254.0,254.0,0.0
+Free disk share,before_median,11.285714285714286,11.285714285714286,0.0
+Driver error rows per day,n_sample,304431.0,304431.0,0.0
+Driver error rows per day,normal,0.0,0.0,0.0
+Driver error rows per day,p25,0.0,0.0,0.0
+Driver error rows per day,p75,1.0,1.0,0.0
+Driver error rows per day,unusual,2.0,2.0,0.0
+Driver error rows per day,no_ticket_median,0.0,0.0,0.0
+Driver error rows per day,n_no_ticket,304151.0,304151.0,0.0
+Driver error rows per day,n_before,402.0,402.0,0.0
+Driver error rows per day,before_median,0.42857142857142855,0.42857142857142855,0.0
+Battery health,n_sample,111313.0,111313.0,0.0
+Battery health,normal,81.77928079654006,81.77928079654006,0.0
+Battery health,p25,71.2854852400264,71.2854852400264,0.0
+Battery health,p75,97.71929824561404,97.71929824561404,0.0
+Battery health,unusual,44.3946695992496,44.3946695992496,0.0
+Battery health,no_ticket_median,81.759649122807,81.759649122807,0.0
+Battery health,n_no_ticket,111166.0,111166.0,0.0
+Battery health,n_before,33.0,33.0,0.0
+Battery health,before_median,80.60000000000001,80.60000000000001,0.0

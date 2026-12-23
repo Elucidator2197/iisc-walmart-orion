@@ -1,0 +1,38 @@
+gap                read       keys= 26
+window             read       keys= 18
+metric_detectors   read       keys= 14
+log_detectors      read       keys= 13
+seq_detectors      read       keys= 17
+fusion             read       keys= 17
+predictor          read       keys= 14
+addons             read       keys= 14
+learning_curve     read       keys= 13
+a_plus_b           read       keys= 20
+calibration        read       keys= 15
+lists              read       keys= 22
+macs               read       keys= 13
+extras             read       keys= 13
+label_classifier   read       keys= 14
+fix_classifier     read       keys= 18
+issue_type         read       keys= 13
+vectordb           read       keys= 13
+retrieval          read       keys= 18
+duplicates         read       keys= 16
+kg                 read       keys= 16
+variants           not run    keys= 10
+
+== gap
+METHOD: the YAML lists 1 candidate entries in 1 families and 6 settings (6 in the first tier, 0 in the second tier); some contests make their settings at run time from another contest's winner; decided by roc_auc; settings within 0.0060 of the best are tied and the simpler one wins; switching rule: gain of at least 0.0080 and better in at least 3 folds; add-on rule: gain of at least 0.0200 and better in at least 3 folds
+RESULT: design all_saturday: gap 1: 0.8684; gap 14: 0.8333; gap 3: 0.7105 (reference); gain of the best over the reference 0.0000; design r1: gap 1: 0.9487; gap 3: 0.9483 (reference); gain of the best over the reference 0.0000
+DECISION: the default warning gap (the agent never changes it; the user decides). Outcome: the default gap is unchanged
+REASON: design all_saturday: the challenger did not pass the switching rule, so the reference stays: switching_failed_kept_reference (gain=0.157894737, folds_better=1); design r1: the challenger did not pass the switching rule, so the reference stays: switching_failed_kept_reference (gain=0.000442087, folds_better=1); the agent never changes the default; the user decides
+== window
+METHOD: the YAML lists 1 candidate entries in 1 families and 13 settings (5 in the first tier, 8 in the second tier); some contests make their settings at run time from another contest's winner; decided by roc_auc; settings within 0.0060 of the best are tied and the simpler one wins; switching rule: gain of at least 0.0080 and better in at least 3 folds; add-on rule: gain of at least 0.0200 and better in at least 3 folds
+RESULT: window 30 days, minimum 7 days: 1.0000; window 45 days, minimum 7 days: 0.9483 (in use)
+DECISION: the default look-back window (the agent never changes it; the user decides). Outcome: the default look-back window is unchanged
+REASON: the challenger did not pass the switching rule, so the reference stays: switching_failed_kept_reference (gain=0.051724138, folds_better=1); the agent never changes the default; the user decides
+== metric_detectors
+METHOD: the YAML lists 9 candidate entries in 9 families and 76 settings (22 in the first tier, 54 in the second tier); some contests make their settings at run time from another contest's winner; decided by roc_auc; settings within 0.0060 of the best are tied and the simpler one wins; switching rule: gain of at least 0.0080 and better in at least 3 folds; add-on rule: gain of at least 0.0200 and better in at least 3 folds
+RESULT: winner ocsvm, setting gamma=scale, nu=0.01, mean roc_auc 0.8103 over 1 fold(s); runner-up cusum 0.7328; best three: ocsvm, cusum, pca; tie flag: no
+DECISION: the metric detectors that feed the fusion and A+B (the best one and the best three). Outcome: ocsvm is the best detector
+REASON: the setting with the highest mean over the folds: highest_mean

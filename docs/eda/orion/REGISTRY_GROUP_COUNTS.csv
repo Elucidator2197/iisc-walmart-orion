@@ -1,0 +1,175 @@
+column_name,value,pcs,pcs_in_sample
+os_group,Windows,360961,18125.0
+os_group,Mac,47594,2344.0
+os_group,VM,29749,1463.0
+os_group,unknown,919,46.0
+operating_system,Windows 11 Enterprise,342765,17169.0
+operating_system,macOS,46928,2305.0
+operating_system,Windows 10 Enterprise,33754,1717.0
+operating_system,Windows 11 企业版,9243,454.0
+operating_system,Windows 11 Enterprise multi-session,2679,141.0
+operating_system,,919,46.0
+operating_system,macOS),663,39.0
+operating_system,Windows 11 Pro,581,23.0
+operating_system,Windows 11 Entreprise,550,20.0
+operating_system,Windows 10 Pro,534,33.0
+operating_system,Windows 11 企业版多会话,220,11.0
+operating_system,TSE-Error: Sensor evaluation timed out,116,6.0
+operating_system,[no results],83,5.0
+operating_system,Windows 10 Education,35,0.0
+operating_system,Windows 10 Entreprise,29,3.0
+operating_system,Windows 11 Education,25,3.0
+operating_system,Windows 11 Pro N,23,1.0
+operating_system,Windows 10 企业版,21,1.0
+operating_system,TSE-Error: Failed to send to sensor child process: timed out,20,1.0
+operating_system,Windows 10 Enterprise Evaluation,9,0.0
+operating_system,Windows 11 Enterprise Insider Preview,7,0.0
+operating_system,Windows 11 企業版,5,0.0
+operating_system,TSE-Error: Failed to send to sensor child process: broken pipe,4,0.0
+operating_system,Windows 11 Pro for Workstations,1,0.0
+operating_system,Windows 10 Enterprise LTSC,1,0.0
+is_virtual,No,407829,20427.0
+is_virtual,Yes,29749,1463.0
+is_virtual,,919,46.0
+is_virtual,TSE-Error: Sensor evaluation timed out,348,25.0
+is_virtual,TSE-Error: Failed to send to sensor child process: timed out,94,3.0
+is_virtual,[no results],80,6.0
+is_virtual,,64,1.0
+is_virtual,TSE-Error: Error,63,4.0
+is_virtual,TSE-Error: Failed to send to sensor child process: broken pipe,42,3.0
+is_virtual,"TSE-Error: Failed to open file ""[filepath].sh"": ENOSPC: No space left on device",5,0.0
+is_virtual,TSE-Error: Failed to create process: Error code 0x000005af: The paging file is too small for this operation to complete.,5,0.0
+is_virtual,TSE-Error: Failed to create pipe: EMFILE: Too many open files,4,0.0
+is_virtual,TSE-Error: Error: Microsoft VBScript runtime error: Out of memory,3,0.0
+is_virtual,TSE-Error: Failed to create process: Error code 0x000005af: El archivo de paginación es demasiado pequeño para completar la operación.,3,0.0
+is_virtual,TSE-Error: CryptAcquireContext failed.: Error code 0x80090017: Provider type not defined.,3,0.0
+is_virtual,"TSE-Error: Error near: 		Case ""A M I  - 9000520"": Microsoft VBScript compilation error: Out of memory",2,0.0
+is_virtual,TSE-Error: Failed to create named pipe: Error code 0x000005aa: Insufficient system resources exist to complete the requested service.,2,0.0
+is_virtual,TSE-Error: Failed to create IActiveScript engine: Error code 0x8007007e: The specified module could not be found.,1,0.0
+is_virtual,TSE-Error: Failed to create process: Error code 0x00000008: Not enough memory resources are available to process this command.,1,0.0
+is_virtual,TSE-Error: Failed to create IActiveScript engine: Error code 0x800705af: The paging file is too small for this operation to complete.,1,0.0
+is_virtual,"TSE-Error: boost::filesystem::create_directory: No such file or directory: ""/Library/Tanium/TaniumClient/VB""",1,0.0
+is_virtual,TSE-Error: Failed to create process: Error code 0x00000008: No hay suficientes recursos de memoria disponibles para procesar este comando.,1,0.0
+is_virtual,TSE-Error: Failed to set script state to started: Error code 0x800401e4: Invalid syntax,1,0.0
+is_virtual,"TSE-Error: Failed to open file ""/dev/null"": EMFILE: Too many open files",1,0.0
+is_virtual,"TSE-Error: Failed to open file ""[filepath].sh"": EMFILE: Too many open files",1,0.0
+chassis_type,Desktop,190418,9494.0
+chassis_type,Notebook,132277,6647.0
+chassis_type,Virtual,29735,1463.0
+chassis_type,Convertible,14545,748.0
+chassis_type,"Mac16,7",12683,628.0
+chassis_type,Mini PC,11010,560.0
+chassis_type,"Mac15,7",9920,469.0
+chassis_type,"MacBookPro18,1",6571,331.0
+chassis_type,"Mac16,12",3671,211.0
+chassis_type,"Mac17,8",3042,137.0
+chassis_type,Mini Tower,2868,139.0
+chassis_type,Space Saving,2763,148.0
+chassis_type,All-in-One,2689,146.0
+chassis_type,"Mac15,13",2519,120.0
+chassis_type,"Mac14,10",2365,118.0
+chassis_type,"Mac14,2",1739,80.0
+chassis_type,Laptop,1214,56.0
+chassis_type,"Mac17,3",1197,52.0
+chassis_type,Lunch Box,1022,54.0
+chassis_type,,919,46.0
+chassis_type,Detachable,534,33.0
+chassis_type,TSE-Error: Sensor evaluation timed out,518,28.0
+chassis_type,"MacBookAir10,1",470,21.0
+chassis_type,"MacBookPro16,1",463,27.0
+chassis_type,"Mac16,13",437,16.0
+model,,53579,2712.0
+model,OptiPlex 3080,34137,1654.0
+model,"VMware7,1",19339,920.0
+model,OptiPlex 3050,18435,909.0
+model,OptiPlex 3070,16287,826.0
+model,Latitude 7420,15032,763.0
+model,Latitude 7450,13950,708.0
+model,ThinkPad T14s Gen 6,12873,698.0
+model,"Mac16,7",11858,590.0
+model,OptiPlex SFF 7020,11037,521.0
+model,Azure Virtual Machine,9770,508.0
+model,"Mac15,7",8813,424.0
+model,Dell Pro 14 Plus PB14250,8763,426.0
+model,OptiPlex 3000,8481,407.0
+model,Latitude 7440,8014,389.0
+model,Dell Pro Slim Plus QBS1250,7986,410.0
+model,HP EliteBook 840 G8 Notebook PC,7618,367.0
+model,Dell Pro Micro Plus QBM1250,6957,331.0
+model,OptiPlex SFF 7010,6908,326.0
+model,HP EliteDesk 800 G6 Desktop Mini PC,6808,349.0
+model,HP EliteBook 840 14 inch G10 Notebook PC,6008,302.0
+model,HP Pro SFF 400 G9 Desktop PC,5659,280.0
+model,"MacBookPro18,1",4836,242.0
+model,Precision 5820 Tower,4667,257.0
+model,OptiPlex 3090,4639,226.0
+manufacturer,Dell Inc.,216387,10748.0
+manufacturer,HP,67122,3374.0
+manufacturer,,53579,2712.0
+manufacturer,Apple,41048,2025.0
+manufacturer,LENOVO,29869,1580.0
+manufacturer,"VMware, Inc.",19565,933.0
+manufacturer,Microsoft Corporation,11159,576.0
+manufacturer,Hewlett-Packard,122,7.0
+manufacturer,,71,3.0
+manufacturer,TSE-Error: Sensor evaluation timed out,69,5.0
+manufacturer,GETAC,65,4.0
+manufacturer,Panasonic Corporation,43,3.0
+manufacturer,TSE-Error: Error,35,2.0
+manufacturer,[no results],27,0.0
+manufacturer,TSE-Error: Failed to send to sensor child process: broken pipe,19,2.0
+manufacturer,TSE-Error: Failed to send to sensor child process: timed out,8,3.0
+manufacturer,Samsung,7,1.0
+manufacturer,Datapath,7,0.0
+manufacturer,QEMU,6,0.0
+manufacturer,Fusionstor,4,0.0
+manufacturer,"Panasonic Connect Co., Ltd.",4,0.0
+manufacturer,"TSE-Error: Error near: ' Copyright 2024, Tanium Inc.: Microsoft VBScript compilation error: Out of memory",1,0.0
+manufacturer,Dell Inc,1,0.0
+manufacturer,Acer,1,0.0
+manufacturer,DELL__,1,0.0
+exclusion,in,313613,15704.0
+exclusion,retired,45120,2285.0
+exclusion,Mac,41062,2026.0
+exclusion,virtual machine,29747,1463.0
+exclusion,Mac (retired),6530,318.0
+exclusion,chassis type not among store PCs,1067,64.0
+exclusion,other (retired),1046,63.0
+exclusion,no profile (seen only before 1 Feb or only in history pulls),881,46.0
+exclusion,not Windows,146,9.0
+exclusion,ambiguous name (case variants with disjoint serials),9,0.0
+exclusion,virtual machine (retired),2,0.0
+in_population,true,358733,17989.0
+in_population,false,80490,3989.0
+country,,374716,18746.0
+country,Not Available in Tanium,41074,2026.0
+country,US,20723,1095.0
+country,IN,2087,84.0
+country,CL,270,9.0
+country,[no results],95,5.0
+country,MX,78,7.0
+country,PR,65,2.0
+country,WORKGROUP,56,3.0
+country,SV,15,1.0
+country,CR,13,0.0
+country,CAM,12,0.0
+country,CA,9,0.0
+country,CN,7,0.0
+country,HN,2,0.0
+country,AR,1,0.0
+device_role_type,Standard,231566,11667.0
+device_role_type,Kiosk,94513,4632.0
+device_role_type,,53579,2712.0
+device_role_type,Not Available in Tanium,41064,2026.0
+device_role_type,Empty string found,14619,751.0
+device_role_type,Vendor,2077,103.0
+device_role_type,Not Provided,1521,76.0
+device_role_type,Kiosk1809,141,5.0
+device_role_type,Tanium reports no results,104,5.0
+device_role_type,Development,36,1.0
+device_role_type,Standard1809,2,0.0
+device_role_type,"Kiosk, Kiosk",1,0.0
+store_pc,false,406115,20324.0
+store_pc,true,33108,1654.0
+retired,false,386525,19312.0
+retired,true,52698,2666.0

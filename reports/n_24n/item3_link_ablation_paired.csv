@@ -1,0 +1,19 @@
+method,link_removed,target,base,diff_tickets,lo,hi,diff_points,lo_points,hi_points
+walk alone,PC -> unusual family,"right fix, all known types",1000,0.0,-3.0,3.0,0.0,-0.3,0.3
+walk alone,PC -> unusual family,"right fix, real fixes",713,0.0,-3.0,3.0,0.0,-0.42075736325385693,0.42075736325385693
+saved ranker on this walk (no refit),PC -> unusual family,"right fix, all known types",1000,-1.0,-3.0,0.0,-0.1,-0.3,0.0
+saved ranker on this walk (no refit),PC -> unusual family,"right fix, real fixes",713,-1.0,-3.0,0.0,-0.1402524544179523,-0.42075736325385693,0.0
+walk alone,PC -> unusual family,"right team, known team",1308,1.0,-2.0,5.0,0.0764525993883792,-0.1529051987767584,0.382262996941896
+saved ranker on this walk (no refit),PC -> unusual family,"right team, known team",1308,1.0,-4.0,6.0,0.0764525993883792,-0.3058103975535168,0.45871559633027525
+walk alone,PC -> driver,"right fix, all known types",1000,-3.0,-7.0,1.0,-0.3,-0.7,0.1
+walk alone,PC -> driver,"right fix, real fixes",713,-3.0,-7.0,1.0,-0.42075736325385693,-0.9817671809256662,0.1402524544179523
+saved ranker on this walk (no refit),PC -> driver,"right fix, all known types",1000,-3.0,-10.0,4.0,-0.3,-1.0,0.4
+saved ranker on this walk (no refit),PC -> driver,"right fix, real fixes",713,-3.0,-10.0,3.0,-0.42075736325385693,-1.402524544179523,0.42075736325385693
+walk alone,PC -> driver,"right team, known team",1308,-5.0,-10.0,-1.0,-0.382262996941896,-0.764525993883792,-0.0764525993883792
+saved ranker on this walk (no refit),PC -> driver,"right team, known team",1308,3.0,-4.0,10.0,0.22935779816513763,-0.3058103975535168,0.764525993883792
+walk alone,ticket -> hardware model,"right fix, all known types",1000,-57.0,-90.0,-23.0,-5.7,-9.0,-2.3
+walk alone,ticket -> hardware model,"right fix, real fixes",713,-34.0,-63.0,-4.0,-4.768583450210379,-8.835904628330995,-0.5610098176718092
+saved ranker on this walk (no refit),ticket -> hardware model,"right fix, all known types",1000,-37.0,-62.0,-14.0,-3.7,-6.2,-1.4
+saved ranker on this walk (no refit),ticket -> hardware model,"right fix, real fixes",713,-16.0,-36.025,3.0,-2.244039270687237,-5.052594670406732,0.42075736325385693
+walk alone,ticket -> hardware model,"right team, known team",1308,-200.0,-237.025,-164.97500000000002,-15.290519877675841,-18.12117737003058,-12.612767584097861
+saved ranker on this walk (no refit),ticket -> hardware model,"right team, known team",1308,-88.0,-113.025,-62.0,-6.72782874617737,-8.64105504587156,-4.740061162079511

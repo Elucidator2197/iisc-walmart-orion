@@ -1,0 +1,8 @@
+table,day,rule
+device_performance_event_daily_summary,2026-06-07,"partial day at the source (95,168 PCs against about 332,000): left out, treated as missing, not as zero events"
+device_drivers_daily_detail,2026-06-21..2026-06-30,"driver changes are low; check G: the driver table held 295,781-298,284 PCs a day on those days against 295,248-298,760 on the other days of 8 Jun - 10 Jul (at least 99.6% of the usual) - kept, a change freeze"
+top_process_metric_daily_detail,all,job E aggregate (11 Apr - 27 Oct) for the whole period; PC-days with the -99999 sentinel read as 99999 have value columns set to missing and sentinel_day = 1
+application_performance_daily_summary,2026-10-24..2026-10-27,"top-N columns rank over four days: 9 of 10 names are among the 12 D3 names, same names in the same order: False -> dropped; n_rows, n_apps/n_categories and the non-ranking columns kept"
+event_details_daily_log,2026-10-24..2026-10-27,"top-N columns rank over four days: 9 of 12 names are among the 14 D3 names, same names in the same order: False -> dropped; n_rows, n_apps/n_categories and the non-ranking columns kept"
+"battery_daily_detail, hygiene_checks_daily_summary",2026-10-22..2026-10-27,tail not built: weeks 43-44 are locked and the add-on builder refuses them; the raw day files are on disk
+"battery_daily (backfill_vpn1), device_performance_daily (backfill_vpn1)",all,"the source's -99999 'no reading' had been read as 99999 (no sign): rebuilt 29 Oct 2026 with the signed rule, -99999 and 99999 are missing (docs/build_log/SENTINEL_SCAN.md)"

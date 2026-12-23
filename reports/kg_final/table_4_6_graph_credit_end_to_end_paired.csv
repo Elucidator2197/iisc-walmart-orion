@@ -1,0 +1,33 @@
+target,architecture,a,b,measure,tickets_a_minus_b,lo,hi,hours_a_minus_b,hours_lo,hours_hi
+right fix type,direct,PRH,PR,right_fix_in_top3_when_named_top3,0.0,0.0,0.0,0.0,0.0,0.0
+right fix type,direct,PRH,PR,right_fix_in_top3_when_named_first,0.0,0.0,0.0,0.0,0.0,0.0
+right fix type,direct,LTRH,LTR,right_fix_in_top3_when_named_top3,6.0,-3.0,16.0,-793.705,-1927.7004861111109,205.28444444444435
+right fix type,direct,LTRH,LTR,right_fix_in_top3_when_named_first,8.0,0.0,17.0,87.11027777777778,-377.0576458333333,540.7557152777777
+right fix type,direct,LTR,LTRNOPR,right_fix_in_top3_when_named_top3,20.0,5.0,35.0,3364.915,1064.1921666666667,5606.106215277778
+right fix type,direct,LTR,LTRNOPR,right_fix_in_top3_when_named_first,6.0,-7.0,19.0,709.2680555555555,-230.05464583333335,1670.885986111111
+right fix type,direct,LTRH,LTRNOPR,right_fix_in_top3_when_named_top3,26.0,11.0,42.0,2571.21,674.0372291666666,4790.288916666666
+right fix type,direct,LTRH,LTRNOPR,right_fix_in_top3_when_named_first,14.0,1.0,28.0,796.3783333333333,-101.94470833333328,1786.7661736111115
+right fix type,mixed,PRH,PR,right_fix_in_top3_when_named_top3,0.0,0.0,0.0,0.0,0.0,0.0
+right fix type,mixed,PRH,PR,right_fix_in_top3_when_named_first,0.0,0.0,0.0,0.0,0.0,0.0
+right fix type,mixed,LTRH,LTR,right_fix_in_top3_when_named_top3,3.0,-5.024999999999999,13.0,-1029.2230555555554,-2319.503625,57.13421527777759
+right fix type,mixed,LTRH,LTR,right_fix_in_top3_when_named_first,4.0,-4.0,13.0,-811.2913888888888,-1801.5304791666665,39.77172916666666
+right fix type,mixed,LTR,LTRNOPR,right_fix_in_top3_when_named_top3,27.0,11.0,44.0,3643.0463888888885,1440.8192222222222,5946.625687499999
+right fix type,mixed,LTR,LTRNOPR,right_fix_in_top3_when_named_first,21.0,8.0,35.0,2034.1472222222224,800.8603750000003,3553.220027777778
+right fix type,mixed,LTRH,LTRNOPR,right_fix_in_top3_when_named_top3,30.0,15.0,46.0,2613.8233333333333,710.6069722222223,4802.767708333334
+right fix type,mixed,LTRH,LTRNOPR,right_fix_in_top3_when_named_first,25.0,12.975000000000001,39.0,1222.8558333333333,345.5472777777779,2456.6535555555547
+right team,direct,PRH,PR,right_fix_in_top3_when_named_top3,0.0,0.0,0.0,0.0,0.0,0.0
+right team,direct,PRH,PR,right_fix_in_top3_when_named_first,0.0,0.0,0.0,0.0,0.0,0.0
+right team,direct,LTRH,LTR,right_fix_in_top3_when_named_top3,-4.0,-13.0,4.0,-96.7888888888889,-296.8620833333334,6.906798611111111
+right team,direct,LTRH,LTR,right_fix_in_top3_when_named_first,-1.0,-8.0,6.0,0.6233333333333335,-7.454590277777777,8.850131944444444
+right team,direct,LTR,LTRNOPR,right_fix_in_top3_when_named_top3,29.0,14.0,44.0,2121.9125,663.2413958333334,4038.7384097222202
+right team,direct,LTR,LTRNOPR,right_fix_in_top3_when_named_first,12.0,1.0,23.0,436.1108333333333,102.54702777777779,897.0772430555554
+right team,direct,LTRH,LTRNOPR,right_fix_in_top3_when_named_top3,25.0,9.0,40.0,2025.1236111111111,569.6212430555556,3945.357611111109
+right team,direct,LTRH,LTRNOPR,right_fix_in_top3_when_named_first,11.0,3.0,21.0,436.73416666666674,102.98776388888888,896.5952986111108
+right team,mixed,PRH,PR,right_fix_in_top3_when_named_top3,0.0,0.0,0.0,0.0,0.0,0.0
+right team,mixed,PRH,PR,right_fix_in_top3_when_named_first,0.0,0.0,0.0,0.0,0.0,0.0
+right team,mixed,LTRH,LTR,right_fix_in_top3_when_named_top3,-5.0,-14.0,4.0,-125.58666666666669,-352.7109097222222,4.456069444444442
+right team,mixed,LTRH,LTR,right_fix_in_top3_when_named_first,-3.0,-10.0,4.0,1.121666666666667,-7.15792361111111,9.39722222222222
+right team,mixed,LTR,LTRNOPR,right_fix_in_top3_when_named_top3,26.0,11.0,41.0,1702.951111111111,278.37306249999983,3600.952180555555
+right team,mixed,LTR,LTRNOPR,right_fix_in_top3_when_named_first,11.0,1.0,21.0,718.8761111111111,141.4859097222222,1572.496284722222
+right team,mixed,LTRH,LTRNOPR,right_fix_in_top3_when_named_top3,21.0,7.0,36.0,1577.3644444444442,133.77959027777788,3506.6673124999984
+right team,mixed,LTRH,LTRNOPR,right_fix_in_top3_when_named_first,8.0,-1.0,17.0,719.9977777777779,145.98610416666668,1574.9961041666666

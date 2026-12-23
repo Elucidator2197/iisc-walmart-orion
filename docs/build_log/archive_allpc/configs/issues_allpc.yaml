@@ -1,0 +1,31 @@
+# configs/issues_allpc.yaml — the issues, rules, links, population and filters of the ALL-PC system. Owner decisions of 2 Nov 2026 (docs/DECISIONS.md, section "2 Nov 2026").
+# Nothing here edits an earlier contest; the old rules file docs/eda/issues/scripts/issue_rules.py and the old contest YAMLs stay as they are.
+contest: allpc_compare_v1
+decided: "2026-11-02"
+rules_file: docs/eda/issues/scripts/issue_rules_allpc.py          # NEW file: the old rules + fixes C1-C10 of configs/issue_rules_proposal.yaml
+issues:                                                              # 11 predicted issues; also the order in which a ticket is counted once
+  - Slow / unresponsive
+  - Driver reinstall
+  - Component failure
+  - Windows OS issue
+  - Crash / blue screen / restart
+  - Disk space / storage
+  - Freezing / hanging
+  - Wi-Fi
+  - Boot / power
+  - Battery / charger
+  - Network connectivity
+left_out_device_issues: [PC whole-unit / hardware replacement, Monitor / display / screen, PC offline, Memory (RAM)]      # a PC whose only tickets in a label window are of these is neither case nor healthy
+left_out_other: [peripherals, templates]                              # never a target
+links:
+  rules_kept: [full name, serial, text name]
+  rules_dropped: [short name]                                         # tickets whose stored link is the short-name rule are dropped
+population:
+  pc_types: [Windows, Mac, VM]                                        # registry groups 'in', 'Mac', 'virtual machine' (active); one population, one ranking, no quota per PC type
+  drop: [tickets with no PC, conflicting links, no reading before the ticket, retired or unknown PCs]
+  min_reading_days: 7                                                 # a PC gets a row for a Saturday with 7+ days of readings in the input window
+  open_issue_rule: "an issue the PC already has open at the Saturday is never offered"
+  bulk_closed_out: {assignment_group: "OPS - PS - Learning", opened_from: "2026-08-14", opened_to: "2026-08-26", resolved_from: "2026-10-06", resolved_to: "2026-10-08", issue: "Freezing / hanging", expected_tickets: 15}
+alert_budget: "a share of ALL eligible PCs; one ranking; no quota per PC type"
+hours: "resolved minus opened as recorded on the ticket, uncapped; tickets with no resolved time are counted and have no hours"
+intervals: "1,000 resamples of PCs, paired"

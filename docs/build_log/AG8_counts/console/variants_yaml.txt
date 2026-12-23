@@ -1,0 +1,42 @@
+# configs/contests/variants.yaml — contest "variants": which of B, A+B and A is served (PLAN 7.6, decision 9). It trains nothing.
+# Each job reads the SAVED validation predictions of the winner of the source contest (B: predictor, A+B: a_plus_b, A: fusion) for one fold and one seed, scores them
+# with the measures of the source contest (ew.evaluation.metrics.fold_metrics, so the ROC-AUC equals the source row's) and stores a row. A variant with no winner
+# (A+B when no score set passed its test) or a seed the winner did not run is stored as a skipped row with the reason.
+# Rule (ew/contest/variants.py): B is served unless A+B passes the add-on rule (+0.02 mean ROC-AUC over the four forward folds, better on 3 of 4) or A passes the
+# switching rule (+0.008, better on 3 of 4) against the current choice. PR-AUC, Recall@50 and Precision@50 are reported beside it; a different order is stated.
+contest: variants
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:                # the thresholds block of the predictor contest: the measures are worked out the way the source contest did
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+variants:
+  default: B                    # B is served unless a rule says otherwise
+  add_on_variant: A+B           # judged by the add-on rule against B
+  switching_variant: A          # judged by the switching rule against the current choice
+  order: [B, A+B, A]
+  sources: {B: predictor, A+B: a_plus_b, A: fusion}
+  metric_label: ROC-AUC
+  beside: {pr_auc: PR-AUC, recall_at_50: "Recall@50", precision_at_50: "Precision@50"}
+
+scales:                         # smoke: the one smoke fold (W39); full: the four forward folds, seeds 0 to 2 (a seed the winner did not run is stored as skipped)
+  smoke: {fold_list: [2026-W39], seeds: 1}
+  full: {folds: 4, seeds: 3}
+
+candidates:
+  - {name: B, family: B, simplicity_rank: 1, settings: [{params: {variant: B}, tier: 1, reference: true}]}
+  - {name: A+B, family: A+B, simplicity_rank: 2, settings: [{params: {variant: A+B}, tier: 1}]}
+  - {name: A, family: A, simplicity_rank: 3, settings: [{params: {variant: A}, tier: 1}]}

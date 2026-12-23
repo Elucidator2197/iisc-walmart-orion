@@ -1,0 +1,14 @@
+{
+ "h3_tickets_diff": 5.0,
+ "h3_tickets_diff_lo": -13.0,
+ "h3_tickets_diff_hi": 21.024999999999977,
+ "h1_tickets_diff": 13.0,
+ "h1_tickets_diff_lo": -13.0,
+ "h1_tickets_diff_hi": 38.0,
+ "c1_tickets_diff": 16.0,
+ "c1_tickets_diff_lo": -3.0,
+ "c1_tickets_diff_hi": 35.0,
+ "c5_tickets_diff": 27.0,
+ "c5_tickets_diff_lo": 0.0,
+ "c5_tickets_diff_hi": 53.02499999999998
+}

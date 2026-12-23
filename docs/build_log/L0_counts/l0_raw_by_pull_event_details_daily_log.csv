@@ -1,0 +1,8 @@
+table,pull,kind,rows,text_rows,pcs,first_day,last_day
+event_details_daily_log,backfill_extra,text,29566653,0,15766,2026-07-27,2026-10-07
+event_details_daily_log,fleet_uniform,aggregate,255123677,210862887,57361,2026-07-27,2026-10-21
+event_details_daily_log,new_pcs,text,8091334,6586144,3198,2026-07-25,2026-10-21
+event_details_daily_log,oct_extend,text,26226006,21759348,30798,2026-10-08,2026-10-21
+event_details_daily_log,option_a,text,66151820,54577866,16211,2026-07-27,2026-10-09
+event_details_daily_log,sep_incident_pull,text,9169503,7867060,2781,2026-07-27,2026-09-13
+event_details_daily_log,text_pcs,text,1415999,1133128,922,2026-07-25,2026-10-21

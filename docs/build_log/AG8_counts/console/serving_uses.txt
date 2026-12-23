@@ -1,0 +1,7 @@
+src/ew/serving/api.py:30:from ew.serving import pipeline as PL
+src/ew/serving/api.py:31:from ew.serving import predict as PR
+src/ew/serving/api.py:32:from ew.serving import version
+src/ew/serving/pipeline.py:17:from ew.serving import version
+app/dashboard/common.py:4:computes a result or writes a file. Paths are built by ew.core.paths; the served variant comes from ew.serving.version.
+app/dashboard/common.py:22:from ew.serving import pipeline as PL  # noqa: E402
+app/dashboard/common.py:23:from ew.serving import version as _version  # noqa: E402

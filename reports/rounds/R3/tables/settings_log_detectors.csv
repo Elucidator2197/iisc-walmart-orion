@@ -1,0 +1,12 @@
+candidate,family,setting,reference,mean_metric,folds,seeds,fold_scores,label
+count_rarity,count_rarity,"{""smoothing"": 1.0, ""weight"": ""presence""}",False,0.5955227063141741,1,1,"{""2026-W36"": 0.5955227063141741}","selecting: all weeks, fold W36, full"
+count_iforest,count,"{""n_estimators"": 300}",False,0.582183954131751,1,1,"{""2026-W36"": 0.582183954131751}","selecting: all weeks, fold W36, full"
+count_lof,count,"{""n_neighbors"": 20}",False,0.5766704878057671,1,1,"{""2026-W36"": 0.5766704878057671}","selecting: all weeks, fold W36, full"
+simple_rule_any_critical,simple_rule,"{""rule"": ""any_critical""}",False,0.5678054754675579,1,1,"{""2026-W36"": 0.5678054754675579}","selecting: all weeks, fold W36, full"
+rate_zscore,event_rate,"{""base_days"": 7, ""k"": 3, ""series"": ""total""}",False,0.5641831340906307,1,1,"{""2026-W36"": 0.5641831340906307}","selecting: all weeks, fold W36, full"
+simple_rule_volume,simple_rule,"{""rule"": ""volume""}",False,0.5640816873275476,1,1,"{""2026-W36"": 0.5640816873275476}","selecting: all weeks, fold W36, full"
+count_tfidf_iforest,count_tfidf,"{""max_samples"": ""auto"", ""min_df"": 1, ""n_estimators"": 300, ""sublinear_tf"": true}",False,0.5533941921115652,1,1,"{""2026-W36"": 0.5533941921115652}","selecting: all weeks, fold W36, full"
+count_tfidf_lof,count_tfidf,"{""metric"": ""cosine"", ""min_df"": 1, ""n_neighbors"": 20, ""sublinear_tf"": true}",False,0.5510295205776541,1,1,"{""2026-W36"": 0.5510295205776541}","selecting: all weeks, fold W36, full"
+count_pca,count,"{""n_components"": 5}",False,0.550825858116063,1,1,"{""2026-W36"": 0.550825858116063}","selecting: all weeks, fold W36, full"
+count_tfidf_pca,count_tfidf,"{""min_df"": 1, ""n_components"": 5, ""sublinear_tf"": true}",False,0.5432912582786285,1,1,"{""2026-W36"": 0.5432912582786285}","selecting: all weeks, fold W36, full"
+rate_cusum,event_rate,"{""base_days"": 7, ""h"": 4, ""k"": 0.5, ""series"": ""total""}",False,0.5377470113594595,1,1,"{""2026-W36"": 0.5377470113594595}","selecting: all weeks, fold W36, full"

@@ -1,0 +1,110 @@
+[
+ {
+  "page": "fig_3_13a_alert_list",
+  "viewport_css_px": 960,
+  "dpr": 3,
+  "content_height_css_px": 1267,
+  "image_px": [
+   2880,
+   3801
+  ],
+  "height_over_width": 1.32,
+  "limit": 1.35,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "Tickets predicted ahead",
+  "ok_font": true,
+  "scroll_width": 960,
+  "ok_overflow": true
+ },
+ {
+  "page": "fig_3_13b_what_the_user_receives",
+  "viewport_css_px": 960,
+  "dpr": 3,
+  "content_height_css_px": 337,
+  "image_px": [
+   2880,
+   1011
+  ],
+  "height_over_width": 0.351,
+  "limit": 1.35,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "Alert for PC 1,971 (example wo",
+  "ok_font": true,
+  "scroll_width": 960,
+  "ok_overflow": true
+ },
+ {
+  "page": "fig_3_14a_example_pc",
+  "viewport_css_px": 960,
+  "dpr": 3,
+  "content_height_css_px": 871,
+  "image_px": [
+   2880,
+   2613
+  ],
+  "height_over_width": 0.907,
+  "limit": 1.35,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "Mini PC \u00b7 Model B \u00b7 reporting ",
+  "ok_font": true,
+  "scroll_width": 960,
+  "ok_overflow": true
+ },
+ {
+  "page": "fig_3_14b_example_pc",
+  "viewport_css_px": 960,
+  "dpr": 3,
+  "content_height_css_px": 890,
+  "image_px": [
+   2880,
+   2670
+  ],
+  "height_over_width": 0.927,
+  "limit": 1.35,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "For the alert's top issue: Dis",
+  "ok_font": true,
+  "scroll_width": 960,
+  "ok_overflow": true
+ },
+ {
+  "page": "fig_3_15_fleet",
+  "viewport_css_px": 1300,
+  "dpr": 2.25,
+  "content_height_css_px": 645,
+  "image_px": [
+   2925,
+   1451
+  ],
+  "height_over_width": 0.496,
+  "limit": 0.6,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "Fixed sample of 50,000 PCs, we",
+  "ok_font": true,
+  "scroll_width": 1300,
+  "ok_overflow": true
+ },
+ {
+  "page": "fig_4_5_results",
+  "viewport_css_px": 1300,
+  "dpr": 2.25,
+  "content_height_css_px": 626,
+  "image_px": [
+   2925,
+   1409
+  ],
+  "height_over_width": 0.482,
+  "limit": 0.6,
+  "ok_ratio": true,
+  "min_font_css_px": 15,
+  "min_font_text": "Validation weeks \u00b7 tickets out",
+  "ok_font": true,
+  "scroll_width": 1300,
+  "ok_overflow": true
+ }
+]

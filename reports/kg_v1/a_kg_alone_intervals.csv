@@ -1,0 +1,127 @@
+issue,comparison,measure,value,lo,hi,tickets
+TOTAL,PageRank + vector edges,h1,0.27340823970037453,0.24338523749170135,0.3045154368221439,801
+TOTAL,"PageRank, no vector edges",h1,0.26591760299625467,0.23612642756962532,0.2983593326711215,801
+TOTAL,issue popularity,h1,0.2222222222222222,0.19438552125636363,0.25263257772455966,801
+TOTAL,5 nearest tickets (vote),h1,0.27091136079900124,0.236337296109745,0.30278356876045287,801
+TOTAL,PageRank + vector edges minus issue popularity,h1,0.05118601747815231,0.01944964082609997,0.08462499999999999,801
+TOTAL,"PageRank + vector edges minus PageRank, no vector edges",h1,0.00749063670411985,-0.017242443593018304,0.031854416477053525,801
+TOTAL,PageRank + vector edges minus 5 nearest tickets (vote),h1,0.0024968789013732834,-0.03392318954871682,0.039441459619779254,801
+TOTAL,PageRank + vector edges,h3,0.6204744069912609,0.584529206177884,0.653436346485112,801
+TOTAL,"PageRank, no vector edges",h3,0.6229712858926342,0.5877490470587052,0.6575132288128457,801
+TOTAL,issue popularity,h3,0.581772784019975,0.5459816002496427,0.6164749647652251,801
+TOTAL,5 nearest tickets (vote),h3,0.5842696629213483,0.5458003790515974,0.6194811132364997,801
+TOTAL,PageRank + vector edges minus issue popularity,h3,0.03870162297128589,0.02116835417907485,0.05941283451952621,801
+TOTAL,"PageRank + vector edges minus PageRank, no vector edges",h3,-0.0024968789013732834,-0.011379812007218614,0.006402872600055697,801
+TOTAL,PageRank + vector edges minus 5 nearest tickets (vote),h3,0.03620474406991261,-0.0012784279748233908,0.07126205604059056,801
+Slow / unresponsive,PageRank + vector edges,h1,0.2647058823529412,0.2215638641934127,0.309765818310357,374
+Slow / unresponsive,"PageRank, no vector edges",h1,0.24331550802139038,0.19998633879781422,0.28716478469789913,374
+Slow / unresponsive,issue popularity,h1,0.16042780748663102,0.12437746500657336,0.2,374
+Slow / unresponsive,5 nearest tickets (vote),h1,0.17914438502673796,0.13823469631755142,0.21729804607757364,374
+Slow / unresponsive,PageRank + vector edges minus issue popularity,h1,0.10427807486631016,0.03994202898550725,0.16804804433103554,374
+Slow / unresponsive,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0213903743315508,-0.03260950199974197,0.07030396444189545,374
+Slow / unresponsive,PageRank + vector edges minus 5 nearest tickets (vote),h1,0.0855614973262032,0.026807065974017708,0.14365254842350123,374
+Slow / unresponsive,PageRank + vector edges,h3,0.5668449197860963,0.5154322320593105,0.6182805959123369,374
+Slow / unresponsive,"PageRank, no vector edges",h3,0.56951871657754,0.5183951769822875,0.6203227492387633,374
+Slow / unresponsive,issue popularity,h3,0.5614973262032086,0.5105778769841269,0.6115714956362162,374
+Slow / unresponsive,5 nearest tickets (vote),h3,0.5133689839572193,0.45651714635639923,0.5702794414913528,374
+Slow / unresponsive,PageRank + vector edges minus issue popularity,h3,0.0053475935828877,-0.007853918456528013,0.019126993038401076,374
+Slow / unresponsive,"PageRank + vector edges minus PageRank, no vector edges",h3,-0.00267379679144385,-0.012919896640826873,0.00565052003081664,374
+Slow / unresponsive,PageRank + vector edges minus 5 nearest tickets (vote),h3,0.053475935828877004,-0.002750617538081515,0.11031454248366011,374
+Freezing / hanging,PageRank + vector edges,h1,0.1276595744680851,0.045454545454545456,0.23411254199328102,47
+Freezing / hanging,"PageRank, no vector edges",h1,0.1276595744680851,0.045454545454545456,0.23411254199328102,47
+Freezing / hanging,issue popularity,h1,0.1276595744680851,0.045454545454545456,0.23411254199328102,47
+Freezing / hanging,5 nearest tickets (vote),h1,0.2553191489361702,0.13333333333333333,0.3863984230055658,47
+Freezing / hanging,PageRank + vector edges minus issue popularity,h1,0.0,0.0,0.0,47
+Freezing / hanging,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0,0.0,0.0,47
+Freezing / hanging,PageRank + vector edges minus 5 nearest tickets (vote),h1,-0.1276595744680851,-0.28580827067669173,0.024421513445903664,47
+Freezing / hanging,PageRank + vector edges,h3,0.6170212765957447,0.47368421052631576,0.760090909090909,47
+Freezing / hanging,"PageRank, no vector edges",h3,0.6595744680851063,0.525,0.7941176470588235,47
+Freezing / hanging,issue popularity,h3,0.6595744680851063,0.525,0.7941176470588235,47
+Freezing / hanging,5 nearest tickets (vote),h3,0.6595744680851063,0.5115490737091053,0.7906976744186046,47
+Freezing / hanging,PageRank + vector edges minus issue popularity,h3,-0.0425531914893617,-0.10812279670975324,0.0,47
+Freezing / hanging,"PageRank + vector edges minus PageRank, no vector edges",h3,-0.0425531914893617,-0.10812279670975324,0.0,47
+Freezing / hanging,PageRank + vector edges minus 5 nearest tickets (vote),h3,-0.0425531914893617,-0.16005405405405407,0.08888888888888889,47
+Crash / blue screen / restart,PageRank + vector edges,h1,0.2962962962962963,0.1785515873015873,0.4182111436950146,54
+Crash / blue screen / restart,"PageRank, no vector edges",h1,0.2962962962962963,0.1785515873015873,0.4182111436950146,54
+Crash / blue screen / restart,issue popularity,h1,0.2962962962962963,0.1785515873015873,0.4182111436950146,54
+Crash / blue screen / restart,5 nearest tickets (vote),h1,0.3333333333333333,0.2156512605042017,0.45161290322580644,54
+Crash / blue screen / restart,PageRank + vector edges minus issue popularity,h1,0.0,0.0,0.0,54
+Crash / blue screen / restart,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0,0.0,0.0,54
+Crash / blue screen / restart,PageRank + vector edges minus 5 nearest tickets (vote),h1,-0.037037037037037035,-0.125,0.0477216748768472,54
+Crash / blue screen / restart,PageRank + vector edges,h3,0.5185185185185185,0.38,0.6470588235294118,54
+Crash / blue screen / restart,"PageRank, no vector edges",h3,0.5185185185185185,0.38,0.6470588235294118,54
+Crash / blue screen / restart,issue popularity,h3,0.5185185185185185,0.38,0.6470588235294118,54
+Crash / blue screen / restart,5 nearest tickets (vote),h3,0.5740740740740741,0.4339622641509434,0.7,54
+Crash / blue screen / restart,PageRank + vector edges minus issue popularity,h3,0.0,0.0,0.0,54
+Crash / blue screen / restart,"PageRank + vector edges minus PageRank, no vector edges",h3,0.0,0.0,0.0,54
+Crash / blue screen / restart,PageRank + vector edges minus 5 nearest tickets (vote),h3,-0.05555555555555555,-0.14291474654377878,0.022727272727272728,54
+Boot / power,PageRank + vector edges,h1,0.42528735632183906,0.3066470588235294,0.5416792168674698,87
+Boot / power,"PageRank, no vector edges",h1,0.4367816091954023,0.31763271162123385,0.5556277056277056,87
+Boot / power,issue popularity,h1,0.39080459770114945,0.2790079168728352,0.5,87
+Boot / power,5 nearest tickets (vote),h1,0.3563218390804598,0.24285367545076283,0.4810243788091889,87
+Boot / power,PageRank + vector edges minus issue popularity,h1,0.034482758620689655,-0.0821917808219178,0.16367389491242698,87
+Boot / power,"PageRank + vector edges minus PageRank, no vector edges",h1,-0.011494252873563218,-0.05264557670772676,0.025974025974025976,87
+Boot / power,PageRank + vector edges minus 5 nearest tickets (vote),h1,0.06896551724137931,-0.05194805194805195,0.1794871794871795,87
+Boot / power,PageRank + vector edges,h3,0.7701149425287356,0.6822429906542056,0.8571428571428571,87
+Boot / power,"PageRank, no vector edges",h3,0.7701149425287356,0.6822429906542056,0.8571428571428571,87
+Boot / power,issue popularity,h3,0.6896551724137931,0.5731643800813008,0.8143131868131868,87
+Boot / power,5 nearest tickets (vote),h3,0.7931034482758621,0.7045338589981448,0.8816139417693168,87
+Boot / power,PageRank + vector edges minus issue popularity,h3,0.08045977011494253,0.0,0.2,87
+Boot / power,"PageRank + vector edges minus PageRank, no vector edges",h3,0.0,0.0,0.0,87
+Boot / power,PageRank + vector edges minus 5 nearest tickets (vote),h3,-0.022988505747126436,-0.08235597331716192,0.038461538461538464,87
+Disk space / storage,PageRank + vector edges,h1,0.35294117647058826,0.1921875,0.5333333333333333,34
+Disk space / storage,"PageRank, no vector edges",h1,0.35294117647058826,0.1921875,0.5333333333333333,34
+Disk space / storage,issue popularity,h1,0.38235294117647056,0.21428571428571427,0.5517241379310345,34
+Disk space / storage,5 nearest tickets (vote),h1,0.38235294117647056,0.21428571428571427,0.5517241379310345,34
+Disk space / storage,PageRank + vector edges minus issue popularity,h1,-0.029411764705882353,-0.09382560483870968,0.0,34
+Disk space / storage,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0,0.0,0.0,34
+Disk space / storage,PageRank + vector edges minus 5 nearest tickets (vote),h1,-0.029411764705882353,-0.09382560483870968,0.0,34
+Disk space / storage,PageRank + vector edges,h3,0.7058823529411765,0.5415396341463414,0.8571428571428571,34
+Disk space / storage,"PageRank, no vector edges",h3,0.7058823529411765,0.5415396341463414,0.8571428571428571,34
+Disk space / storage,issue popularity,h3,0.7058823529411765,0.5415396341463414,0.8571428571428571,34
+Disk space / storage,5 nearest tickets (vote),h3,0.6764705882352942,0.5,0.8276108374384236,34
+Disk space / storage,PageRank + vector edges minus issue popularity,h3,0.0,0.0,0.0,34
+Disk space / storage,"PageRank + vector edges minus PageRank, no vector edges",h3,0.0,0.0,0.0,34
+Disk space / storage,PageRank + vector edges minus 5 nearest tickets (vote),h3,0.029411764705882353,0.0,0.10349364791288562,34
+Driver reinstall,PageRank + vector edges,h1,0.11594202898550725,0.0625,0.17647955523672884,138
+Driver reinstall,"PageRank, no vector edges",h1,0.11594202898550725,0.0625,0.17647955523672884,138
+Driver reinstall,issue popularity,h1,0.11594202898550725,0.0625,0.17647955523672884,138
+Driver reinstall,5 nearest tickets (vote),h1,0.36231884057971014,0.26845228351612377,0.4476354679802956,138
+Driver reinstall,PageRank + vector edges minus issue popularity,h1,0.0,0.0,0.0,138
+Driver reinstall,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0,0.0,0.0,138
+Driver reinstall,PageRank + vector edges minus 5 nearest tickets (vote),h1,-0.2463768115942029,-0.3265434475677063,-0.16666666666666666,138
+Driver reinstall,PageRank + vector edges,h3,0.7028985507246377,0.6206896551724138,0.7822911651420317,138
+Driver reinstall,"PageRank, no vector edges",h3,0.6956521739130435,0.6128907226806701,0.7705003415300546,138
+Driver reinstall,issue popularity,h3,0.5289855072463768,0.4444235588972431,0.6213701145133184,138
+Driver reinstall,5 nearest tickets (vote),h3,0.5434782608695652,0.4510741138560687,0.6279172669273513,138
+Driver reinstall,PageRank + vector edges minus issue popularity,h3,0.17391304347826086,0.10168877425693934,0.2535236783016942,138
+Driver reinstall,"PageRank + vector edges minus PageRank, no vector edges",h3,0.007246376811594203,-0.03759398496240601,0.05038277070651169,138
+Driver reinstall,PageRank + vector edges minus 5 nearest tickets (vote),h3,0.15942028985507245,0.04760306807286673,0.27084216101694913,138
+Wi-Fi,PageRank + vector edges,h1,0.32608695652173914,0.1998913043478261,0.46811767260095527,46
+Wi-Fi,"PageRank, no vector edges",h1,0.34782608695652173,0.21739130434782608,0.4889007092198581,46
+Wi-Fi,issue popularity,h1,0.32608695652173914,0.1998913043478261,0.46811767260095527,46
+Wi-Fi,5 nearest tickets (vote),h1,0.17391304347826086,0.06976744186046512,0.28,46
+Wi-Fi,PageRank + vector edges minus issue popularity,h1,0.0,0.0,0.0,46
+Wi-Fi,"PageRank + vector edges minus PageRank, no vector edges",h1,-0.021739130434782608,-0.07317073170731707,0.0,46
+Wi-Fi,PageRank + vector edges minus 5 nearest tickets (vote),h1,0.15217391304347827,0.022210144927536233,0.28888888888888886,46
+Wi-Fi,PageRank + vector edges,h3,0.41304347826086957,0.2819767441860465,0.5610137195121951,46
+Wi-Fi,"PageRank, no vector edges",h3,0.41304347826086957,0.2819767441860465,0.5610137195121951,46
+Wi-Fi,issue popularity,h3,0.41304347826086957,0.2819767441860465,0.5610137195121951,46
+Wi-Fi,5 nearest tickets (vote),h3,0.5652173913043478,0.43243243243243246,0.7194008958566629,46
+Wi-Fi,PageRank + vector edges minus issue popularity,h3,0.0,0.0,0.0,46
+Wi-Fi,"PageRank + vector edges minus PageRank, no vector edges",h3,0.0,0.0,0.0,46
+Wi-Fi,PageRank + vector edges minus 5 nearest tickets (vote),h3,-0.15217391304347827,-0.28580827067669173,-0.020793269230769264,46
+Battery / charger,PageRank + vector edges,h1,0.8571428571428571,0.6818181818181818,1.0,21
+Battery / charger,"PageRank, no vector edges",h1,0.8571428571428571,0.6818181818181818,1.0,21
+Battery / charger,issue popularity,h1,0.8571428571428571,0.6818181818181818,1.0,21
+Battery / charger,5 nearest tickets (vote),h1,0.8571428571428571,0.6818181818181818,1.0,21
+Battery / charger,PageRank + vector edges minus issue popularity,h1,0.0,0.0,0.0,21
+Battery / charger,"PageRank + vector edges minus PageRank, no vector edges",h1,0.0,0.0,0.0,21
+Battery / charger,PageRank + vector edges minus 5 nearest tickets (vote),h1,0.0,0.0,0.0,21
+Battery / charger,PageRank + vector edges,h3,1.0,1.0,1.0,21
+Battery / charger,"PageRank, no vector edges",h3,1.0,1.0,1.0,21
+Battery / charger,issue popularity,h3,1.0,1.0,1.0,21
+Battery / charger,5 nearest tickets (vote),h3,1.0,1.0,1.0,21
+Battery / charger,PageRank + vector edges minus issue popularity,h3,0.0,0.0,0.0,21
+Battery / charger,"PageRank + vector edges minus PageRank, no vector edges",h3,0.0,0.0,0.0,21
+Battery / charger,PageRank + vector edges minus 5 nearest tickets (vote),h3,0.0,0.0,0.0,21

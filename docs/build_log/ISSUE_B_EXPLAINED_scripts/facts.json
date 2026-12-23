@@ -1,0 +1,284 @@
+{
+ "best_group": {
+  "random_forest": "max_depth=8, min_samples_leaf=5, n_estimators=500 | core_events | week",
+  "xgboost": "learning_rate=0.03, max_depth=3, n_estimators=500 | core_events | week",
+  "logistic_regression": "C=1 | core_events | week"
+ },
+ "counts": {
+  "validation_tickets": 1787,
+  "tickets_with_a_row": 1345,
+  "tickets_without_a_row": 442,
+  "tickets_without_resolution_time": 119
+ },
+ "rows_validation": 126327,
+ "tickets_two_issues": 132,
+ "top3_ties_at_boundary": {
+  "random_forest": 0,
+  "xgboost": 0,
+  "logistic_regression": 0
+ },
+ "lead": {
+  "min": 3,
+  "median": 6.0,
+  "max": 9,
+  "by_band": {
+   "6-8": 764,
+   "3-5": 383,
+   "9+": 198,
+   "0-2": 0
+  }
+ },
+ "hours": {
+  "total": 86957.24527777778,
+  "top10": 12458.988333333333,
+  "top10_share": 0.14327717366775036,
+  "rows": [
+   {
+    "set": "random_forest",
+    "hours saved (as reported)": 65868.6,
+    "share of all hours": 0.757,
+    "share with each ticket capped at 7 days": 0.762,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.757,
+    "share, hit tickets with lead >= 6 days": 0.485,
+    "share of tickets that are hits": 0.841
+   },
+   {
+    "set": "xgboost",
+    "hours saved (as reported)": 62415.9,
+    "share of all hours": 0.718,
+    "share with each ticket capped at 7 days": 0.731,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.718,
+    "share, hit tickets with lead >= 6 days": 0.472,
+    "share of tickets that are hits": 0.836
+   },
+   {
+    "set": "logistic_regression",
+    "hours saved (as reported)": 60124.8,
+    "share of all hours": 0.691,
+    "share with each ticket capped at 7 days": 0.705,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.691,
+    "share, hit tickets with lead >= 6 days": 0.442,
+    "share of tickets that are hits": 0.776
+   },
+   {
+    "set": "rule_a",
+    "hours saved (as reported)": 31891.4,
+    "share of all hours": 0.367,
+    "share with each ticket capped at 7 days": 0.465,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.367,
+    "share, hit tickets with lead >= 6 days": 0.281,
+    "share of tickets that are hits": 0.674
+   },
+   {
+    "set": "rule_b",
+    "hours saved (as reported)": 35420.6,
+    "share of all hours": 0.407,
+    "share with each ticket capped at 7 days": 0.531,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.407,
+    "share, hit tickets with lead >= 6 days": 0.306,
+    "share of tickets that are hits": 0.734
+   },
+   {
+    "set": "rule_c",
+    "hours saved (as reported)": 39421.9,
+    "share of all hours": 0.453,
+    "share with each ticket capped at 7 days": 0.438,
+    "share, hit tickets with lead >= 3 days (all of them)": 0.453,
+    "share, hit tickets with lead >= 6 days": 0.291,
+    "share of tickets that are hits": 0.405
+   }
+  ]
+ },
+ "scaling_leak": [
+  {
+   "week": "2026-W32",
+   "reference day": "2026-08-08",
+   "window end": "2026-08-05",
+   "days of that week after the window end used by the scaling": 4,
+   "largest shift of the weekly mean, in SDs": 0.0493,
+   "reading": "uptime",
+   "largest relative shift of the weekly SD": 0.1103
+  },
+  {
+   "week": "2026-W33",
+   "reference day": "2026-08-15",
+   "window end": "2026-08-12",
+   "days of that week after the window end used by the scaling": 4,
+   "largest shift of the weekly mean, in SDs": 0.0293,
+   "reading": "uptime",
+   "largest relative shift of the weekly SD": 0.057
+  },
+  {
+   "week": "2026-W34",
+   "reference day": "2026-08-22",
+   "window end": "2026-08-19",
+   "days of that week after the window end used by the scaling": 4,
+   "largest shift of the weekly mean, in SDs": 0.0627,
+   "reading": "event_appcrash",
+   "largest relative shift of the weekly SD": 0.1161
+  },
+  {
+   "week": "2026-W35",
+   "reference day": "2026-08-29",
+   "window end": "2026-08-26",
+   "days of that week after the window end used by the scaling": 4,
+   "largest shift of the weekly mean, in SDs": 0.0416,
+   "reading": "uptime",
+   "largest relative shift of the weekly SD": 0.2417
+  },
+  {
+   "week": "2026-W36",
+   "reference day": "2026-09-05",
+   "window end": "2026-09-02",
+   "days of that week after the window end used by the scaling": 4,
+   "largest shift of the weekly mean, in SDs": 0.0949,
+   "reading": "uptime",
+   "largest relative shift of the weekly SD": 0.074
+  }
+ ],
+ "no_row": {
+  "by_reason": {
+   "PC not in the registry population": 369,
+   "fewer than 7 days with readings in the window": 73
+  }
+ },
+ "macro": [
+  {
+   "set": "random_forest",
+   "micro (all tickets, either issue)": 0.841,
+   "macro of issue-specific rates": 0.62,
+   "macro of either-issue rates": 0.688,
+   "Slow": 0.997,
+   "Freezing": 0.767,
+   "Crash": 0.434,
+   "Boot": 0.389,
+   "Disk space": 0.836,
+   "Driver reinstall": 0.919,
+   "Wi-Fi": 0.143,
+   "Battery": 0.478
+  },
+  {
+   "set": "xgboost",
+   "micro (all tickets, either issue)": 0.836,
+   "macro of issue-specific rates": 0.584,
+   "macro of either-issue rates": 0.662,
+   "Slow": 0.989,
+   "Freezing": 0.742,
+   "Crash": 0.292,
+   "Boot": 0.242,
+   "Disk space": 0.86,
+   "Driver reinstall": 0.97,
+   "Wi-Fi": 0.357,
+   "Battery": 0.217
+  },
+  {
+   "set": "logistic_regression",
+   "micro (all tickets, either issue)": 0.776,
+   "macro of issue-specific rates": 0.568,
+   "macro of either-issue rates": 0.646,
+   "Slow": 0.846,
+   "Freezing": 0.767,
+   "Crash": 0.311,
+   "Boot": 0.463,
+   "Disk space": 0.854,
+   "Driver reinstall": 0.889,
+   "Wi-Fi": 0.243,
+   "Battery": 0.174
+  },
+  {
+   "set": "rule_a",
+   "micro (all tickets, either issue)": 0.674,
+   "macro of issue-specific rates": 0.375,
+   "macro of either-issue rates": 0.48,
+   "Slow": 1.0,
+   "Freezing": 0.0,
+   "Crash": 0.0,
+   "Boot": 0.0,
+   "Disk space": 0.0,
+   "Driver reinstall": 1.0,
+   "Wi-Fi": 1.0,
+   "Battery": 0.0
+  },
+  {
+   "set": "rule_b",
+   "micro (all tickets, either issue)": 0.734,
+   "macro of issue-specific rates": 0.453,
+   "macro of either-issue rates": 0.548,
+   "Slow": 1.0,
+   "Freezing": 0.082,
+   "Crash": 0.066,
+   "Boot": 0.063,
+   "Disk space": 0.404,
+   "Driver reinstall": 0.996,
+   "Wi-Fi": 0.971,
+   "Battery": 0.043
+  },
+  {
+   "set": "rule_c",
+   "micro (all tickets, either issue)": 0.405,
+   "macro of issue-specific rates": 0.374,
+   "macro of either-issue rates": 0.435,
+   "Slow": 0.37,
+   "Freezing": 0.39,
+   "Crash": 0.406,
+   "Boot": 0.326,
+   "Disk space": 0.304,
+   "Driver reinstall": 0.406,
+   "Wi-Fi": 0.443,
+   "Battery": 0.348
+  }
+ ],
+ "wifi": [
+  {
+   "week of the Saturday row": "2026-W32",
+   "Saturday": "2026-08-08",
+   "Wi-Fi tickets scored": 15,
+   "random_forest Wi-Fi named in top 3": 0.133,
+   "xgboost Wi-Fi named in top 3": 0.467,
+   "logistic_regression Wi-Fi named in top 3": 0.4,
+   "rule_a Wi-Fi named in top 3": 1.0,
+   "rule_b Wi-Fi named in top 3": 1.0
+  },
+  {
+   "week of the Saturday row": "2026-W33",
+   "Saturday": "2026-08-15",
+   "Wi-Fi tickets scored": 13,
+   "random_forest Wi-Fi named in top 3": 0.077,
+   "xgboost Wi-Fi named in top 3": 0.231,
+   "logistic_regression Wi-Fi named in top 3": 0.154,
+   "rule_a Wi-Fi named in top 3": 1.0,
+   "rule_b Wi-Fi named in top 3": 0.923
+  },
+  {
+   "week of the Saturday row": "2026-W34",
+   "Saturday": "2026-08-22",
+   "Wi-Fi tickets scored": 14,
+   "random_forest Wi-Fi named in top 3": 0.286,
+   "xgboost Wi-Fi named in top 3": 0.357,
+   "logistic_regression Wi-Fi named in top 3": 0.286,
+   "rule_a Wi-Fi named in top 3": 1.0,
+   "rule_b Wi-Fi named in top 3": 1.0
+  },
+  {
+   "week of the Saturday row": "2026-W35",
+   "Saturday": "2026-08-29",
+   "Wi-Fi tickets scored": 16,
+   "random_forest Wi-Fi named in top 3": 0.188,
+   "xgboost Wi-Fi named in top 3": 0.25,
+   "logistic_regression Wi-Fi named in top 3": 0.312,
+   "rule_a Wi-Fi named in top 3": 1.0,
+   "rule_b Wi-Fi named in top 3": 1.0
+  },
+  {
+   "week of the Saturday row": "2026-W36",
+   "Saturday": "2026-09-05",
+   "Wi-Fi tickets scored": 12,
+   "random_forest Wi-Fi named in top 3": 0.0,
+   "xgboost Wi-Fi named in top 3": 0.5,
+   "logistic_regression Wi-Fi named in top 3": 0.0,
+   "rule_a Wi-Fi named in top 3": 1.0,
+   "rule_b Wi-Fi named in top 3": 0.917
+  }
+ ],
+ "wifi_in_train_block_tickets": 690
+}

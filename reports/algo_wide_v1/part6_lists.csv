@@ -1,0 +1,22 @@
+list,floor_pct,budget_pct,tickets,hours,diff,lo,hi
+"share per issue, shares by yield",0.0,0.25,118.0,1627.9263888888888,0.0,0.0,0.0
+"share per issue, shares by yield",0.0,1.0,264.0,6245.815555555555,0.0,0.0,0.0
+"share per issue, shares by yield",0.0,5.0,462.0,14008.732222222223,0.0,0.0,0.0
+"share per issue, shares by yield",0.05,0.25,64.0,1381.8166666666666,-54.0,-71.0,-38.0
+"share per issue, shares by yield",0.05,1.0,224.15920000000028,3783.108675111135,-39.84079999999972,-54.68557999999944,-23.51841999999915
+"share per issue, shares by yield",0.05,5.0,462.0,13646.907222222224,0.0,-6.0,6.0
+"share per issue, shares by count",0.0,0.25,95.42248499265105,1339.451291877799,-22.57751500734895,-36.73254502204685,-9.0
+"share per issue, shares by count",0.0,1.0,230.0,3077.854722222222,-34.0,-56.0,-11.0
+"share per issue, shares by count",0.0,5.0,459.0,14120.394444444446,-3.0,-24.025,19.024999999999977
+"share per issue, shares by count",0.05,0.25,64.0,1381.8166666666666,-54.0,-71.0,-38.0
+"share per issue, shares by count",0.05,1.0,205.33159557957322,2374.7395861141126,-58.66840442042678,-83.00326036230922,-34.93583436906705
+"share per issue, shares by count",0.05,5.0,455.0,14221.377499999999,-7.0,-29.0,17.0
+"share per issue, shares by equal",0.0,0.25,64.0,1381.8166666666666,-54.0,-71.0,-38.0
+"share per issue, shares by equal",0.0,1.0,165.0,2568.275277777778,-99.0,-125.025,-71.0
+"share per issue, shares by equal",0.0,5.0,372.0,7939.386388888889,-90.0,-119.025,-61.0
+"share per issue, shares by equal",0.05,0.25,64.0,1381.8166666666666,-54.0,-71.0,-38.0
+"share per issue, shares by equal",0.05,1.0,165.0,2568.275277777778,-99.0,-125.025,-71.0
+"share per issue, shares by equal",0.05,5.0,372.0,7939.386388888889,-90.0,-119.025,-61.0
+one fleet list (one issue per PC),0.0,0.25,123.0,1397.2788888888888,5.0,-9.0,18.0
+one fleet list (one issue per PC),0.0,1.0,240.0,4240.280555555555,-24.0,-45.0,-5.0
+one fleet list (one issue per PC),0.0,5.0,423.0,13318.421388888888,-39.0,-61.0,-17.0

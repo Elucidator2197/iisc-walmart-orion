@@ -1,0 +1,21 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,301021,exact,,,2,15,52,True,False,,hidden_id,"<id: 301,021 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,301021,exact,,,2,15,52,True,False,,hidden_id,"<id: 301,021 distinct>"
+day,DATE,0.000000,0.000000,0.000000,10,exact,2026-10-14,2026-10-23,,,,False,False,date,sample,2026-10-23 00:00:00 ; 2026-10-20 00:00:00 ; 2026-10-14 00:00:00 ; 2026-10-22 00:00:00 ; 2026-10-17 00:00:00
+computer_id,VARCHAR,0.000004,0.000000,0.000004,302207,exact,,,9,10,10,True,False,,hidden_id,"<id: 302,207 distinct>"
+certs,BIGINT,0.000000,0.000000,0.000000,40,exact,1,500,,,,False,False,,sample,1 ; 2 ; 3 ; 13 ; 5
+status_valid,BIGINT,0.000000,0.000000,0.000000,18,exact,0,500,,,,False,False,,sample,1 ; 0 ; 2
+status_expired,BIGINT,0.000000,0.000000,0.000000,34,exact,0,500,,,,False,False,,sample,0 ; 1 ; 2 ; 12 ; 4
+status_missing,BIGINT,0.000000,0.000000,0.000000,4,exact,0,3,,,,False,False,,sample,0 ; 1
+status_notyetvalid,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0
+status_error,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+status_none,BIGINT,0.000000,0.000000,0.000000,7,exact,0,6,,,,False,False,,sample,0 ; 1 ; 6
+store_location_localmachine,BIGINT,0.000000,0.000000,0.000000,41,exact,0,500,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 13
+store_name_my,BIGINT,0.000000,0.000000,0.000000,41,exact,0,500,,,,False,False,,hidden_id,<id: 41 distinct>
+has_private_key_true,BIGINT,0.000000,0.000000,0.000000,44,exact,0,500,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 13
+has_private_key_false,BIGINT,0.000000,0.000000,0.000000,5,exact,0,500,,,,False,False,,sample,0 ; 1 ; 2
+days_remaining_min,DOUBLE,0.067109,0.000000,0.067109,1210,exact,18,2052,,,,False,False,,sample,281 ; 342 ; 173 ; 276 ; 314
+days_remaining_max,DOUBLE,0.067109,0.000000,0.067109,1265,exact,19,2052,,,,False,False,,sample,281 ; 342 ; 173 ; 276 ; 314
+days_remaining_mean,DOUBLE,0.067109,0.000000,0.067109,2432,exact,19,2052,,,,False,False,,sample,281 ; 342 ; 173 ; 276 ; 314
+cert_expires_in_days_min,HUGEINT,0.067109,0.000000,0.067109,1513,exact,-2051,365,,,,False,False,,sample,282 ; 342 ; 174 ; 277 ; 315
+cert_age_days_max,BIGINT,0.067109,0.000000,0.067109,1718,exact,0,2416,,,,False,False,,sample,81 ; 21 ; 189 ; 87 ; 50

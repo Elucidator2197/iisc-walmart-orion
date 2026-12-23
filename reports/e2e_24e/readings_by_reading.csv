@@ -1,0 +1,13 @@
+reading,unusual,bad_direction,predicted_tickets_with_a_daily_value_beyond,all_1pct_alerts_with_a_daily_value_beyond
+CPU use,35.142857142857146,higher,18,1123
+CPU kernel time,19.0,higher,18,1301
+Memory use,85.0,higher,13,564
+Free disk,23.285714285714285,lower,66,3219
+Free disk share,8.571428571428571,lower,57,3049
+Orion performance score,72.28571428571429,lower,85,3812
+Uptime,20.571428571428573,higher,1,145
+Problem events per day,293.42857142857144,higher,20,876
+Application crashes per day,55.142857142857146,higher,7,274
+Driver error rows per day,2.0,higher,7,447
+Network adapters,1.0,lower,0,0
+Battery health,44.3946695992496,lower,0,18

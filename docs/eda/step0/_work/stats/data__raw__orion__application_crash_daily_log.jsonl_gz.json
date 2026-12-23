@@ -1,0 +1,306 @@
+{
+ "id": "data__raw__orion__application_crash_daily_log.jsonl_gz",
+ "rows": 36214023,
+ "ncols": 8,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "application_version",
+  "crash_count"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 36214023,
+   "rows_nonnull": 36214023,
+   "unparsed": 0,
+   "min_rows_week": 1267,
+   "median_rows_week": 2899929,
+   "max_rows_week": 3158542,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:58:14.404608",
+   "last": "2026-09-13 13:29:24.067130",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 644653,
+   "rows_nonnull": 644653,
+   "unparsed": 0,
+   "min_rows_week": 80654,
+   "median_rows_week": 92930,
+   "max_rows_week": 102753,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 12:21:53",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 644653,
+   "rows_nonnull": 644653,
+   "unparsed": 0,
+   "min_rows_week": 80654,
+   "median_rows_week": 92930,
+   "max_rows_week": 102753,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_id + load_date (day) + application_version -> 644,653 rows, 616,114 distinct, 28,539 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 36214023,
+   "distinct": 395456,
+   "surplus": 35818567,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 36214023,
+   "distinct": 29235065,
+   "surplus": 6978958,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 644653,
+   "distinct": 553088,
+   "surplus": 91565,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 644653,
+   "distinct": 14249,
+   "surplus": 630404,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 644653,
+   "distinct": 569967,
+   "surplus": 74686,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 644653,
+   "distinct": 569967,
+   "surplus": 74686,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_version",
+   "rows_tested": 36210646,
+   "distinct": 6417,
+   "surplus": 36204229,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "application_version + load_date (day)",
+   "rows_tested": 36210646,
+   "distinct": 142276,
+   "surplus": 36068370,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "application_version + dataproc_processed_ts (day)",
+   "rows_tested": 644493,
+   "distinct": 15673,
+   "surplus": 628820,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "crash_count",
+   "rows_tested": 36210646,
+   "distinct": 3746,
+   "surplus": 36206900,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "crash_count + load_date (day)",
+   "rows_tested": 36210646,
+   "distinct": 80739,
+   "surplus": 36129907,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "crash_count + dataproc_processed_ts (day)",
+   "rows_tested": 644493,
+   "distinct": 6880,
+   "surplus": 637613,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + dataproc_processed_ts",
+   "rows_tested": 644653,
+   "distinct": 569967,
+   "surplus": 74686,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + application_version",
+   "rows_tested": 644653,
+   "distinct": 616114,
+   "surplus": 28539,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + computer_name",
+   "rows_tested": 644653,
+   "distinct": 569975,
+   "surplus": 74678,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + tanium_collected_ts",
+   "rows_tested": 644653,
+   "distinct": 569967,
+   "surplus": 74686,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + crash_count",
+   "rows_tested": 644653,
+   "distinct": 606068,
+   "surplus": 38585,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 3340823,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_id + load_date (day)",
+  "groups_with_dups": 48765,
+  "surplus_rows": 74686,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 37668,
+  "groups_identical_copies": 11097
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 32387635,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 395456
+  },
+  {
+   "pull": "option_a",
+   "rows": 1246172,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 17193
+  },
+  {
+   "pull": "fresh_controls",
+   "rows": 772080,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 10229
+  },
+  {
+   "pull": "sep_controls",
+   "rows": 502673,
+   "files": 1,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 10194
+  },
+  {
+   "pull": "option_a_topup",
+   "rows": 500873,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 7723
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 466867,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 32328
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 157038,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 3565
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 141980,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 3060
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 38705,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 546375,
+  "rows_with_file_week": 36214023
+ },
+ "copies": [],
+ "odd": [
+  "`computer_name`: 0.0% blank strings (not null)",
+  "`application_version`: 3.4% blank strings (not null)",
+  "`crash_count`: 3.4% blank strings (not null)",
+  "546,375 of 36,214,023 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "application_version",
+  "crash_count",
+  "computer_id"
+ ],
+ "seconds": 269.9
+}

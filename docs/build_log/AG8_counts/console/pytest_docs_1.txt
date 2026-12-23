@@ -1,0 +1,19 @@
+........................F
+=================================== FAILURES ===================================
+________ test_tables_are_the_weekly_files_of_a_folder_or_a_single_file _________
+
+fake_store = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-137/test_tables_are_the_weekly_fil0/root')
+
+    def test_tables_are_the_weekly_files_of_a_folder_or_a_single_file(fake_store):
+        tables, columns = DC.scan()
+>       assert list(tables["table"]) == [WEEKLY, "fleet/pcs.parquet", "tickets/ticket_links.parquet"]
+E       AssertionError: assert ['fleet/pcs.p...inks.parquet'] == ['fleet/telem...inks.parquet']
+E         
+E         At index 0 diff: 'fleet/pcs.parquet' != 'fleet/telemetry/<week>.parquet'
+E         Use -v to get more diff
+
+tests/unit/test_docs_catalog.py:72: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/test_docs_catalog.py::test_tables_are_the_weekly_files_of_a_folder_or_a_single_file
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 24 passed in 17.72s

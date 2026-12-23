@@ -1,0 +1,18 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,34914,exact,,,5,15,54,True,False,,hidden_id,"<id: 34,914 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,324,exact,2025-09-08,2026-10-23,,,,False,False,date,sample,2026-03-31 00:00:00 ; 2026-07-04 00:00:00 ; 2026-04-06 00:00:00 ; 2026-04-01 00:00:00 ; 2025-10-27 00:00:00
+perf_score,DOUBLE,0.031881,0.000000,0.031881,73,exact,2,100,,,,False,False,,sample,91 ; 98 ; 86 ; 81 ; 71
+cpu_util,DOUBLE,0.435753,0.000000,0.435753,111,exact,0,158,,,,False,False,,sample,12 ; 4 ; 15 ; 21 ; 58
+cpu_kernel,DOUBLE,0.435922,0.000000,0.435922,83,exact,0,100,,,,False,False,,sample,7 ; 2 ; 10 ; 12 ; 32
+cpu_queue,DOUBLE,0.994216,0.000000,0.994216,114,exact,0,314,,,,False,False,,sample,3 ; 0 ; 1 ; 2 ; 7
+mem_util,DOUBLE,0.437219,0.000000,0.437219,94,exact,2,99,,,,False,False,,sample,54 ; 47 ; 79 ; 32 ; 52
+mem_pressure,DOUBLE,0.963151,0.000000,0.963151,1920,exact,0,9928,,,,False,False,,sample,85 ; 152 ; 84 ; 0 ; 35
+disk_pct,DOUBLE,0.000525,0.000000,0.000525,100,exact,1,100,,,,False,False,,sample,40 ; 28 ; 88 ; 75 ; 83
+disk_free,DOUBLE,0.000474,0.000000,0.000474,2088,exact,1,9995,,,,False,False,,sample,286 ; 169 ; 28 ; 57 ; 39
+uptime,DOUBLE,0.000473,0.000000,0.000473,708,exact,0.5,3819,,,,False,False,,sample,11 ; 2 ; 3 ; 1 ; 9
+event_total,DOUBLE,0.000000,0.000000,0.000000,1192,exact,0,1154,,,,False,False,,sample,19 ; 2.5 ; 406.5 ; 24.5 ; 68.5
+event_netlat,DOUBLE,0.000000,0.000000,0.000000,11,exact,0,500,,,,False,False,,sample,12 ; 2.5 ; 399.5 ; 22 ; 7
+event_appcrash,DOUBLE,0.000000,0.000000,0.000000,11,exact,0,500,,,,False,False,,sample,0 ; 39.5 ; 22 ; 2.5 ; 249.5
+event_mem,DOUBLE,0.000000,0.000000,0.000000,10,exact,0,399.5,,,,False,False,,sample,0 ; 22 ; 2.5 ; 7 ; 12
+event_netoutage,DOUBLE,0.000000,0.000000,0.000000,8,exact,0,149.5,,,,False,False,,sample,0 ; 2.5 ; 7 ; 12 ; 22
+crash_count,DOUBLE,0.000000,0.000000,0.000000,2266,exact,0,39467,,,,False,False,,sample,0 ; 49 ; 48 ; 15 ; 1

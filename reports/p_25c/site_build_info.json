@@ -1,0 +1,101 @@
+{
+ "weeks": {
+  "11": {
+   "example_rank": 229,
+   "example_stats": {
+    "alerts": 2898,
+    "fail_a_same_issue_ticket_14d": 246,
+    "pass_a": 2652,
+    "pass_c_ticket_followed": 40,
+    "pass_a_and_c": 35,
+    "above_pick_pass_a_and_c_but_no_clear_change": 2
+   },
+   "build_seconds": 123.2
+  },
+  "12": {
+   "example_rank": 245,
+   "example_stats": {
+    "alerts": 2896,
+    "fail_a_same_issue_ticket_14d": 191,
+    "pass_a": 2705,
+    "pass_c_ticket_followed": 46,
+    "pass_a_and_c": 39,
+    "above_pick_pass_a_and_c_but_no_clear_change": 5
+   },
+   "build_seconds": 126.2
+  },
+  "13": {
+   "example_rank": 213,
+   "example_stats": {
+    "alerts": 2890,
+    "fail_a_same_issue_ticket_14d": 181,
+    "pass_a": 2709,
+    "pass_c_ticket_followed": 56,
+    "pass_a_and_c": 45,
+    "above_pick_pass_a_and_c_but_no_clear_change": 4
+   },
+   "build_seconds": 126.8
+  },
+  "14": {
+   "example_rank": 328,
+   "example_stats": {
+    "alerts": 2886,
+    "fail_a_same_issue_ticket_14d": 178,
+    "pass_a": 2708,
+    "pass_c_ticket_followed": 52,
+    "pass_a_and_c": 43,
+    "above_pick_pass_a_and_c_but_no_clear_change": 13
+   },
+   "build_seconds": 124.5
+  },
+  "15": {
+   "example_rank": 249,
+   "example_stats": {
+    "alerts": 2890,
+    "fail_a_same_issue_ticket_14d": 170,
+    "pass_a": 2720,
+    "pass_c_ticket_followed": 48,
+    "pass_a_and_c": 42,
+    "above_pick_pass_a_and_c_but_no_clear_change": 2
+   },
+   "build_seconds": 123.0
+  },
+  "16": {
+   "example_rank": 239,
+   "example_stats": {
+    "alerts": 2896,
+    "fail_a_same_issue_ticket_14d": 154,
+    "pass_a": 2742,
+    "pass_c_ticket_followed": 49,
+    "pass_a_and_c": 43,
+    "above_pick_pass_a_and_c_but_no_clear_change": 4
+   },
+   "build_seconds": 128.1
+  },
+  "17": {
+   "example_rank": 280,
+   "example_stats": {
+    "alerts": 2903,
+    "fail_a_same_issue_ticket_14d": 150,
+    "pass_a": 2753,
+    "pass_c_ticket_followed": 51,
+    "pass_a_and_c": 47,
+    "above_pick_pass_a_and_c_but_no_clear_change": 3
+   },
+   "build_seconds": 121.1
+  },
+  "18": {
+   "example_rank": 181,
+   "example_stats": {
+    "alerts": 2907,
+    "fail_a_same_issue_ticket_14d": 153,
+    "pass_a": 2754,
+    "pass_c_ticket_followed": 54,
+    "pass_a_and_c": 48,
+    "above_pick_pass_a_and_c_but_no_clear_change": 3
+   },
+   "build_seconds": 118.4
+  }
+ },
+ "seconds": 995.9
+}

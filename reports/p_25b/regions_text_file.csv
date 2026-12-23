@@ -1,0 +1,7 @@
+opened_from,region,expected_lines,shown_lines,differences,passed,min_font_css_px,details
+file,4.7a,115,115,0,True,15,[]
+file,4.7b,10,10,0,True,15,[]
+file,4.8a,46,46,0,True,15,[]
+file,4.8b,31,31,0,True,15,[]
+file,4.9,76,76,0,True,15,[]
+file,4.10,78,78,0,True,15,[]

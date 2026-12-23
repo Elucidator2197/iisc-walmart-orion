@@ -1,0 +1,89 @@
+issue,tickets,A_train,A_val,A_test,B_train,B_val,B_test,C_train,C_val,C_test,live_W42_W43,blocks_below_30,n_blocks_below_30,live_below_30
+Password reset,10803,6704,1694,1702,5053,2305,2742,5333,1694,1702,703,,0,False
+Login / sign-in failure,9813,7352,1167,944,5927,1932,1604,5585,1167,944,350,,0,False
+Slow / unresponsive,7267,5213,836,918,4164,1431,1372,3575,836,918,300,,0,False
+2-step verification / MFA,6505,4063,1038,977,3152,1253,1673,3015,1038,977,427,,0,False
+VPN,6162,4140,837,869,3450,997,1399,3119,837,869,316,,0,False
+PC whole-unit / hardware replacement,6131,4055,947,852,3221,1208,1425,2950,947,852,277,,0,False
+Monitor / display / screen,4780,3314,622,597,2663,914,956,2337,622,597,247,,0,False
+Network connectivity,4218,2948,539,563,2430,730,890,2269,539,563,168,,0,False
+Application installation,3693,2501,556,443,1848,908,744,1925,556,443,193,,0,False
+Component failure,3557,2245,603,502,1628,868,854,1812,603,502,207,,0,False
+Incident reassignment,3454,2521,487,312,2015,684,621,1830,487,312,134,,0,False
+Signature pad,3186,2512,311,275,2187,462,449,1694,311,275,88,,0,False
+Knowledge gap / issue not specified,3071,2045,537,390,1413,834,725,1637,537,390,99,,0,False
+PC offline,2978,2109,380,413,1742,515,645,1491,380,413,76,,0,False
+Outlook / email,2935,1922,402,486,1552,538,720,1414,402,486,125,,0,False
+VDI access,2884,2234,308,256,1735,669,394,1672,308,256,86,,0,False
+Account locked / disabled,2821,2050,386,277,1623,577,513,1589,386,277,108,,0,False
+Browser / web,2734,1704,396,477,1346,501,730,1160,396,477,157,,0,False
+Software license,2644,1541,418,404,1179,511,673,1195,418,404,281,,0,False
+Application update,2639,1754,322,439,1382,483,650,1396,322,439,124,,0,False
+Microsoft Teams,2589,1888,364,263,1466,546,503,1398,364,263,74,,0,False
+Peripherals / cables,2585,1526,446,437,1170,518,721,1168,446,437,176,,0,False
+PC troubleshooting (generic),2574,1731,333,344,1415,438,555,1192,333,344,166,,0,False
+Unable to access application / site,2559,1514,407,482,1207,461,735,1135,407,482,156,,0,False
+"PC failure report (MX, falla)",2424,1651,318,286,1370,407,478,1076,318,286,169,,0,False
+Desk phone / telephony,2326,1591,288,299,1316,409,453,1141,288,299,148,,0,False
+Driver reinstall,2159,1673,268,150,1238,520,333,1377,268,150,68,,0,False
+Scanner,2107,1270,274,387,1035,320,576,936,274,387,176,,0,False
+Yubikey,1943,1735,144,54,1372,437,124,1327,144,54,10,,0,True
+New hire inquiry / onboarding,1864,1238,298,227,943,453,367,982,298,227,101,,0,False
+Certificate,1818,1029,178,543,866,242,642,881,178,543,68,,0,False
+Disk space / storage,1753,1259,216,193,1005,345,318,968,216,193,85,,0,False
+FileVault / recovery key,1745,1124,309,232,898,357,410,956,309,232,80,,0,False
+Windows OS issue,1722,1140,242,242,899,356,369,866,242,242,98,,0,False
+Printer troubleshooting,1691,1127,243,228,846,387,365,875,243,228,93,,0,False
+Freezing / hanging,1688,1128,247,221,917,316,363,776,247,221,92,,0,False
+Proxy,1670,1183,279,154,951,366,299,846,279,154,54,,0,False
+Permissions / AD groups,1660,1105,246,237,876,341,371,820,246,237,72,,0,False
+Hardware issue validation,1639,958,342,243,637,486,420,741,342,243,96,,0,False
+OneDrive,1584,1132,217,184,955,260,318,854,217,184,51,,0,False
+Slack,1563,982,263,224,765,307,397,779,263,224,94,,0,False
+Headset / camera / audio,1505,1039,204,195,837,288,313,786,204,195,67,,0,False
+Mobile enrollment / activation,1454,952,185,223,767,266,327,712,185,223,94,,0,False
+Website or access issue (non-ADE web apps),1448,764,255,324,580,274,489,581,255,324,105,,0,False
+Notebook / desktop incident (CL),1447,923,162,130,739,259,217,655,162,130,232,,0,False
+Crash / blue screen / restart,1425,1102,150,132,923,255,206,735,150,132,41,,0,False
+Connexus application,1419,868,177,284,689,269,371,687,177,284,90,,0,False
+Microsoft Office,1320,974,121,135,798,222,210,724,121,135,90,,0,False
+Wi-Fi,1293,1065,111,92,873,232,163,927,111,92,25,,0,True
+Boot / power,1280,890,187,146,711,244,268,675,187,146,57,,0,False
+Peripherals validation / request,1260,642,249,273,457,265,442,517,249,273,96,,0,False
+Keyboard / mouse / dock,1200,781,169,178,611,248,269,573,169,178,72,,0,False
+Software error (CL),1160,733,114,99,595,198,153,520,114,99,214,,0,False
+VDI error / failure,1025,889,78,43,755,171,84,671,78,43,15,,0,True
+Physical damage,983,584,169,158,464,178,269,442,169,158,72,,0,False
+Zoom,922,596,129,148,439,214,220,452,129,148,49,,0,False
+Printer whole-unit replacement,874,600,120,121,510,127,204,385,120,121,33,,0,False
+Printer configuration (end user),865,531,145,126,396,197,209,389,145,126,63,,0,False
+Monitoring alert,842,539,91,140,454,127,189,372,91,140,72,,0,False
+Mac hardware,835,413,194,153,307,186,267,333,194,153,75,,0,False
+Unable to print,799,465,127,165,284,236,237,421,127,165,42,,0,False
+Training module (ulearn),790,557,130,79,463,142,161,366,130,79,24,,0,True
+VDI (no subcategory),727,398,110,176,295,160,229,268,110,176,43,,0,False
+Print queue,695,502,67,97,388,140,138,387,67,97,29,,0,True
+POS register,674,185,116,250,137,62,352,157,116,250,123,,0,False
+End of life hardware,664,453,99,74,355,142,129,310,99,74,38,,0,False
+Password sync,580,381,99,70,278,147,125,306,99,70,30,,0,False
+Recovery lock (Mac),572,377,76,77,295,112,123,319,76,77,42,,0,False
+Storage / NAS,534,368,81,69,295,109,114,276,81,69,16,,0,True
+RSA token,506,461,25,15,363,108,30,325,25,15,5,A_val A_test C_val C_test,4,True
+Active Directory service / domain,477,270,82,100,198,104,150,216,82,100,25,,0,True
+Laptop repair (CAM),474,298,70,54,227,99,96,233,70,54,52,,0,False
+Microsoft Intune,430,229,66,85,148,102,130,185,66,85,50,,0,False
+Shared mailbox,415,237,67,86,166,95,129,186,67,86,25,,0,True
+Cloud print,394,172,66,109,122,73,152,135,66,109,47,,0,False
+VDI configuration / change,354,252,51,30,185,98,50,188,51,30,21,,0,True
+KVM switch,342,232,39,52,199,46,78,156,39,52,19,,0,True
+Debit / card reader,340,66,78,146,43,29,218,64,78,146,50,B_val,1,False
+Battery / charger,333,245,43,29,203,61,53,151,43,29,16,A_test C_test,2,True
+Non-listed application issue,273,165,26,52,100,76,67,142,26,52,30,A_val C_val,2,False
+Self-checkout,217,83,38,61,60,29,93,83,38,61,35,B_val,1,False
+VDI performance,213,184,13,13,161,25,24,127,13,13,3,A_val A_test B_val B_test C_val C_test,6,True
+Pharmacy application,188,152,12,20,146,12,26,51,12,20,4,A_val A_test B_val B_test C_val C_test,6,True
+VDI capacity,79,75,1,3,59,17,3,64,1,3,0,A_val A_test B_val B_test C_val C_test,6,True
+POS printer / receipt printer,79,12,14,34,8,4,48,12,14,34,19,A_train A_val B_train B_val C_train C_val,6,True
+Cabling,72,53,8,8,44,10,15,32,8,8,3,A_val A_test B_val B_test C_val C_test,6,True
+Print server issue,58,43,8,5,31,18,7,34,8,5,2,A_val A_test B_val B_test C_val C_test,6,True
+Memory (RAM),54,37,8,7,32,10,10,32,8,7,2,A_val A_test B_val B_test C_val C_test,6,True

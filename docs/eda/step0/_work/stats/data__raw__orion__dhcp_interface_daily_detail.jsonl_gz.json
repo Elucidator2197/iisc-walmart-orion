@@ -1,0 +1,294 @@
+{
+ "id": "data__raw__orion__dhcp_interface_daily_detail.jsonl_gz",
+ "rows": 30707867,
+ "ncols": 9,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "dhcp_lease_expiration_ts",
+  "ip_address",
+  "dhcp_server"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 30707867,
+   "rows_nonnull": 30707867,
+   "unparsed": 0,
+   "min_rows_week": 852,
+   "median_rows_week": 2472456,
+   "max_rows_week": 2500556,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:52:34.355286",
+   "last": "2026-09-13 13:11:40.327573",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 86963,
+   "rows_nonnull": 86963,
+   "unparsed": 0,
+   "min_rows_week": 5408,
+   "median_rows_week": 14119,
+   "max_rows_week": 15954,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 12:00:30",
+   "last": "2026-09-13 12:11:31",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 86963,
+   "rows_nonnull": 86963,
+   "unparsed": 0,
+   "min_rows_week": 5408,
+   "median_rows_week": 14119,
+   "max_rows_week": 15954,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: ip_address + dataproc_processed_ts (day) + computer_id -> 86,948 rows, 83,785 distinct, 3,163 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 30707867,
+   "distinct": 344633,
+   "surplus": 30363234,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 30707867,
+   "distinct": 26042130,
+   "surplus": 4665737,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 86963,
+   "distinct": 73793,
+   "surplus": 13170,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 86963,
+   "distinct": 2150,
+   "surplus": 84813,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 86963,
+   "distinct": 74380,
+   "surplus": 12583,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 86963,
+   "distinct": 74380,
+   "surplus": 12583,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts",
+   "rows_tested": 30282708,
+   "distinct": 6800488,
+   "surplus": 23482220,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts + load_date (day)",
+   "rows_tested": 30282708,
+   "distinct": 16809035,
+   "surplus": 13473673,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts + dataproc_processed_ts (day)",
+   "rows_tested": 86948,
+   "distinct": 74829,
+   "surplus": 12119,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address",
+   "rows_tested": 508957,
+   "distinct": 33036,
+   "surplus": 475921,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "ip_address + load_date (day)",
+   "rows_tested": 508957,
+   "distinct": 461262,
+   "surplus": 47695,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day)",
+   "rows_tested": 86948,
+   "distinct": 80649,
+   "surplus": 6299,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day) + computer_id",
+   "rows_tested": 86948,
+   "distinct": 83785,
+   "surplus": 3163,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day) + computer_name",
+   "rows_tested": 86948,
+   "distinct": 83756,
+   "surplus": 3192,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day) + tanium_collected_ts",
+   "rows_tested": 86948,
+   "distinct": 80649,
+   "surplus": 6299,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day) + load_date",
+   "rows_tested": 86948,
+   "distinct": 80649,
+   "surplus": 6299,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day) + dhcp_server",
+   "rows_tested": 86948,
+   "distinct": 81384,
+   "surplus": 5564,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 1570470,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "ip_address + dataproc_processed_ts (day)",
+  "groups_with_dups": 4915,
+  "surplus_rows": 6299,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 2181,
+  "groups_identical_copies": 2734
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 28675179,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 344633
+  },
+  {
+   "pull": "option_a",
+   "rows": 1002286,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 13107
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 422036,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "distinct_pc": 12388
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 376446,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 24505
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 111286,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 2150
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 86963,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 2040
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 33671,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 70656,
+  "rows_with_file_week": 30707867
+ },
+ "copies": [],
+ "odd": [
+  "`computer_name`: 0.0% blank strings (not null)",
+  "`interface_alias`: 0.0% blank strings (not null)",
+  "`dhcp_lease_expiration_ts`: 0.1% blank strings (not null)",
+  "`ip_address`: 0.0% blank strings (not null)",
+  "`dhcp_server`: 0.0% blank strings (not null)",
+  "70,656 of 30,707,867 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "dhcp_lease_expiration_ts",
+  "ip_address",
+  "dhcp_server",
+  "computer_id"
+ ],
+ "seconds": 265.7
+}

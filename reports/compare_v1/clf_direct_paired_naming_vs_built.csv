@@ -1,0 +1,433 @@
+contrast,issue,group,measure,a_minus_b,lo,hi,scope,algorithm
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top3,tickets,8.0,-11.024999999999999,27.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top3,hours,-1069.826944444444,-6664.615819444446,4477.870756944444,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-3.0,-7.024999999999999,1.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,15.569166666666666,-4.143402777777778,51.70871527777777,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,2.0,-3.0,7.024999999999977,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,716.3705555555555,-2099.294791666667,3854.7667499999993,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-2.0,-11.0,7.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-616.3744444444445,-3006.0685694444446,1672.2188611111103,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top3,tickets,-1.0,-11.0,9.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top3,hours,-2430.775277777778,-6222.0948124999995,242.8722986111095,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-1.0,-6.0,4.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-0.3111111111111171,-758.8123680555556,749.4821180555555,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,14.0,4.0,26.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top3,hours,485.99305555555554,-4.164062500000003,1439.825,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,2.0,-4.0,8.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top3,hours,974.1080555555557,-575.5594583333334,3226.904083333334,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-3.0,-7.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top3,hours,-214.40694444444443,-642.4522222222222,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top1,tickets,-44.0,-75.0,-12.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top1,hours,-2232.308055555557,-7682.884673611114,3052.064722222221,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-44.0,-70.0,-20.975000000000023,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,-1523.1733333333339,-4594.406562499999,1362.7459305555547,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-7.0,-14.0,-1.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-3342.621388888889,-7551.311729166665,-85.73487500000006,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,6.0,2.0,11.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,1693.1311111111108,88.85701388888891,3777.1763680555546,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top1,tickets,2.0,0.0,5.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top1,hours,123.0175,0.0,338.08972222222224,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,0.0,-7.0,7.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top1,hours,697.2255555555556,-415.2624374999999,2033.3177013888883,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-2.0,-20.0,16.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top1,hours,119.97833333333315,-889.0009652777779,1112.6060972222222,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top1,tickets,1.0,0.0,3.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.13416666666666666,0.0,0.40249999999999997,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top3,tickets,7.0,-12.024999999999999,26.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top3,hours,-2287.297222222222,-7394.469437500001,2392.2199444444445,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-3.0,-7.024999999999999,1.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,15.569166666666666,-4.143402777777778,51.70871527777777,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,1.0,-4.0,6.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,-501.0997222222223,-2366.3323263888888,641.7708611111109,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-2.0,-11.0,7.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-616.3744444444445,-3006.0685694444446,1672.2188611111103,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top3,tickets,-1.0,-11.0,9.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top3,hours,-2430.775277777778,-6222.0948124999995,242.8722986111095,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-1.0,-6.0,4.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-0.3111111111111171,-758.8123680555556,749.4821180555555,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,14.0,4.0,26.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top3,hours,485.99305555555554,-4.164062500000003,1439.825,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,2.0,-4.0,8.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top3,hours,974.1080555555557,-575.5594583333334,3226.904083333334,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-3.0,-7.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top3,hours,-214.40694444444443,-642.4522222222222,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top1,tickets,-42.0,-73.0,-10.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,TOTAL,top1,hours,38.395000000000785,-4379.724861111111,4104.385604166666,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-44.0,-70.0,-20.975000000000023,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,-1523.1733333333339,-4594.406562499999,1362.7459305555547,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-5.0,-11.0,0.024999999999977263,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-1071.9183333333333,-3207.7374652777776,99.89000694444445,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,6.0,2.0,11.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,1693.1311111111108,88.85701388888891,3777.1763680555546,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top1,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot / power,top1,hours,123.0175,0.0,338.08972222222224,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,0.0,-7.0,7.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk space / storage,top1,hours,697.2255555555556,-415.2624374999999,2033.3177013888883,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-2.0,-20.0,16.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver reinstall,top1,hours,119.97833333333315,-889.0009652777779,1112.6060972222222,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.13416666666666666,0.0,0.40249999999999997,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Random forest minus built choice: direct_v1_A4,TOTAL,top3,tickets,-2.0,-19.025,15.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top3,hours,-289.0922222222225,-5187.616041666667,4626.932347222221,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,1.0,0.0,3.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,17.419444444444444,0.0,52.25833333333333,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,4.0,-1.0,10.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,1869.957777777778,125.89552083333334,4680.526819444443,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,3.0,-4.0,10.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,866.2988888888889,-1504.1541388888888,3393.4088541666656,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top3,tickets,-5.0,-15.0,4.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top3,hours,-2776.83,-6394.470770833333,-142.05806944444447,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-3.0,-7.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-172.405,-510.5129861111111,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,3.0,-6.0,11.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top3,hours,473.1247222222222,-11.9978125,1431.9249652777776,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-4.0,-10.0,1.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-564.5702777777778,-1328.076888888889,-21.936458333333363,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-1.0,-3.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top3,hours,-2.0877777777777777,-6.263333333333334,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top1,tickets,-8.0,-35.0,20.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top1,hours,-1056.0358333333336,-6987.249506944445,4777.514763888884,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,23.0,3.9750000000000014,42.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,171.34055555555574,-2934.7315416666665,3030.8797152777756,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,0.0,-5.0,5.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-294.8330555555557,-4628.198291666666,3777.3102430555555,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-1.0,-5.0,2.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-984.3347222222221,-3751.7827777777775,1346.3472222222222,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top1,tickets,0.0,-3.0,3.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top1,hours,-52.81888888888889,-160.20898611111105,0.4391666666666667,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,2.0,-4.0,8.024999999999977,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top1,hours,885.651388888889,-3.3624305555555742,2132.819319444445,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-32.0,-50.0,-13.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-781.0411111111113,-1786.247763888889,-58.62103472222225,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top3,tickets,-3.0,-20.0,14.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top3,hours,-1506.562500000001,-6020.320159722224,2594.983472222222,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,17.419444444444444,0.0,52.25833333333333,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,3.0,-2.0,8.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,652.4875000000001,31.124875,1499.722277777778,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,3.0,-4.0,10.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,866.2988888888889,-1504.1541388888888,3393.4088541666656,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top3,tickets,-5.0,-15.0,4.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top3,hours,-2776.83,-6394.470770833333,-142.05806944444447,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-3.0,-7.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-172.405,-510.5129861111111,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,3.0,-6.0,11.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top3,hours,473.1247222222222,-11.9978125,1431.9249652777776,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-4.0,-10.0,1.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-564.5702777777778,-1328.076888888889,-21.936458333333363,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top3,hours,-2.0877777777777777,-6.263333333333334,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top1,tickets,-8.0,-35.0,19.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,TOTAL,top1,hours,-1025.6869444444449,-6190.756472222223,3696.905979166666,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,23.0,3.9750000000000014,42.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,171.34055555555574,-2934.7315416666665,3030.8797152777756,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,0.0,-4.0,4.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-264.4841666666666,-3000.3191666666667,1923.758895833333,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-1.0,-5.0,2.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-984.3347222222221,-3751.7827777777775,1346.3472222222222,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top1,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Boot / power,top1,hours,-52.81888888888889,-160.20898611111105,0.4391666666666667,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,2.0,-4.0,8.024999999999977,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Disk space / storage,top1,hours,885.651388888889,-3.3624305555555742,2132.819319444445,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-32.0,-50.0,-13.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-781.0411111111113,-1786.247763888889,-58.62103472222225,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top3,tickets,-21.0,-40.0,-3.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top3,hours,-4424.690277777778,-10251.463361111115,1252.7484583333314,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,2.0,0.0,5.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,19.99222222222222,0.0,57.403888888888886,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,3.0,-3.0,9.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,1979.333611111111,227.27050694444443,4832.27275,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-5.0,-13.0,2.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-2965.056111111111,-6537.846083333333,507.4129791666663,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top3,tickets,-17.0,-27.025,-7.975000000000023,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top3,hours,-3911.6225000000004,-7707.195847222223,-1113.949465277778,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-4.0,-10.0,1.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top3,hours,100.54444444444445,-443.55087499999996,836.2349236111111,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,13.0,6.0,21.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top3,hours,1050.3780555555554,16.595319444444446,2639.286513888889,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-1.0,-6.0,4.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-478.2047222222222,-1246.7533888888888,41.79265972222222,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-12.0,-19.0,-6.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top3,hours,-220.05527777777775,-650.1991180555555,-2.34182638888889,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top1,tickets,-29.0,-54.025,-1.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top1,hours,-5319.654722222221,-11557.181284722223,498.06940277777727,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,3.0,-16.025,22.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,932.0666666666667,-1220.041048611111,3020.745729166665,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-12.0,-20.0,-5.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-2990.662222222222,-8015.675180555555,1289.1116180555548,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-3.0,-7.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-2323.133611111111,-5311.8925,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top1,tickets,-1.0,-3.0249999999999986,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top1,hours,-52.96527777777778,-160.2199652777777,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-9.0,-15.0,-3.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-458.74694444444447,-1120.0764166666665,-18.464326388888924,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-8.0,-23.0,6.024999999999977,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-475.9811111111113,-1284.3052152777777,5.210131944444438,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,1.0,0.0,3.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top1,hours,49.76777777777778,0.0,149.30333333333334,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top3,tickets,-22.0,-41.0,-4.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top3,hours,-5642.160555555554,-10972.120388888889,-583.0347291666684,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,19.99222222222222,0.0,57.403888888888886,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,2.0,-3.0,7.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,761.8633333333335,84.87649305555556,1715.986048611111,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-5.0,-13.0,2.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-2965.056111111111,-6537.846083333333,507.4129791666663,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top3,tickets,-17.0,-27.025,-7.975000000000023,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top3,hours,-3911.6225000000004,-7707.195847222223,-1113.949465277778,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-4.0,-10.0,1.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top3,hours,100.54444444444445,-443.55087499999996,836.2349236111111,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,13.0,6.0,21.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top3,hours,1050.3780555555554,16.595319444444446,2639.286513888889,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-1.0,-6.0,4.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-478.2047222222222,-1246.7533888888888,41.79265972222222,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-12.0,-19.0,-6.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top3,hours,-220.05527777777775,-650.1991180555555,-2.34182638888889,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top1,tickets,-28.0,-53.025,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,TOTAL,top1,hours,-4136.450000000002,-9031.8281875,-268.5901597222223,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,3.0,-16.025,22.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,932.0666666666667,-1220.041048611111,3020.745729166665,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-11.0,-18.0,-5.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-1807.4575000000002,-4341.980604166667,-188.8103888888889,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-3.0,-7.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-2323.133611111111,-5311.8925,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top1,tickets,-1.0,-3.0249999999999986,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot / power,top1,hours,-52.96527777777778,-160.2199652777777,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-9.0,-15.0,-3.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-458.74694444444447,-1120.0764166666665,-18.464326388888924,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-8.0,-23.0,6.024999999999977,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-475.9811111111113,-1284.3052152777777,5.210131944444438,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,top1,hours,49.76777777777778,0.0,149.30333333333334,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+LightGBM minus built choice: direct_v1_A4,TOTAL,top3,tickets,-30.0,-53.0,-7.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top3,hours,-4368.515833333332,-10275.17002777778,900.7398888888882,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-3.0,-9.0,2.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,-392.66249999999997,-1187.0111458333333,37.99386805555555,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-11.0,-20.0,-3.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,-2985.8741666666665,-7925.8943125,1538.554243055555,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-7.0,-17.0,2.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-142.3844444444443,-2300.391256944444,2085.475534722222,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top3,tickets,6.0,-4.0,16.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top3,hours,-76.19277777777778,-910.8200694444445,669.4358819444443,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-4.0,-10.0,1.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-306.6363888888889,-1652.0350277777777,1052.9297013888888,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,-1.0,-13.0,11.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top3,hours,470.92499999999995,-13.866583333333335,1427.907972222222,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,2.0,-6.0,10.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-715.6352777777777,-1535.0080069444448,-58.529284722222314,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-12.0,-19.0,-6.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top3,hours,-220.05527777777775,-650.1991180555555,-2.34182638888889,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top1,tickets,-90.0,-126.025,-49.97500000000002,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top1,hours,-12328.193333333333,-21215.055590277774,-4065.167111111111,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-41.0,-68.0,-12.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,2860.2797222222207,-774.1084513888894,7189.201708333332,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-38.0,-51.0,-26.975000000000023,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-12446.090277777776,-19723.509944444442,-6221.575305555555,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-2.0,-6.0,2.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-2296.8877777777775,-5260.713124999999,26.245833333333334,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top1,tickets,3.0,-1.0,8.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top1,hours,-51.50055555555556,-160.1405416666666,2.946451388888889,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-26.0,-37.0,-15.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-1579.54,-2921.0682708333334,-316.96102083333335,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,14.0,-6.0,33.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top1,hours,1185.5455555555563,-749.0849444444445,3508.2116944444447,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top3,tickets,-30.0,-53.0,-7.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top3,hours,-4417.850833333333,-8954.372131944447,-257.6718750000002,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-3.0,-9.0,2.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,-392.66249999999997,-1187.0111458333333,37.99386805555555,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-11.0,-20.0,-3.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,-3035.2091666666665,-6437.972694444444,-372.3169930555556,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-7.0,-17.0,2.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-142.3844444444443,-2300.391256944444,2085.475534722222,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top3,tickets,6.0,-4.0,16.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top3,hours,-76.19277777777778,-910.8200694444445,669.4358819444443,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-4.0,-10.0,1.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-306.6363888888889,-1652.0350277777777,1052.9297013888888,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,-1.0,-13.0,11.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top3,hours,470.92499999999995,-13.866583333333335,1427.907972222222,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,2.0,-6.0,10.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-715.6352777777777,-1535.0080069444448,-58.529284722222314,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-12.0,-19.0,-6.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top3,hours,-220.05527777777775,-650.1991180555555,-2.34182638888889,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top1,tickets,-82.0,-118.025,-42.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,TOTAL,top1,hours,-2917.26916666667,-8647.098263888889,3631.220499999998,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-41.0,-68.0,-12.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,2860.2797222222207,-774.1084513888894,7189.201708333332,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-30.0,-42.0,-19.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-3035.16611111111,-5691.723729166666,-1059.5601944444452,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,-2.0,-6.0,2.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-2296.8877777777775,-5260.713124999999,26.245833333333334,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top1,tickets,3.0,-1.0,8.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot / power,top1,hours,-51.50055555555556,-160.1405416666666,2.946451388888889,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-26.0,-37.0,-15.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-1579.54,-2921.0682708333334,-316.96102083333335,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,14.0,-6.0,33.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver reinstall,top1,hours,1185.5455555555563,-749.0849444444445,3508.2116944444447,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top3,tickets,-84.0,-113.0,-52.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top3,hours,-12047.707222222238,-20197.606777777775,-4299.092881944445,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-20.0,-29.025,-11.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,-1490.9316666666666,-2628.5911250000004,-564.0956944444446,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-16.0,-26.0,-6.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,-8227.99611111111,-15275.774229166665,-1876.1047222222232,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,5.0,-5.0,15.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-2130.044166666667,-5416.578819444445,786.8392847222218,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top3,tickets,13.0,3.0,23.024999999999977,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top3,hours,512.143888888889,-462.4080555555555,1543.9345486111106,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-31.0,-42.0,-20.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-1406.426388888889,-2274.6226736111107,-627.1868680555556,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,-51.0,-69.0,-33.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top3,hours,-795.0161111111114,-2653.4023125,993.204895833333,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,19.0,11.0,28.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top3,hours,1493.3591666666669,128.89239583333332,3743.425326388888,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-3.0,-9.0,2.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top3,hours,-2.7958333333333334,-8.2951875,1.2527013888888878,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top1,tickets,-125.0,-164.0,-82.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top1,hours,-11526.508611111121,-19510.314666666665,-4021.2783888888907,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-66.0,-95.025,-37.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,1957.1486111111096,-1325.6680694444447,5890.568138888888,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-29.0,-40.025,-19.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-9468.781111111111,-15935.612000000003,-4176.486770833334,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,4.0,-2.0,11.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-933.6049999999996,-4082.55925,1929.239458333333,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top1,tickets,6.0,1.0,12.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top1,hours,279.8516666666667,-52.89978472222222,824.9923472222222,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-33.0,-45.0,-21.975000000000023,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-1520.6375000000003,-2808.4411944444446,-334.069527777778,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-9.0,-31.0,11.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-1841.4427777777776,-3654.1466944444446,-445.4726527777783,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,1.0,0.0,3.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.37833333333333335,0.0,1.135,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top1,tickets,1.0,0.0,4.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.5791666666666667,0.0,2.316666666666667,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top3,tickets,-79.0,-109.0,-49.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top3,hours,-6167.899166666669,-11291.835458333333,-1218.4795625000004,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,-20.0,-29.025,-11.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,-1490.9316666666666,-2628.5911250000004,-564.0956944444446,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-11.0,-20.0,-3.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,-2348.1880555555563,-5231.637812500001,-75.78211111111135,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,5.0,-5.0,15.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,-2130.044166666667,-5416.578819444445,786.8392847222218,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top3,tickets,13.0,3.0,23.024999999999977,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top3,hours,512.143888888889,-462.4080555555555,1543.9345486111106,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-31.0,-42.0,-20.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-1406.426388888889,-2274.6226736111107,-627.1868680555556,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,-51.0,-69.0,-33.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top3,hours,-795.0161111111114,-2653.4023125,993.204895833333,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,19.0,11.0,28.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top3,hours,1493.3591666666669,128.89239583333332,3743.425326388888,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top3,tickets,-3.0,-9.0,2.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top3,hours,-2.7958333333333334,-8.2951875,1.2527013888888878,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top1,tickets,-119.0,-158.0,-76.97500000000002,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,TOTAL,top1,hours,-4509.835000000001,-10350.186402777776,1433.1513194444456,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,-66.0,-95.025,-37.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,1957.1486111111096,-1325.6680694444447,5890.568138888888,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-23.0,-33.0,-14.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-2452.107499999999,-4970.775506944445,-669.0876736111112,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,4.0,-2.0,11.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,-933.6049999999996,-4082.55925,1929.239458333333,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top1,tickets,6.0,1.0,12.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot / power,top1,hours,279.8516666666667,-52.89978472222222,824.9923472222222,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-33.0,-45.0,-21.975000000000023,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk space / storage,top1,hours,-1520.6375000000003,-2808.4411944444446,-334.069527777778,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-9.0,-31.0,11.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver reinstall,top1,hours,-1841.4427777777776,-3654.1466944444446,-445.4726527777783,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.37833333333333335,0.0,1.135,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top1,tickets,1.0,0.0,4.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.5791666666666667,0.0,2.316666666666667,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top3,tickets,-1.0,-16.0,14.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top3,hours,-1696.2586111111113,-5723.14876388889,1576.6672708333326,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,17.33277777777778,-0.26,52.25833333333333,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-3.0,-8.0,1.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,48.379999999999995,-533.0177777777777,823.7057499999994,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-2.0,-10.0,5.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,299.8533333333333,-1438.5395902777775,1932.6697222222222,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top3,tickets,0.0,-8.0,8.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top3,hours,-2017.7441666666668,-5114.991416666667,1.7004999999995842,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-2.0,-6.0,2.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-75.13916666666667,-461.03743055555555,298.7300138888889,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,12.0,6.0,19.024999999999977,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top3,hours,794.5158333333333,4.5546875,2040.2077777777772,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-7.0,-12.0,-2.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-763.7686111111111,-1607.5346805555555,-129.98333333333335,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top3,tickets,1.0,0.0,3.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top3,hours,0.3113888888888889,0.0,0.9341666666666666,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top1,tickets,-3.0,-27.0,19.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top1,hours,-457.2666666666665,-4915.386645833335,4094.6028333333343,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,6.0,-11.0,23.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,1487.9422222222222,-1460.3409791666668,4565.290673611113,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,-1.0,-5.0,4.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-2152.676111111111,-5628.168131944444,187.57194444444445,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top1,tickets,0.0,-3.0,3.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top1,hours,39.089444444444446,-158.89583333333334,276.1641666666667,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-3.0,-7.0,1.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top1,hours,15.079166666666667,-24.261666666666663,87.77610416666666,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-5.0,-18.025,8.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top1,hours,153.29861111111097,-1028.5155277777778,1579.3535763888885,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top3,tickets,-1.0,-16.0,14.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top3,hours,-1696.2586111111113,-5723.14876388889,1576.6672708333326,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top3,hours,17.33277777777778,-0.26,52.25833333333333,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top3,tickets,-3.0,-8.0,1.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top3,hours,48.379999999999995,-533.0177777777777,823.7057499999994,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,tickets,-2.0,-10.0,5.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top3,hours,299.8533333333333,-1438.5395902777775,1932.6697222222222,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top3,tickets,0.0,-8.0,8.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top3,hours,-2017.7441666666668,-5114.991416666667,1.7004999999995842,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top3,tickets,-2.0,-6.0,2.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top3,hours,-75.13916666666667,-461.03743055555555,298.7300138888889,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top3,tickets,12.0,6.0,19.024999999999977,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top3,hours,794.5158333333333,4.5546875,2040.2077777777772,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top3,tickets,-7.0,-12.0,-2.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top3,hours,-763.7686111111111,-1607.5346805555555,-129.98333333333335,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top3,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top3,hours,0.3113888888888889,0.0,0.9341666666666666,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top1,tickets,-2.0,-26.0,20.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,TOTAL,top1,hours,786.864444444444,-3428.3066736111114,4679.8033541666655,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top1,tickets,6.0,-11.0,23.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow / unresponsive,top1,hours,1487.9422222222222,-1460.3409791666668,4565.290673611113,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top1,tickets,0.0,-4.0,4.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing / hanging,top1,hours,-908.545,-3041.333333333333,275.0178541666664,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash / blue screen / restart,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top1,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot / power,top1,hours,39.089444444444446,-158.89583333333334,276.1641666666667,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top1,tickets,-3.0,-7.0,1.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk space / storage,top1,hours,15.079166666666667,-24.261666666666663,87.77610416666666,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top1,tickets,-5.0,-18.025,8.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver reinstall,top1,hours,153.29861111111097,-1028.5155277777778,1579.3535763888885,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Event-sequence network stacked into A4

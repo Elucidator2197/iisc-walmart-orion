@@ -1,0 +1,9 @@
+issue,cases,controls,controls_same_model,saturdays_with_cases,controls_per_case,share_controls_same_model
+Battery / charger,275,1375,1375,29,5.0,1.0
+Boot / power,1149,5745,5745,29,5.0,1.0
+Crash / blue screen / restart,1515,7575,7575,29,5.0,1.0
+Disk space / storage,2014,10070,10070,29,5.0,1.0
+Driver reinstall,3295,16475,16475,29,5.0,1.0
+Freezing / hanging,1765,8825,8825,29,5.0,1.0
+Slow / unresponsive,8048,40240,40226,29,5.0,0.9996520874751491
+Wi-Fi,1751,8755,8755,29,5.0,1.0

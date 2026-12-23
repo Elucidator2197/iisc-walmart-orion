@@ -1,0 +1,5 @@
+group,definition,tickets
+G0,all tickets,3954917
+G1,linked by ticket_links,139987
+G2,G1 + PC has Orion reading on a day before opened,130922
+G3,ticket table 'linked' flag,35046

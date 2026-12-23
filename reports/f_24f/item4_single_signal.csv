@@ -1,0 +1,5 @@
+signal,arm,scorable,top3,top3_lo,top3_hi,caught_1pct,caught_1pct_lo,caught_1pct_hi,caught_5pct,caught_5pct_lo,caught_5pct_hi
+"readings only (no profile, no history)",not run,,,,,,,,,,
+profile only (63 inputs),A1,1359.0,1117.0,1044.0,1193.025,184.0,152.0,215.025,320.0,279.0,362.0
+ticket history only (49 inputs),A2,1359.0,989.0,920.0,1059.05,196.0,163.975,230.0,271.0,235.0,309.0
+"all groups (924 inputs), for reference",A4,1359.0,1168.0,1092.975,1244.025,257.0,221.0,295.0,427.0,380.975,475.025

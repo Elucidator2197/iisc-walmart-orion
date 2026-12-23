@@ -1,0 +1,105 @@
+{
+ "id": "data__store__fleet__profile_history.parquet",
+ "rows": 402226,
+ "ncols": 6,
+ "primary_date": "day",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 402226,
+   "rows_nonnull": 402226,
+   "unparsed": 0,
+   "min_rows_week": 1552,
+   "median_rows_week": 4680,
+   "max_rows_week": 348842,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: host + day (day) + model -> 402,226 rows, 402,192 distinct, 34 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 402226,
+   "distinct": 385645,
+   "surplus": 16581,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 402226,
+   "distinct": 400915,
+   "surplus": 1311,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day) + chassis_type",
+   "rows_tested": 402226,
+   "distinct": 402022,
+   "surplus": 204,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day) + operating_system",
+   "rows_tested": 402226,
+   "distinct": 401408,
+   "surplus": 818,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day) + manufacturer",
+   "rows_tested": 402226,
+   "distinct": 401735,
+   "surplus": 491,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day) + model",
+   "rows_tested": 402226,
+   "distinct": 402192,
+   "surplus": 34,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "host + day (day)",
+  "groups_with_dups": 1243,
+  "surplus_rows": 1311,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 1243,
+  "groups_identical_copies": 0
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "model",
+  "host"
+ ],
+ "seconds": 1.1
+}

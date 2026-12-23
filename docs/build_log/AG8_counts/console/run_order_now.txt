@@ -1,0 +1,23 @@
+{'contest': 'gap', 'kind': 'study', 'dev': True}
+{'contest': 'window', 'kind': 'study', 'dev': True}
+{'contest': 'metric_detectors', 'kind': 'detectors'}
+{'contest': 'log_detectors', 'kind': 'detectors'}
+{'contest': 'seq_detectors', 'kind': 'detectors', 'tier_min': 2}
+{'contest': 'fusion', 'kind': 'fusion', 'dev': True}
+{'contest': 'predictor', 'kind': 'predictor', 'dev': True}
+{'contest': 'addons', 'kind': 'addons', 'dev': True}
+{'contest': 'learning_curve', 'kind': 'study', 'dev': False}
+{'contest': 'a_plus_b', 'kind': 'a_plus_b'}
+{'contest': 'calibration', 'kind': 'calibration'}
+{'contest': 'lists', 'kind': 'lists'}
+{'contest': 'macs', 'kind': 'macs'}
+{'contest': 'extras', 'kind': 'extras', 'tier_min': 2}
+{'contest': 'label_classifier', 'kind': 'generic'}
+{'contest': 'fix_classifier', 'kind': 'generic'}
+{'contest': 'issue_type', 'kind': 'generic'}
+{'contest': 'vectordb', 'kind': 'generic'}
+{'contest': 'retrieval', 'kind': 'generic'}
+{'contest': 'duplicates', 'kind': 'generic'}
+{'contest': 'kg', 'kind': 'kg'}
+{'contest': 'variants', 'kind': 'variants'}
+['caffeinate', 'config_hash_ignore', 'disk_floor_gb', 'finalists', 'heavy_jobs_at_a_time', 'paths', 'plan', 'rules', 'run_order', 'scales', 'seed_noise', 'seeds', 'tiers', 'time_budget_hours', 'trim_order', 'weeks']

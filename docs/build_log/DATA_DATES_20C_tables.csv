@@ -1,0 +1,54 @@
+table,files,first,last,rows,pcs,future_dates,null_dates,note,cols
+store/telemetry,59,2025-09-08,2026-10-23,126382143.0,439223.0,0.0,0.0,,
+store/extra/d3_app_perf__app_perf_daily,39,2026-02-01,2026-10-23,88635794.0,449036.0,0.0,0.0,,
+store/extra/d3_app_perf_by_app__app_perf_by_app_daily,39,2026-02-01,2026-10-23,88635794.0,449036.0,0.0,0.0,,
+store/extra/d3_device_extra__device_extra_daily,39,2026-02-01,2026-10-23,88635583.0,449060.0,0.0,0.0,,
+store/extra/d3_drivers__driver_class_daily,39,2026-02-01,2026-10-23,16411709.0,401487.0,0.0,0.0,,
+store/extra/d3_events__events_daily,38,2026-02-05,2026-10-23,87321504.0,448365.0,0.0,0.0,,
+store/extra/d3_gpu_disk__disk_latency_daily,11,2026-08-12,2026-10-23,24433010.0,379040.0,0.0,0.0,,
+store/extra/d3_gpu_disk__gpu_daily,28,2026-04-16,2026-10-23,57004251.0,381241.0,0.0,0.0,,
+store/extra/d3_intune_profile__intune_cert_daily,2,2026-10-14,2026-10-23,2948633.0,301021.0,0.0,0.0,,
+store/extra/d3_intune_profile__user_profile_daily,2,2026-10-14,2026-10-23,2948629.0,301021.0,0.0,0.0,,
+store/extra/d3_netadapter__netadapter_daily,39,2026-02-01,2026-10-23,88643667.0,449093.0,0.0,0.0,,
+store/extra/d3_perf_category__perf_category_daily,39,2026-02-01,2026-10-23,46148006.0,434512.0,0.0,0.0,,
+store/extra/d3_perf_extra__perf_extra_daily,39,2026-02-01,2026-10-23,88644491.0,449097.0,0.0,0.0,,
+store/extra/d3_predictions__slowness_predictions,7,2026-09-09,2026-10-23,2386344.0,132767.0,0.0,0.0,,
+store/extra/d3_predictions__stability_predictions,7,2026-09-09,2026-10-23,1194036.0,83534.0,0.0,0.0,,
+store/extra/d3_predictions__storage_predictions,13,2026-07-30,2026-10-23,3868387.0,108266.0,0.0,0.0,,
+store/extra/d3_remediation__remediation_actions,13,2026-07-14,2026-10-23,32460.0,9535.0,0.0,0.0,,
+store/extra/d3_system_events__system_events_daily,31,2026-03-23,2026-10-23,64159579.0,387954.0,0.0,0.0,,
+store/extra/d3_targets__slowness_tanium_targets,7,2026-09-13,2026-10-23,391078.0,29348.0,0.0,0.0,,
+store/extra/d3_targets__stability_tanium_targets,7,2026-09-13,2026-10-23,271029.0,17285.0,0.0,0.0,,
+store/extra/d3_targets__tanium_targets,12,2026-08-03,2026-10-23,142873.0,7365.0,0.0,0.0,,
+store/extra/d3_users_all__device_user_all_weekly,39,,,,,,,no date/pc_key column,"pc_key,week,wk,user,days"
+backfill_vpn1/device_performance_daily,16,2026-04-11,2026-07-26,35319833.0,385179.0,0.0,0.0,,
+backfill_vpn1/drivers_changes,1,2026-04-12,2026-07-26,1221054.0,231302.0,0.0,0.0,,
+backfill_vpn1/drivers_presence,1,,,,,,,no date/pc_key column,"week,ranks,pc_key"
+backfill_vpn1/drivers_snapshots,1,,,,,,,no date/pc_key column,"snap_date,name,version,pc_key"
+backfill_vpn1/drivers_top_names,1,,,,,,,no date/pc_key column,"rank,name,n_pcs"
+backfill_vpn2/application_performance_daily_summary,2,2026-10-24,2026-10-27,1317446.0,331068.0,0.0,0.0,,
+backfill_vpn2/crash_daily,30,2026-04-11,2026-10-27,66519661.0,421044.0,0.0,0.0,,
+backfill_vpn2/device_daily,2,2026-10-24,2026-10-27,1317382.0,331059.0,0.0,0.0,,
+backfill_vpn2/device_performance_daily,2,2026-10-24,2026-10-27,1317382.0,331059.0,0.0,0.0,,
+backfill_vpn2/dhcp_daily,30,2026-04-11,2026-10-27,59277790.0,375704.0,0.0,0.0,,
+backfill_vpn2/driver_errors_daily,30,2026-04-11,2026-10-27,59278438.0,375701.0,0.0,0.0,,
+backfill_vpn2/event_details_daily_log,2,2026-10-24,2026-10-27,1317452.0,331075.0,0.0,0.0,,
+backfill_vpn2/gpu_daily_tail,2,2026-10-24,2026-10-27,1171167.0,294181.0,0.0,0.0,,
+backfill_vpn2/netadapter_daily,14,2026-07-27,2026-10-27,30540397.0,386796.0,0.0,0.0,,
+backfill_vpn2/perf_event_daily,30,2026-04-11,2026-10-27,66182751.0,420928.0,0.0,0.0,,
+backfill_vpn2/system_events_daily,14,2026-07-27,2026-10-27,12898720.0,333531.0,0.0,0.0,,
+backfill_vpn2/top_process_metric_daily_detail,30,2026-04-11,2026-10-27,66523381.0,421055.0,0.0,0.0,,
+backfill_vpn2/wireless_daily,30,2026-04-11,2026-10-27,59280894.0,375721.0,0.0,0.0,,
+backfill_vpn2/wireless_rows_daily,22,2026-04-11,2026-09-06,825469.0,16931.0,0.0,0.0,,
+backfill_vpn2/apps_changes,1,2026-04-12,2026-10-27,33146408.0,390143.0,0.0,0.0,,
+backfill_vpn2/apps_daily_counts,1,,,,,,,no date/pc_key column,"day,pcs,name_rows"
+backfill_vpn2/apps_presence,1,,,,,,,no date/pc_key column,"week,ranks,pc_key"
+backfill_vpn2/apps_snapshots,1,,,,,,,no date/pc_key column,"pc_key,snap_date,name,version"
+backfill_vpn2/drivers_ext_changes,1,2026-10-22,2026-10-27,5691.0,4854.0,0.0,0.0,,
+backfill_vpn2/drivers_ext_daily_counts,1,,,,,,,no date/pc_key column,"day,pcs,name_rows"
+backfill_vpn2/drivers_ext_presence,1,,,,,,,no date/pc_key column,"week,ranks,pc_key"
+backfill_vpn2/drivers_ext_snapshots,1,,,,,,,no date/pc_key column,
+addon/backfill_vpn1__battery_daily,16,2026-04-11,2026-07-26,35316753.0,385181.0,0.0,0.0,,
+addon/backfill_vpn1__hygiene_daily,16,2026-04-11,2026-07-26,31473597.0,342743.0,0.0,0.0,,
+addon/orion_raw__battery_daily,9,2026-07-27,2026-09-27,21250145.0,373901.0,0.0,0.0,,
+addon/orion_raw__hygiene_daily,9,2026-07-27,2026-09-27,18945217.0,333902.0,0.0,0.0,,

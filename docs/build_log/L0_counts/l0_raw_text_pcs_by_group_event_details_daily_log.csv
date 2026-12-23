@@ -1,0 +1,5 @@
+table,group,pcs,text_rows,first_day,last_day
+event_details_daily_log,Mac,7452,34539857,2026-07-25,2026-10-21
+event_details_daily_log,Other,21,84943,2026-07-25,2026-10-21
+event_details_daily_log,VM,1660,1699378,2026-07-25,2026-10-21
+event_details_daily_log,Windows,26115,55599368,2026-07-25,2026-10-21

@@ -1,0 +1,17 @@
+budget,issue,tickets_in_universe,weekly_caught,daily_caught,cadence,weekly_list_alerts,budget_share
+1,Slow / unresponsive,501.0,110.0,112.0,daily,6939.0,0.6001037792960304
+1,Freezing / hanging,32.0,0.0,1.0,daily,46.0,0.003978206347833607
+1,Crash / blue screen / restart,55.0,0.0,2.0,daily,0.0,0.0
+1,Boot / power,74.0,0.0,2.0,daily,0.0,0.0
+1,Disk space / storage,107.0,49.0,52.0,daily,3135.0,0.2711234108795295
+1,Driver reinstall,251.0,19.0,11.0,Saturday,1443.0,0.12479460347660641
+1,Wi-Fi,35.0,0.0,0.0,Saturday,0.0,0.0
+1,Battery / charger,19.0,0.0,2.0,daily,0.0,0.0
+5,Slow / unresponsive,501.0,187.0,189.0,daily,36178.0,0.6258086836187511
+5,Freezing / hanging,32.0,0.0,0.0,Saturday,259.0,0.004480193738107594
+5,Crash / blue screen / restart,55.0,0.0,2.0,daily,0.0,0.0
+5,Boot / power,74.0,1.0,10.0,daily,573.0,0.009911779968863518
+5,Disk space / storage,107.0,66.0,66.0,Saturday,8627.0,0.1492302369832209
+5,Driver reinstall,251.0,41.0,28.0,Saturday,11760.0,0.203425012973534
+5,Wi-Fi,35.0,0.0,1.0,daily,62.0,0.001072478809894482
+5,Battery / charger,19.0,1.0,3.0,daily,351.0,0.006071613907628438

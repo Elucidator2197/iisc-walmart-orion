@@ -1,0 +1,117 @@
+kind,value,tickets
+category | subcategory,Application | Error/Failure,2283
+category | subcategory,Application | (empty),1815
+category | subcategory,Application | Access,1667
+category | subcategory,Application | Data,1481
+category | subcategory,Hardware | (empty),887
+category | subcategory,Access | Other,593
+category | subcategory,Application | Change,536
+category | subcategory,Hardware | Error,529
+category | subcategory,Access | Password / Account issue,520
+category | subcategory,Application | Procedure,453
+category | subcategory,Hardware | Maintenance,401
+category | subcategory,Access | Error / Configuration,324
+category | subcategory,Application | Works as designed,268
+category | subcategory,Application | User error,233
+category | subcategory,Application | Process,214
+category | subcategory,Access | (empty),193
+category | subcategory,Access | Change,127
+category | subcategory,Printing | (empty),117
+category | subcategory,Hardware | Alert,109
+category | subcategory,Access | Configuration,84
+category | subcategory,Application | Unavailable,74
+category | subcategory,Application | Alert,68
+category | subcategory,Application | User Error,64
+category | subcategory,Application | Reporting,59
+category | subcategory,Application | Network,59
+category | subcategory,End user equipment | (empty),56
+category | subcategory,End user equipment | Software,54
+category | subcategory,Application | Vendor,52
+category | subcategory,Application | Defect/Bug,51
+CI class,Business Application,6780
+CI class,Computer,6376
+CI class,Software,167
+CI class,Printer,148
+CI class,Unverified CI,140
+CI class,Laptop,123
+CI class,Hardware,108
+title word,user,2598
+title word,existing,1814
+title word,ho,1647
+title word,application,1454
+title word,support,1340
+title word,tech,1269
+title word,other,1268
+title word,win,1244
+title word,usa,1102
+title word,mac,1027
+title word,apex,995
+title word,error,963
+title word,access,962
+title word,us,911
+title word,laptop,775
+title word,ade,768
+title word,idc,753
+title word,unable,718
+title word,wfh,698
+title word,pc,492
+title word,prod,464
+title word,working,441
+title word,vdi,429
+title word,account,418
+title word,ca,401
+title word,windows,395
+title word,manager,384
+title word,app,383
+title word,hardware,376
+title word,pharmacy,375
+title word,cl,371
+title word,wmsc,362
+title word,general,340
+title word,os,330
+title word,maceng,330
+title word,when,320
+title word,printer,318
+title word,export,318
+title word,installed,314
+title word,wineng,311
+title phrase,existing user,1724
+title phrase,tech support,1223
+title phrase,win existing,877
+title phrase,usa ho,829
+title phrase,ho win,666
+title phrase,user wfh,513
+title phrase,ho mac,401
+title phrase,mac existing,356
+title phrase,application error,326
+title phrase,apex prod,322
+title phrase,idc ho,295
+title phrase,wineng os,291
+title phrase,support user,258
+title phrase,apex idc,247
+title phrase,application manager,234
+title phrase,ca ssc,217
+title phrase,enhanced export,207
+title phrase,wmsc win,205
+title phrase,code puppy,199
+title phrase,usa wmsc,196
+title phrase,hardware standards,180
+title phrase,ade ece,180
+title phrase,ece hardware,177
+title phrase,sds application,175
+title phrase,ade maceng,172
+title phrase,apex collaboration,169
+title phrase,ad account,168
+title phrase,wal-mart com,166
+title phrase,central fill,166
+title phrase,us win,165
+title phrase,user wfo,161
+title phrase,dvrpc us,160
+title phrase,fill prescriptions,158
+title phrase,checkout tasco,158
+title phrase,scanning during,157
+title phrase,prescriptions scanning,157
+title phrase,during checkout,157
+title phrase,ho vdi,156
+title phrase,windows hello,153
+title phrase,ade sds,149

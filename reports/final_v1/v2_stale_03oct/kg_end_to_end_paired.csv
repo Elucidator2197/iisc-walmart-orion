@@ -1,0 +1,37 @@
+list_pct,target,subset,a,b,a_minus_b_tickets,lo,hi,a_minus_b_hours,hours_lo,hours_hi
+0.1,right fix type,all tickets with a known label,LTRH,B3,0.0,0.0,0.0,0.0,0.0,0.0
+0.1,right fix type,all tickets with a known label,LTRH,B1,1.0,0.0,3.0,0.44805555555555554,0.0,1.3441667556762695
+0.1,right fix type,all tickets with a known label,LTRH,B2,0.0,0.0,0.0,0.0,0.0,0.0
+0.1,right fix type,real fixes only (9 note-only types out),LTRH,B3,0.0,0.0,0.0,0.0,0.0,0.0
+0.1,right fix type,real fixes only (9 note-only types out),LTRH,B1,1.0,0.0,3.0,0.44805555555555554,0.0,1.3441667556762695
+0.1,right fix type,real fixes only (9 note-only types out),LTRH,B2,0.0,0.0,0.0,0.0,0.0,0.0
+0.1,right team,all tickets with a known label,LTRH,B3,0.0,0.0,0.0,0.0,0.0,0.0
+0.1,right team,all tickets with a known label,LTRH,B1,4.0,0.0,9.0250244140625,1.0452777777777778,0.0,2.657306432723999
+0.1,right team,all tickets with a known label,LTRH,B2,0.0,0.0,0.0,0.0,0.0,0.0
+0.25,right fix type,all tickets with a known label,LTRH,B3,1.0,0.0,3.0,0.7602777777777778,0.0,2.2808332443237305
+0.25,right fix type,all tickets with a known label,LTRH,B1,2.0,0.0,5.0,1.2083333333333335,0.0,3.1769442558288574
+0.25,right fix type,all tickets with a known label,LTRH,B2,-1.0,-3.0,0.0,-0.6494444444444445,-1.9483333826065063,0.0
+0.25,right fix type,real fixes only (9 note-only types out),LTRH,B3,1.0,0.0,3.0,0.7602777777777778,0.0,2.2808332443237305
+0.25,right fix type,real fixes only (9 note-only types out),LTRH,B1,2.0,0.0,5.0,1.2083333333333335,0.0,3.1769442558288574
+0.25,right fix type,real fixes only (9 note-only types out),LTRH,B2,-1.0,-3.0,0.0,-0.6494444444444445,-1.9483333826065063,0.0
+0.25,right team,all tickets with a known label,LTRH,B3,1.0,0.0,3.0,0.7591666666666667,0.0,2.2774999141693115
+0.25,right team,all tickets with a known label,LTRH,B1,6.0,1.0,12.0,2.4119444444444444,0.5541666746139526,4.915161609649658
+0.25,right team,all tickets with a known label,LTRH,B2,1.0,0.0,3.0,0.7591666666666667,0.0,2.2774999141693115
+1.0,right fix type,all tickets with a known label,LTRH,B3,0.0,-3.0,3.0,-267.3311111111111,-804.274169921875,2.2808332443237305
+1.0,right fix type,all tickets with a known label,LTRH,B1,5.0,-2.0,12.0,22.375833333333333,-7.710812091827393,74.39723205566406
+1.0,right fix type,all tickets with a known label,LTRH,B2,-1.0,-6.0,3.0,-241.8213888888889,-805.39111328125,80.90769958496094
+1.0,right fix type,real fixes only (9 note-only types out),LTRH,B3,0.0,-3.0,3.0,-267.3311111111111,-804.274169921875,2.2808332443237305
+1.0,right fix type,real fixes only (9 note-only types out),LTRH,B1,5.0,-2.0,12.0,22.375833333333333,-7.710812091827393,74.39723205566406
+1.0,right fix type,real fixes only (9 note-only types out),LTRH,B2,-2.0,-6.0,2.0,-269.0061111111111,-807.1591186523438,1.2561111450195312
+1.0,right team,all tickets with a known label,LTRH,B3,1.0,0.0,3.0,0.7591666666666667,0.0,2.2774999141693115
+1.0,right team,all tickets with a known label,LTRH,B1,15.0,7.0,24.0,315.7008333333334,4.874457836151123,874.7699584960938
+1.0,right team,all tickets with a known label,LTRH,B2,3.0,0.0,7.0,26.376944444444444,0.0,76.50559997558594
+5.0,right fix type,all tickets with a known label,LTRH,B3,-1.0,-6.0,3.0,-608.2675,-1624.61279296875,91.50971984863281
+5.0,right fix type,all tickets with a known label,LTRH,B1,11.0,2.0,21.0,538.6122222222223,-9.817014694213867,1366.6761474609375
+5.0,right fix type,all tickets with a known label,LTRH,B2,-2.0,-8.0,4.0,-582.7577777777777,-1598.17578125,122.6695556640625
+5.0,right fix type,real fixes only (9 note-only types out),LTRH,B3,0.0,-4.0,4.0,-245.4575,-830.2254638671875,117.39861297607422
+5.0,right fix type,real fixes only (9 note-only types out),LTRH,B1,11.0,2.0,21.0,538.6122222222223,-9.817014694213867,1366.6761474609375
+5.0,right fix type,real fixes only (9 note-only types out),LTRH,B2,-2.0,-7.0,2.0,-247.13250000000002,-833.7257080078125,115.01371002197266
+5.0,right team,all tickets with a known label,LTRH,B3,2.0,0.0,5.0,115.11861111111112,0.0,344.5966796875
+5.0,right team,all tickets with a known label,LTRH,B1,23.0,13.0,34.0,1027.2044444444446,219.5580291748047,2038.4764404296875
+5.0,right team,all tickets with a known label,LTRH,B2,5.0,1.0,10.0,166.6252777777778,1.5183333158493042,423.9804382324219

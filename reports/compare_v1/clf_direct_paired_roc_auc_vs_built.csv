@@ -1,0 +1,49 @@
+contrast,issue,roc_auc_diff,lo,hi,algorithm
+Logistic regression (saga) minus built choice: direct_v1_A4,Slow,-0.004840772419034245,-0.010416119960366297,0.0013073954127943931,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Freezing,-0.005147590884910236,-0.03886728931371399,0.027377583637204564,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Crash,0.007264048103403975,-0.01687534358775626,0.03243004315074384,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Boot,0.004264356850153472,-0.01785152275669458,0.02669918464867303,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Disk,-0.0031107385522398667,-0.01986069125234991,0.012619439222980354,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Driver,-0.00970625554504878,-0.017707822853472034,-0.0016363229411385188,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Wi-Fi,-0.020796560634127603,-0.05042750100620236,0.006246183091316148,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,Battery,-0.0025132932974714084,-0.05119580769712358,0.048378917451346586,Logistic regression (saga)
+Random forest minus built choice: direct_v1_A4,Slow,-0.012722007604728636,-0.017093128171242807,-0.008018582381844738,Random forest
+Random forest minus built choice: direct_v1_A4,Freezing,0.01684963308517562,-0.008537440721807671,0.03807257384705151,Random forest
+Random forest minus built choice: direct_v1_A4,Crash,-0.016489466106500705,-0.030438847504193404,-0.002750989882169516,Random forest
+Random forest minus built choice: direct_v1_A4,Boot,0.0015215714498347799,-0.012195366586325852,0.014139212368956596,Random forest
+Random forest minus built choice: direct_v1_A4,Disk,-0.008618105805686449,-0.02017793217557598,0.0032393442224979167,Random forest
+Random forest minus built choice: direct_v1_A4,Driver,-0.0161450979402199,-0.022619808349424328,-0.010247424165229302,Random forest
+Random forest minus built choice: direct_v1_A4,Wi-Fi,-0.012582194939951274,-0.028861306591178963,0.0033301061726583397,Random forest
+Random forest minus built choice: direct_v1_A4,Battery,-0.00183945002144692,-0.017256174044642577,0.01535097633705224,Random forest
+XGBoost (early stopping) minus built choice: direct_v1_A4,Slow,-0.0020674983675286196,-0.004369481031535963,0.00035377176222398945,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Freezing,-0.0029464089280455408,-0.03215580271838872,0.026198378346355747,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Crash,-0.008565115138152835,-0.02083213894575931,0.004776229045407827,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Boot,0.0008025735207766171,-0.01168275920022229,0.014245678549936608,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Disk,-0.010823996762355237,-0.0206037677406218,-0.0013129307171146744,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Driver,-0.0051300312473538945,-0.00955513189972439,-0.001109082630301265,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Wi-Fi,-0.0009875089538319282,-0.01687033349829628,0.013943394191539244,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,Battery,-0.01615838426603433,-0.04156328822301737,0.010573037207989737,XGBoost (early stopping)
+LightGBM minus built choice: direct_v1_A4,Slow,-0.05215056207966484,-0.060981671864445565,-0.044302335531572756,LightGBM
+LightGBM minus built choice: direct_v1_A4,Freezing,-0.02539314654995284,-0.06422487452454388,0.009541431783224901,LightGBM
+LightGBM minus built choice: direct_v1_A4,Crash,-0.030323469669464975,-0.05725227658660343,-0.006676528544148718,LightGBM
+LightGBM minus built choice: direct_v1_A4,Boot,-0.06595512406023407,-0.10289991634446259,-0.029568063183649726,LightGBM
+LightGBM minus built choice: direct_v1_A4,Disk,-0.07356423019050562,-0.10937490537713972,-0.039883008102912954,LightGBM
+LightGBM minus built choice: direct_v1_A4,Driver,-0.058890394882811115,-0.08124117165016409,-0.04198199069242007,LightGBM
+LightGBM minus built choice: direct_v1_A4,Wi-Fi,-0.16445921120271567,-0.24069672235227765,-0.09062539508424346,LightGBM
+LightGBM minus built choice: direct_v1_A4,Battery,-0.17860041326596132,-0.25631326487501443,-0.09665017507811272,LightGBM
+Multilayer perceptron minus built choice: direct_v1_A4,Slow,-0.03624537146095108,-0.04792552252251521,-0.024766820788236527,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Freezing,-0.014794941630895564,-0.05573812804339946,0.021692890054567475,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Crash,-0.026455666396765998,-0.05671984655222166,0.0018061404666837107,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Boot,-0.030025274911401056,-0.06400698288849244,0.004156408687054596,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Disk,-0.06293712676360008,-0.09145459162683739,-0.03739295040939175,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Driver,-0.036438450540573264,-0.05206144030965586,-0.022741734199089068,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Wi-Fi,-0.048228341222361415,-0.08510944154442376,-0.016719050605531055,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,Battery,-0.05951380639343273,-0.15082301125252384,0.00873216244119758,Multilayer perceptron
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Slow,-0.0021802810119697646,-0.004945824676044161,0.00029733665737984846,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Freezing,0.0014190501801994992,-0.004443868561400427,0.007823337899263058,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Crash,0.004351276217638644,-0.002533485440362851,0.012372040373849764,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Boot,0.00042762312780975087,-0.009497027560079613,0.010511871397714747,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Disk,-0.002958454765033647,-0.010046705175587884,0.004108546942897445,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Driver,-0.0013111517572342857,-0.004566414340490007,0.001877740557798887,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Wi-Fi,0.0010492333608701498,-0.0074213860434545085,0.009646693878697736,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,Battery,0.0004204667807637952,-0.001971192027274593,0.0031026106081416508,Event-sequence network stacked into A4

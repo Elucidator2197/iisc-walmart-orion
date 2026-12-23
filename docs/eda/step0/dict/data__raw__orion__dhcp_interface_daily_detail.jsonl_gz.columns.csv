@@ -1,0 +1,10 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000001,0.000001,344633,exact,,,0,15,52,True,False,,hidden_id,"<id: 344,633 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-09-24 00:00:00 ; 2026-07-27 00:00:00 ; 2026-07-31 00:00:00 ; 2026-09-13 00:00:00 ; 2026-10-16 00:00:00
+interface_alias,VARCHAR,0.000103,0.000000,0.000103,357,exact,,,0,8,326,False,True,,length_only,<text/list: length min 0 / median 8 / max 326>
+dhcp_lease_expiration_ts,VARCHAR,0.013845,0.000974,0.014819,6800488,exact,,,0,29,29,True,False,,hidden_id,"<id: 6,800,488 distinct>"
+ip_address,VARCHAR,0.983426,0.000029,0.983455,33036,exact,,,0,12,39,True,False,,hidden_id,"<id: 33,036 distinct>"
+dhcp_server,VARCHAR,0.983424,0.000001,0.983425,9278,exact,,,0,13,106,True,False,,hidden_id,"<id: 9,278 distinct>"
+computer_id,VARCHAR,0.997168,0.000000,0.997168,2150,exact,,,10,10,10,True,False,,hidden_id,"<id: 2,150 distinct>"
+dataproc_processed_ts,VARCHAR,0.997168,0.000000,0.997168,49,exact,,,32,32,32,False,False,str,sample,2026-08-24 12:58:38.003689+00:00 ; 2026-09-09 12:59:14.666659+00:00 ; 2026-08-08 12:52:47.060802+00:00 ; 2026-09-03 12:56:16.058099+00:00 ; 2026-08-20 12:55:50.416408+00:00
+tanium_collected_ts,VARCHAR,0.997168,0.000000,0.997168,49,exact,,,25,25,25,False,False,str,sample,2026-08-24 12:01:55+00:00 ; 2026-09-09 12:10:35+00:00 ; 2026-08-08 12:10:58+00:00 ; 2026-09-03 12:10:41+00:00 ; 2026-08-20 12:10:54+00:00

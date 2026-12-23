@@ -1,0 +1,9 @@
+issue,validation_tickets,validation_positive_rows,flag_under_30_validation_positives,best_setting_for_issue,best_setting_top3,reference_b_own_last3_top3,reference_a_train_top3_top3,reference_c_random3_top3,overall_best_setting_top3
+Slow / unresponsive,624,1192,False,"xgboost learning_rate=0.03, max_depth=6, n_estimators=500 | core_events | week",1.0,1.0,1.0,0.3701923076923077,0.9967948717948718
+Freezing / hanging,159,302,False,logistic_regression C=10 | core | week,0.8113207547169812,0.08176100628930817,0.0,0.389937106918239,0.7672955974842768
+Crash / blue screen / restart,106,199,False,"random_forest max_depth=16, min_samples_leaf=5, n_estimators=500 | core_events | raw",0.6320754716981132,0.0660377358490566,0.0,0.4056603773584906,0.4339622641509434
+Boot / power,95,188,False,logistic_regression C=0.01 | core | week,0.6105263157894737,0.06315789473684211,0.0,0.3263157894736842,0.3894736842105263
+Disk space / storage,171,314,False,"xgboost learning_rate=0.1, max_depth=3, n_estimators=200 | core | week",0.8830409356725146,0.40350877192982454,0.0,0.30409356725146197,0.8362573099415205
+Driver reinstall,234,422,False,"random_forest max_depth=None, min_samples_leaf=20, n_estimators=500 | core_events | week",0.9914529914529915,0.9957264957264957,1.0,0.405982905982906,0.9188034188034188
+Wi-Fi,70,135,False,"random_forest max_depth=None, min_samples_leaf=20, n_estimators=500 | core | raw",0.8285714285714286,0.9714285714285714,1.0,0.44285714285714284,0.14285714285714285
+Battery / charger,23,43,False,logistic_regression C=0.1 | core | raw,0.5217391304347826,0.043478260869565216,0.0,0.34782608695652173,0.4782608695652174

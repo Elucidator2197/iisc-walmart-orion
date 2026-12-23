@@ -1,0 +1,219 @@
+{
+ "id": "data__incoming__PULL_MANIFEST_D3.csv",
+ "rows": 19,
+ "ncols": 19,
+ "primary_date": "first_day",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-01-31 00:00:00",
+   "last": "2026-10-22 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 18,
+   "missing_weeks": [
+    "2026-W22",
+    "2026-W23",
+    "2026-W24",
+    "2026-W25",
+    "2026-W26",
+    "2026-W27",
+    "2026-W28",
+    "2026-W29",
+    "2026-W30",
+    "2026-W31",
+    "2026-W32",
+    "2026-W33",
+    "2026-W34",
+    "2026-W35",
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42"
+   ],
+   "rows_parsed": 19,
+   "rows_nonnull": 19,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 2,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 19,
+   "missing_weeks": [
+    "2026-W23",
+    "2026-W24",
+    "2026-W25",
+    "2026-W26",
+    "2026-W27",
+    "2026-W28",
+    "2026-W29",
+    "2026-W30",
+    "2026-W31",
+    "2026-W32",
+    "2026-W33",
+    "2026-W34",
+    "2026-W35",
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42"
+   ],
+   "rows_parsed": 19,
+   "rows_nonnull": 19,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": false
+  },
+  "pulled_at": {
+   "first": "2026-10-24 20:37:46",
+   "last": "2026-10-24 22:16:31",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 19,
+   "rows_nonnull": 19,
+   "unparsed": 0,
+   "min_rows_week": 19,
+   "median_rows_week": 19,
+   "max_rows_week": 19,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `week` (distinct = rows = 19, no nulls)",
+ "key_tests": [
+  {
+   "key": "week",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "file",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "rows",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pcs",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "first_day",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "last_day",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "size_bytes",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_gz",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_plain_before_gzip",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pulled_at",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "notes",
+   "rows_tested": 19,
+   "distinct": 19,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [
+  {
+   "a": "bytes_scanned",
+   "b": "cost_usd",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`source`: constant column (one distinct value, 0.0% null)",
+  "`table`: constant column (one distinct value, 0.0% null)",
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "`verified`: constant column (one distinct value, 0.0% null)",
+  "`bytes_scanned`: constant column (one distinct value, 0.0% null)",
+  "`cost_usd`: constant column (one distinct value, 0.0% null)",
+  "`query_job`: all values empty (null)",
+  "date column `first_day`: 21 ISO weeks between first and last have no rows",
+  "date column `last_day`: 20 ISO weeks between first and last have no rows",
+  "`bytes_scanned` and `cost_usd` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [],
+ "seconds": 0.6
+}

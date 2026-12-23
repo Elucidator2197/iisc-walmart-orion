@@ -1,0 +1,16 @@
+issues,tickets,of_scorable
+Slow + Freezing,47,1346
+Slow + Crash,26,1346
+Slow + Boot,15,1346
+Slow + Driver,9,1346
+Driver + Wi-Fi,7,1346
+Slow + Wi-Fi,6,1346
+Slow + Disk,4,1346
+Slow + Freezing + Disk,3,1346
+Slow + Freezing + Crash,2,1346
+Freezing + Crash,2,1346
+Crash + Battery,1,1346
+Boot + Battery,1,1346
+Crash + Boot,1,1346
+Slow + Battery,1,1346
+Boot + Disk,1,1346

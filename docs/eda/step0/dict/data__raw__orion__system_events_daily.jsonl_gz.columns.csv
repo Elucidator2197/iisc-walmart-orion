@@ -1,0 +1,52 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,19421,exact,,,5,15,15,True,False,,hidden_id,"<id: 19,421 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,19421,exact,,,5,15,15,True,False,,hidden_id,"<id: 19,421 distinct>"
+day,DATE,0.000000,0.000000,0.000000,215,exact,2026-03-23,2026-10-23,,,,False,False,date,sample,2026-03-26 00:00:00 ; 2026-07-10 00:00:00 ; 2026-09-11 00:00:00 ; 2026-10-12 00:00:00 ; 2026-06-11 00:00:00
+computer_id,VARCHAR,0.000000,0.000000,0.000000,19410,exact,,,10,10,10,True,False,,hidden_id,"<id: 19,410 distinct>"
+serial,VARCHAR,0.000000,0.000000,0.000000,18750,exact,,,7,7,120,True,False,,hidden_id,"<id: 18,750 distinct>"
+all_critical,BIGINT,0.000000,0.000000,0.000000,36,exact,0,203,,,,False,False,,sample,0 ; 1 ; 2 ; 7 ; 4
+all_error,BIGINT,0.000000,0.000000,0.000000,9510,exact,0,23728,,,,False,False,,sample,1 ; 0 ; 26 ; 42 ; 7
+all_warning,BIGINT,0.000000,0.000000,0.000000,894,exact,0,15020,,,,False,False,,sample,0 ; 1 ; 8 ; 2 ; 36
+all_information,BIGINT,0.000000,0.000000,0.000000,3606,exact,0,20559,,,,False,False,,sample,9 ; 17 ; 25 ; 13 ; 4
+all_verbose,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+all_other_level,BIGINT,0.000000,0.000000,0.000000,112,exact,0,186,,,,False,False,,sample,12 ; 13 ; 14 ; 11 ; 9
+system_critical,BIGINT,0.000000,0.000000,0.000000,36,exact,0,203,,,,False,False,,sample,0 ; 1 ; 2 ; 7 ; 4
+system_error,BIGINT,0.000000,0.000000,0.000000,141,exact,0,1814,,,,False,False,,sample,1 ; 0 ; 26 ; 42 ; 6
+system_warning,BIGINT,0.000000,0.000000,0.000000,894,exact,0,15020,,,,False,False,,sample,0 ; 1 ; 8 ; 2 ; 36
+system_information,BIGINT,0.000000,0.000000,0.000000,283,exact,0,9519,,,,False,False,,sample,3 ; 2 ; 9 ; 13 ; 4
+system_verbose,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+storage_critical,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+storage_error,BIGINT,0.000000,0.000000,0.000000,9502,exact,0,23728,,,,False,False,,sample,0 ; 9547 ; 9641 ; 10495 ; 9404
+storage_warning,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+storage_information,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+storage_verbose,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+sys_rows,BIGINT,0.000000,0.000000,0.000000,10148,exact,1,23752,,,,False,False,,sample,22 ; 30 ; 38 ; 27 ; 43
+logs,BIGINT,0.000000,0.000000,0.000000,5,exact,0,4,,,,False,False,,sample,3 ; 2 ; 4 ; 1
+evid_507,BIGINT,0.000000,0.000000,0.000000,9366,exact,0,21468,,,,False,False,,sample,0 ; 9547 ; 9641 ; 10495 ; 9404
+evid_1010,BIGINT,0.000000,0.000000,0.000000,3547,exact,0,20558,,,,False,False,,sample,6 ; 15 ; 16 ; 0 ; 8
+evid_19,BIGINT,0.000000,0.000000,0.000000,176,exact,0,6096,,,,False,False,,sample,3 ; 2 ; 9 ; 13 ; 4
+evid_17,BIGINT,0.000000,0.000000,0.000000,805,exact,0,15014,,,,False,False,,sample,0 ; 1 ; 5 ; 13 ; 7
+evid_20,BIGINT,0.000000,0.000000,0.000000,139,exact,0,1814,,,,False,False,,sample,1 ; 0 ; 26 ; 42 ; 6
+evid_219,BIGINT,0.000000,0.000000,0.000000,321,exact,0,7163,,,,False,False,,sample,0 ; 8 ; 9 ; 6 ; 20
+evid_37,BIGINT,0.000000,0.000000,0.000000,54,exact,0,144,,,,False,False,,sample,0 ; 1 ; 2 ; 36 ; 12
+evid_500,BIGINT,0.000000,0.000000,0.000000,499,exact,0,11858,,,,False,False,,sample,0 ; 1 ; 35 ; 6 ; 4
+evid_505,BIGINT,0.000000,0.000000,0.000000,671,exact,0,11870,,,,False,False,,sample,0 ; 3 ; 29 ; 2 ; 20
+evid_502,BIGINT,0.000000,0.000000,0.000000,580,exact,0,11696,,,,False,False,,sample,0 ; 3 ; 28 ; 9 ; 8
+evid_7026,BIGINT,0.000000,0.000000,0.000000,122,exact,0,331,,,,False,False,,sample,0 ; 1 ; 3 ; 5 ; 2
+evid_20003,BIGINT,0.000000,0.000000,0.000000,191,exact,0,9516,,,,False,False,,sample,0 ; 2 ; 1 ; 5 ; 6
+evid_0,BIGINT,0.000000,0.000000,0.000000,15,exact,0,15,,,,False,False,,sample,0 ; 1 ; 15
+evid_41,BIGINT,0.000000,0.000000,0.000000,36,exact,0,203,,,,False,False,,sample,0 ; 1 ; 2 ; 7 ; 4
+evid_504,BIGINT,0.000000,0.000000,0.000000,3,exact,0,3,,,,False,False,,sample,0
+evid_503,BIGINT,0.000000,0.000000,0.000000,135,exact,0,4247,,,,False,False,,sample,0 ; 5 ; 4 ; 75 ; 1
+evid_13,BIGINT,0.000000,0.000000,0.000000,28,exact,0,301,,,,False,False,,sample,0 ; 1 ; 2 ; 12
+evid_506,BIGINT,0.000000,0.000000,0.000000,105,exact,0,4571,,,,False,False,,sample,0 ; 5 ; 4 ; 1 ; 61
+evid_10111,BIGINT,0.000000,0.000000,0.000000,19,exact,0,19,,,,False,False,,sample,0 ; 1 ; 4 ; 5 ; 2
+evid_501,BIGINT,0.000000,0.000000,0.000000,50,exact,0,685,,,,False,False,,sample,0 ; 1 ; 17 ; 4 ; 28
+evid_4101,BIGINT,0.000000,0.000000,0.000000,19,exact,0,2861,,,,False,False,,sample,0 ; 1 ; 103 ; 14
+evid_510,BIGINT,0.000000,0.000000,0.000000,27,exact,0,1819,,,,False,False,,sample,0 ; 1 ; 2
+evid_10110,BIGINT,0.000000,0.000000,0.000000,5,exact,0,4,,,,False,False,,sample,0 ; 1
+evid_86,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0
+evid_18,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0
+evid_none,BIGINT,0.000000,0.000000,0.000000,112,exact,0,186,,,,False,False,,sample,12 ; 13 ; 14 ; 11 ; 9
+evid_no_results,BIGINT,0.000000,0.000000,0.000000,12,exact,0,15,,,,False,False,,sample,0
+evid_other,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0

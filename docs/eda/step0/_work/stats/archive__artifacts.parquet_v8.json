@@ -1,0 +1,94 @@
+{
+ "id": "archive__artifacts.parquet_v8",
+ "rows": 23108,
+ "ncols": 16,
+ "primary_date": "first_seen",
+ "pc_cols": [
+  "host",
+  "serial_number"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_seen": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 23108,
+   "rows_nonnull": 23108,
+   "unparsed": 0,
+   "min_rows_week": 82,
+   "median_rows_week": 290,
+   "max_rows_week": 20668,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_detail_date": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 23108,
+   "rows_nonnull": 23108,
+   "unparsed": 0,
+   "min_rows_week": 109,
+   "median_rows_week": 171,
+   "max_rows_week": 21229,
+   "kind": "str",
+   "is_primary": false
+  },
+  "last_seen": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 23108,
+   "rows_nonnull": 23108,
+   "unparsed": 0,
+   "min_rows_week": 109,
+   "median_rows_week": 171,
+   "max_rows_week": 21229,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `host` (distinct = rows = 23,108, no nulls)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 23108,
+   "distinct": 23108,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)",
+  "`os_version`: 0.2% blank strings (not null)",
+  "`is_virtual`: 0.0% blank strings (not null)",
+  "`country`: 61.8% blank strings (not null)",
+  "`serial_number`: 0.0% blank strings (not null)",
+  "`reboot_required`: 0.2% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "serial_number"
+ ],
+ "seconds": 0.7
+}

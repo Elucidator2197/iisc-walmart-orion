@@ -1,0 +1,11 @@
+week,set,hygiene_mean_days_of_43,hygiene_share_pcs_with_a_value_in_last_7_days_pct,battery_mean_days_of_43,battery_share_pcs_with_a_value_in_last_7_days_pct,telemetry_mean_days_of_43,telemetry_share_pcs_with_a_value_in_last_7_days_pct
+11,validation,41.9,100,14.9,36,41.9,100
+12,validation,42.2,100,15.0,36,42.2,100
+13,validation,42.4,100,15.2,36,42.4,100
+14,validation,42.5,100,15.3,36,42.6,100
+15,validation,42.7,100,15.4,36,42.7,100
+16,test,42.7,99,15.4,36,42.7,99
+17,test,42.6,99,15.4,36,42.6,99
+18,test,42.5,98,15.3,35,42.5,98
+19,test,37.5,97,13.5,35,42.3,98
+20,test,30.5,0,11.0,0,42.1,97

@@ -1,0 +1,92 @@
+FFFF.FF                                                                  [100%]
+=================================== FAILURES ===================================
+_____________________ test_g6_passes_on_every_smoke_winner _____________________
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_g6_passes_on_every_smoke_0/root')
+
+    def test_g6_passes_on_every_smoke_winner(root):
+        result = g6.run("smoke", FCFG)
+        order = [e["contest"] for e in config.load_project_config()["run_order"]]
+        assert [c["contest"] for c in result["checks"]] == order
+>       assert result["refused"] is False and result["reasons"] == [], result["reasons"]
+E       AssertionError: ['gap: no stored row of scale smoke counts (13 ok, 13 of other code, settings or frame, 3 failed, 0 skipped)', 'window..., 'fusion: no stored row of scale smoke counts (41 ok, 41 of other code, settings or frame, 9 failed, 0 skipped)', ...]
+E       assert (True is False)
+
+tests/gates/test_gate_g6_freeze.py:49: AssertionError
+_ test_the_freeze_fits_a_and_b_writes_the_models_and_the_manifest_and_then_unlocks_the_weeks _
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_the_freeze_fits_a_and_b_w0/root')
+
+    def test_the_freeze_fits_a_and_b_writes_the_models_and_the_manifest_and_then_unlocks_the_weeks(root):
+        assert not FO.frozen()
+        with pytest.raises(FO.LockedWeeksError):
+            FO.assert_readable(["2026-W40"])
+        code, lines = freeze("smoke")
+>       assert code == 0, lines
+E       AssertionError: ['G6: REFUSED for scale smoke (22 winners checked; check saved in results/freeze/g6_check_20261026T032528Z.csv)', '  r...detectors: no stored row of scale smoke counts (10 ok, 10 of other code, settings or frame, 0 failed, 0 skipped)', ...]
+E       assert 4 == 0
+
+tests/gates/test_gate_g6_freeze.py:60: AssertionError
+______ test_the_frozen_models_score_the_training_rows_better_than_chance _______
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_the_frozen_models_score_t0/root')
+
+    def test_the_frozen_models_score_the_training_rows_better_than_chance(root):
+        code, _ = freeze("smoke")
+>       assert code == 0
+E       assert 4 == 0
+
+tests/gates/test_gate_g6_freeze.py:90: AssertionError
+_____________ test_a_second_freeze_is_refused_and_changes_nothing ______________
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_a_second_freeze_is_refuse0/root')
+
+    def test_a_second_freeze_is_refused_and_changes_nothing(root):
+>       assert freeze("smoke")[0] == 0
+E       assert 4 == 0
+
+tests/gates/test_gate_g6_freeze.py:105: AssertionError
+_______ test_a_winner_chosen_from_smoke_rows_is_refused_by_the_full_gate _______
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_a_winner_chosen_from_smok0/root')
+
+    def test_a_winner_chosen_from_smoke_rows_is_refused_by_the_full_gate(root):
+        """Someone renames winner_smoke.json to winner.json: the file says scale smoke, so the full freeze refuses it."""
+        for c in g6.contests_to_check(FCFG["g6"]):
+            src = paths.get_winner_path(c, "smoke")
+            if src.is_file():
+                paths.get_winner_path(c, "full").write_bytes(src.read_bytes())
+        code, lines = freeze("full")
+        assert code == 4 and any("chosen from smoke rows" in ln for ln in lines) and any("not_for_freeze" in ln for ln in lines)
+>       assert not paths.get_models_dir("full").exists() and not paths.get_freeze_marker().exists()
+E       AssertionError: assert (not True)
+E        +  where True = exists()
+E        +    where exists = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_a_winner_chosen_from_smok0/root/models').exists
+E        +      where PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_a_winner_chosen_from_smok0/root/models') = <function get_models_dir at 0x10a823c40>('full')
+E        +        where <function get_models_dir at 0x10a823c40> = paths.get_models_dir
+
+tests/gates/test_gate_g6_freeze.py:131: AssertionError
+_____________________ test_a_failed_fit_leaves_only_a_note _____________________
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-125/test_a_failed_fit_leaves_only_0/root')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11e8d4e50>
+
+    def test_a_failed_fit_leaves_only_a_note(root, monkeypatch):
+        from ew.freeze import model_b
+        def boom(*a, **k):
+            raise RuntimeError("toy failure")
+        monkeypatch.setattr(model_b, "fit", boom)
+>       with pytest.raises(RuntimeError, match="toy failure"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE RuntimeError
+
+tests/gates/test_gate_g6_freeze.py:139: Failed
+=========================== short test summary info ============================
+FAILED tests/gates/test_gate_g6_freeze.py::test_g6_passes_on_every_smoke_winner
+FAILED tests/gates/test_gate_g6_freeze.py::test_the_freeze_fits_a_and_b_writes_the_models_and_the_manifest_and_then_unlocks_the_weeks
+FAILED tests/gates/test_gate_g6_freeze.py::test_the_frozen_models_score_the_training_rows_better_than_chance
+FAILED tests/gates/test_gate_g6_freeze.py::test_a_second_freeze_is_refused_and_changes_nothing
+FAILED tests/gates/test_gate_g6_freeze.py::test_a_winner_chosen_from_smoke_rows_is_refused_by_the_full_gate
+FAILED tests/gates/test_gate_g6_freeze.py::test_a_failed_fit_leaves_only_a_note
+6 failed, 1 passed, 3 deselected in 48.58s
+exit 1

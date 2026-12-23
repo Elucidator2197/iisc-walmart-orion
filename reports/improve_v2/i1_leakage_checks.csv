@@ -1,0 +1,31 @@
+target,model,validation_tickets,tickets,share_of_all,hit_at_1,hit_at_3
+team,text_tfidf_lr,all labelled validation tickets,16076,1.0,0.7598283155013685,0.8849838268225927
+team,text_tfidf_lr,text has no resolution-phase word,15112,0.9400348345359543,0.7554261514028586,0.8812202223398624
+team,text_tfidf_lr,text has a resolution-phase word,964,0.05996516546404578,0.828838174273859,0.9439834024896265
+team,text_tfidf_lr,text is not a copy of a training text (digits ignored),15552,0.9674048270714108,0.7619598765432098,0.8865740740740741
+team,text_tfidf_lr,text is a copy of a training text,524,0.032595172928589204,0.6965648854961832,0.8377862595419847
+team,text_minilm_lr,all labelled validation tickets,16076,1.0,0.722132371236626,0.8633366509081861
+team,text_minilm_lr,text has no resolution-phase word,15112,0.9400348345359543,0.7163843303335098,0.8589862361037586
+team,text_minilm_lr,text has a resolution-phase word,964,0.05996516546404578,0.8122406639004149,0.9315352697095436
+team,text_minilm_lr,text is not a copy of a training text (digits ignored),15552,0.9674048270714108,0.7267875514403292,0.8670267489711934
+team,text_minilm_lr,text is a copy of a training text,524,0.032595172928589204,0.583969465648855,0.7538167938931297
+team,stack_lgbm,all labelled validation tickets,16076,1.0,0.8056730529982583,0.9197561582483205
+team,stack_lgbm,text has no resolution-phase word,15112,0.9400348345359543,0.8034674430915828,0.9178136580201165
+team,stack_lgbm,text has a resolution-phase word,964,0.05996516546404578,0.8402489626556017,0.950207468879668
+team,stack_lgbm,text is not a copy of a training text (digits ignored),15552,0.9674048270714108,0.8072916666666666,0.9210390946502057
+team,stack_lgbm,text is a copy of a training text,524,0.032595172928589204,0.7576335877862596,0.8816793893129771
+fix,text_tfidf_lr,all labelled validation tickets,11672,1.0,0.596898560657985,0.8389307745030843
+fix,text_tfidf_lr,text has no resolution-phase word,10892,0.933173406442769,0.5970437017994858,0.835200146896805
+fix,text_tfidf_lr,text has a resolution-phase word,780,0.06682659355723097,0.5948717948717949,0.8910256410256411
+fix,text_tfidf_lr,text is not a copy of a training text (digits ignored),11421,0.9784955448937629,0.5951317748008055,0.837054548638473
+fix,text_tfidf_lr,text is a copy of a training text,251,0.02150445510623715,0.6772908366533864,0.9243027888446215
+fix,text_minilm_lr,all labelled validation tickets,11672,1.0,0.5640849897189856,0.8123714873200822
+fix,text_minilm_lr,text has no resolution-phase word,10892,0.933173406442769,0.5648182152038194,0.8081160484759456
+fix,text_minilm_lr,text has a resolution-phase word,780,0.06682659355723097,0.5538461538461539,0.8717948717948718
+fix,text_minilm_lr,text is not a copy of a training text (digits ignored),11421,0.9784955448937629,0.5627353121442956,0.810787146484546
+fix,text_minilm_lr,text is a copy of a training text,251,0.02150445510623715,0.6254980079681275,0.8844621513944223
+fix,stack_lgbm,all labelled validation tickets,11672,1.0,0.6007539410555175,0.8432145305003427
+fix,stack_lgbm,text has no resolution-phase word,10892,0.933173406442769,0.6010833639368344,0.8402497245684907
+fix,stack_lgbm,text has a resolution-phase word,780,0.06682659355723097,0.5961538461538461,0.8846153846153846
+fix,stack_lgbm,text is not a copy of a training text (digits ignored),11421,0.9784955448937629,0.5994221171526136,0.8413448909902811
+fix,stack_lgbm,text is a copy of a training text,251,0.02150445510623715,0.6613545816733067,0.9282868525896414

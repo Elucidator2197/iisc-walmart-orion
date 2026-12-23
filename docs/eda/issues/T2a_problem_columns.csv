@@ -1,0 +1,17 @@
+column,free_text,share_empty_P,distinct_P,share_empty_all_tickets,distinct_all_tickets,used
+category,False,0.0006308323140006308,27.0,0.0009780230533282998,34.0,yes: issue rules
+subcategory,False,0.20348188665020348,97.0,0.3693402415271926,136.0,yes: issue rules
+u_ci_class_name,False,0.0003615746190003616,85.0,0.00025057415869915857,344.0,yes: issue rules
+close_code,False,0.023186934078023188,12.0,0.05670789045636103,17.0,"no: only reported next to each issue (it is filled when the ticket closes, not a description of the problem)"
+short_description,True,0.0,53408.0,1.5929537838594336e-05,1287586.0,yes: issue rules (title words)
+description,True,,,0.05096617703987214,,no
+close_notes,True,,,0.09405481834384893,,no
+assignment_group,False,,,5.3098459461981125e-06,,no
+affected_application,False,,,0.695720036602538,,no
+u_resolution_type,False,,,0.08095694549341996,,no
+contact_type,False,,,5.6385506952484714e-05,,no
+cause,True,,,0.9592578049046289,,no
+u_possible_root_cause,True,,,0.9999916559563703,,no
+u_workaround,True,,,0.9942962140545554,,no
+business_service,False,,,0.9992733096547918,,no
+u_record_producer,False,,,0.889768862405962,,no

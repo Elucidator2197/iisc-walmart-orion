@@ -1,0 +1,15 @@
+d,tickets,scorable,window
+0,77,70,training label (frame_v3b rows): Saturday S .. Friday S+6
+1,73,62,training label (frame_v3b rows): Saturday S .. Friday S+6
+2,364,252,training label (frame_v3b rows): Saturday S .. Friday S+6
+3,406,303,training label (frame_v3b rows): Saturday S .. Friday S+6
+4,323,239,training label (frame_v3b rows): Saturday S .. Friday S+6
+5,291,228,training label (frame_v3b rows): Saturday S .. Friday S+6
+6,264,205,training label (frame_v3b rows): Saturday S .. Friday S+6
+1,73,62,evaluation (21-R): Sunday S+1 .. Saturday S+7
+2,364,252,evaluation (21-R): Sunday S+1 .. Saturday S+7
+3,406,303,evaluation (21-R): Sunday S+1 .. Saturday S+7
+4,323,239,evaluation (21-R): Sunday S+1 .. Saturday S+7
+5,291,228,evaluation (21-R): Sunday S+1 .. Saturday S+7
+6,264,205,evaluation (21-R): Sunday S+1 .. Saturday S+7
+7,63,57,evaluation (21-R): Sunday S+1 .. Saturday S+7

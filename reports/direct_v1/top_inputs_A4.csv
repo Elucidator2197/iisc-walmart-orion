@@ -1,0 +1,658 @@
+input,mean_gain_share_over_8_issues,largest_gain_share_in_one_issue,issue_where_largest,rank,plain_meaning,input_set
+ev__ev_disk_capacity_mean,0.05015725903238592,0.05015725903238592,Disk space / storage,1,disk-capacity events (D3 events): average over the 43 days,A4
+pr_drivers__r19,0.04591135178184764,0.08864482701134667,Driver reinstall,2,the driver ranked 19 in how common it is on PCs is installed,A4
+pr_apps__r71,0.02854785014182861,0.02854785014182861,Slow / unresponsive,3,the application ranked 71 in how common it is on PCs is installed,A4
+nw_perfevent__pe_diskcap_ndays,0.01769878511693244,0.01769878511693244,Disk space / storage,4,"performance events: disk-capacity events, number of days with a reading",A4
+pr_drivers__r42,0.016285806847873025,0.016285806847873025,Driver reinstall,5,the driver ranked 42 in how common it is on PCs is installed,A4
+pr_drivers__r28,0.015234979967992491,0.029957517674576085,Crash / blue screen / restart,6,the driver ranked 28 in how common it is on PCs is installed,A4
+pr_drivers__r15,0.013167178625834452,0.052456484170295685,Slow / unresponsive,7,the driver ranked 15 in how common it is on PCs is installed,A4
+nw_gpu__gpus_mean,0.013064183684561732,0.013064183684561732,Crash / blue screen / restart,8,"graphics (GPU): number of GPUs, average over the 43 days",A4
+pf_has_battery_reading,0.012901305987888603,0.049138232970510155,Wi-Fi,9,the PC reports a battery (1) or not (0),A4
+core__disk_pct_max,0.012778387049860913,0.03661802353706633,Disk space / storage,10,disk space used: highest value,A4
+pf_store_pc,0.011272968897020624,0.02177712987436183,Boot / power,11,store PC (1) or not (0),A4
+nw_hygiene__hyg_disk_errors_last,0.010863654667799158,0.019612140843007612,Wi-Fi,12,"disk-health checks: disk errors in the hygiene check, latest value",A4
+pr_apps__r55,0.010475143318451828,0.011057570280186082,Driver reinstall,13,the application ranked 55 in how common it is on PCs is installed,A4
+se__evid_219_mean,0.010060171041944264,0.021556224724747372,Slow / unresponsive,14,Windows system event 219 (system events): average over the 43 days,A4
+pr_apps__r95,0.009071998096220791,0.009071998096220791,Crash / blue screen / restart,15,the application ranked 95 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_bad_block_pct_ndays,0.009069805608144754,0.024259977676701513,Driver reinstall,16,"disk-health checks: bad-block share of the disk, number of days with a reading",A4
+pr_drivers__r18,0.008926315675706438,0.03555381767424387,Driver reinstall,17,the driver ranked 18 in how common it is on PCs is installed,A4
+se__evid_219_last,0.008326633765791147,0.01034393395345067,Battery / charger,18,Windows system event 219 (system events): latest value,A4
+se__evid_219_max,0.007646016949636181,0.01813524255306643,Driver reinstall,19,Windows system event 219 (system events): highest value,A4
+nw_hygiene__hyg_disk_errors_mean,0.007153347586984775,0.01358135552374076,Wi-Fi,20,"disk-health checks: disk errors in the hygiene check, average over the 43 days",A4
+pr_apps__r61,0.007043628435354099,0.008547720323954145,Freezing / hanging,21,the application ranked 61 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_disk_errors_ndays,0.006965868855216309,0.010052812984052816,Boot / power,22,"disk-health checks: disk errors in the hygiene check, number of days with a reading",A4
+nw_perfevent__pe_netlat_max,0.006838084908194175,0.012367068444147627,Battery / charger,23,"performance events: network-latency events, highest value",A4
+se__evid_7026_mean,0.006545533560205735,0.01704593746208126,Driver reinstall,24,Windows system event 7026 (system events): average over the 43 days,A4
+pr_drivers__r20,0.006543073057763037,0.008229580962046646,Freezing / hanging,25,the driver ranked 20 in how common it is on PCs is installed,A4
+pr_drivers__r54,0.006386943977306783,0.006386943977306783,Battery / charger,26,the driver ranked 54 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_noncompliant_ndays,0.006290812830628574,0.006290812830628574,Freezing / hanging,27,"disk-health checks: non-compliant hygiene checks, number of days with a reading",A4
+ev__ev_other_text_max,0.00613422233159663,0.00613422233159663,Boot / power,28,event reports of other kinds (D3 events): highest value,A4
+core__event_netoutage_last,0.006118150412050379,0.007205972925217603,Driver reinstall,29,network-outage events: latest value,A4
+pr_drivers__r24,0.005989529335389658,0.005989529335389658,Battery / charger,30,the driver ranked 24 in how common it is on PCs is installed,A4
+nw_perfevent__pe_appcrash_ndays,0.00592289750021625,0.010169245258821001,Battery / charger,31,"performance events: application-crash events, number of days with a reading",A4
+pr_apps__r100,0.005921302903390275,0.011402999706879118,Slow / unresponsive,32,the application ranked 100 in how common it is on PCs is installed,A4
+pr_apps__r85,0.005891028586682832,0.014335678472885326,Wi-Fi,33,the application ranked 85 in how common it is on PCs is installed,A4
+core__event_netoutage_max,0.005882168692304907,0.005882168692304907,Driver reinstall,34,network-outage events: highest value,A4
+nw_topproc__metric_sum_last,0.00587906925932881,0.016464725212400704,Crash / blue screen / restart,35,"top processes: total top-process load, latest value",A4
+pr_drivers__r74,0.005758167768913962,0.0065598021180543935,Slow / unresponsive,36,the driver ranked 74 in how common it is on PCs is installed,A4
+pf_role__Standard,0.005731096103975861,0.010121422495366027,Slow / unresponsive,37,device role is Standard,A4
+pr_apps__r58,0.005658233471795007,0.015513455904089488,Wi-Fi,38,the application ranked 58 in how common it is on PCs is installed,A4
+pr_drivers__r63,0.005590544240540437,0.009004724621526433,Crash / blue screen / restart,39,the driver ranked 63 in how common it is on PCs is installed,A4
+nw_perfevent__pe_rows_ndays,0.0054435612523396106,0.007997584741337865,Wi-Fi,40,"performance events: performance-event records, number of days with a reading",A4
+pr_apps__r80,0.005411775418369686,0.005411775418369686,Freezing / hanging,41,the application ranked 80 in how common it is on PCs is installed,A4
+se__evid_20003_last,0.00540531328445806,0.00540531328445806,Battery / charger,42,Windows system event 20003 (system events): latest value,A4
+se__evid_19_mean,0.005394062917377701,0.0171441508028292,Battery / charger,43,Windows system event 19 (system events): average over the 43 days,A4
+pf_chassis__Notebook,0.005306139140269707,0.014587558302432205,Battery / charger,44,PC type (chassis) is Notebook,A4
+pr_apps__r83,0.005304011550376437,0.005304011550376437,Driver reinstall,45,the application ranked 83 in how common it is on PCs is installed,A4
+ev__ev_process_network_latency_max,0.005272419551668536,0.009795964416134196,Driver reinstall,46,process network-latency events (D3 events): highest value,A4
+pr_drivers__r21,0.005221786034477148,0.005221786034477148,Boot / power,47,the driver ranked 21 in how common it is on PCs is installed,A4
+hx_last_issue__4,0.00519529767099706,0.00519529767099706,Disk space / storage,48,the PC's latest ticket was Disk space / storage,A4
+nw_dhcp__dh_ethernet_mean,0.005194292518240465,0.01122936352724461,Battery / charger,49,"DHCP: wired DHCP interfaces, average over the 43 days",A4
+ev__ev_cpu_max,0.005184781799622165,0.005184781799622165,Disk space / storage,50,CPU events (D3 events): highest value,A4
+pr_apps__r99,0.005128676868532203,0.009184068172028832,Crash / blue screen / restart,51,the application ranked 99 in how common it is on PCs is installed,A4
+nw_netadapter__man_intel_max,0.005109133203383603,0.009903480684545033,Slow / unresponsive,52,"network adapters: network adapters made by intel, highest value",A4
+pr_drivers__r17,0.005088153659789865,0.011300211186195078,Driver reinstall,53,the driver ranked 17 in how common it is on PCs is installed,A4
+se__evid_1010_mean,0.005033120457698498,0.01325201534881643,Slow / unresponsive,54,Windows system event 1010 (system events): average over the 43 days,A4
+pr_drivers__r12,0.005005275575215219,0.005005275575215219,Freezing / hanging,55,the driver ranked 12 in how common it is on PCs is installed,A4
+pf_mfr__HP,0.004970954801013778,0.007576680951021721,Battery / charger,56,manufacturer is HP,A4
+nw_appperf__app_cpu_rows_max,0.004945120821240336,0.014444257451636943,Slow / unresponsive,57,"application performance: applications measured for CPU, highest value",A4
+nw_perfevent__pe_rows_max,0.004850966316811853,0.007445074691388597,Battery / charger,58,"performance events: performance-event records, highest value",A4
+pr_apps__r34,0.004800057131492487,0.005079686957333826,Crash / blue screen / restart,59,the application ranked 34 in how common it is on PCs is installed,A4
+nw_perfevent__pe_netlat_mean,0.004795156566681411,0.011417458959440867,Slow / unresponsive,60,"performance events: network-latency events, average over the 43 days",A4
+se__evid_7026_max,0.004760286157944177,0.009106666850956447,Boot / power,61,Windows system event 7026 (system events): highest value,A4
+pf_model__Dell Pro Micro Plus QBM1250,0.0047358393586720594,0.006702228600078895,Driver reinstall,62,hardware model is Dell Pro Micro Plus QBM1250,A4
+nw_perfevent__pe_wifisignal_ndays,0.004712005749263474,0.01149513983404801,Battery / charger,63,"performance events: weak Wi-Fi-signal events, number of days with a reading",A4
+pr_drivers__r35,0.00470942906994893,0.018640366180046858,Battery / charger,64,the driver ranked 35 in how common it is on PCs is installed,A4
+pr_drivers__r68,0.004703877425031886,0.008444356110551976,Freezing / hanging,65,the driver ranked 68 in how common it is on PCs is installed,A4
+hx_days_since__any,0.0046991474672435805,0.011612917006382447,Slow / unresponsive,66,days since the PC's last ticket of any kind,A4
+se__evid_19_max,0.004697036810568868,0.011482489163814861,Driver reinstall,67,Windows system event 19 (system events): highest value,A4
+pr_apps__r82,0.004600542596939138,0.004600542596939138,Wi-Fi,68,the application ranked 82 in how common it is on PCs is installed,A4
+nw_perfevent__pe_netoutage_mean,0.0045894120411274835,0.006610668942352088,Wi-Fi,69,"performance events: network-outage events, average over the 43 days",A4
+nw_netadapter__adapters_max,0.004587086854807711,0.006327605073877774,Freezing / hanging,70,"network adapters: number of network adapters, highest value",A4
+nw_topproc__metric_top7_max,0.004560854640811435,0.004560854640811435,Boot / power,71,"top processes: metric top7, highest value",A4
+se__all_warning_mean,0.004554703245204953,0.012838197130508175,Slow / unresponsive,72,warning system log entries (system events): average over the 43 days,A4
+core__uptime_mean,0.004546201331379696,0.007487189234689817,Battery / charger,73,time since the last restart: average over the 43 days,A4
+nw_netadapter__man_intel_last,0.004511591948847693,0.004511591948847693,Disk space / storage,74,"network adapters: network adapters made by intel, latest value",A4
+nw_perfevent__pe_netlat_last,0.004491348452846636,0.011747280122501928,Battery / charger,75,"performance events: network-latency events, latest value",A4
+pf_chassis__Convertible,0.004489901388824114,0.009487846877712465,Wi-Fi,76,PC type (chassis) is Convertible,A4
+pr_apps__r65,0.004478626244651527,0.004478626244651527,Disk space / storage,77,the application ranked 65 in how common it is on PCs is installed,A4
+nw_gpu__periods_max,0.004478367128737865,0.004478367128737865,Freezing / hanging,78,"graphics (GPU): GPU measuring periods, highest value",A4
+nw_netadapter__man_missing_mean,0.004466876453468373,0.00909789156854341,Battery / charger,79,"network adapters: network adapters made by missing, average over the 43 days",A4
+hx_days_since__4,0.004455042343135405,0.007362277197254331,Disk space / storage,80,days since the PC's last Disk space / storage ticket,A4
+nw_crash__cr_rows_mean,0.0044548775926596925,0.008014207307764965,Crash / blue screen / restart,81,"application crashes: crash records, average over the 43 days",A4
+nw_drverr__de_rows_last,0.004450596018926124,0.00479467724033121,Crash / blue screen / restart,82,"driver errors: driver-error records, latest value",A4
+nw_gpu__sample_count_max_mean,0.004449595747840234,0.011128530399281855,Wi-Fi,83,"graphics (GPU): most GPU samples, average over the 43 days",A4
+pf_ram_gb,0.004441878696059081,0.013458015792387144,Crash / blue screen / restart,84,memory (RAM) size in GB,A4
+pr_apps__r93,0.0044339599289823246,0.010597358409518058,Boot / power,85,the application ranked 93 in how common it is on PCs is installed,A4
+nw_perfevent__pe_appcrash_mean,0.0044184656260362705,0.005773226925087216,Freezing / hanging,86,"performance events: application-crash events, average over the 43 days",A4
+pr_apps__r70,0.004371096304782531,0.004371096304782531,Crash / blue screen / restart,87,the application ranked 70 in how common it is on PCs is installed,A4
+nw_dhcp__dh_wifi_mean,0.0043687718236610764,0.008330902676415262,Battery / charger,88,"DHCP: wireless DHCP interfaces, average over the 43 days",A4
+nw_crash__cr_processes_max,0.004315719149326639,0.004671110974956223,Crash / blue screen / restart,89,"application crashes: crashing applications, highest value",A4
+pr_drivers__r75,0.004291989751602259,0.005769493789378568,Battery / charger,90,the driver ranked 75 in how common it is on PCs is installed,A4
+pf_model__other_model,0.004280998242138852,0.0055114778232053544,Slow / unresponsive,91,hardware model is other_model,A4
+core__event_netlat_std,0.004247076067022732,0.010233100750703172,Driver reinstall,92,network-latency events: day-to-day spread,A4
+core__disk_free_first,0.004244223768989665,0.007429301995848913,Battery / charger,93,free disk space: first value in the window,A4
+nw_gpu__avg_utilization_max_max,0.004242615673996176,0.012311174949653546,Battery / charger,94,"graphics (GPU): highest average GPU use, highest value",A4
+ev__ev_network_outage_max,0.004239078504284496,0.007940198535538638,Wi-Fi,95,network-outage events (D3 events): highest value,A4
+nw_appperf__app_mem_rows_max,0.004235634176464845,0.005911375541082317,Boot / power,96,"application performance: applications measured for memory, highest value",A4
+pr_apps__r57,0.004227341735685857,0.004227341735685857,Freezing / hanging,97,the application ranked 57 in how common it is on PCs is installed,A4
+pr_apps__r60,0.0042222535525562425,0.007765492507550857,Crash / blue screen / restart,98,the application ranked 60 in how common it is on PCs is installed,A4
+nw_netadapter__man_intel_mean,0.004190183512419346,0.007575047211173084,Driver reinstall,99,"network adapters: network adapters made by intel, average over the 43 days",A4
+hc_apps_names,0.0041762226203361594,0.006290612400713493,Wi-Fi,100,hc apps names,A4
+core__disk_pct_first,0.004176017013702602,0.004558650045378344,Disk space / storage,101,disk space used: first value in the window,A4
+nw_topproc__n_rows_trend,0.004173398238387138,0.0042099362820168665,Boot / power,102,"top processes: top-process records, trend per day",A4
+nw_netadapter__adapters_mean,0.004150929435570157,0.011351635259295148,Battery / charger,103,"network adapters: number of network adapters, average over the 43 days",A4
+pr_apps__r64,0.004140433608958984,0.004140433608958984,Wi-Fi,104,the application ranked 64 in how common it is on PCs is installed,A4
+nw_appperf__app_mem_max_max,0.004118789886129524,0.009834701320706461,Slow / unresponsive,105,"application performance: highest application memory use, highest value",A4
+core__disk_free_min,0.004099610620354217,0.008500771251279675,Disk space / storage,106,free disk space: lowest value,A4
+nw_gpu__min_utilization_mean_mean,0.004062776615295853,0.0048848416559699554,Crash / blue screen / restart,107,"graphics (GPU): average minimum GPU use, average over the 43 days",A4
+nw_gpu__sample_count_sum_last,0.0040473907368826275,0.008262998924490837,Boot / power,108,"graphics (GPU): GPU samples in all, latest value",A4
+nw_appperf__app_mem_rows_mean,0.004046543669679694,0.0077034439310764875,Crash / blue screen / restart,109,"application performance: applications measured for memory, average over the 43 days",A4
+pf_chassis__Mini PC,0.0040238538051642824,0.0040238538051642824,Disk space / storage,110,PC type (chassis) is Mini PC,A4
+se__evid_41_max,0.004014112035024477,0.004014112035024477,Crash / blue screen / restart,111,Windows system event 41 (system events): highest value,A4
+pr_apps__r39,0.003990204728252635,0.003990204728252635,Disk space / storage,112,the application ranked 39 in how common it is on PCs is installed,A4
+nw_topproc__metric_mean_mean,0.0039896850666703365,0.007513197384907559,Battery / charger,113,"top processes: average top-process load, average over the 43 days",A4
+core__event_netoutage_std,0.0039876708668462576,0.006822268992809614,Wi-Fi,114,network-outage events: day-to-day spread,A4
+nw_crash__cr_rows_ndays,0.003985688834511857,0.003985688834511857,Wi-Fi,115,"application crashes: crash records, number of days with a reading",A4
+pf_model__OptiPlex 3080,0.003982275471440718,0.003982275471440718,Freezing / hanging,116,hardware model is OptiPlex 3080,A4
+nw_battery__bat_health_pct_mean,0.003977993218482117,0.012108439904968654,Battery / charger,117,"battery: battery health (% of design capacity), average over the 43 days",A4
+nw_gpu__avg_utilization_mean_mean,0.003976543973477748,0.006173761331762485,Wi-Fi,118,"graphics (GPU): average GPU use, average over the 43 days",A4
+se__all_information_max,0.003955991492505537,0.005784895145882656,Boot / power,119,information system log entries (system events): highest value,A4
+core__crash_count_max,0.003950291807589282,0.006582371814754136,Driver reinstall,120,crash count: highest value,A4
+nw_topproc__metric_sum_trend,0.003950177873384371,0.004631456551837392,Driver reinstall,121,"top processes: total top-process load, trend per day",A4
+core__cpu_kernel_cusum,0.003918908869337089,0.006717291785305941,Crash / blue screen / restart,122,CPU use by the system (kernel): cumulative shift from the window mean,A4
+nw_appperf__app_mem_max_last,0.003916561919241841,0.006787565604556266,Battery / charger,123,"application performance: highest application memory use, latest value",A4
+nw_drverr__de_code_14_max,0.003914716495184193,0.003914716495184193,Wi-Fi,124,"driver errors: driver error code 14, highest value",A4
+core__perf_score_max,0.003898368272669379,0.0067061405592766755,Freezing / hanging,125,performance score: highest value,A4
+nw_gpu__avg_utilization_max_mean,0.0038777485699404398,0.00849736879345651,Battery / charger,126,"graphics (GPU): highest average GPU use, average over the 43 days",A4
+core__uptime_min,0.0038495312292888342,0.004716468703989593,Battery / charger,127,time since the last restart: lowest value,A4
+pr_drivers__r7,0.0038361639672980126,0.0038361639672980126,Freezing / hanging,128,the driver ranked 7 in how common it is on PCs is installed,A4
+ev__ev_logon_time_mean,0.003830433854912811,0.007815521766938699,Disk space / storage,129,slow-logon events (D3 events): average over the 43 days,A4
+nw_appperf__app_cpu_max_ndays,0.0038049555112337286,0.005079509638667496,Disk space / storage,130,"application performance: highest application CPU use, number of days with a reading",A4
+hx_days_since__0,0.003795440700813538,0.007875360442358119,Slow / unresponsive,131,days since the PC's last Slow / unresponsive ticket,A4
+core__disk_pct_min,0.003793575343892474,0.006276064210137052,Slow / unresponsive,132,disk space used: lowest value,A4
+pr_apps__r98,0.003791640571546665,0.003791640571546665,Boot / power,133,the application ranked 98 in how common it is on PCs is installed,A4
+core__disk_pct_std,0.0037824802631132273,0.006760644709960724,Battery / charger,134,disk space used: day-to-day spread,A4
+se__sys_rows_max,0.0037821347723765004,0.005602563421960202,Battery / charger,135,System-log records (system events): highest value,A4
+nw_crash__cr_total_max,0.0037751737188278373,0.004551992845987606,Disk space / storage,136,"application crashes: application crashes, highest value",A4
+nw_gpu__avg_utilization_mean_last,0.003770956726412525,0.00418508485624143,Crash / blue screen / restart,137,"graphics (GPU): average GPU use, latest value",A4
+hc_drivers_names,0.0037613526134797327,0.010551651774907588,Driver reinstall,138,hc drivers names,A4
+se__logs_mean,0.0037482136980970826,0.010641418168714157,Crash / blue screen / restart,139,log types present (system events): average over the 43 days,A4
+nw_gpu__max_utilization_mean_max,0.0037339315791716176,0.009402981644323431,Boot / power,140,"graphics (GPU): average peak GPU use, highest value",A4
+core__crash_count_mean,0.0037330291536917743,0.0057932674641966815,Wi-Fi,141,crash count: average over the 43 days,A4
+nw_dhcp__dh_interfaces_mean,0.003727205539494732,0.0048360523091611415,Boot / power,142,"DHCP: DHCP interfaces, average over the 43 days",A4
+se__system_information_mean,0.0037196131834960704,0.0046044404428768155,Wi-Fi,143,System-log information entries (system events): average over the 43 days,A4
+pf_first_seen_days,0.0037152983974323263,0.008206675971290796,Driver reinstall,144,days since the PC was first seen,A4
+se__evid_20003_mean,0.0037113069962630887,0.005842287123055202,Battery / charger,145,Windows system event 20003 (system events): average over the 43 days,A4
+core__disk_free_slope,0.003695209542411136,0.0063316067438727265,Crash / blue screen / restart,146,free disk space: trend per day,A4
+core__event_netlat_mean,0.0036904514846331387,0.0057446211572560885,Boot / power,147,network-latency events: average over the 43 days,A4
+nw_gpu__sample_count_max_trend,0.00369000871020059,0.008908565200205144,Battery / charger,148,"graphics (GPU): most GPU samples, trend per day",A4
+ev__ev_app_crash_max,0.0036884830887224025,0.00457326810903243,Disk space / storage,149,application-crash events (D3 events): highest value,A4
+se__evid_1010_max,0.0036865372165690996,0.00540227147872181,Slow / unresponsive,150,Windows system event 1010 (system events): highest value,A4
+nw_dhcp__dh_interfaces_trend,0.003683037497966028,0.005157305105724356,Battery / charger,151,"DHCP: DHCP interfaces, trend per day",A4
+core__event_total_min,0.003666369191374615,0.007923640503438661,Wi-Fi,152,all performance events: lowest value,A4
+pr_apps__r17,0.0036499542345249042,0.006501128186424064,Battery / charger,153,the application ranked 17 in how common it is on PCs is installed,A4
+ev__ev_other_text_last,0.0036405667971838103,0.0036405667971838103,Disk space / storage,154,event reports of other kinds (D3 events): latest value,A4
+pr_apps__r53,0.003639648624478545,0.003639648624478545,Freezing / hanging,155,the application ranked 53 in how common it is on PCs is installed,A4
+nw_appperf__app_cpu_rows_mean,0.003639243803844519,0.005689649341377122,Crash / blue screen / restart,156,"application performance: applications measured for CPU, average over the 43 days",A4
+pr_apps__r86,0.003639087664207325,0.004259618901004227,Boot / power,157,the application ranked 86 in how common it is on PCs is installed,A4
+core__cpu_util_std,0.0036298144542703616,0.006675648061914305,Wi-Fi,158,CPU use: day-to-day spread,A4
+pr_apps__r59,0.003625291248365498,0.00718018005249652,Freezing / hanging,159,the application ranked 59 in how common it is on PCs is installed,A4
+core__event_total_first,0.0036139620876732476,0.007007292261549336,Freezing / hanging,160,all performance events: first value in the window,A4
+core__disk_free_std,0.0036096678435306884,0.007026680313879472,Disk space / storage,161,free disk space: day-to-day spread,A4
+se__evid_17_max,0.0035987289981206845,0.005139626953466113,Slow / unresponsive,162,Windows system event 17 (system events): highest value,A4
+core__perf_score_std,0.003589708132846666,0.005857918785814847,Boot / power,163,performance score: day-to-day spread,A4
+se__evid_19_last,0.0035826677091748238,0.010432711005565679,Battery / charger,164,Windows system event 19 (system events): latest value,A4
+pf_role__Kiosk,0.003581880806716149,0.003581880806716149,Boot / power,165,device role is Kiosk,A4
+core__event_netoutage_slope,0.00357447051904911,0.004896399545188385,Freezing / hanging,166,network-outage events: trend per day,A4
+se__evid_507_mean,0.0035725022868385594,0.0042535492725031855,Wi-Fi,167,Windows system event 507 (system events): average over the 43 days,A4
+core__crash_count_std,0.003558164496965667,0.00675787079479443,Driver reinstall,168,crash count: day-to-day spread,A4
+pr_apps__r96,0.003557033496224381,0.007998042447056654,Slow / unresponsive,169,the application ranked 96 in how common it is on PCs is installed,A4
+core__event_appcrash_max,0.003548372033681174,0.003548372033681174,Wi-Fi,170,application-crash events: highest value,A4
+hx_last_issue__0,0.0035419970477138457,0.003870552936431512,Slow / unresponsive,171,the PC's latest ticket was Slow / unresponsive,A4
+se__all_warning_last,0.0035400578644703582,0.006446982524258865,Battery / charger,172,warning system log entries (system events): latest value,A4
+pr_drivers__r95,0.003539101657970735,0.003539101657970735,Wi-Fi,173,the driver ranked 95 in how common it is on PCs is installed,A4
+hx_days_since__7,0.0035340547875869275,0.0035340547875869275,Battery / charger,174,days since the PC's last Battery / charger ticket,A4
+core__uptime_last,0.0035317616268327355,0.005945247387917485,Crash / blue screen / restart,175,time since the last restart: latest value,A4
+nw_battery__bat_cycles_max,0.0035170648792000646,0.006577122083814633,Crash / blue screen / restart,176,"battery: battery charge cycles, highest value",A4
+pf_model__OptiPlex SFF 7020,0.0035152967582315012,0.00711419609681974,Driver reinstall,177,hardware model is OptiPlex SFF 7020,A4
+se__sys_rows_mean,0.0035132544891952346,0.005521560357365282,Freezing / hanging,178,System-log records (system events): average over the 43 days,A4
+pr_drivers__r100,0.0035066039944087316,0.0052154570715699225,Boot / power,179,the driver ranked 100 in how common it is on PCs is installed,A4
+nw_appperf__app_crashes_rows_mean,0.0035054068569731448,0.008005039562479532,Wi-Fi,180,"application performance: applications that crashed, average over the 43 days",A4
+core__event_total_last,0.0035032847092052255,0.006239136786331568,Battery / charger,181,all performance events: latest value,A4
+pr_apps__r63,0.003501784813925578,0.0056945043482292635,Wi-Fi,182,the application ranked 63 in how common it is on PCs is installed,A4
+core__event_mem_mean,0.0034973969125636803,0.0034973969125636803,Disk space / storage,183,memory events: average over the 43 days,A4
+nw_appperf__app_mem_mean_max,0.0034951530155789253,0.007732081027255667,Battery / charger,184,"application performance: average application memory use, highest value",A4
+pr_drivers__r56,0.003494568789852337,0.004929189242296295,Freezing / hanging,185,the driver ranked 56 in how common it is on PCs is installed,A4
+nw_netadapter__man_cisco_mean,0.003486589597230668,0.005870756644363264,Battery / charger,186,"network adapters: network adapters made by cisco, average over the 43 days",A4
+core__crash_count_cusum,0.003462225917406508,0.0060033968343614534,Slow / unresponsive,187,crash count: cumulative shift from the window mean,A4
+pr_apps__r24,0.0034608870792407027,0.0036337670406667664,Freezing / hanging,188,the application ranked 24 in how common it is on PCs is installed,A4
+core__disk_free_max,0.0034576257377277636,0.008244002842763524,Slow / unresponsive,189,free disk space: highest value,A4
+nw_gpu__max_utilization_max_max,0.0034468546484224725,0.005983169547042248,Slow / unresponsive,190,"graphics (GPU): highest peak GPU use, highest value",A4
+se__all_error_max,0.0034383472836682608,0.004318296301084352,Freezing / hanging,191,error system log entries (system events): highest value,A4
+se__all_warning_max,0.0034363067089056474,0.006943428551545921,Wi-Fi,192,warning system log entries (system events): highest value,A4
+pr_apps__r20,0.0034356584676580363,0.0034356584676580363,Battery / charger,193,the application ranked 20 in how common it is on PCs is installed,A4
+pr_apps__r91,0.003425416951676275,0.004368132256807905,Boot / power,194,the application ranked 91 in how common it is on PCs is installed,A4
+ev__ev_process_network_latency_last,0.0034020741161535396,0.004444451804806494,Freezing / hanging,195,process network-latency events (D3 events): latest value,A4
+core__cpu_kernel_first,0.0034005227676447967,0.003766149026120758,Battery / charger,196,CPU use by the system (kernel): first value in the window,A4
+nw_dhcp__dh_interfaces_last,0.0033938652354786915,0.0041048534398920875,Battery / charger,197,"DHCP: DHCP interfaces, latest value",A4
+core__event_appcrash_mean,0.003384047079315583,0.003977656646346017,Crash / blue screen / restart,198,application-crash events: average over the 43 days,A4
+se__evid_none_mean,0.0033837260946501537,0.004510541033414744,Boot / power,199,evid none (system events): average over the 43 days,A4
+nw_appperf__app_mem_max_mean,0.003382233885408338,0.006015456452814304,Battery / charger,200,"application performance: highest application memory use, average over the 43 days",A4
+nw_appperf__app_cpu_mean_mean,0.0033645111482281664,0.005946853752541788,Battery / charger,201,"application performance: average application CPU use, average over the 43 days",A4
+core__event_netoutage_cusum,0.0033642920102799332,0.00698262465632775,Disk space / storage,202,network-outage events: cumulative shift from the window mean,A4
+nw_battery__bat_health_pct_last,0.003360778538686511,0.00459130095894611,Boot / power,203,"battery: battery health (% of design capacity), latest value",A4
+nw_gpu__max_utilization_max_last,0.0033595329358435,0.004269584167695204,Freezing / hanging,204,"graphics (GPU): highest peak GPU use, latest value",A4
+nw_drverr__de_code_22_max,0.0033379446421866184,0.0033379446421866184,Boot / power,205,"driver errors: driver error code 22, highest value",A4
+nw_drverr__de_code_other_last,0.003332131459157775,0.0043985999449333915,Wi-Fi,206,"driver errors: driver error code other, latest value",A4
+core__event_total_mean,0.00332505764617812,0.00545161432678797,Wi-Fi,207,all performance events: average over the 43 days,A4
+nw_perfevent__pe_rows_trend,0.0033156390300470183,0.0077774273159093585,Battery / charger,208,"performance events: performance-event records, trend per day",A4
+nw_gpu__sample_count_max_last,0.0033114625762407424,0.0047941822235564495,Driver reinstall,209,"graphics (GPU): most GPU samples, latest value",A4
+se__evid_17_mean,0.0033076911083011404,0.005247565913770929,Crash / blue screen / restart,210,Windows system event 17 (system events): average over the 43 days,A4
+core__crash_count_min,0.0032964121869936405,0.004190773031007394,Disk space / storage,211,crash count: lowest value,A4
+hx_last_issue__2,0.0032941361013335375,0.0032941361013335375,Battery / charger,212,the PC's latest ticket was Crash / blue screen / restart,A4
+nw_drverr__de_drivers_mean,0.0032921519142114753,0.004583651462335128,Disk space / storage,213,"driver errors: drivers listed, average over the 43 days",A4
+nw_crash__cr_max_mean,0.0032844336571930866,0.004151723529658343,Freezing / hanging,214,"application crashes: most crashes of one application, average over the 43 days",A4
+nw_topproc__metric_top7_mean,0.0032832098147274834,0.0048307042416114825,Freezing / hanging,215,"top processes: metric top7, average over the 43 days",A4
+pr_drivers__r82,0.003273256685310693,0.003273256685310693,Freezing / hanging,216,the driver ranked 82 in how common it is on PCs is installed,A4
+nw_gpu__avg_utilization_mean_max,0.003241540004092641,0.006143271615731497,Battery / charger,217,"graphics (GPU): average GPU use, highest value",A4
+pr_apps__r97,0.0032319484155806572,0.004224079948313452,Freezing / hanging,218,the application ranked 97 in how common it is on PCs is installed,A4
+nw_crash__cr_max_ndays,0.0032302186561378675,0.004059171945492553,Freezing / hanging,219,"application crashes: most crashes of one application, number of days with a reading",A4
+nw_perfevent__pe_netoutage_ndays,0.0032299617696757107,0.003862481769217996,Driver reinstall,220,"performance events: network-outage events, number of days with a reading",A4
+nw_battery__bat_health_pct_ndays,0.0032238850113317295,0.0032238850113317295,Freezing / hanging,221,"battery: battery health (% of design capacity), number of days with a reading",A4
+nw_appperf__app_crashes_mean_trend,0.0032195453472631504,0.0040955629552407715,Boot / power,222,"application performance: average crashes per application, trend per day",A4
+pr_drivers__r23,0.0032179194755466997,0.003545177027608778,Slow / unresponsive,223,the driver ranked 23 in how common it is on PCs is installed,A4
+nw_topproc__metric_mean_max,0.0032067816375182796,0.004932918569400392,Boot / power,224,"top processes: average top-process load, highest value",A4
+core__mem_util_std,0.003193003081241437,0.0054025709504770935,Crash / blue screen / restart,225,memory use: day-to-day spread,A4
+hc_drivers_days,0.003192480228884941,0.005938013969458341,Wi-Fi,226,hc drivers days,A4
+nw_drverr__de_code_10_last,0.003191111995128114,0.0038576976726526716,Crash / blue screen / restart,227,"driver errors: driver error code 10, latest value",A4
+pr_drivers__r91,0.0031729339418063067,0.0057064550832144,Disk space / storage,228,the driver ranked 91 in how common it is on PCs is installed,A4
+pr_drivers__r48,0.0031712277251664204,0.0038336299478888124,Slow / unresponsive,229,the driver ranked 48 in how common it is on PCs is installed,A4
+ev__ev_boot_time_mean,0.003170067560413954,0.0034701805678148175,Freezing / hanging,230,slow-boot events (D3 events): average over the 43 days,A4
+nw_appperf__app_crashes_max_mean,0.0031644531353383146,0.003979937711384261,Boot / power,231,"application performance: most crashes of one application, average over the 43 days",A4
+pf_model__HP EliteBook 840 14 inch G10 Notebook PC,0.0031599905336263433,0.0031599905336263433,Wi-Fi,232,hardware model is HP EliteBook 840 14 inch G10 Notebook PC,A4
+pr_drivers__r80,0.0031586763282985984,0.004623360899265737,Battery / charger,233,the driver ranked 80 in how common it is on PCs is installed,A4
+nw_appperf__app_mem_max_trend,0.0031571656342764013,0.005549392404223087,Battery / charger,234,"application performance: highest application memory use, trend per day",A4
+core__mem_util_min,0.0031526991681942586,0.004253841515008373,Battery / charger,235,memory use: lowest value,A4
+nw_gpu__sample_count_sum_max,0.0031512140750880823,0.00544843756493757,Slow / unresponsive,236,"graphics (GPU): GPU samples in all, highest value",A4
+pf_model__ThinkPad T14s Gen 6,0.0031459654921364684,0.003947542807432653,Crash / blue screen / restart,237,hardware model is ThinkPad T14s Gen 6,A4
+ev__ev_app_crash_mean,0.0031316555000537975,0.005195128578561821,Freezing / hanging,238,application-crash events (D3 events): average over the 43 days,A4
+nw_appperf__app_mem_mean_trend,0.0031241623351459555,0.004492839592858452,Crash / blue screen / restart,239,"application performance: average application memory use, trend per day",A4
+se__all_error_last,0.003110265305126621,0.004644971241251094,Slow / unresponsive,240,error system log entries (system events): latest value,A4
+core__event_mem_std,0.0031053961752313323,0.005370959911127427,Disk space / storage,241,memory events: day-to-day spread,A4
+core__disk_free_cusum,0.003099195744309551,0.004854520758392853,Freezing / hanging,242,free disk space: cumulative shift from the window mean,A4
+nw_drverr__de_code_22_mean,0.0030964097130131724,0.008282181884172936,Driver reinstall,243,"driver errors: driver error code 22, average over the 43 days",A4
+pf_model__OptiPlex 3050,0.003091582638288291,0.003091582638288291,Freezing / hanging,244,hardware model is OptiPlex 3050,A4
+core__event_total_cusum,0.00308892585191743,0.004120947253880829,Disk space / storage,245,all performance events: cumulative shift from the window mean,A4
+pr_drivers__r16,0.0030810392833047415,0.005082658709633359,Battery / charger,246,the driver ranked 16 in how common it is on PCs is installed,A4
+se__all_information_mean,0.003077503338382792,0.0059110111530494775,Disk space / storage,247,information system log entries (system events): average over the 43 days,A4
+nw_netadapter__man_microsoft_max,0.0030756940405603592,0.0030756940405603592,Crash / blue screen / restart,248,"network adapters: network adapters made by microsoft, highest value",A4
+core__event_appcrash_std,0.0030731314312245138,0.004853747525044917,Crash / blue screen / restart,249,application-crash events: day-to-day spread,A4
+pr_apps__r43,0.0030723058064963523,0.0030723058064963523,Boot / power,250,the application ranked 43 in how common it is on PCs is installed,A4
+nw_appperf__app_cpu_max_trend,0.0030674012443244127,0.004970789562396641,Battery / charger,251,"application performance: highest application CPU use, trend per day",A4
+nw_perfevent__pe_netoutage_max,0.0030670012081651767,0.0030670012081651767,Driver reinstall,252,"performance events: network-outage events, highest value",A4
+hc_apps_maxday,0.003066804998372566,0.0040861483015198425,Disk space / storage,253,hc apps maxday,A4
+ev__ev_rows_last,0.003066372967196148,0.006409146962615348,Battery / charger,254,event records (D3 events): latest value,A4
+nw_topproc__metric_top6_max,0.0030602721506332135,0.005665268857572832,Disk space / storage,255,"top processes: metric top6, highest value",A4
+core__perf_score_last,0.003046964950285998,0.005469040511679243,Battery / charger,256,performance score: latest value,A4
+nw_perfevent__pe_rows_mean,0.003043602550018275,0.005232634129129986,Crash / blue screen / restart,257,"performance events: performance-event records, average over the 43 days",A4
+core__cpu_util_slope,0.0030435388113633564,0.004027155249546221,Freezing / hanging,258,CPU use: trend per day,A4
+pr_apps__r7,0.0030354252209807884,0.0030354252209807884,Disk space / storage,259,the application ranked 7 in how common it is on PCs is installed,A4
+nw_netadapter__adapters_last,0.003027066685561264,0.005237046137854897,Freezing / hanging,260,"network adapters: number of network adapters, latest value",A4
+ev__ev_process_network_latency_mean,0.0030262153610075304,0.004146784367292338,Boot / power,261,process network-latency events (D3 events): average over the 43 days,A4
+nw_drverr__de_error_rows_mean,0.0030254774748860805,0.00457327136475215,Slow / unresponsive,262,"driver errors: driver records with an error, average over the 43 days",A4
+nw_gpu__periods_mean,0.0030240795159969156,0.0030240795159969156,Freezing / hanging,263,"graphics (GPU): GPU measuring periods, average over the 43 days",A4
+core__mem_util_first,0.0030162825529103134,0.004335180534013806,Crash / blue screen / restart,264,memory use: first value in the window,A4
+core__cpu_kernel_std,0.0030090963254078575,0.005011420288383631,Disk space / storage,265,CPU use by the system (kernel): day-to-day spread,A4
+ev__ev_no_results_last,0.0029987179923314025,0.00386343424014708,Battery / charger,266,event reports with no result (D3 events): latest value,A4
+ev__ev_rows_max,0.0029963968647607813,0.0077813979227711084,Battery / charger,267,event records (D3 events): highest value,A4
+nw_drverr__de_drivers_trend,0.0029919317343945814,0.003860202615908499,Wi-Fi,268,"driver errors: drivers listed, trend per day",A4
+se__evid_none_last,0.002991737947334313,0.002991737947334313,Freezing / hanging,269,evid none (system events): latest value,A4
+pf_model__OptiPlex SFF 7010,0.0029905019669935564,0.0029905019669935564,Crash / blue screen / restart,270,hardware model is OptiPlex SFF 7010,A4
+nw_appperf__app_crashes_sum_mean,0.002989404963841265,0.004084959600641513,Slow / unresponsive,271,"application performance: application crashes in all, average over the 43 days",A4
+nw_topproc__metric_max_ndays,0.0029752549757152058,0.0037066783387147088,Driver reinstall,272,"top processes: highest top-process load, number of days with a reading",A4
+se__evid_20_max,0.002974068520960412,0.003438745994517925,Boot / power,273,Windows system event 20 (system events): highest value,A4
+ev__ev_memory_mean,0.00297325117701111,0.003872821589090944,Disk space / storage,274,memory events (D3 events): average over the 43 days,A4
+nw_appperf__app_cpu_mean_max,0.0029659749262934652,0.0049978263789045305,Battery / charger,275,"application performance: average application CPU use, highest value",A4
+nw_appperf__app_mem_mean_mean,0.002952107575768129,0.004219366028875103,Freezing / hanging,276,"application performance: average application memory use, average over the 43 days",A4
+nw_crash__cr_total_mean,0.0029479283826214235,0.003033576843313484,Battery / charger,277,"application crashes: application crashes, average over the 43 days",A4
+se__all_error_mean,0.002945889404076343,0.004268321408669901,Freezing / hanging,278,error system log entries (system events): average over the 43 days,A4
+se__evid_1010_last,0.0029429108210294627,0.005614818620222363,Boot / power,279,Windows system event 1010 (system events): latest value,A4
+ev__ev_rows_mean,0.002942888949748075,0.005503489807169333,Slow / unresponsive,280,event records (D3 events): average over the 43 days,A4
+nw_crash__cr_max_last,0.0029391783349166506,0.0029391783349166506,Driver reinstall,281,"application crashes: most crashes of one application, latest value",A4
+nw_drverr__de_code_22_trend,0.00292951794784038,0.005761105207109844,Battery / charger,282,"driver errors: driver error code 22, trend per day",A4
+ev__ev_app_crash_last,0.0029255172605212217,0.0038912758308866737,Disk space / storage,283,application-crash events (D3 events): latest value,A4
+nw_drverr__de_rows_mean,0.0029224811483751405,0.005484070969343267,Battery / charger,284,"driver errors: driver-error records, average over the 43 days",A4
+core__disk_pct_mean,0.0029131577816680783,0.005582336082904427,Slow / unresponsive,285,disk space used: average over the 43 days,A4
+core__uptime_slope,0.00291280117071496,0.005280389906851628,Boot / power,286,time since the last restart: trend per day,A4
+nw_netadapter__man_asix_mean,0.00290984717119727,0.003813098820705906,Freezing / hanging,287,"network adapters: network adapters made by asix, average over the 43 days",A4
+hx_last_issue__5,0.0029023067622753413,0.0029023067622753413,Driver reinstall,288,the PC's latest ticket was Driver reinstall,A4
+nw_gpu__min_utilization_max_trend,0.002900712689435544,0.004763770417262556,Disk space / storage,289,"graphics (GPU): highest minimum GPU use, trend per day",A4
+nw_gpu__max_utilization_max_mean,0.0028984954361432236,0.006026457569194893,Wi-Fi,290,"graphics (GPU): highest peak GPU use, average over the 43 days",A4
+nw_topproc__metric_top6_trend,0.0028955228080567454,0.005699430984195804,Wi-Fi,291,"top processes: metric top6, trend per day",A4
+ev__ev_network_outage_last,0.002891005525907057,0.005834696340798687,Wi-Fi,292,network-outage events (D3 events): latest value,A4
+core__event_netoutage_mean,0.0028902681921147534,0.003847133679057185,Driver reinstall,293,network-outage events: average over the 43 days,A4
+core__crash_count_slope,0.0028740040069133443,0.005987331883604634,Battery / charger,294,crash count: trend per day,A4
+nw_appperf__app_crashes_rows_trend,0.0028716750993641356,0.0038433284940818883,Disk space / storage,295,"application performance: applications that crashed, trend per day",A4
+core__cpu_kernel_slope,0.002870759113079093,0.004067797805867401,Freezing / hanging,296,CPU use by the system (kernel): trend per day,A4
+nw_topproc__metric_max_mean,0.002865967704819456,0.005907720540753259,Battery / charger,297,"top processes: highest top-process load, average over the 43 days",A4
+pr_drivers__r62,0.0028650132314954387,0.005711741577985174,Wi-Fi,298,the driver ranked 62 in how common it is on PCs is installed,A4
+pf_model__HP ProDesk 400 G5 SFF,0.0028603665473415783,0.0028603665473415783,Boot / power,299,hardware model is HP ProDesk 400 G5 SFF,A4
+nw_appperf__app_mem_rows_trend,0.002856141142816592,0.004134257131711713,Freezing / hanging,300,"application performance: applications measured for memory, trend per day",A4
+nw_appperf__app_cpu_max_max,0.0028449722940667994,0.005919603713192998,Boot / power,301,"application performance: highest application CPU use, highest value",A4
+core__perf_score_slope,0.0028412813996042605,0.0037352052386034522,Crash / blue screen / restart,302,performance score: trend per day,A4
+core__disk_free_last,0.0028405631464962617,0.0045936181676180885,Boot / power,303,free disk space: latest value,A4
+ev__ev_no_results_max,0.0028289544641085028,0.003806911546360853,Freezing / hanging,304,event reports with no result (D3 events): highest value,A4
+nw_perfevent__pe_boottime_ndays,0.0028267999146593045,0.003739774667096593,Disk space / storage,305,"performance events: slow-boot events, number of days with a reading",A4
+core__crash_count_first,0.002826275382845767,0.003928030090782953,Crash / blue screen / restart,306,crash count: first value in the window,A4
+nw_drverr__de_rows_max,0.0028229654994817986,0.0028229654994817986,Disk space / storage,307,"driver errors: driver-error records, highest value",A4
+pr_drivers__r72,0.0028209580430917456,0.0028209580430917456,Boot / power,308,the driver ranked 72 in how common it is on PCs is installed,A4
+core__cpu_kernel_mean,0.002820252420365508,0.004038670249092493,Wi-Fi,309,CPU use by the system (kernel): average over the 43 days,A4
+nw_netadapter__man_microsoft_trend,0.0028189202943625564,0.004031214701147554,Wi-Fi,310,"network adapters: network adapters made by microsoft, trend per day",A4
+hx_n7d__1,0.0028118709006587665,0.0028118709006587665,Disk space / storage,311,Freezing / hanging tickets of this PC in the previous 7 days,A4
+se__system_information_max,0.0028061841938785857,0.003585906490161433,Battery / charger,312,System-log information entries (system events): highest value,A4
+nw_perfevent__pe_wifisignal_last,0.002799960424164512,0.0029180414549221127,Boot / power,313,"performance events: weak Wi-Fi-signal events, latest value",A4
+se__system_information_last,0.002799607234486419,0.00343308260802043,Crash / blue screen / restart,314,System-log information entries (system events): latest value,A4
+core__cpu_util_delta,0.0027982502074021184,0.003462258888811435,Battery / charger,315,CPU use: change from first to last value,A4
+se__evid_37_mean,0.0027950865703589853,0.002974002044350413,Boot / power,316,Windows system event 37 (system events): average over the 43 days,A4
+nw_netadapter__man_microsoft_mean,0.002789409004322626,0.004047813070829024,Wi-Fi,317,"network adapters: network adapters made by microsoft, average over the 43 days",A4
+core__uptime_std,0.002780710914969333,0.005580376195483068,Freezing / hanging,318,time since the last restart: day-to-day spread,A4
+nw_topproc__metric_sum_max,0.002774748285415667,0.003996060349805856,Boot / power,319,"top processes: total top-process load, highest value",A4
+nw_drverr__de_error_rows_trend,0.0027734121984124716,0.006875113960498041,Freezing / hanging,320,"driver errors: driver records with an error, trend per day",A4
+nw_appperf__app_mem_mean_last,0.00277134620786545,0.0037884121966132852,Driver reinstall,321,"application performance: average application memory use, latest value",A4
+nw_perfevent__pe_netlat_ndays,0.0027676086877771724,0.005738264310507444,Disk space / storage,322,"performance events: network-latency events, number of days with a reading",A4
+pr_drivers__r37,0.0027571325489187887,0.003785600895193488,Crash / blue screen / restart,323,the driver ranked 37 in how common it is on PCs is installed,A4
+nw_gpu__max_utilization_mean_last,0.0027544916778596586,0.0040907374147890535,Battery / charger,324,"graphics (GPU): average peak GPU use, latest value",A4
+nw_gpu__sample_count_sum_mean,0.0027544389920557246,0.0042240512558403805,Crash / blue screen / restart,325,"graphics (GPU): GPU samples in all, average over the 43 days",A4
+nw_crash__cr_processes_mean,0.002744892418136503,0.003907991754625747,Slow / unresponsive,326,"application crashes: crashing applications, average over the 43 days",A4
+core__event_appcrash_min,0.0027448010121155224,0.0027448010121155224,Freezing / hanging,327,application-crash events: lowest value,A4
+core__event_total_max,0.0027405168895543864,0.00472651355383136,Boot / power,328,all performance events: highest value,A4
+ev__ev_memory_max,0.0027337712092037783,0.003648216904122873,Disk space / storage,329,memory events (D3 events): highest value,A4
+core__mem_util_mean,0.002725727470929184,0.003870125410094884,Freezing / hanging,330,memory use: average over the 43 days,A4
+pf_os__win11_ent,0.0027110775454552054,0.0031367035023979334,Disk space / storage,331,operating system is Windows 11 ent,A4
+se__evid_none_max,0.0027032757379461692,0.002921538346575337,Driver reinstall,332,evid none (system events): highest value,A4
+nw_gpu__periods_trend,0.002702219830917099,0.002702219830917099,Freezing / hanging,333,"graphics (GPU): GPU measuring periods, trend per day",A4
+se__evid_500_mean,0.0026950909387740305,0.0026950909387740305,Disk space / storage,334,Windows system event 500 (system events): average over the 43 days,A4
+ev__ev_wifi_signal_max,0.002694504485982022,0.003045461094920386,Crash / blue screen / restart,335,Wi-Fi-signal events (D3 events): highest value,A4
+se__evid_20_mean,0.0026882168406809235,0.0040552697988949695,Slow / unresponsive,336,Windows system event 20 (system events): average over the 43 days,A4
+nw_gpu__max_utilization_mean_mean,0.002687733224366287,0.005241067866179182,Freezing / hanging,337,"graphics (GPU): average peak GPU use, average over the 43 days",A4
+nw_gpu__gpu_rows_trend,0.002685251239812938,0.002956689794376772,Driver reinstall,338,"graphics (GPU): GPU records, trend per day",A4
+core__crash_count_delta,0.0026832527112016476,0.0032204664999003797,Crash / blue screen / restart,339,crash count: change from first to last value,A4
+ev__ev_wifi_signal_mean,0.002677568309620634,0.0036054793368427633,Disk space / storage,340,Wi-Fi-signal events (D3 events): average over the 43 days,A4
+nw_gpu__min_utilization_mean_last,0.0026770262269270864,0.0036032729842901696,Disk space / storage,341,"graphics (GPU): average minimum GPU use, latest value",A4
+pr_apps__r42,0.002674664643429634,0.002674664643429634,Slow / unresponsive,342,the application ranked 42 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_smart_errors_ndays,0.002668713483444474,0.004962542224788107,Battery / charger,343,"disk-health checks: SMART disk errors, number of days with a reading",A4
+pr_drivers__r29,0.0026635314447961836,0.0030786139561520326,Boot / power,344,the driver ranked 29 in how common it is on PCs is installed,A4
+pr_drivers__r84,0.0026625712621775642,0.0031068741031884295,Freezing / hanging,345,the driver ranked 84 in how common it is on PCs is installed,A4
+nw_appperf__app_crashes_mean_max,0.002656666390956496,0.002656666390956496,Crash / blue screen / restart,346,"application performance: average crashes per application, highest value",A4
+core__disk_pct_last,0.0026489272169815652,0.0026489272169815652,Disk space / storage,347,disk space used: latest value,A4
+pr_drivers__r65,0.002646739307104391,0.0037099266959760425,Driver reinstall,348,the driver ranked 65 in how common it is on PCs is installed,A4
+core__event_mem_slope,0.002645542832654291,0.00517304178668933,Battery / charger,349,memory events: trend per day,A4
+se__evid_13_mean,0.0026438261458576833,0.007052114602180885,Battery / charger,350,Windows system event 13 (system events): average over the 43 days,A4
+nw_gpu__max_utilization_mean_trend,0.0026373388378297213,0.0039056745795762555,Disk space / storage,351,"graphics (GPU): average peak GPU use, trend per day",A4
+nw_gpu__avg_utilization_max_ndays,0.0026341162625993252,0.005461627136566331,Battery / charger,352,"graphics (GPU): highest average GPU use, number of days with a reading",A4
+nw_crash__cr_max_trend,0.0026319550523193785,0.004042924636495045,Freezing / hanging,353,"application crashes: most crashes of one application, trend per day",A4
+nw_drverr__de_code_24_trend,0.0026311069654981613,0.004819999048244696,Boot / power,354,"driver errors: driver error code 24, trend per day",A4
+nw_perfevent__pe_syscrash_ndays,0.0026242244141401194,0.0026242244141401194,Wi-Fi,355,"performance events: system-crash events, number of days with a reading",A4
+core__cpu_util_min,0.0026229885421732956,0.0037649587347019426,Slow / unresponsive,356,CPU use: lowest value,A4
+pf_mfr__Dell Inc.,0.002622330617018685,0.004790448594002645,Freezing / hanging,357,manufacturer is Dell Inc.,A4
+pr_drivers__r53,0.0026174037835295897,0.0026174037835295897,Crash / blue screen / restart,358,the driver ranked 53 in how common it is on PCs is installed,A4
+pf_model__None,0.0026131175993569615,0.003132139674808391,Slow / unresponsive,359,hardware model is None,A4
+hc_apps_days,0.0026097432997802743,0.004587919795742695,Driver reinstall,360,hc apps days,A4
+nw_netadapter__adapters_trend,0.0026089843465833856,0.003869985119236265,Boot / power,361,"network adapters: number of network adapters, trend per day",A4
+core__cpu_util_cusum,0.0026080689626964025,0.0031740699312831655,Disk space / storage,362,CPU use: cumulative shift from the window mean,A4
+nw_perfevent__pe_mem_trend,0.002606432734790834,0.003291522507958702,Disk space / storage,363,"performance events: memory events, trend per day",A4
+pr_apps__r45,0.0025964354389405564,0.0025964354389405564,Boot / power,364,the application ranked 45 in how common it is on PCs is installed,A4
+core__cpu_kernel_last,0.0025887494555542124,0.0032305999997749454,Freezing / hanging,365,CPU use by the system (kernel): latest value,A4
+core__cpu_util_mean,0.002584575465702033,0.008429513700134953,Slow / unresponsive,366,CPU use: average over the 43 days,A4
+nw_perfevent__pe_appcrash_trend,0.0025741152939598483,0.005373367976617835,Crash / blue screen / restart,367,"performance events: application-crash events, trend per day",A4
+nw_perfevent__pe_mem_mean,0.002569766581064607,0.003973754441237849,Boot / power,368,"performance events: memory events, average over the 43 days",A4
+core__mem_util_last,0.0025666742189679598,0.004313410558262147,Freezing / hanging,369,memory use: latest value,A4
+pr_drivers__r5,0.0025608488042926144,0.0025608488042926144,Wi-Fi,370,the driver ranked 5 in how common it is on PCs is installed,A4
+pr_drivers__r22,0.0025607195891025913,0.0034525027577236808,Freezing / hanging,371,the driver ranked 22 in how common it is on PCs is installed,A4
+nw_battery__bat_cycles_last,0.002560370517438697,0.002770822809199054,Crash / blue screen / restart,372,"battery: battery charge cycles, latest value",A4
+core__uptime_first,0.0025583308737507945,0.005400431401851166,Freezing / hanging,373,time since the last restart: first value in the window,A4
+pr_apps__r15,0.0025534077944002346,0.0030077617066622316,Disk space / storage,374,the application ranked 15 in how common it is on PCs is installed,A4
+nw_netadapter__man_cisco_last,0.0025476327917607613,0.0035332035561161813,Crash / blue screen / restart,375,"network adapters: network adapters made by cisco, latest value",A4
+core__perf_score_cusum,0.002547105235105558,0.00370606711866863,Crash / blue screen / restart,376,performance score: cumulative shift from the window mean,A4
+nw_topproc__metric_max_trend,0.00252822754779152,0.003532092491894448,Freezing / hanging,377,"top processes: highest top-process load, trend per day",A4
+nw_netadapter__man_realtek_trend,0.0025253356286012853,0.004530092998502743,Battery / charger,378,"network adapters: network adapters made by realtek, trend per day",A4
+core__event_total_std,0.002516743035345023,0.004342146322192752,Disk space / storage,379,all performance events: day-to-day spread,A4
+nw_gpu__min_utilization_max_last,0.002515383943235998,0.0033500087749016145,Battery / charger,380,"graphics (GPU): highest minimum GPU use, latest value",A4
+core__uptime_cusum,0.002512414493620948,0.003588092687391861,Battery / charger,381,time since the last restart: cumulative shift from the window mean,A4
+pr_apps__r88,0.0025114499080763895,0.0036578227917357727,Wi-Fi,382,the application ranked 88 in how common it is on PCs is installed,A4
+nw_netadapter__man_displaylink_trend,0.0025086923926928495,0.0025086923926928495,Crash / blue screen / restart,383,"network adapters: network adapters made by displaylink, trend per day",A4
+nw_perfevent__pe_rows_last,0.002502324776279031,0.0034757996369543303,Wi-Fi,384,"performance events: performance-event records, latest value",A4
+nw_drverr__de_code_10_trend,0.00250188061795666,0.00345178787391759,Wi-Fi,385,"driver errors: driver error code 10, trend per day",A4
+nw_netadapter__man_microsoft_last,0.0024939385715477165,0.0033867974846218444,Crash / blue screen / restart,386,"network adapters: network adapters made by microsoft, latest value",A4
+se__evid_510_max,0.0024909299663049963,0.0024909299663049963,Wi-Fi,387,Windows system event 510 (system events): highest value,A4
+nw_netadapter__man_missing_last,0.0024847655800963584,0.0024847655800963584,Boot / power,388,"network adapters: network adapters made by missing, latest value",A4
+se__system_error_last,0.002473862106664707,0.0027515657926082174,Freezing / hanging,389,System-log errors (system events): latest value,A4
+nw_appperf__app_crashes_mean_mean,0.002473808137142912,0.003011926563765107,Boot / power,390,"application performance: average crashes per application, average over the 43 days",A4
+nw_gpu__min_utilization_max_mean,0.0024620226552655397,0.005207916083647743,Boot / power,391,"graphics (GPU): highest minimum GPU use, average over the 43 days",A4
+nw_appperf__app_cpu_mean_last,0.002461052293812352,0.0028844492138164527,Boot / power,392,"application performance: average application CPU use, latest value",A4
+pr_drivers__r46,0.0024608209434440107,0.0032904963257525846,Boot / power,393,the driver ranked 46 in how common it is on PCs is installed,A4
+core__disk_free_delta,0.002454507345876378,0.0038118838868865896,Boot / power,394,free disk space: change from first to last value,A4
+nw_gpu__min_utilization_max_max,0.002453076246767564,0.004120043501707676,Boot / power,395,"graphics (GPU): highest minimum GPU use, highest value",A4
+core__mem_util_slope,0.0024520567407883736,0.003092660819619567,Boot / power,396,memory use: trend per day,A4
+core__perf_score_mean,0.0024483648909761333,0.004406202307138895,Wi-Fi,397,performance score: average over the 43 days,A4
+nw_gpu__max_utilization_max_trend,0.0024435859331959,0.0031259175848124673,Crash / blue screen / restart,398,"graphics (GPU): highest peak GPU use, trend per day",A4
+se__system_error_mean,0.002440927238042283,0.004020660700221407,Slow / unresponsive,399,System-log errors (system events): average over the 43 days,A4
+se__evid_17_last,0.0024391208860769184,0.00408441627564633,Disk space / storage,400,Windows system event 17 (system events): latest value,A4
+nw_perfevent__pe_cpu_ndays,0.0024354100363284535,0.0028885138859645093,Wi-Fi,401,"performance events: CPU events, number of days with a reading",A4
+nw_drverr__de_code_other_mean,0.0024316212339873895,0.004341524084130509,Wi-Fi,402,"driver errors: driver error code other, average over the 43 days",A4
+nw_perfevent__pe_wifisignal_mean,0.0024272858996910113,0.0028746730658150486,Crash / blue screen / restart,403,"performance events: weak Wi-Fi-signal events, average over the 43 days",A4
+core__uptime_delta,0.0024268414853564286,0.003444394000026615,Freezing / hanging,404,time since the last restart: change from first to last value,A4
+nw_drverr__de_code_14_mean,0.002426485669250453,0.0031840701921913165,Boot / power,405,"driver errors: driver error code 14, average over the 43 days",A4
+pr_apps__r46,0.002414537799732773,0.0027361081461414606,Wi-Fi,406,the application ranked 46 in how common it is on PCs is installed,A4
+core__perf_score_min,0.0024098673933821728,0.005550806983488031,Wi-Fi,407,performance score: lowest value,A4
+nw_appperf__app_cpu_mean_trend,0.002406153275631747,0.004070763185210644,Crash / blue screen / restart,408,"application performance: average application CPU use, trend per day",A4
+nw_netadapter__man_realtek_mean,0.002405826525616933,0.0031809769961242446,Boot / power,409,"network adapters: network adapters made by realtek, average over the 43 days",A4
+core__cpu_kernel_min,0.002401531585200875,0.003258948409321981,Freezing / hanging,410,CPU use by the system (kernel): lowest value,A4
+nw_gpu__gpu_rows_mean,0.0024014458531790668,0.0033120412227363684,Freezing / hanging,411,"graphics (GPU): GPU records, average over the 43 days",A4
+core__event_netlat_first,0.0024010148221307584,0.003305030542982928,Freezing / hanging,412,network-latency events: first value in the window,A4
+nw_gpu__sample_count_max_max,0.0023967156077878632,0.0034300611803621214,Wi-Fi,413,"graphics (GPU): most GPU samples, highest value",A4
+pr_apps__r9,0.0023962026071957633,0.0023962026071957633,Wi-Fi,414,the application ranked 9 in how common it is on PCs is installed,A4
+core__cpu_util_last,0.002393509357482978,0.005805310962739811,Freezing / hanging,415,CPU use: latest value,A4
+ev__ev_network_outage_mean,0.0023906049357876233,0.004212618763253456,Boot / power,416,network-outage events (D3 events): average over the 43 days,A4
+core__event_mem_cusum,0.002390477719347151,0.004316300897145149,Disk space / storage,417,memory events: cumulative shift from the window mean,A4
+core__event_total_slope,0.0023899130862089445,0.0032895084912264888,Crash / blue screen / restart,418,all performance events: trend per day,A4
+nw_netadapter__man_missing_trend,0.0023791953001384277,0.0035666429131496875,Battery / charger,419,"network adapters: network adapters made by missing, trend per day",A4
+nw_gpu__sample_count_sum_trend,0.002377213625646334,0.004279996813322086,Disk space / storage,420,"graphics (GPU): GPU samples in all, trend per day",A4
+nw_drverr__de_code_other_trend,0.0023727181803140183,0.0035216159690706034,Driver reinstall,421,"driver errors: driver error code other, trend per day",A4
+nw_drverr__de_code_28_max,0.0023720711799793733,0.002483185793494834,Battery / charger,422,"driver errors: driver error code 28, highest value",A4
+core__disk_pct_slope,0.0023692415407317578,0.004646312950621255,Disk space / storage,423,disk space used: trend per day,A4
+ev__ev_no_results_mean,0.002367124763294877,0.004362250168070441,Battery / charger,424,event reports with no result (D3 events): average over the 43 days,A4
+se__all_other_level_mean,0.0023665763087531385,0.0035007453166203926,Disk space / storage,425,other-level system log entries (system events): average over the 43 days,A4
+nw_perfevent__pe_netlat_trend,0.002366421413267404,0.0027205010635095,Freezing / hanging,426,"performance events: network-latency events, trend per day",A4
+nw_hygiene__hyg_smart_errors_trend,0.0023634148763730864,0.0023634148763730864,Wi-Fi,427,"disk-health checks: SMART disk errors, trend per day",A4
+nw_drverr__de_code_10_mean,0.002357713323285515,0.004008446091020391,Freezing / hanging,428,"driver errors: driver error code 10, average over the 43 days",A4
+nw_gpu__gpus_trend,0.0023565167379965245,0.002556603182990182,Wi-Fi,429,"graphics (GPU): number of GPUs, trend per day",A4
+hx_n90d__5,0.0023528573716102017,0.003086780842016983,Driver reinstall,430,Driver reinstall tickets of this PC in the previous 90 days,A4
+pf_chassis__Desktop,0.002350095103163809,0.005326477337155908,Wi-Fi,431,PC type (chassis) is Desktop,A4
+nw_topproc__metric_sum_mean,0.002349948496317378,0.0026159932106730953,Crash / blue screen / restart,432,"top processes: total top-process load, average over the 43 days",A4
+se__all_critical_last,0.00234807540739125,0.0025944661584569,Boot / power,433,critical system log entries (system events): latest value,A4
+nw_crash__cr_processes_trend,0.0023344654113635612,0.0034924400627210973,Freezing / hanging,434,"application crashes: crashing applications, trend per day",A4
+core__event_netlat_cusum,0.002332233229039004,0.005642693224558277,Battery / charger,435,network-latency events: cumulative shift from the window mean,A4
+hx_days_since__5,0.0023315018001798184,0.0031488814433408754,Battery / charger,436,days since the PC's last Driver reinstall ticket,A4
+nw_perfevent__pe_logontime_ndays,0.00232670954053809,0.004694156375653561,Disk space / storage,437,"performance events: slow-logon events, number of days with a reading",A4
+core__event_netlat_max,0.0023177567076193956,0.005323866860111562,Driver reinstall,438,network-latency events: highest value,A4
+nw_netadapter__man_cisco_trend,0.0023109889127620274,0.0037298426770830803,Battery / charger,439,"network adapters: network adapters made by cisco, trend per day",A4
+pr_drivers__r58,0.0022983824078108115,0.00377575600799157,Freezing / hanging,440,the driver ranked 58 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_smart_errors_mean,0.002292308674666484,0.0024894674564246884,Wi-Fi,441,"disk-health checks: SMART disk errors, average over the 43 days",A4
+pr_apps__r28,0.002288477712659454,0.002288477712659454,Boot / power,442,the application ranked 28 in how common it is on PCs is installed,A4
+core__mem_util_cusum,0.002285895903976738,0.0040718728117377645,Battery / charger,443,memory use: cumulative shift from the window mean,A4
+nw_drverr__de_rows_trend,0.0022831659046813604,0.004258140125358928,Wi-Fi,444,"driver errors: driver-error records, trend per day",A4
+nw_battery__bat_health_pct_max,0.0022800358694210826,0.0035755606538116287,Wi-Fi,445,"battery: battery health (% of design capacity), highest value",A4
+nw_battery__bat_cycles_trend,0.00227986756787346,0.00536472716076498,Disk space / storage,446,"battery: battery charge cycles, trend per day",A4
+nw_crash__cr_rows_trend,0.0022774943047532805,0.0038005652227189823,Slow / unresponsive,447,"application crashes: crash records, trend per day",A4
+core__event_netlat_slope,0.0022751009952335925,0.0027549957301805012,Freezing / hanging,448,network-latency events: trend per day,A4
+core__event_mem_delta,0.002263707949708308,0.0031618267720903113,Freezing / hanging,449,memory events: change from first to last value,A4
+nw_hygiene__hyg_disk_errors_trend,0.0022598086907025944,0.003402793877574619,Boot / power,450,"disk-health checks: disk errors in the hygiene check, trend per day",A4
+ev__ev_system_crash_mean,0.00225352721619611,0.0026400098754148327,Disk space / storage,451,system-crash events (D3 events): average over the 43 days,A4
+core__cpu_util_first,0.0022527725035990714,0.003492928209621356,Wi-Fi,452,CPU use: first value in the window,A4
+nw_hygiene__hyg_bad_block_pct_mean,0.002246962647225286,0.0033140904747281283,Driver reinstall,453,"disk-health checks: bad-block share of the disk, average over the 43 days",A4
+pr_apps__r47,0.002243937480699485,0.002243937480699485,Freezing / hanging,454,the application ranked 47 in how common it is on PCs is installed,A4
+nw_gpu__avg_utilization_max_last,0.00222461935912308,0.004245700826154207,Crash / blue screen / restart,455,"graphics (GPU): highest average GPU use, latest value",A4
+core__event_netlat_min,0.002222605827827328,0.002222605827827328,Wi-Fi,456,network-latency events: lowest value,A4
+nw_hygiene__hyg_bad_block_pct_trend,0.002210225209835993,0.0029976149512162464,Slow / unresponsive,457,"disk-health checks: bad-block share of the disk, trend per day",A4
+nw_appperf__app_cpu_max_mean,0.002208038041170332,0.004215010785066042,Crash / blue screen / restart,458,"application performance: highest application CPU use, average over the 43 days",A4
+nw_appperf__app_mem_rows_last,0.002201973160694766,0.0023306379027595815,Battery / charger,459,"application performance: applications measured for memory, latest value",A4
+pf_model__Precision 5820 Tower,0.0021965704628750284,0.002781571939291849,Disk space / storage,460,hardware model is Precision 5820 Tower,A4
+nw_netadapter__man_intel_trend,0.00219240947325037,0.0026024724146189323,Crash / blue screen / restart,461,"network adapters: network adapters made by intel, trend per day",A4
+nw_gpu__min_utilization_mean_max,0.0021911661229692216,0.0042368079241987345,Boot / power,462,"graphics (GPU): average minimum GPU use, highest value",A4
+se__all_information_last,0.0021870974699570514,0.005465443301435979,Boot / power,463,information system log entries (system events): latest value,A4
+hx_days_since__6,0.002182239933146237,0.0037345634052167805,Wi-Fi,464,days since the PC's last Wi-Fi ticket,A4
+se__system_error_max,0.0021766720105531306,0.0024664454654161503,Crash / blue screen / restart,465,System-log errors (system events): highest value,A4
+nw_appperf__app_cpu_rows_last,0.00216480412770652,0.0028770543887875364,Disk space / storage,466,"application performance: applications measured for CPU, latest value",A4
+ev__ev_other_text_mean,0.002160730522576423,0.0050257664699412535,Disk space / storage,467,event reports of other kinds (D3 events): average over the 43 days,A4
+nw_dhcp__dh_wifi_max,0.0021593271017782954,0.0028502335295595965,Crash / blue screen / restart,468,"DHCP: wireless DHCP interfaces, highest value",A4
+nw_appperf__app_cpu_rows_trend,0.0021565994000108967,0.00426205734006544,Driver reinstall,469,"application performance: applications measured for CPU, trend per day",A4
+pr_drivers__r49,0.002156456581259577,0.0024904748514921076,Driver reinstall,470,the driver ranked 49 in how common it is on PCs is installed,A4
+se__evid_37_last,0.0021518100720934077,0.00225768401995401,Slow / unresponsive,471,Windows system event 37 (system events): latest value,A4
+nw_topproc__metric_mean_last,0.0021486247174600957,0.004904701349110068,Freezing / hanging,472,"top processes: average top-process load, latest value",A4
+nw_hygiene__hyg_noncompliant_mean,0.0021476639232711923,0.0021719856287078874,Disk space / storage,473,"disk-health checks: non-compliant hygiene checks, average over the 43 days",A4
+core__disk_pct_delta,0.0021363673705788806,0.0037024394562030325,Crash / blue screen / restart,474,disk space used: change from first to last value,A4
+ev__ev_cpu_mean,0.0021337424116381425,0.0028927119016527486,Wi-Fi,475,CPU events (D3 events): average over the 43 days,A4
+se__evid_510_mean,0.0021320941081369176,0.0030422936473697283,Wi-Fi,476,Windows system event 510 (system events): average over the 43 days,A4
+nw_appperf__app_crashes_rows_last,0.0021311419188876483,0.0021311419188876483,Battery / charger,477,"application performance: applications that crashed, latest value",A4
+core__event_appcrash_slope,0.0021282872772891174,0.003524415419201165,Boot / power,478,application-crash events: trend per day,A4
+nw_gpu__avg_utilization_mean_trend,0.0021263915134855918,0.0038617664677557655,Freezing / hanging,479,"graphics (GPU): average GPU use, trend per day",A4
+core__event_total_delta,0.0021176589336446274,0.003294188272794798,Disk space / storage,480,all performance events: change from first to last value,A4
+nw_topproc__metric_max_max,0.0021170319557596096,0.0031156608501265908,Boot / power,481,"top processes: highest top-process load, highest value",A4
+core__perf_score_first,0.002116447601513459,0.003648631599962359,Freezing / hanging,482,performance score: first value in the window,A4
+pr_apps__r14,0.002115081810159949,0.002115081810159949,Battery / charger,483,the application ranked 14 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_noncompliant_trend,0.0021146498275601794,0.003545533140108067,Wi-Fi,484,"disk-health checks: non-compliant hygiene checks, trend per day",A4
+core__event_appcrash_cusum,0.002113160463655151,0.0032355705018135826,Boot / power,485,application-crash events: cumulative shift from the window mean,A4
+pr_drivers__r11,0.0021086486388607276,0.0021086486388607276,Slow / unresponsive,486,the driver ranked 11 in how common it is on PCs is installed,A4
+pr_drivers__r67,0.002101493516883811,0.002101493516883811,Crash / blue screen / restart,487,the driver ranked 67 in how common it is on PCs is installed,A4
+nw_drverr__de_error_rows_last,0.0020890856120045756,0.0020890856120045756,Driver reinstall,488,"driver errors: driver records with an error, latest value",A4
+hc_drivers_maxday,0.0020862110710126195,0.003130758869503568,Wi-Fi,489,hc drivers maxday,A4
+nw_drverr__de_code_14_trend,0.0020787425449753376,0.002929840102217241,Disk space / storage,490,"driver errors: driver error code 14, trend per day",A4
+se__sys_rows_last,0.0020773783270696313,0.0027213769497369455,Disk space / storage,491,System-log records (system events): latest value,A4
+nw_topproc__metric_top6_mean,0.0020734296825850574,0.002736785965353314,Disk space / storage,492,"top processes: metric top6, average over the 43 days",A4
+nw_gpu__min_utilization_mean_trend,0.002072538846375218,0.004465967590278967,Disk space / storage,493,"graphics (GPU): average minimum GPU use, trend per day",A4
+se__evid_41_last,0.002071699695538218,0.0028105678944768562,Boot / power,494,Windows system event 41 (system events): latest value,A4
+nw_crash__cr_total_last,0.0020639806944257703,0.002571990766163428,Freezing / hanging,495,"application crashes: application crashes, latest value",A4
+core__mem_util_max,0.0020633597966724306,0.0031030568704691684,Disk space / storage,496,memory use: highest value,A4
+pf_model__OptiPlex 3000,0.002061600212451552,0.002061600212451552,Slow / unresponsive,497,hardware model is OptiPlex 3000,A4
+nw_crash__cr_rows_last,0.0020481416529948004,0.0031564912378574312,Disk space / storage,498,"application crashes: crash records, latest value",A4
+core__event_netoutage_delta,0.0020475610473260305,0.002548971021850604,Wi-Fi,499,network-outage events: change from first to last value,A4
+nw_dhcp__dh_wifi_trend,0.002045725284131565,0.0033299815763604764,Battery / charger,500,"DHCP: wireless DHCP interfaces, trend per day",A4
+pr_apps__r23,0.002036675858590787,0.002036675858590787,Driver reinstall,501,the application ranked 23 in how common it is on PCs is installed,A4
+ev__ev_logon_time_max,0.0020238671572819513,0.002379704172942855,Crash / blue screen / restart,502,slow-logon events (D3 events): highest value,A4
+pf_model__OptiPlex Micro 7020,0.0020189995372266855,0.0020189995372266855,Slow / unresponsive,503,hardware model is OptiPlex Micro 7020,A4
+nw_topproc__n_processes_trend,0.0020127402976969867,0.0020127402976969867,Crash / blue screen / restart,504,"top processes: processes listed, trend per day",A4
+nw_gpu__avg_utilization_max_trend,0.0020101223897129265,0.004058947377962534,Disk space / storage,505,"graphics (GPU): highest average GPU use, trend per day",A4
+core__cpu_util_max,0.0020001577111214692,0.003301032024379422,Disk space / storage,506,CPU use: highest value,A4
+core__cpu_kernel_delta,0.001997242509478149,0.002879915914186249,Boot / power,507,CPU use by the system (kernel): change from first to last value,A4
+se__evid_41_mean,0.0019967782780487987,0.0026550597786882293,Slow / unresponsive,508,Windows system event 41 (system events): average over the 43 days,A4
+nw_perfevent__pe_mem_ndays,0.001994908667205261,0.001994908667205261,Freezing / hanging,509,"performance events: memory events, number of days with a reading",A4
+core__uptime_max,0.0019932182944308,0.0034414676740449233,Boot / power,510,time since the last restart: highest value,A4
+nw_perfevent__pe_wifisignal_trend,0.001993059088844974,0.003379126214251589,Freezing / hanging,511,"performance events: weak Wi-Fi-signal events, trend per day",A4
+pr_drivers__r6,0.0019872480433839462,0.0019872480433839462,Boot / power,512,the driver ranked 6 in how common it is on PCs is installed,A4
+nw_hygiene__hyg_disk_errors_max,0.001982771071696255,0.001982771071696255,Slow / unresponsive,513,"disk-health checks: disk errors in the hygiene check, highest value",A4
+core__event_netlat_delta,0.0019800721756004632,0.003200471100939816,Disk space / storage,514,network-latency events: change from first to last value,A4
+pr_apps__r11,0.001971024050128898,0.001971024050128898,Crash / blue screen / restart,515,the application ranked 11 in how common it is on PCs is installed,A4
+pf_model__Dell Pro 14 Plus PB14250,0.001970245125666876,0.002848742935731109,Freezing / hanging,516,hardware model is Dell Pro 14 Plus PB14250,A4
+nw_topproc__metric_mean_trend,0.001966912834665919,0.002692097148071243,Freezing / hanging,517,"top processes: average top-process load, trend per day",A4
+pr_apps__r25,0.001958769444739063,0.001958769444739063,Boot / power,518,the application ranked 25 in how common it is on PCs is installed,A4
+nw_drverr__de_code_43_mean,0.001956278194365455,0.0027342315765142133,Battery / charger,519,"driver errors: driver error code 43, average over the 43 days",A4
+ev__ev_boot_time_max,0.0019550953442648866,0.0019550953442648866,Crash / blue screen / restart,520,slow-boot events (D3 events): highest value,A4
+se__evid_10110_mean,0.001952929071916113,0.001952929071916113,Freezing / hanging,521,Windows system event 10110 (system events): average over the 43 days,A4
+se__evid_500_max,0.0019515266312883975,0.0021157659288198335,Wi-Fi,522,Windows system event 500 (system events): highest value,A4
+se__evid_10111_mean,0.001951123108863027,0.0022180546540336954,Battery / charger,523,Windows system event 10111 (system events): average over the 43 days,A4
+nw_perfevent__pe_appcrash_last,0.0019498387531884885,0.0019498387531884885,Slow / unresponsive,524,"performance events: application-crash events, latest value",A4
+nw_netadapter__man_fortinet_mean,0.0019468488687289357,0.0019468488687289357,Battery / charger,525,"network adapters: network adapters made by fortinet, average over the 43 days",A4
+nw_netadapter__man_marvell_mean,0.0019419024705964257,0.0019419024705964257,Disk space / storage,526,"network adapters: network adapters made by marvell, average over the 43 days",A4
+nw_drverr__de_code_other_max,0.001941313176415782,0.004655041888689353,Boot / power,527,"driver errors: driver error code other, highest value",A4
+core__disk_pct_cusum,0.0019322433534642036,0.0036987174229627744,Crash / blue screen / restart,528,disk space used: cumulative shift from the window mean,A4
+core__crash_count_last,0.0019200867327582671,0.0037452291794077422,Disk space / storage,529,crash count: latest value,A4
+core__perf_score_delta,0.0019185110149293812,0.00261181955381984,Boot / power,530,performance score: change from first to last value,A4
+core__disk_free_mean,0.0019169105609490944,0.00360273672542654,Boot / power,531,free disk space: average over the 43 days,A4
+hx_days_since__1,0.001905978373300186,0.00315302296635831,Freezing / hanging,532,days since the PC's last Freezing / hanging ticket,A4
+nw_drverr__de_code_28_mean,0.0019038024483071002,0.0019038024483071002,Battery / charger,533,"driver errors: driver error code 28, average over the 43 days",A4
+se__evid_502_mean,0.0018966624574461304,0.0018966624574461304,Slow / unresponsive,534,Windows system event 502 (system events): average over the 43 days,A4
+nw_perfevent__pe_netoutage_trend,0.0018830136233091558,0.0037340313852230493,Wi-Fi,535,"performance events: network-outage events, trend per day",A4
+core__mem_util_delta,0.001882720156574026,0.0026750273268520202,Crash / blue screen / restart,536,memory use: change from first to last value,A4
+nw_hygiene__hyg_bad_block_pct_max,0.0018824632081507428,0.0018824632081507428,Boot / power,537,"disk-health checks: bad-block share of the disk, highest value",A4
+nw_crash__cr_max_max,0.00185449606452438,0.0025351338781349946,Crash / blue screen / restart,538,"application crashes: most crashes of one application, highest value",A4
+pf_chassis__Mini Tower,0.0018441657750582967,0.0018441657750582967,Slow / unresponsive,539,PC type (chassis) is Mini Tower,A4
+nw_appperf__app_crashes_sum_trend,0.001841208538073294,0.0022959858632358443,Crash / blue screen / restart,540,"application performance: application crashes in all, trend per day",A4
+pf_model__OptiPlex Micro 7010,0.001837948210117952,0.001837948210117952,Freezing / hanging,541,hardware model is OptiPlex Micro 7010,A4
+pr_drivers__r36,0.0018357327640099806,0.002477103444617193,Slow / unresponsive,542,the driver ranked 36 in how common it is on PCs is installed,A4
+nw_dhcp__dh_ethernet_trend,0.0018335134574347359,0.0024762342507032185,Crash / blue screen / restart,543,"DHCP: wired DHCP interfaces, trend per day",A4
+ev__ev_boot_time_last,0.0018291266448246513,0.002390630538791064,Boot / power,544,slow-boot events (D3 events): latest value,A4
+pf_model__OptiPlex 3060,0.001824830232274424,0.001824830232274424,Driver reinstall,545,hardware model is OptiPlex 3060,A4
+pr_drivers__r78,0.0018233031210980386,0.0018233031210980386,Battery / charger,546,the driver ranked 78 in how common it is on PCs is installed,A4
+se__evid_7026_last,0.0018224070183187175,0.0026733435032061242,Freezing / hanging,547,Windows system event 7026 (system events): latest value,A4
+hx_n90d__0,0.0018173820530254996,0.0018173820530254996,Freezing / hanging,548,Slow / unresponsive tickets of this PC in the previous 90 days,A4
+pf_model__Latitude 7450,0.001804012629070215,0.002615732662387657,Disk space / storage,549,hardware model is Latitude 7450,A4
+pr_drivers__r69,0.0017838341787915837,0.0017838341787915837,Slow / unresponsive,550,the driver ranked 69 in how common it is on PCs is installed,A4
+nw_appperf__app_mem_max_ndays,0.0017659573727753827,0.0030725457501253185,Freezing / hanging,551,"application performance: highest application memory use, number of days with a reading",A4
+se__all_critical_mean,0.0017552528360701386,0.0019879271951120567,Disk space / storage,552,critical system log entries (system events): average over the 43 days,A4
+se__evid_20003_max,0.0017512544457010644,0.0032412671301126424,Freezing / hanging,553,Windows system event 20003 (system events): highest value,A4
+pf_model__ThinkPad P1 Gen 7,0.001750375578309671,0.001750375578309671,Wi-Fi,554,hardware model is ThinkPad P1 Gen 7,A4
+hx_last_issue__1,0.0017474956465297745,0.0017474956465297745,Freezing / hanging,555,the PC's latest ticket was Freezing / hanging,A4
+nw_battery__bat_health_pct_trend,0.0017358126300745038,0.002892986636156336,Boot / power,556,"battery: battery health (% of design capacity), trend per day",A4
+ev__ev_system_crash_max,0.0017349263567048793,0.0017349263567048793,Disk space / storage,557,system-crash events (D3 events): highest value,A4
+nw_topproc__metric_top4_max,0.0017125264782247942,0.0022205038690155873,Disk space / storage,558,"top processes: metric top4, highest value",A4
+nw_topproc__metric_max_last,0.0017011510764865822,0.0036264142272713442,Boot / power,559,"top processes: highest top-process load, latest value",A4
+nw_perfevent__pe_wifisignal_max,0.0016996334967422219,0.002295641302513106,Battery / charger,560,"performance events: weak Wi-Fi-signal events, highest value",A4
+nw_crash__cr_rows_max,0.0016859876583164752,0.0016859876583164752,Slow / unresponsive,561,"application crashes: crash records, highest value",A4
+pr_apps__r69,0.0016638252092693085,0.0031249721350127533,Slow / unresponsive,562,the application ranked 69 in how common it is on PCs is installed,A4
+pf_role__Not Provided,0.0016576662600890745,0.0016576662600890745,Driver reinstall,563,device role is Not Provided,A4
+nw_battery__bat_cycles_mean,0.0016564824565082922,0.003369597901826962,Disk space / storage,564,"battery: battery charge cycles, average over the 43 days",A4
+se__evid_500_last,0.001656159459960736,0.0016881113199950235,Boot / power,565,Windows system event 500 (system events): latest value,A4
+nw_drverr__de_code_28_trend,0.0016389010973069896,0.002025036168355757,Slow / unresponsive,566,"driver errors: driver error code 28, trend per day",A4
+pr_apps__r32,0.0016038673486486986,0.003864998427286416,Wi-Fi,567,the application ranked 32 in how common it is on PCs is installed,A4
+core__cpu_kernel_max,0.0015991398424907842,0.0027008392906553956,Wi-Fi,568,CPU use by the system (kernel): highest value,A4
+ev__ev_system_crash_last,0.001585841642784131,0.0021179715577346095,Battery / charger,569,system-crash events (D3 events): latest value,A4
+pr_drivers__r32,0.001562638803217147,0.004545073544431932,Disk space / storage,570,the driver ranked 32 in how common it is on PCs is installed,A4
+nw_drverr__de_code_24_mean,0.001555713703936259,0.0021945908564494463,Driver reinstall,571,"driver errors: driver error code 24, average over the 43 days",A4
+nw_drverr__de_code_24_max,0.001554424729952726,0.001554424729952726,Freezing / hanging,572,"driver errors: driver error code 24, highest value",A4
+nw_topproc__metric_top4_trend,0.0015515935940283857,0.0015515935940283857,Disk space / storage,573,"top processes: metric top4, trend per day",A4
+pf_mfr__LENOVO,0.001532842892310654,0.003064683003806733,Wi-Fi,574,manufacturer is LENOVO,A4
+se__evid_20_last,0.0015256423135877118,0.002838996541318033,Boot / power,575,Windows system event 20 (system events): latest value,A4
+nw_perfevent__pe_disklat_ndays,0.0015009028217161462,0.0020057975051360885,Wi-Fi,576,"performance events: disk-latency events, number of days with a reading",A4
+pr_apps__r38,0.001490997860246845,0.001490997860246845,Boot / power,577,the application ranked 38 in how common it is on PCs is installed,A4
+nw_drverr__de_code_14_last,0.0014825390946443613,0.0014825390946443613,Crash / blue screen / restart,578,"driver errors: driver error code 14, latest value",A4
+pf_model__HP EliteDesk 800 G6 Desktop Mini PC,0.0014752996146878516,0.0014752996146878516,Disk space / storage,579,hardware model is HP EliteDesk 800 G6 Desktop Mini PC,A4
+pr_apps__r29,0.0014715684653784,0.0014715684653784,Battery / charger,580,the application ranked 29 in how common it is on PCs is installed,A4
+nw_appperf__app_crashes_max_trend,0.0014553124229647388,0.002083373288823215,Crash / blue screen / restart,581,"application performance: most crashes of one application, trend per day",A4
+nw_drverr__de_code_43_trend,0.0014181612901076654,0.0018651336461640016,Driver reinstall,582,"driver errors: driver error code 43, trend per day",A4
+pr_apps__r19,0.001399359358814184,0.001707379959655556,Crash / blue screen / restart,583,the application ranked 19 in how common it is on PCs is installed,A4
+pr_apps__r92,0.0013964158435590278,0.0013964158435590278,Driver reinstall,584,the application ranked 92 in how common it is on PCs is installed,A4
+pf_model__Latitude 7440,0.0013906389045649794,0.002515346558763196,Wi-Fi,585,hardware model is Latitude 7440,A4
+se__evid_10111_last,0.0013887533170617466,0.0013887533170617466,Freezing / hanging,586,Windows system event 10111 (system events): latest value,A4
+ev__ev_disk_latency_mean,0.0013689898644853886,0.0013689898644853886,Slow / unresponsive,587,disk-latency events (D3 events): average over the 43 days,A4
+nw_netadapter__man_asix_trend,0.0013592605711559018,0.0013592605711559018,Wi-Fi,588,"network adapters: network adapters made by asix, trend per day",A4
+pr_drivers__r31,0.0013563747686845024,0.0020487042760131526,Battery / charger,589,the driver ranked 31 in how common it is on PCs is installed,A4
+nw_netadapter__man_realtek_last,0.0012999147020776897,0.0012999147020776897,Battery / charger,590,"network adapters: network adapters made by realtek, latest value",A4
+core__event_appcrash_delta,0.0012814769774126208,0.0027106574909150534,Crash / blue screen / restart,591,application-crash events: change from first to last value,A4
+nw_appperf__app_crashes_rows_ndays,0.001279495953089961,0.0025325399819272716,Driver reinstall,592,"application performance: applications that crashed, number of days with a reading",A4
+se__logs_max,0.001264601320400254,0.002523141887236917,Wi-Fi,593,log types present (system events): highest value,A4
+nw_perfevent__pe_cpu_last,0.0012427075373921655,0.0012427075373921655,Disk space / storage,594,"performance events: CPU events, latest value",A4
+nw_crash__cr_total_trend,0.001184591657439427,0.002166225840212027,Crash / blue screen / restart,595,"application crashes: application crashes, trend per day",A4
+nw_topproc__metric_top7_last,0.0011623911096980233,0.0011623911096980233,Freezing / hanging,596,"top processes: metric top7, latest value",A4
+se__all_other_level_last,0.0011622657273994135,0.0012675968301882727,Boot / power,597,other-level system log entries (system events): latest value,A4
+hx_n7d__6,0.0011585816483360844,0.0011585816483360844,Wi-Fi,598,Wi-Fi tickets of this PC in the previous 7 days,A4
+nw_topproc__metric_top7_trend,0.001156163990308075,0.0019680639491038853,Boot / power,599,"top processes: metric top7, trend per day",A4
+pr_drivers__r79,0.00115116040929414,0.002818293260882919,Freezing / hanging,600,the driver ranked 79 in how common it is on PCs is installed,A4
+hx_days_since__2,0.0011463073159360972,0.0015393934923325677,Wi-Fi,601,days since the PC's last Crash / blue screen / restart ticket,A4
+nw_topproc__metric_top4_mean,0.0011292382382105278,0.0011292382382105278,Wi-Fi,602,"top processes: metric top4, average over the 43 days",A4
+nw_gpu__gpu_names_trend,0.0011071876629478096,0.0011071876629478096,Wi-Fi,603,"graphics (GPU): number of GPU types, trend per day",A4
+se__evid_37_max,0.0011007864459755387,0.0011007864459755387,Crash / blue screen / restart,604,Windows system event 37 (system events): highest value,A4
+se__evid_4101_mean,0.0010892366097726787,0.0015999751108025787,Driver reinstall,605,Windows system event 4101 (system events): average over the 43 days,A4
+nw_netadapter__man_fortinet_trend,0.0009993127235757538,0.0009993127235757538,Battery / charger,606,"network adapters: network adapters made by fortinet, trend per day",A4
+nw_perfevent__pe_boottime_trend,0.0009757283025193424,0.0009757283025193424,Wi-Fi,607,"performance events: slow-boot events, trend per day",A4
+nw_perfevent__pe_cpu_mean,0.0009749868775103411,0.0009749868775103411,Crash / blue screen / restart,608,"performance events: CPU events, average over the 43 days",A4
+nw_topproc__n_rows_mean,0.0009719092137019788,0.0012701765111027038,Battery / charger,609,"top processes: top-process records, average over the 43 days",A4
+hx_days_since__3,0.0009633252408116291,0.0009633252408116291,Driver reinstall,610,days since the PC's last Boot / power ticket,A4
+nw_appperf__app_crashes_mean_last,0.000951520782819463,0.000951520782819463,Slow / unresponsive,611,"application performance: average crashes per application, latest value",A4
+pr_drivers__r57,0.0009317339318987666,0.0019211792846863267,Disk space / storage,612,the driver ranked 57 in how common it is on PCs is installed,A4
+pr_drivers__r73,0.0008989854481435,0.0019056761755576258,Wi-Fi,613,the driver ranked 73 in how common it is on PCs is installed,A4
+se__all_other_level_max,0.0008822977582638428,0.001741896872070266,Slow / unresponsive,614,other-level system log entries (system events): highest value,A4
+pr_apps__r87,0.0008734517960147328,0.0008734517960147328,Driver reinstall,615,the application ranked 87 in how common it is on PCs is installed,A4
+pf_model__OptiPlex 3070,0.0008381154375757113,0.0008381154375757113,Disk space / storage,616,hardware model is OptiPlex 3070,A4
+hx_n28d__1,0.0007934223784534965,0.0010705062927802201,Disk space / storage,617,Freezing / hanging tickets of this PC in the previous 28 days,A4
+ev__ev_wifi_signal_last,0.0007667614371904558,0.0010555774073486306,Battery / charger,618,Wi-Fi-signal events (D3 events): latest value,A4
+pf_model__ThinkPad P1 Gen 8,0.000733582100202017,0.0014105389744764054,Crash / blue screen / restart,619,hardware model is ThinkPad P1 Gen 8,A4
+pr_apps__r56,0.000722270559394144,0.000722270559394144,Disk space / storage,620,the application ranked 56 in how common it is on PCs is installed,A4
+se__evid_no_results_mean,0.0006282891113145976,0.0006282891113145976,Driver reinstall,621,evid no results (system events): average over the 43 days,A4
+nw_gpu__gpu_names_mean,0.0005421505573484369,0.0005421505573484369,Boot / power,622,"graphics (GPU): number of GPU types, average over the 43 days",A4
+ev__ev_disk_capacity_max,0.000526348237359101,0.000939929302785467,Slow / unresponsive,623,disk-capacity events (D3 events): highest value,A4
+nw_topproc__metric_top1_mean,0.0005038314124647495,0.0005038314124647495,Driver reinstall,624,"top processes: metric top1, average over the 43 days",A4
+hx_n7d__0,0.0005004479196974903,0.0005004479196974903,Driver reinstall,625,Slow / unresponsive tickets of this PC in the previous 7 days,A4
+se__evid_505_mean,0.0004560836838067883,0.0004560836838067883,Disk space / storage,626,Windows system event 505 (system events): average over the 43 days,A4
+ev__ev_disk_capacity_last,0.00043318308872421587,0.0005252458925792147,Disk space / storage,627,disk-capacity events (D3 events): latest value,A4
+pr_apps__r8,0.0004288928783787127,0.0004288928783787127,Wi-Fi,628,the application ranked 8 in how common it is on PCs is installed,A4
+pr_apps__r5,0.00041646101077660137,0.00041646101077660137,Slow / unresponsive,629,the application ranked 5 in how common it is on PCs is installed,A4
+nw_topproc__metric_top1_max,0.0003664497556136626,0.0003664497556136626,Disk space / storage,630,"top processes: metric top1, highest value",A4
+core__event_appcrash_first,0.0003488660529690209,0.0006418333944597196,Slow / unresponsive,631,application-crash events: first value in the window,A4
+nw_drverr__de_code_10_max,0.0003212392103976918,0.0003212392103976918,Disk space / storage,632,"driver errors: driver error code 10, highest value",A4
+hx_n90d__4,0.0002993986673105813,0.0002993986673105813,Disk space / storage,633,Disk space / storage tickets of this PC in the previous 90 days,A4
+hx_n28d__0,0.0002889987917792643,0.0002889987917792643,Slow / unresponsive,634,Slow / unresponsive tickets of this PC in the previous 28 days,A4
+hx_n7d__5,0.0002768700352136672,0.0002768700352136672,Driver reinstall,635,Driver reinstall tickets of this PC in the previous 7 days,A4
+pr_drivers__r45,0.00017851190678415805,0.0004215439801405078,Slow / unresponsive,636,the driver ranked 45 in how common it is on PCs is installed,A4
+pr_drivers__r34,0.00010751435809387332,0.00020311027784950209,Boot / power,637,the driver ranked 34 in how common it is on PCs is installed,A4
+pr_apps__r30,8.01816640259478e-05,8.01816640259478e-05,Boot / power,638,the application ranked 30 in how common it is on PCs is installed,A4
+pr_drivers__r71,7.69357966853977e-05,7.69357966853977e-05,Driver reinstall,639,the driver ranked 71 in how common it is on PCs is installed,A4
+pr_apps__r66,7.292449645631915e-05,7.292449645631915e-05,Crash / blue screen / restart,640,the application ranked 66 in how common it is on PCs is installed,A4
+pr_drivers__r43,7.129998429875104e-05,9.681723261833466e-05,Driver reinstall,641,the driver ranked 43 in how common it is on PCs is installed,A4
+pr_apps__r62,6.423669002178468e-05,6.423669002178468e-05,Wi-Fi,642,the application ranked 62 in how common it is on PCs is installed,A4
+pr_apps__r94,6.0965721679376086e-05,0.0001691555571359307,Wi-Fi,643,the application ranked 94 in how common it is on PCs is installed,A4
+pr_drivers__r76,5.211673315974369e-05,5.917223443144324e-05,Driver reinstall,644,the driver ranked 76 in how common it is on PCs is installed,A4
+pr_apps__r73,4.8290356969034044e-05,6.001359774555521e-05,Slow / unresponsive,645,the application ranked 73 in how common it is on PCs is installed,A4
+pr_drivers__r26,3.646922825187105e-05,3.6496295888910186e-05,Crash / blue screen / restart,646,the driver ranked 26 in how common it is on PCs is installed,A4
+pr_drivers__r13,3.5660231824882066e-05,5.086252169992171e-05,Crash / blue screen / restart,647,the driver ranked 13 in how common it is on PCs is installed,A4
+pr_drivers__r47,3.451836960231901e-05,3.451836960231901e-05,Battery / charger,648,the driver ranked 47 in how common it is on PCs is installed,A4
+nw_gpu__gpu_rows_ndays,3.390001899812922e-05,3.390001899812922e-05,Freezing / hanging,649,"graphics (GPU): GPU records, number of days with a reading",A4
+pf_model__Latitude 7430,3.0979427665080354e-05,3.0979427665080354e-05,Battery / charger,650,hardware model is Latitude 7430,A4
+pr_drivers__r10,2.892343156314393e-05,2.892343156314393e-05,Battery / charger,651,the driver ranked 10 in how common it is on PCs is installed,A4
+pr_drivers__r33,2.8391277000095685e-05,4.9321065666378806e-05,Freezing / hanging,652,the driver ranked 33 in how common it is on PCs is installed,A4
+pr_drivers__r41,2.5013743057432878e-05,4.7890424585596496e-05,Boot / power,653,the driver ranked 41 in how common it is on PCs is installed,A4
+nw_topproc__n_rows_max,1.7409667660747736e-05,1.7409667660747736e-05,Freezing / hanging,654,"top processes: top-process records, highest value",A4
+pr_drivers__r94,1.6417722200012452e-05,1.6417722200012452e-05,Battery / charger,655,the driver ranked 94 in how common it is on PCs is installed,A4
+pr_drivers__r59,1.0758888379568506e-05,1.0758888379568506e-05,Driver reinstall,656,the driver ranked 59 in how common it is on PCs is installed,A4
+pf_model__Dell Pro Slim Plus QBS1250,1.5377863236585916e-06,1.5377863236585916e-06,Crash / blue screen / restart,657,hardware model is Dell Pro Slim Plus QBS1250,A4

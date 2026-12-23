@@ -1,0 +1,10 @@
+issue,alerts,of,alerts_at_exactly_1_0,alerts_at_or_above_0_9995,min_chance,max_chance,scored_pcs_fleet_at_exactly_1_0_any_rank
+Slow / unresponsive,1748,2890,0,0,0.010194987058639526,0.045258987694978714,
+Freezing / hanging,10,2890,1,1,0.19319330155849457,1.0,
+Crash / blue screen / restart,0,2890,0,0,,,
+Boot / power,0,2890,0,0,,,
+Disk space / storage,894,2890,0,0,0.010228119790554047,0.05321720987558365,
+Driver reinstall,238,2890,80,80,0.01090841181576252,1.0,
+Wi-Fi,0,2890,0,0,,,
+Battery / charger,0,2890,0,0,,,
+TOTAL,2890,2890,81,81,0.010194987058639526,1.0,81 of 289018

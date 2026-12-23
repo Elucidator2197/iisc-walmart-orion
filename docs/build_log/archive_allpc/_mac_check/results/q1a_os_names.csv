@@ -1,0 +1,30 @@
+os_name,devices,avg_days_with_this_name
+Windows 11 Enterprise,317420,115.97939638334066
+macOS,43422,115.79344571876005
+Windows 10 Enterprise,39212,115.59614403753959
+Sensor Error,12751,2.1183436593208373
+Windows 11 企业版,8935,118.09266927811973
+Windows 11 Enterprise multi-session,3951,58.437357630979506
+macOS),3104,43.911082474226795
+Windows 11 Pro,616,65.46753246753248
+Windows 11 Entreprise,560,123.8267857142857
+No Results,548,5.948905109489052
+Windows 10 Pro,495,126.69696969696967
+Windows 11 企业版多会话,196,42.219387755102034
+Windows 10 Entreprise,28,84.99999999999999
+Windows 11 Education,25,102.56
+Windows 10 Education,21,36.19047619047619
+Windows 11 Pro N,14,100.14285714285715
+Windows 10 企业版,12,68.5
+TSE-Error: Failed to send to sensor child process: broken pipe,9,1.0
+Windows 10 Enterprise Evaluation,8,126.0
+Windows 11 企業版,5,99.8
+Windows 11 Enterprise Insider Preview,5,62.6
+TSE-Error: Sensor evaluation timed out,4,1.0
+TSE-Error: Failed to send to sensor child process: timed out,4,1.0
+‏‏ Windows 10 Pro,1,31.0
+Windows 11 Pro for Workstations,1,143.0
+Windows 11 Enterprise Evaluation,1,32.0
+Windows 10 Enterprise LTSC,1,1.0
+Windows 11 专业版,1,32.0
+Windows 11 IoT Enterprise LTSC,1,31.0

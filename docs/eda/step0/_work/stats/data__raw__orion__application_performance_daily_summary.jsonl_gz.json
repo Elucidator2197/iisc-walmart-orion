@@ -1,0 +1,226 @@
+{
+ "id": "data__raw__orion__application_performance_daily_summary.jsonl_gz",
+ "rows": 270497801,
+ "profiled_rows": 13488735,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 8,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 270497801,
+   "rows_nonnull": 270497801,
+   "unparsed": null,
+   "min_rows_week": 43690,
+   "median_rows_week": 22266996,
+   "max_rows_week": 24663216,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:58:28.436362",
+   "last": "2026-09-13 13:29:31.760755",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 5040167,
+   "rows_nonnull": 5040167,
+   "unparsed": null,
+   "min_rows_week": 309515,
+   "median_rows_week": 848272,
+   "max_rows_week": 981999,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 12:01:32",
+   "last": "2026-09-13 12:20:13",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 5040167,
+   "rows_nonnull": 5040167,
+   "unparsed": null,
+   "min_rows_week": 309515,
+   "median_rows_week": 848272,
+   "max_rows_week": 981999,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + dataproc_processed_ts (day) + application_name -> 205,370 rows, 128,562 distinct, 76,808 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 13488735,
+   "distinct": 4612,
+   "surplus": 13484123,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 13488735,
+   "distinct": 310446,
+   "surplus": 13178289,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 205370,
+   "distinct": 5162,
+   "surplus": 200208,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 205370,
+   "distinct": 142,
+   "surplus": 205228,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 205370,
+   "distinct": 5162,
+   "surplus": 200208,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 205370,
+   "distinct": 5162,
+   "surplus": 200208,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + metric_name",
+   "rows_tested": 205370,
+   "distinct": 14941,
+   "surplus": 190429,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + application_name",
+   "rows_tested": 205370,
+   "distinct": 128562,
+   "surplus": 76808,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + computer_id",
+   "rows_tested": 205370,
+   "distinct": 5162,
+   "surplus": 200208,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 806776,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + dataproc_processed_ts (day)",
+  "groups_with_dups": 4963,
+  "surplus_rows": 200208,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 4929,
+  "groups_identical_copies": 34
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 172592801,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 58825
+  },
+  {
+   "pull": "option_a",
+   "rows": 46122291,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 17192
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 20963389,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "distinct_pc": 16653
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 18467858,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 32326
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 6299809,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 3565
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 5040167,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 3060
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 1011486,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 4021047,
+  "rows_with_file_week": 270497801
+ },
+ "copies": [],
+ "odd": [
+  "`metric_name`: 0.1% blank strings (not null)",
+  "`metric_value`: stored as text but 100.0% of sampled values are numbers",
+  "`metric_value`: 0.1% blank strings (not null)",
+  "4,021,047 of 270,497,801 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "application_name",
+  "computer_id"
+ ],
+ "seconds": 90.4
+}

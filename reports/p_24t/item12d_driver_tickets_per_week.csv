@@ -1,0 +1,11 @@
+block,week,tickets_of_8_issues,driver_any_issue,driver_first_issue,slow_any_issue,scorable,scorable_driver_any
+validation,11,378,39,37,173,277.0,33.0
+validation,12,385,60,60,158,302.0,52.0
+validation,13,331,46,41,142,259.0,50.0
+validation,14,382,75,74,153,283.0,62.0
+validation,15,322,40,39,173,225.0,37.0
+test,16,343,30,27,191,254.0,26.0
+test,17,329,24,24,188,247.0,25.0
+test,18,329,31,26,200,246.0,28.0
+test,19,357,24,23,187,,
+test,20,351,41,40,169,,

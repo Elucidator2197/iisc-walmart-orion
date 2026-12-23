@@ -1,0 +1,131 @@
+{
+ "id": "data__incoming__fleet_names__drivers_snapshots.parquet",
+ "rows": 30907876,
+ "ncols": 4,
+ "primary_date": "snap_date",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "name",
+  "version"
+ ],
+ "date_summary": {
+  "snap_date": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-21 00:00:00",
+   "weeks_total": 9,
+   "weeks_with_rows": 3,
+   "missing_weeks": [
+    "2026-W32",
+    "2026-W33",
+    "2026-W34",
+    "2026-W36",
+    "2026-W37",
+    "2026-W38"
+   ],
+   "rows_parsed": 30907876,
+   "rows_nonnull": 30907876,
+   "unparsed": 0,
+   "min_rows_week": 10225342,
+   "median_rows_week": 10315793,
+   "max_rows_week": 10366741,
+   "kind": "str",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per host + snap_date (day) + name (all 30,907,876 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 30907876,
+   "distinct": 327336,
+   "surplus": 30580540,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + snap_date (day)",
+   "rows_tested": 30907876,
+   "distinct": 896737,
+   "surplus": 30011139,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "name",
+   "rows_tested": 30907876,
+   "distinct": 1394,
+   "surplus": 30906482,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "name + snap_date (day)",
+   "rows_tested": 30907876,
+   "distinct": 4147,
+   "surplus": 30903729,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "version",
+   "rows_tested": 30907876,
+   "distinct": 2315,
+   "surplus": 30905561,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "version + snap_date (day)",
+   "rows_tested": 30907876,
+   "distinct": 6803,
+   "surplus": 30901073,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + snap_date (day) + name",
+   "rows_tested": 30907876,
+   "distinct": 30907876,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + snap_date (day) + version",
+   "rows_tested": 30907876,
+   "distinct": 21362306,
+   "surplus": 9545570,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "host + snap_date (day)",
+  "groups_with_dups": 799724,
+  "surplus_rows": 30011139,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 799724,
+  "groups_identical_copies": 0
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`version`: 0.3% blank strings (not null)",
+  "date column `snap_date`: 6 ISO weeks between first and last have no rows"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "name",
+  "version"
+ ],
+ "seconds": 8.4
+}

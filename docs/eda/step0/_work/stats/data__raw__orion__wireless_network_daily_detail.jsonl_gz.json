@@ -1,0 +1,266 @@
+{
+ "id": "data__raw__orion__wireless_network_daily_detail.jsonl_gz",
+ "rows": 28040519,
+ "ncols": 8,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "ip_address"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 28040519,
+   "rows_nonnull": 28040519,
+   "unparsed": 0,
+   "min_rows_week": 763,
+   "median_rows_week": 2256336,
+   "max_rows_week": 2279321,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:52:56.591110",
+   "last": "2026-09-13 13:11:49.179765",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 77097,
+   "rows_nonnull": 77097,
+   "unparsed": 0,
+   "min_rows_week": 4752,
+   "median_rows_week": 12497,
+   "max_rows_week": 14152,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 12:11:35",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 77097,
+   "rows_nonnull": 77097,
+   "unparsed": 0,
+   "min_rows_week": 4752,
+   "median_rows_week": 12497,
+   "max_rows_week": 14152,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_id + load_date (day) -> 77,097 rows, 74,379 distinct, 2,718 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 28040519,
+   "distinct": 344638,
+   "surplus": 27695881,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 28040519,
+   "distinct": 26041884,
+   "surplus": 1998635,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 77097,
+   "distinct": 73794,
+   "surplus": 3303,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 77097,
+   "distinct": 2150,
+   "surplus": 74947,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address",
+   "rows_tested": 77067,
+   "distinct": 164,
+   "surplus": 76903,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "ip_address + load_date (day)",
+   "rows_tested": 77067,
+   "distinct": 1298,
+   "surplus": 75769,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + dataproc_processed_ts (day)",
+   "rows_tested": 77067,
+   "distinct": 1298,
+   "surplus": 75769,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + dataproc_processed_ts",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + computer_name",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + signal_strength",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + tanium_collected_ts",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + load_date (day) + ip_address",
+   "rows_tested": 77097,
+   "distinct": 74379,
+   "surplus": 2718,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 1922515,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_id + load_date (day)",
+  "groups_with_dups": 2658,
+  "surplus_rows": 2718,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 0,
+  "groups_identical_copies": 2658
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 26229032,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 344638
+  },
+  {
+   "pull": "option_a",
+   "rows": 897558,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 13107
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 374620,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "distinct_pc": 12388
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 336989,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 24505
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 96648,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 2150
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 77097,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 2040
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 28575,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 62694,
+  "rows_with_file_week": 28040519
+ },
+ "copies": [],
+ "odd": [
+  "`computer_name`: 0.0% blank strings (not null)",
+  "`ssid`: 0.0% blank strings (not null)",
+  "`signal_strength`: stored as text but 99.8% of sampled values are numbers",
+  "`signal_strength`: 97.9% blank strings (not null)",
+  "`ip_address`: 0.3% blank strings (not null)",
+  "62,694 of 28,040,519 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "computer_id",
+  "ip_address"
+ ],
+ "seconds": 147.6
+}

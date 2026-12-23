@@ -1,0 +1,190 @@
+{
+ "window_W32": {
+  "reference_day": "2026-08-08",
+  "reference_weekday": "Saturday",
+  "window_start": "2026-06-24",
+  "window_end": "2026-08-05",
+  "window_end_weekday": "Wednesday",
+  "days_in_window": 43,
+  "label_window": "2026-08-08 to 2026-08-21",
+  "unseen_days_between": [
+   "2026-08-06",
+   "2026-08-07"
+  ]
+ },
+ "saturday_counts_W32": {
+  "week": "2026-W32",
+  "block": "validation",
+  "reference_day": "2026-08-08",
+  "eligible_pcs": 289692,
+  "cases": 543,
+  "dropped_excluded_hardware_only": 799,
+  "healthy_candidates": 288350,
+  "healthy_per_case": 50,
+  "healthy_rows_kept": 27150,
+  "label_last_day": "2026-08-21"
+ },
+ "rows_W32": {
+  "rows": 27693,
+  "case rows": 543,
+  "healthy rows": 27150,
+  "rows with two or more labels": 51,
+  "weight of cases": 1.0,
+  "healthy weight min/mean/max": [
+   3.685,
+   10.331418047882135,
+   24.54
+  ],
+  "sum of healthy weights": 280497.99999999994
+ },
+ "stratum_example": {
+  "days": 43.0,
+  "cases": 460.0,
+  "rows": 23460.0,
+  "healthy_kept": 23000.0,
+  "weight_h": 10.914347826086955,
+  "healthy_candidates_in_stratum": 251029.99999999997
+ },
+ "train": {
+  "rows": 138747,
+  "kept_after_purge": 114366,
+  "positives_slow": 2510,
+  "healthy_to_case_ratio_per_case": {
+   "train": 20,
+   "validation": 50,
+   "test": 50
+  },
+  "scale_pos_weight_slow": 44.56414342629482
+ },
+ "inputs": {
+  "core": 117,
+  "core_events": 264
+ },
+ "week_stats_W32": {
+  "m_perf_score": 90.37928979820295,
+  "s_perf_score": 9.940565396215328,
+  "m_disk_free": 203.11761362020346,
+  "s_disk_free": 175.88840574868516,
+  "m_uptime": 7.092621551209694,
+  "s_uptime": 13.708773309466139
+ },
+ "population_pcs_in_registry_flag": 358733,
+ "pcs_with_telemetry_W32": 279173,
+ "z_example_perf_score": {
+  "raw value 85": -0.541
+ },
+ "P_tickets_two_or_more_targets": 2146,
+ "P_target_tickets": 14984,
+ "excluded_only_rows_dropped_validation": 3665,
+ "tickets": {
+  "validation_tickets": 1787,
+  "tickets_with_a_row": 1345,
+  "tickets_without_a_row": 442,
+  "tickets_without_resolution_time": 119,
+  "distinct_pcs_scored": 1222,
+  "rows_validation": 126327,
+  "validation_positive_rows_of_scored_tickets_pcs": null
+ },
+ "auc_rows": {
+  "validation_rows": 126327,
+  "cases": 2477
+ },
+ "rule_a_named": [
+  "Slow / unresponsive",
+  "Driver reinstall",
+  "Wi-Fi"
+ ],
+ "reference_examples": [
+  {
+   "ticket": "tk_00895dc7",
+   "rule_a": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_b": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_c": [
+    "Slow / unresponsive",
+    "Crash / blue screen / restart",
+    "Boot / power"
+   ],
+   "ticket_issues": [
+    "Crash / blue screen / restart"
+   ]
+  },
+  {
+   "ticket": "tk_0183a269",
+   "rule_a": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_b": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_c": [
+    "Boot / power",
+    "Disk space / storage",
+    "Wi-Fi"
+   ],
+   "ticket_issues": [
+    "Wi-Fi"
+   ]
+  },
+  {
+   "ticket": "tk_008ece9b",
+   "rule_a": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_b": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_c": [
+    "Freezing / hanging",
+    "Wi-Fi",
+    "Driver reinstall"
+   ],
+   "ticket_issues": [
+    "Slow / unresponsive",
+    "Freezing / hanging"
+   ]
+  },
+  {
+   "ticket": "tk_44042091",
+   "note": "PC with an earlier target ticket",
+   "rule_a": [
+    "Slow / unresponsive",
+    "Driver reinstall",
+    "Wi-Fi"
+   ],
+   "rule_b": [
+    "Disk space / storage",
+    "Slow / unresponsive",
+    "Driver reinstall"
+   ],
+   "rule_c": [
+    "Crash / blue screen / restart",
+    "Driver reinstall",
+    "Slow / unresponsive"
+   ],
+   "ticket_issues": [
+    "Disk space / storage"
+   ]
+  }
+ ],
+ "bootstrap": {
+  "distinct_pcs_resampled": 1222,
+  "resamples": 1000,
+  "seed": 7
+ }
+}

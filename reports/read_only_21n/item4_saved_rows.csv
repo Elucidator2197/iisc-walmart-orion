@@ -1,0 +1,8 @@
+statement,source,after,before,before_count,before_lo,before_hi,after_count,after_lo,after_hi,difference,diff_lo,diff_hi,out_of
+readings add tickets named right (top 3),"reports/direct_v1 (frame_v3b, direct_v1)",A3r,A1,1117.0,1044.0,1193.025,1162.0,1088.975,1238.0,45.0,22.0,67.0,1359
+readings add tickets named right (top 3),"reports/direct_v1 (frame_v3b, direct_v1)",A3,A1,1117.0,1044.0,1193.025,1161.0,1084.0,1238.05,44.0,20.0,67.0,1359
+readings add tickets named right (top 3),"reports/issue_b2 (frame_v3, XGBoost, week-scaled A3)",A3 XGBoost,A1 XGBoost,1119.0,1045.975,1194.05,1156.0,1081.975,1234.025,37.0,11.0,62.0,1359
+ticket history adds tickets at 5% (fleet flag),"reports/issue_b2 M1 (frame sample, frame_v3, XGBoost)",A4 XGBoost,A3 XGBoost,419.0,373.0,467.0,438.0,391.95,487.0499999999999,19.0,,,1359
+ticket history adds tickets at 5% (fleet flag),"reports/issue_b2 M6 (whole fleet, frame_v3, XGBoost)",A4 xgboost,A3 xgboost,415.0,369.975,463.0,433.0,385.975,482.0,18.0,,,1359
+ticket history adds tickets at 5% (fleet flag),"reports/direct_v1 early warning (frame sample, frame_v3b)",A4,A3,411.0,368.975,460.0,427.0,380.975,475.025,16.0,,,1359
+ticket history adds tickets at 5% (fleet flag),"reports/direct_v1 early warning (frame sample, frame_v3b)",A4,A3r,391.0,348.975,437.0,427.0,380.975,475.025,36.0,,,1359

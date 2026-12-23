@@ -1,0 +1,4 @@
+input_window_days,first_reading_day_all_tables,first_saturday_with_a_full_window,week,training_weeks_before_W22,training_weeks_W22_W31,training_weeks_with_this_window
+43,2026-04-13,2026-05-30,W22,0,10,10
+28,2026-04-13,2026-05-16,W20,2,10,12
+14,2026-04-13,2026-05-02,W18,4,10,14

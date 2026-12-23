@@ -1,0 +1,5 @@
+group,tickets,distinct_pcs,tickets_per_week_mean,tickets_per_week_min,tickets_per_week_max,weeks_covered,opened_outside_W05_W43_or_out_of_range,no_resolved_time,no_closed_time,still_open,canceled,unparsable_opened,unparsable_resolved,unparsable_closed
+G0,3954917,,101408.1282051282,11030,118284,39,0,313603,299073,170069,141152,0,0,0
+G1,139987,78093.0,3589.4102564102564,134,4277,39,0,6400,9541,3411,2908,0,0,0
+G2,130922,75727.0,3356.974358974359,99,3972,39,0,5994,9417,3368,2547,0,0,0
+G3,35046,13910.0,898.6153846153846,18,2999,39,0,1854,3923,1146,672,0,0,0

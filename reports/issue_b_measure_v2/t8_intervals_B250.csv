@@ -1,0 +1,46 @@
+set,measure,point,ci_low,ci_high,resamples
+random_forest | raw,precision,0.012799999999999997,0.0064,0.0208,1000
+random_forest | raw,recall_with_row,0.012639405204460967,0.005938247355747499,0.02007480909890085,1000
+random_forest | raw,recall_all,0.009513150531617236,0.004519139211578747,0.015102858623526385,1000
+random_forest | raw,hours_share,0.008539677001368587,0.0018660952686289129,0.0173381837912931,1000
+random_forest | raw,issue_accuracy,0.8888888888888888,0.6666666666666666,1.0,1000
+random_forest | per_training_rate,precision,0.0,0.0,0.0,1000
+random_forest | per_training_rate,recall_with_row,0.0,0.0,0.0,1000
+random_forest | per_training_rate,recall_all,0.0,0.0,0.0,1000
+random_forest | per_training_rate,hours_share,0.0,0.0,0.0,1000
+random_forest | per_training_rate,issue_accuracy,0.0,0.0,0.0,1000
+xgboost | raw,precision,0.026399999999999996,0.016781006646111683,0.03645834455445548,1000
+xgboost | raw,recall_with_row,0.02825278810408922,0.018023338706933564,0.039174777768101764,1000
+xgboost | raw,recall_all,0.021264689423614997,0.01361435516190967,0.029362035568922962,1000
+xgboost | raw,hours_share,0.010043219361706414,0.003578084653562821,0.01873074960433133,1000
+xgboost | raw,issue_accuracy,0.8048780487804879,0.6428571428571429,0.9167229729729729,1000
+xgboost | per_training_rate,precision,0.0,0.0,0.0,1000
+xgboost | per_training_rate,recall_with_row,0.0,0.0,0.0,1000
+xgboost | per_training_rate,recall_all,0.0,0.0,0.0,1000
+xgboost | per_training_rate,hours_share,0.0,0.0,0.0,1000
+xgboost | per_training_rate,issue_accuracy,0.0,0.0,0.0,1000
+logistic_regression | raw,precision,0.0,0.0,0.0,1000
+logistic_regression | raw,recall_with_row,0.0,0.0,0.0,1000
+logistic_regression | raw,recall_all,0.0,0.0,0.0,1000
+logistic_regression | raw,hours_share,0.0,0.0,0.0,1000
+logistic_regression | raw,issue_accuracy,0.0,0.0,0.0,1000
+logistic_regression | per_training_rate,precision,0.0,0.0,0.0008,1000
+logistic_regression | per_training_rate,recall_with_row,0.0,0.0,0.0007326141600335149,1000
+logistic_regression | per_training_rate,recall_all,0.0,0.0,0.0005470909885738854,1000
+logistic_regression | per_training_rate,hours_share,0.0,0.0,0.0016791058427246396,1000
+logistic_regression | per_training_rate,issue_accuracy,,0.0,1.0,1000
+"r1 own tickets of the previous 28 days, most recent first",precision,0.0232,0.0152,0.0328,1000
+"r1 own tickets of the previous 28 days, most recent first",recall_with_row,0.02379182156133829,0.015204727669311654,0.033887824463878675,1000
+"r1 own tickets of the previous 28 days, most recent first",recall_all,0.01790710688304421,0.011587025196011267,0.025524651311512662,1000
+"r1 own tickets of the previous 28 days, most recent first",hours_share,0.00793134927427333,0.0014933004553454186,0.01867442854573306,1000
+"r1 own tickets of the previous 28 days, most recent first",issue_accuracy,0.7435897435897436,0.6052631578947368,0.8696002805049088,1000
+"r2 random PCs, most common training issue",precision,0.0004288317720803894,0.0003922270506441254,0.00046845069234494405,1000
+"r2 random PCs, most common training issue",recall_with_row,0.0004131091103950255,0.0003882393605220941,0.000438173369232736,1000
+"r2 random PCs, most common training issue",recall_all,0.00031092991241259615,0.00028888620045695206,0.0003326229633153644,1000
+"r2 random PCs, most common training issue",hours_share,0.00025474758860281015,0.00021903036194718684,0.0002916649607146707,1000
+"r2 random PCs, most common training issue",issue_accuracy,0.4706802877712703,0.44263953947983525,0.49892605051586,1000
+"r3 random PCs, random issue",precision,0.00012733382561586803,0.00011991143701726577,0.00013486681239737757,1000
+"r3 random PCs, random issue",recall_with_row,0.00012264351882482267,0.00012055892062297272,0.00012466751334979924,1000
+"r3 random PCs, random issue",recall_all,9.230863616082065e-05,8.879457904699287e-05,9.568722278702244e-05,1000
+"r3 random PCs, random issue",hours_share,9.627448087323445e-05,9.031683867405656e-05,0.00010225719897333474,1000
+"r3 random PCs, random issue",issue_accuracy,0.13975998418479654,0.1375186356802176,0.1419518376708306,1000

@@ -1,0 +1,26 @@
+event_id,source,level,group
+0,Sensor,Error,other
+13,ACPI,Error,hardware_errors
+17,Microsoft-Windows-WHEA-Logger,Warning,other
+18,(none: no message text in the raw files),Error,other
+19,Microsoft-Windows-WHEA-Logger,Warning,other
+20,Microsoft-Windows-WindowsUpdateClient,Error,update_failures
+37,Microsoft-Windows-Kernel-Processor-Power,Warning,power_throttling
+41,Microsoft-Windows-Kernel-Power,Critical,unclean_reboots
+86,(none: no message text in the raw files),Error,other
+219,Microsoft-Windows-Kernel-PnP,Warning,driver_failures
+500,Microsoft-Windows-StorDiag,Error,storage_errors
+501,Microsoft-Windows-StorDiag,Error,storage_errors
+502,Microsoft-Windows-StorDiag,Error,storage_errors
+503,Microsoft-Windows-StorDiag,Error,storage_errors
+504,Microsoft-Windows-StorDiag,Error,storage_errors
+505,Microsoft-Windows-StorDiag,Error,storage_errors
+506,Microsoft-Windows-StorDiag,Error,storage_errors
+507,Microsoft-Windows-StorDiag,Error,storage_errors
+510,Microsoft-Windows-StorDiag,Error,storage_errors
+1010,Microsoft-Windows-Kernel-PnP,Information,device_changes
+4101,Display,Warning,driver_failures
+7026,Service Control Manager,Information,driver_failures
+10110,Microsoft-Windows-DriverFrameworks-UserMode,Critical,driver_failures
+10111,Microsoft-Windows-DriverFrameworks-UserMode,Critical,driver_failures
+20003,Microsoft-Windows-UserPnp,Information,device_changes

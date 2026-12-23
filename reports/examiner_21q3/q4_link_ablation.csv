@@ -1,0 +1,29 @@
+target,method,link removed,tickets,right_in_top3,pct,lo,hi
+right fix,walk alone,full graph,970,501,51.64948453608248,48.23204334365325,54.9115724848529
+right fix,saved ranker on the ablated walk (no refit),full graph,970,534,55.05154639175258,51.62567535888907,58.48120859685555
+right fix,walk alone,PC -> unusual family,970,501,51.64948453608248,48.23204334365325,54.9115724848529
+right fix,saved ranker on the ablated walk (no refit),PC -> unusual family,970,533,54.948453608247426,51.488510195957005,58.35376457646214
+right fix,walk alone,PC -> driver,970,500,51.546391752577314,48.11284395664062,54.85248601245982
+right fix,saved ranker on the ablated walk (no refit),PC -> driver,970,531,54.74226804123712,51.31058213176664,58.117000774712366
+right fix,walk alone,ticket -> hardware model,970,452,46.597938144329895,43.37076118326119,49.89590713562753
+right fix,saved ranker on the ablated walk (no refit),ticket -> hardware model,970,505,52.0618556701031,48.72585422549726,55.523382840496325
+right fix,walk alone,ticket -> fix history,970,171,17.628865979381445,14.926700215641297,20.212881591119334
+right fix,saved ranker on the ablated walk (no refit),ticket -> fix history,970,309,31.85567010309278,28.82378850319018,34.82708268349816
+right fix,"text nearest neighbours (B4, history only)",no graph,970,413,42.577319587628864,39.41742141105857,45.8078968841609
+right fix,ranker without graph (no walk input),no graph,970,493,50.824742268041234,47.626677737177545,54.25996682258239
+right fix,"saved ranker, full graph (as run)",full graph,970,534,55.05154639175258,51.62567535888907,58.48120859685555
+right team,walk alone,full graph,1305,946,72.4904214559387,69.81251311037012,74.94121251419388
+right team,saved ranker on the ablated walk (no refit),full graph,1305,978,74.94252873563218,72.31095369936688,77.26392799793872
+right team,walk alone,PC -> unusual family,1305,948,72.64367816091955,70.03848880858375,75.11111936602278
+right team,saved ranker on the ablated walk (no refit),PC -> unusual family,1305,979,75.0191570881226,72.32120414871285,77.34105029426605
+right team,walk alone,PC -> driver,1305,944,72.33716475095785,69.64802989006719,74.80698721496633
+right team,saved ranker on the ablated walk (no refit),PC -> driver,1305,981,75.17241379310344,72.54261442105845,77.57767386473449
+right team,walk alone,ticket -> hardware model,1305,755,57.8544061302682,54.706403659713295,60.63890846679898
+right team,saved ranker on the ablated walk (no refit),ticket -> hardware model,1305,889,68.12260536398468,65.2633072949124,70.65880682074764
+right team,walk alone,ticket -> fix history,1305,949,72.72030651340997,70.17518260106398,75.14845814580646
+right team,saved ranker on the ablated walk (no refit),ticket -> fix history,1305,979,75.0191570881226,72.38951856567904,77.35137029331632
+right team,walk alone,ticket -> team,1305,1,0.07662835249042146,0.0,0.24139065405949425
+right team,saved ranker on the ablated walk (no refit),ticket -> team,1305,429,32.87356321839081,30.096889020326316,35.591707532238395
+right team,"text nearest neighbours (B4, history only)",no graph,1305,818,62.68199233716475,59.75689960277867,65.31401318706517
+right team,ranker without graph (no walk input),no graph,1305,928,71.11111111111111,68.22647718048583,73.53827704411037
+right team,"saved ranker, full graph (as run)",full graph,1305,978,74.94252873563218,72.31095369936688,77.26392799793872

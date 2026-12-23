@@ -1,0 +1,41 @@
+{
+ "scorable_tickets": 1359,
+ "scorable_hours": 108181.25027777777,
+ "named_right_top3": 1158,
+ "named_first": 786,
+ "hours_top3": 88965.09861111111,
+ "predicted_0.1pct": 58.07530000000014,
+ "hours_0.1pct": 605.5364959166668,
+ "pcs_flagged_0.1pct": 1444.189,
+ "predicted_0.25pct": 123.0,
+ "hours_0.25pct": 1397.278888888889,
+ "pcs_flagged_0.25pct": 3610.4724999999994,
+ "predicted_1.0pct": 240.0,
+ "hours_1.0pct": 4240.280555555555,
+ "pcs_flagged_1.0pct": 14441.88999999999,
+ "predicted_5.0pct": 423.0,
+ "hours_5.0pct": 13318.421388888888,
+ "pcs_flagged_5.0pct": 72209.44999999991,
+ "check_vs_saved_BASE": {
+  "h3": 0.0,
+  "h1": 0.0,
+  "c025": 0.0,
+  "c1": 0.0,
+  "c5": 0.0
+ },
+ "roc_auc_mean_sampled": 0.8682390478178119,
+ "ap_mean_sampled": 0.006117062788312595,
+ "n_rows_validation": 65943,
+ "sum_weights": 1374536.0,
+ "tickets_total": 1798,
+ "tickets_in_world_with_row": 1359,
+ "scorable_by_day_of_window": {
+  "0": 70,
+  "1": 62,
+  "2": 252,
+  "3": 303,
+  "4": 239,
+  "5": 228,
+  "6": 205
+ }
+}

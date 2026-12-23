@@ -1,0 +1,10 @@
+probe_rows: 50
+rows_total: 608
+a_no_locked_or_live: True
+a_locked_values: 0
+freeze_marker_exists: False
+b_every_row_has_hashes: True
+b_missing_hash_values: 0
+d_failed_probe_rows: 16
+d_failed_fusion_rows: 16
+d_fusion_error_messages: ['FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detector contests (AG5) write the detector scores and their ranking']

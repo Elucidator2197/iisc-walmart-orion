@@ -1,0 +1,98 @@
+{
+ "all_zero": true,
+ "max_difference": 0.0,
+ "rows": [
+  {
+   "output": "validation raw chances (8 issues)",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 527544
+  },
+  {
+   "output": "out-of-fold training chances",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 573048
+  },
+  {
+   "output": "validation calibrated chances",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 527544
+  },
+  {
+   "output": "fleet list, ticket vector h3",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "fleet list, ticket vector h1",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "fleet list, ticket vector c025",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "fleet list, ticket vector c1",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "fleet list, ticket vector c5",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "per-issue list, ticket vector c025",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "per-issue list, ticket vector c1",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "per-issue list, ticket vector c5",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 1798
+  },
+  {
+   "output": "per-issue list, h3 and h1 (same as the fleet naming)",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 3596
+  },
+  {
+   "output": "ranker scores fixtype (learned ranker with PageRank, validation queries)",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 67281
+  },
+  {
+   "output": "ranker scores team (learned ranker with PageRank, validation queries)",
+   "max_abs_difference": 0.0,
+   "same_missing_pattern": true,
+   "values": 336405
+  }
+ ],
+ "main_list_tickets": {
+  "h3": 1158.0,
+  "h1": 786.0,
+  "c025": 118.0,
+  "c1": 264.0,
+  "c5": 462.0
+ },
+ "seconds": 314.3223888874054
+}

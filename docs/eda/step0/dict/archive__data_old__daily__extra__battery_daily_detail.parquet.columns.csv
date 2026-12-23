@@ -1,0 +1,14 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,37013,exact,,,2,15,52,True,False,,hidden_id,"<id: 37,013 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-05 ; 2026-09-08 ; 2026-10-17 ; 2026-09-13 ; 2026-09-11
+computer_name,VARCHAR,0.000000,0.000000,0.000000,39424,exact,,,2,15,52,True,False,,hidden_id,"<id: 39,424 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-05 ; 2026-09-08 ; 2026-10-17 ; 2026-09-13 ; 2026-09-11
+battery_model,VARCHAR,0.224338,0.000112,0.224451,645,exact,,,0,13,326,False,True,,length_only,<text/list: length min 0 / median 13 / max 326>
+battery_cycle_count,VARCHAR,0.000271,0.439762,0.440033,1700,exact,,,0,1,12,False,False,,sample,0 ; 144 ;  ; 44 ; 2
+capacity_remaining,VARCHAR,0.224338,0.347738,0.572076,114,exact,,,0,3,12,False,False,,hidden_hicard,<string: 114 distinct>
+designed_capacity_mwh,VARCHAR,0.000271,0.439763,0.440033,16518,exact,,,0,5,12,False,False,,sample,78010 ; 99730 ;  ; 60436 ; 68009
+current_full_charge_capacity_mwh,VARCHAR,0.000271,0.439762,0.440033,75040,exact,,,0,5,12,False,False,,sample,46900 ; 93546 ;  ; 60736 ; 66353
+battery_condition,VARCHAR,0.224200,0.000000,0.224200,9,exact,,,3,23,81,False,False,,top_values,"Not Available in Tanium (1,328,266) ; Normal (373,258) ; Service Recommended (3,865) ; N/A (190) ; TSE-Error: Sensor evaluation timed out (6)"
+n_raw,BIGINT,0.000000,0.000000,0.000000,21,exact,1,26,,,,False,False,,sample,1 ; 2 ; 5 ; 3 ; 4
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (991,859) ; backfill_extra (492,709) ; oct_extend (399,308) ; new_pcs (144,165) ; option_a+sep_incident_pull (113,157)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,37013,exact,,,15,15,15,True,False,,hidden_id,"<id: 37,013 distinct>"

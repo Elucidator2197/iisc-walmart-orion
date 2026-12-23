@@ -1,0 +1,15 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,379040,exact,,,1,15,52,True,False,,hidden_id,"<id: 379,040 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,379040,exact,,,1,15,52,True,False,,hidden_id,"<id: 379,040 distinct>"
+day,DATE,0.000000,0.000000,0.000000,73,exact,2026-08-12,2026-10-23,,,,False,False,date,sample,2026-10-14 00:00:00 ; 2026-10-15 00:00:00 ; 2026-09-17 00:00:00 ; 2026-08-26 00:00:00 ; 2026-10-22 00:00:00
+computer_id,VARCHAR,0.000001,0.000000,0.000001,413315,exact,,,9,10,10,True,False,,hidden_id,"<id: 413,315 distinct>"
+latency_rows,BIGINT,0.000000,0.000000,0.000000,359,exact,1,1313,,,,False,False,,sample,4 ; 16 ; 6 ; 32 ; 8
+disks,BIGINT,0.000000,0.000000,0.000000,54,exact,0,53,,,,False,False,,sample,1 ; 2 ; 8 ; 7 ; 3
+lat_read_latency_avg_max,DOUBLE,0.040471,0.000000,0.040471,557,exact,0,8.26e+07,,,,False,False,,sample,0 ; 10 ; 20 ; 60 ; 420
+lat_read_latency_avg_mean,DOUBLE,0.040471,0.000000,0.040471,1294,exact,0,8.26e+07,,,,False,False,,sample,0 ; 10 ; 5 ; 20 ; 2.5
+lat_read_latency_max_max,DOUBLE,0.040433,0.000000,0.040433,673,exact,0,2.622e+08,,,,False,False,,sample,0 ; 10 ; 30 ; 20 ; 190
+lat_read_latency_max_mean,DOUBLE,0.040433,0.000000,0.040433,2736,exact,0,2.622e+08,,,,False,False,,sample,0 ; 10 ; 5 ; 30 ; 1.429
+lat_write_latency_max_max,DOUBLE,0.040419,0.000000,0.040419,740,exact,0,3.023e+06,,,,False,False,,sample,0 ; 10 ; 60 ; 50 ; 40
+lat_write_latency_max_mean,DOUBLE,0.040419,0.000000,0.040419,5116,exact,0,3.023e+06,,,,False,False,,sample,0 ; 7.5 ; 30 ; 5 ; 50
+lat_write_latency_avg_max,DOUBLE,0.040463,0.000000,0.040463,172,exact,0,315830,,,,False,False,,sample,0 ; 10 ; 30 ; 20 ; 120
+lat_write_latency_avg_mean,DOUBLE,0.040463,0.000000,0.040463,2040,exact,0,315830,,,,False,False,,sample,0 ; 6.25 ; 15 ; 5 ; 10

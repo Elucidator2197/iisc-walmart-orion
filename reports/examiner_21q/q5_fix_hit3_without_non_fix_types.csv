@@ -1,0 +1,71 @@
+target,set,variant,method,tickets,hits,hit3_pct,lo,hi
+"fix type, ranker and baselines",all tickets with a known fix type,tickets removed,B1 issue popularity,970,354,36.49484536082474,33.194875717163086,39.866459369659424
+"fix type, ranker and baselines",all tickets with a known fix type,tickets and types removed from the choices,B1 issue popularity,970,354,36.49484536082474,33.194875717163086,39.866459369659424
+"fix type, ranker and baselines",all tickets with a known fix type,tickets removed,B2 issue + hardware model,970,488,50.30927835051546,46.85957431793213,53.705865144729614
+"fix type, ranker and baselines",all tickets with a known fix type,tickets and types removed from the choices,B2 issue + hardware model,970,488,50.30927835051546,46.85957431793213,53.705865144729614
+"fix type, ranker and baselines",all tickets with a known fix type,tickets removed,B3 the PC's own last fix,970,492,50.72164948453608,47.49698340892792,54.35526967048645
+"fix type, ranker and baselines",all tickets with a known fix type,tickets and types removed from the choices,B3 the PC's own last fix,970,492,50.72164948453608,47.49698340892792,54.35526967048645
+"fix type, ranker and baselines",all tickets with a known fix type,tickets removed,"ranker, final graph (GraphH)",970,534,55.05154639175258,51.62567496299744,58.481210470199585
+"fix type, ranker and baselines",all tickets with a known fix type,tickets and types removed from the choices,"ranker, final graph (GraphH)",970,534,55.05154639175258,51.62567496299744,58.481210470199585
+"fix type, ranker and baselines",all tickets with a known fix type,tickets removed,"ranker, old graph (GraphC)",970,524,54.02061855670103,50.62650442123413,57.53769874572754
+"fix type, ranker and baselines",all tickets with a known fix type,tickets and types removed from the choices,"ranker, old graph (GraphC)",970,524,54.02061855670103,50.62650442123413,57.53769874572754
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets removed,B1 issue popularity,861,270,31.3588850174216,28.29735279083252,35.03754138946533
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,B1 issue popularity,861,274,31.823461091753774,28.61916422843933,35.495781898498535
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets removed,B2 issue + hardware model,861,393,45.64459930313589,42.07455515861511,49.30823743343353
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,B2 issue + hardware model,861,398,46.2253193960511,42.56250262260437,49.83057081699371
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets removed,B3 the PC's own last fix,861,401,46.573751451800234,42.95789897441864,50.53839683532715
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,B3 the PC's own last fix,861,406,47.15447154471545,43.64593029022217,50.93860626220703
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets removed,"ranker, final graph (GraphH)",861,432,50.174216027874564,46.68206870555878,53.846776485443115
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,"ranker, final graph (GraphH)",861,436,50.63879210220673,47.11311459541321,54.35374975204468
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets removed,"ranker, old graph (GraphC)",861,424,49.24506387921022,45.85179090499878,53.00946831703186
+"fix type, ranker and baselines","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,"ranker, old graph (GraphC)",861,431,50.05807200929152,46.44486904144287,53.75683903694153
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,B1 issue popularity,804,344,42.78606965174129,39.09845948219299,46.38051688671112
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,B1 issue popularity,804,358,44.527363184079604,40.804752707481384,48.18607270717621
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,B2 issue + hardware model,804,441,54.850746268656714,50.92850923538208,58.71046781539917
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,B2 issue + hardware model,804,474,58.95522388059702,55.189454555511475,62.45115399360657
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,B3 the PC's own last fix,804,445,55.348258706467654,51.620084047317505,59.2072069644928
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,B3 the PC's own last fix,804,479,59.5771144278607,55.784982442855835,63.030028343200684
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,"ranker, final graph (GraphH)",804,488,60.69651741293532,56.8318247795105,64.46785926818848
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,"ranker, final graph (GraphH)",804,529,65.79601990049751,62.1751070022583,69.44476962089539
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,"ranker, old graph (GraphC)",804,485,60.32338308457711,56.670695543289185,64.06784057617188
+"fix type, ranker and baselines","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,"ranker, old graph (GraphC)",804,530,65.92039800995025,62.4565064907074,69.17543411254883
+"fix type, ranker and baselines",without both,tickets removed,B1 issue popularity,695,260,37.410071942446045,33.66956412792206,41.36971831321716
+"fix type, ranker and baselines",without both,tickets and types removed from the choices,B1 issue popularity,695,277,39.856115107913666,36.027514934539795,43.72408390045166
+"fix type, ranker and baselines",without both,tickets removed,B2 issue + hardware model,695,346,49.7841726618705,45.78819274902344,54.062193632125854
+"fix type, ranker and baselines",without both,tickets and types removed from the choices,B2 issue + hardware model,695,382,54.96402877697841,50.81070065498352,58.96068215370178
+"fix type, ranker and baselines",without both,tickets removed,B3 the PC's own last fix,695,354,50.935251798561154,46.99069261550903,55.3371787071228
+"fix type, ranker and baselines",without both,tickets and types removed from the choices,B3 the PC's own last fix,695,392,56.402877697841724,52.24471688270569,60.41719913482666
+"fix type, ranker and baselines",without both,tickets removed,"ranker, final graph (GraphH)",695,386,55.539568345323744,51.51016712188721,59.65583324432373
+"fix type, ranker and baselines",without both,tickets and types removed from the choices,"ranker, final graph (GraphH)",695,429,61.726618705035975,57.75837302207947,65.5903160572052
+"fix type, ranker and baselines",without both,tickets removed,"ranker, old graph (GraphC)",695,385,55.39568345323741,51.40308141708374,59.52214598655701
+"fix type, ranker and baselines",without both,tickets and types removed from the choices,"ranker, old graph (GraphC)",695,432,62.15827338129496,58.357590436935425,65.84677696228027
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets removed,B1 issue popularity,695,260,37.410071942446045,33.66956412792206,41.36971831321716
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,B1 issue popularity,695,277,39.856115107913666,36.027514934539795,43.72408390045166
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets removed,B2 issue + hardware model,695,346,49.7841726618705,45.78819274902344,54.062193632125854
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,B2 issue + hardware model,695,382,54.96402877697841,50.81070065498352,58.96068215370178
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets removed,B3 the PC's own last fix,695,354,50.935251798561154,46.99069261550903,55.3371787071228
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,B3 the PC's own last fix,695,392,56.402877697841724,52.24471688270569,60.41719913482666
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets removed,"ranker, final graph (GraphH)",695,386,55.539568345323744,51.51016712188721,59.65583324432373
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,"ranker, final graph (GraphH)",695,429,61.726618705035975,57.75837302207947,65.5903160572052
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets removed,"ranker, old graph (GraphC)",695,385,55.39568345323741,51.40308141708374,59.52214598655701
+"fix type, ranker and baselines","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,"ranker, old graph (GraphC)",695,432,62.15827338129496,58.357590436935425,65.84677696228027
+"fix type, triage",all tickets with a known fix type,tickets removed,triage stack_lgbm (opening text),970,795,81.95876288659794,79.4734537601471,84.4592034816742
+"fix type, triage",all tickets with a known fix type,tickets and types removed from the choices,triage stack_lgbm (opening text),970,795,81.95876288659794,79.4734537601471,84.4592034816742
+"fix type, triage","without Spanish-note types (FT02, FT33, FT39)",tickets removed,triage stack_lgbm (opening text),861,687,79.79094076655052,77.14924812316895,82.55082368850708
+"fix type, triage","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,triage stack_lgbm (opening text),861,687,79.79094076655052,77.14924812316895,82.55082368850708
+"fix type, triage","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,triage stack_lgbm (opening text),804,668,83.08457711442786,80.41584491729736,85.91563105583191
+"fix type, triage","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,triage stack_lgbm (opening text),804,711,88.43283582089553,86.14886999130249,90.5901849269867
+"fix type, triage",without both,tickets removed,triage stack_lgbm (opening text),695,560,80.57553956834532,77.63523459434509,83.62676501274109
+"fix type, triage",without both,tickets and types removed from the choices,triage stack_lgbm (opening text),695,603,86.76258992805755,84.15161967277527,89.24626111984253
+"fix type, triage","without both, and without the generic dropped types (true label -1)",tickets removed,triage stack_lgbm (opening text),695,560,80.57553956834532,77.63523459434509,83.62676501274109
+"fix type, triage","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,triage stack_lgbm (opening text),695,603,86.76258992805755,84.15161967277527,89.24626111984253
+"fix type, triage, all 8-issue tickets with a fix type (wider set)",all tickets with a known fix type,tickets removed,triage stack_lgbm (opening text),1239,1008,81.35593220338984,79.2449951171875,83.497554063797
+"fix type, triage, all 8-issue tickets with a fix type (wider set)",all tickets with a known fix type,tickets and types removed from the choices,triage stack_lgbm (opening text),1239,1008,81.35593220338984,79.2449951171875,83.497554063797
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without Spanish-note types (FT02, FT33, FT39)",tickets removed,triage stack_lgbm (opening text),1094,864,78.97623400365632,76.64369940757751,81.38256072998047
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without Spanish-note types (FT02, FT33, FT39)",tickets and types removed from the choices,triage stack_lgbm (opening text),1094,864,78.97623400365632,76.64369940757751,81.38256072998047
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without non-fix types (duplicates, passwords, licences, printers)",tickets removed,triage stack_lgbm (opening text),1011,835,82.59149357072205,80.1637053489685,84.87586975097656
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without non-fix types (duplicates, passwords, licences, printers)",tickets and types removed from the choices,triage stack_lgbm (opening text),1011,884,87.4381800197824,85.50876975059509,89.39867615699768
+"fix type, triage, all 8-issue tickets with a fix type (wider set)",without both,tickets removed,triage stack_lgbm (opening text),866,691,79.79214780600462,77.00474858283997,82.40745663642883
+"fix type, triage, all 8-issue tickets with a fix type (wider set)",without both,tickets and types removed from the choices,triage stack_lgbm (opening text),866,741,85.56581986143186,83.35327506065369,87.74886131286621
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without both, and without the generic dropped types (true label -1)",tickets removed,triage stack_lgbm (opening text),866,691,79.79214780600462,77.00474858283997,82.40745663642883
+"fix type, triage, all 8-issue tickets with a fix type (wider set)","without both, and without the generic dropped types (true label -1)",tickets and types removed from the choices,triage stack_lgbm (opening text),866,741,85.56581986143186,83.35327506065369,87.74886131286621

@@ -1,0 +1,28 @@
+item,measure,value,share_of_crash_real,of,in_top5_of_6a,note_only
+6a,"training tickets, first issue Crash",756,,,,
+6a,... with a real fix type,475,,,,
+6a,... real types used (of 32),26,,,,
+6a,... with a note-only type,81,,,,
+6a,... with a generic type (not offered by the ranker),163,,,,
+6a,... with no assigned type,37,,,,
+6a,real type #1: FT08,58,0.12210526315789473,,,
+6a,real type #2: FT04,58,0.12210526315789473,,,
+6a,real type #3: FT03,46,0.0968421052631579,,,
+6a,real type #4: FT11,39,0.08210526315789474,,,
+6a,real type #5: FT22,36,0.07578947368421053,,,
+6a,real type #6: FT05,26,0.05473684210526316,,,
+6a,real type #7: FT19,24,0.05052631578947368,,,
+6a,real type #8: FT18,24,0.05052631578947368,,,
+6a,top 5 together,237,0.49894736842105264,,,
+6a,context: tickets with the Crash flag (any position) and a real type (24-L: 669),669,,,,
+6b,ranker first choice #1: FT08,19,,75.0,True,False
+6b,ranker first choice #2: FT12,13,,75.0,False,True
+6b,ranker first choice #3: FT11,11,,75.0,True,False
+6b,ranker first choice #4: FT37,9,,75.0,False,False
+6b,ranker first choice #5: FT06,6,,75.0,False,True
+6b,ranker first choice #6: FT04,4,,75.0,True,False
+6b,first-choice types used (of 41),12,,75.0,,
+6b,top-3 first-choice types that are among the 6a five,2,,3.0,,
+6b,tickets whose first choice is one of the 6a five,36,,75.0,,
+6b,tickets whose first choice is a note-only type,19,,75.0,,
+6b,tickets with at least one of the 6a five in the ranker's top 3,64,,75.0,,

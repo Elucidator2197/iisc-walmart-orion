@@ -1,0 +1,5 @@
+guess (always the same three issues),issues,right_outside_Slow,of,pct,right_all_tickets,of_all,pct_all
+3 most common by tickets carrying the issue in training,"Slow, Driver, Wi-Fi",279,713,39.130434782608695,912,1346,67.75631500742942
+3 most common by first issue in training,"Slow, Driver, Disk",388,713,54.4179523141655,1021,1346,75.85438335809806
+3 most common by tickets carrying the issue in validation (hindsight),"Slow, Driver, Disk",388,713,54.4179523141655,1021,1346,75.85438335809806
+3 most common by first issue in validation (hindsight),"Slow, Driver, Disk",388,713,54.4179523141655,1021,1346,75.85438335809806

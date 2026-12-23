@@ -1,0 +1,16 @@
+arm,algo,scaling,setting,raw_top3_named,raw_top1_named,scorable_tickets,mean_roc_auc_over_issues,auc_rank,screened,cal_top3_named,cal_top1_named,is_best
+A1,logistic_regression,raw,C=0.01,949,463,1359,0.820531841660758,2,True,1122.0,682.0,True
+A1,random_forest,raw,"max_depth=8, min_samples_leaf=20, n_estimators=200",1004,532,1359,0.8248676070109172,3,True,1125.0,732.0,True
+A1,xgboost,raw,"learning_rate=0.03, max_depth=3, n_estimators=200",993,560,1359,0.8180701524934046,1,True,1119.0,746.0,True
+A2,logistic_regression,raw,C=0.01,466,258,1359,0.5713269118532589,1,True,983.0,704.0,True
+A2,random_forest,raw,"max_depth=8, min_samples_leaf=20, n_estimators=200",483,284,1359,0.5816736497857212,2,True,989.0,715.0,True
+A2,xgboost,raw,"learning_rate=0.03, max_depth=3, n_estimators=200",476,276,1359,0.5746874300328523,1,True,989.0,714.0,True
+A3,logistic_regression,raw,C=0.01,1107,537,1359,0.813835517409718,1,True,1124.0,680.0,True
+A3,random_forest,week,"max_depth=8, min_samples_leaf=20, n_estimators=500",1145,772,1359,0.8616331557261938,1,True,1147.0,772.0,True
+A3,xgboost,week,"learning_rate=0.03, max_depth=3, n_estimators=200",1120,682,1359,0.864580951934381,1,True,1156.0,784.0,True
+A3_noNEW,logistic_regression,week,C=0.01,1062,535,1359,0.8185364867311347,2,True,1141.0,697.0,True
+A3_noNEW,random_forest,week,"max_depth=8, min_samples_leaf=20, n_estimators=200",1130,716,1359,0.8358860178555989,1,True,1149.0,773.0,True
+A3_noNEW,xgboost,week,"learning_rate=0.03, max_depth=3, n_estimators=200",1112,608,1359,0.8427223982238637,2,True,1146.0,758.0,True
+A4,logistic_regression,week,C=0.01,1122,603,1359,0.8023162509019655,2,True,1132.0,725.0,True
+A4,random_forest,week,"max_depth=8, min_samples_leaf=5, n_estimators=500",1134,766,1359,0.8587065467066696,3,True,1154.0,766.0,True
+A4,xgboost,raw,"learning_rate=0.03, max_depth=3, n_estimators=200",1112,670,1359,0.864109383584704,2,True,1160.0,774.0,True

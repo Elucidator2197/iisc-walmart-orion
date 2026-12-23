@@ -1,0 +1,24 @@
+item,what,value,of,note
+713,"validation scorable tickets whose first issue is not Slow (1,346 - 633)",713,1346.0,val_tickets / Period first issue
+713,scorable tickets with a known fix type that is not a note-only type (real fixes),713,1346.0,"reports/k_24k/_work/frame_labels.parquet, item0_subset_sizes.csv says 713"
+713,tickets in both sets,276,713.0,if the sets were the same this would be 713
+713,non-Slow tickets without a real fix,437,,
+713,real-fix tickets that are Slow-first,437,,
+397,"model list at 1% without the tower model's PCs, list refilled: predicted",210,1175.0,recomputed from the saved weekly scores
+397,"model list at 5% without the tower model's PCs, list refilled: predicted",397,1175.0,recomputed from the saved weekly scores
+397,saved 21-Q3 file q5_tower_with_without.csv rows with 397,1,,reports/examiner_21q3/q5_tower_with_without.csv
+397,saved 24-F file item1_modelA_vs_rule90.csv rows with 397,1,,reports/f_24f/item1_modelA_vs_rule90.csv
+522,"A3r (readings + profile, no ticket history, saved weekly scores) predicted at 5%",522,1346.0,models/k_24k/scores/A3r_saved
+522,per-issue-share list (A4 scores) predicted at 5%,522,1346.0,reports/improve_v1/l3_allocation_by_issue.csv shares
+522,tickets in both sets,412,522.0,
+522,only in A3r,110,,
+522,only in the share list,110,,
+1116,profile + history (24-K saved weekly scores) named right in top 3,1116,1346.0,models/k_24k/scores/sig_profile_history
+1116,"A4 refit on weeks 1-6, isotonic on weeks 7-10 (21-Q saved scores) named right in top 3",1116,1346.0,results/examiner_21q/scores
+1116,"21-Q history + profile (same file, other model) named right",1116,1346.0,
+1116,named right by the weeks-1-6 refit and by profile + history (24-K),1032,1116.0,
+1116,only the weeks-1-6 refit,84,,
+1116,only profile + history (24-K),84,,
+1116,"21-Q profile + history vs 24-K profile + history: tickets that differ (same model, two scripts)",0,1346.0,
+524,"ranker without the graph, right fix in top 3 (24-K, scorable tickets, known fix)",524,1000.0,reports/k_24k/item7_given_issue_all_methods.csv
+524,"earlier-graph (GraphC) ranker, right fix in top 3 (Table 4.5 set)",524,970.0,reports/kg_final/table_4_5_given_true_issue.csv

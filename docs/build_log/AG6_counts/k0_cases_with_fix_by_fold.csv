@@ -1,0 +1,5 @@
+fold,train_case_rows,train_case_tickets,train_known_fix_rows,train_known_fix_tickets,train_share_known_fix_tickets,valid_case_rows,valid_case_tickets,valid_known_fix_rows,valid_known_fix_tickets,valid_share_known_fix_tickets,train_classes,train_classes_kept,valid_known_fix_tickets_in_kept_classes
+2026-W36,8721,4513,3377,1756,0.38909816086860183,155,155,43,43,0.27741935483870966,11,10,43
+2026-W37,9214,4669,3513,1799,0.3853073463268366,159,159,33,33,0.20754716981132076,11,10,33
+2026-W38,9373,4828,3546,1832,0.37945318972659486,142,142,37,37,0.2605633802816901,11,10,37
+2026-W39,9515,4970,3583,1869,0.376056338028169,121,121,38,38,0.3140495867768595,11,10,38

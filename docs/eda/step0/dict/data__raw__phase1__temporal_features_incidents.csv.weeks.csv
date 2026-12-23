@@ -1,0 +1,4 @@
+date_col,is_primary,iso_week,rows,days_present,distinct_pc,distinct_ticket
+opened_at,True,2026-W35,630,5,630,
+opened_at,True,2026-W36,1182,7,1182,
+opened_at,True,2026-W37,899,7,899,

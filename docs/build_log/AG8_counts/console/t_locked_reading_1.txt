@@ -1,0 +1,124 @@
+..F
+=================================== FAILURES ===================================
+___ test_a_window_that_reaches_into_a_later_week_sums_the_days_of_both_files ___
+
+self = Index(['evid_41', 'evid_507', 'evid_7026', 'evid_none', 'all_critical',
+       'all_error', 'all_warning'],
+      dtype='object')
+key = 'all_information'
+
+    def get_loc(self, key):
+        """
+        Get integer location, slice or boolean mask for requested label.
+    
+        Parameters
+        ----------
+        key : label
+    
+        Returns
+        -------
+        int if unique index, slice if monotonic index, else mask
+    
+        Examples
+        --------
+        >>> unique_index = pd.Index(list('abc'))
+        >>> unique_index.get_loc('b')
+        1
+    
+        >>> monotonic_index = pd.Index(list('abbc'))
+        >>> monotonic_index.get_loc('b')
+        slice(1, 3, None)
+    
+        >>> non_monotonic_index = pd.Index(list('abcb'))
+        >>> non_monotonic_index.get_loc('b')
+        array([False,  True, False,  True])
+        """
+        casted_key = self._maybe_cast_indexer(key)
+        try:
+>           return self._engine.get_loc(casted_key)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py:3812: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pandas/_libs/index.pyx:167: in pandas._libs.index.IndexEngine.get_loc
+    ???
+pandas/_libs/index.pyx:196: in pandas._libs.index.IndexEngine.get_loc
+    ???
+pandas/_libs/hashtable_class_helper.pxi:7088: in pandas._libs.hashtable.PyObjectHashTable.get_item
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+>   ???
+E   KeyError: 'all_information'
+
+pandas/_libs/hashtable_class_helper.pxi:7096: KeyError
+
+The above exception was the direct cause of the following exception:
+
+root = PosixPath('/private/var/folders/vh/z0s9tdk171g3nm3jxs30_v700000gp/T/pytest-of-<user>/pytest-127/test_a_window_that_reaches_int0/root')
+info = {'keys': ['pc_88ad5beeef3b', 'pc_52caa633a757', 'pc_8a102d88f163', 'pc_ee28030c21de', 'pc_075818e7f4ad', 'pc_0698325d8...2058d4a831b', 'pc_02a8283670db', 'pc_031af9afd13c', 'pc_05c66c7424d3', 'pc_0698325d88f5', 'pc_070ab339e66c', ...}, ...}
+
+    def test_a_window_that_reaches_into_a_later_week_sums_the_days_of_both_files(root, info):
+        """Window end 2026-10-01: days 09-25 to 10-01. Default: only the 09-25..09-27 days of the old file; with W40 listed the days 09-28..10-01 add to it."""
+        table = rows_for(info, "2026-10-01")
+        default, _ = CT.count_matrix(table, cfg_for())
+        full, _ = CT.count_matrix(table, cfg_for(last_week="2026-W40"))
+>       both = (full["all_information"] - default["all_information"]).dropna()
+                ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/unit/test_locked_reading.py:54: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.13/site-packages/pandas/core/frame.py:4107: in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = Index(['evid_41', 'evid_507', 'evid_7026', 'evid_none', 'all_critical',
+       'all_error', 'all_warning'],
+      dtype='object')
+key = 'all_information'
+
+    def get_loc(self, key):
+        """
+        Get integer location, slice or boolean mask for requested label.
+    
+        Parameters
+        ----------
+        key : label
+    
+        Returns
+        -------
+        int if unique index, slice if monotonic index, else mask
+    
+        Examples
+        --------
+        >>> unique_index = pd.Index(list('abc'))
+        >>> unique_index.get_loc('b')
+        1
+    
+        >>> monotonic_index = pd.Index(list('abbc'))
+        >>> monotonic_index.get_loc('b')
+        slice(1, 3, None)
+    
+        >>> non_monotonic_index = pd.Index(list('abcb'))
+        >>> non_monotonic_index.get_loc('b')
+        array([False,  True, False,  True])
+        """
+        casted_key = self._maybe_cast_indexer(key)
+        try:
+            return self._engine.get_loc(casted_key)
+        except KeyError as err:
+            if isinstance(casted_key, slice) or (
+                isinstance(casted_key, abc.Iterable)
+                and any(isinstance(x, slice) for x in casted_key)
+            ):
+                raise InvalidIndexError(key)
+>           raise KeyError(key) from err
+E           KeyError: 'all_information'
+
+.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py:3819: KeyError
+=========================== short test summary info ============================
+FAILED tests/unit/test_locked_reading.py::test_a_window_that_reaches_into_a_later_week_sums_the_days_of_both_files
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 5.34s
+exit 1

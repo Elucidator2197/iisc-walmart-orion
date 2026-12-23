@@ -1,0 +1,5 @@
+list_pct,predicted,known_41_extended_world,known_41_stored_labels_23R,known_extended_not_in_stored,of_those_resolved_on_or_after_7_Sep,in_stored_but_not_extended,same_type_where_both
+0.1,71,70,62,8,2,0,
+0.25,145,142,118,24,2,0,
+1.0,341,320,264,56,5,0,
+5.0,561,477,390,87,14,0,

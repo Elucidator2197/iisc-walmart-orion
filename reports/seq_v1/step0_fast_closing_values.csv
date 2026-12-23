@@ -1,0 +1,7 @@
+field,values_with_30_or_more_tickets,values_where_half_or_more_close_within_15_minutes,tickets_in_those_values,share_of_the_other_tickets,largest_such_value_tickets,largest_such_value_share_closed_within_15_minutes
+assignment_group,23,7,853,0.20519605484724562,315,0.5782747603833865
+contact_type,4,0,0,0.0,0,
+u_opened_from,1,0,0,0.0,0,
+category,6,0,0,0.0,0,
+close_code,6,0,0,0.0,0,
+resolution,11,0,0,0.0,0,

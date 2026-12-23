@@ -1,0 +1,7 @@
+measure,value
+window tickets,1787
+follow-ups (any issue shared),134
+NEW,1653
+follow-ups through an open ticket only (no ticket of the issue in the previous 14 days),3
+"of those, only through a ticket that was never resolved (state still open)",1
+never-resolved tickets of P treated as still open (state Assigned/Pending/WIP),173

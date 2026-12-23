@@ -1,0 +1,12 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,29416,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,416 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-20 ; 2026-08-05 ; 2026-09-01 ; 2026-09-28 ; 2026-10-11
+computer_name,VARCHAR,0.000000,0.000000,0.000000,29417,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,417 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-20 ; 2026-08-05 ; 2026-09-01 ; 2026-09-28 ; 2026-10-11
+interface_alias,VARCHAR,0.000163,0.000000,0.000163,105,exact,,,3,8,266,False,False,,hidden_hicard,<string: 105 distinct>
+dhcp_lease_expiration_ts,VARCHAR,0.210657,0.000944,0.211601,938766,exact,,,0,29,29,True,False,,hidden_id,"<id: 938,766 distinct>"
+n_raw,BIGINT,0.000000,0.000000,0.000000,5,exact,1,5,,,,False,False,,sample,1 ; 2
+ip_address,VARCHAR,0.745375,0.000470,0.745845,32921,exact,,,0,12,39,True,False,,hidden_id,"<id: 32,921 distinct>"
+dhcp_server,VARCHAR,0.745353,0.000012,0.745365,9276,exact,,,0,13,106,True,False,,hidden_id,"<id: 9,276 distinct>"
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (891,422) ; backfill_extra (398,959) ; oct_extend (350,537) ; new_pcs (111,149) ; option_a+sep_incident_pull (83,653)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,29416,exact,,,15,15,15,True,False,,hidden_id,"<id: 29,416 distinct>"

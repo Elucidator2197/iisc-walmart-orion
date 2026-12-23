@@ -1,0 +1,11 @@
+docs/build_log/AG1_moves.csv
+docs/build_log/AG1_env.md
+docs/build_log/AG8_counts/console/ls_reference.txt
+docs/build_log/AG8_counts/console/pytest_engine_2.txt
+docs/build_log/AG8_counts/console/t_freeze_mod_2.txt
+docs/build_log/AG8_counts/console/archive_old_root.txt
+docs/build_log/AG8_counts/console/ls_real2.txt
+docs/build_log/AG8_counts/console/t_locked_reading_1.txt
+docs/build_log/AG8_counts/console/scratch_fit_1.txt
+docs/build_log/AG8_counts/console/t_g6gate_2.txt
+docs/build_log/AG8_counts/console/pytest_d5_a.txt

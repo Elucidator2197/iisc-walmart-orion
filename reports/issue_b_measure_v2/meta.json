@@ -1,0 +1,38 @@
+{
+ "best_settings": {
+  "random_forest": "max_depth=8, min_samples_leaf=5, n_estimators=500 | core_events | week",
+  "xgboost": "learning_rate=0.03, max_depth=3, n_estimators=500 | core_events | week",
+  "logistic_regression": "C=1 | core_events | week"
+ },
+ "training_rates": {
+  "Slow / unresponsive": 0.0011089325177009487,
+  "Freezing / hanging": 0.00018423301190489865,
+  "Crash / blue screen / restart": 0.0001966035738553475,
+  "Boot / power": 0.0001568410533003334,
+  "Disk space / storage": 0.00026243263566309307,
+  "Driver reinstall": 0.0006061575355719926,
+  "Wi-Fi": 0.00045638537481477293,
+  "Battery / charger": 4.02043263389587e-05
+ },
+ "train_order": [
+  "Slow / unresponsive",
+  "Driver reinstall",
+  "Wi-Fi",
+  "Disk space / storage",
+  "Freezing / hanging",
+  "Crash / blue screen / restart",
+  "Boot / power",
+  "Battery / charger"
+ ],
+ "tickets": 1787,
+ "tickets_with_row": 1345,
+ "hours_capped_all": 57784.09416666666,
+ "missing_hours_all": 119,
+ "sum_weights_by_saturday": {
+  "2026-08-08": 281040.99999999994,
+  "2026-08-15": 280994.99999999994,
+  "2026-08-22": 280777.99999999994,
+  "2026-08-29": 280278.00000000006,
+  "2026-09-05": 280685.99999999994
+ }
+}

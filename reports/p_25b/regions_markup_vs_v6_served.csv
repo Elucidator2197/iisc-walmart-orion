@@ -1,0 +1,7 @@
+opened_from,region,markup_identical_to_v6,v6_chars,site_chars,first_difference_at,v6_context,site_context
+served,4.7a,False,5801,5788,840," style=""padding:0 8px 8px""><h2>Alert list</h2><p class=""sub"" id=""listsub"">Top 1% list of validation week 15 (2,890 PCs), rows 1,971–1,980, ranked by the chance of a ticket in the n"," style=""padding:0 8px 8px""><h2>Alert list</h2><p class=""sub"">Top 1% list of validation week 15 (2,890 PCs), rows 1,971–1,980, ranked by the chance of a ticket in the next 7 days</p"
+served,4.7b,False,845,800,66,"on class=""card""><h2>Example alert message</h2><p class=""sub"" id=""msgsub"">Alert for PC 1,971 (example wording)</p><div class=""alertbox"" style=""margin-top:12px""><div style=""font-weig","on class=""card""><h2>Example alert message</h2><p class=""sub"">Alert for PC 1,971 (example wording)</p><div class=""alertbox"" style=""margin-top:12px""><div style=""font-weight:700;lette"
+served,4.8a,True,8771,8771,,,
+served,4.8b,True,3865,3865,,,
+served,4.9,True,5773,5773,,,
+served,4.10,True,6101,6101,,,

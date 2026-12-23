@@ -1,0 +1,5 @@
+list_pct,tickets_carrying_driver,tickets,first_issue_driver,predicted_carrying_driver,predicted_matched_issue_driver,predicted_all,driver_hours
+0.1,79,747,72,2,1,22,3865.8024999999993
+0.25,79,747,72,6,3,77,3865.8024999999993
+1.0,79,747,72,15,11,181,3865.8024999999993
+5.0,79,747,72,31,24,309,3865.8024999999993

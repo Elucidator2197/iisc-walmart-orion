@@ -1,0 +1,13 @@
+method,queries,shape,identical,largest_abs_difference
+B1,fixtype T,"(4543, 41)",True,0.0
+B1,fixtype V,"(1641, 41)",True,0.0
+B1,team T,"(4543, 205)",True,0.0
+B1,team V,"(1641, 205)",True,0.0
+B2,fixtype T,"(4543, 41)",True,0.0
+B2,fixtype V,"(1641, 41)",True,0.0
+B2,team T,"(4543, 205)",True,0.0
+B2,team V,"(1641, 205)",True,0.0
+B3,fixtype T,"(4543, 41)",True,0.0
+B3,fixtype V,"(1641, 41)",True,0.0
+B3,team T,"(4543, 205)",True,0.0
+B3,team V,"(1641, 205)",True,0.0

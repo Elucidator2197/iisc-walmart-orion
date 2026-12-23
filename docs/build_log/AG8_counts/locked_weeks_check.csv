@@ -1,0 +1,48 @@
+check,group,files_or_rows,min_date,max_date,in_locked_or_live,detail
+stored rows: fold,gap,18,,,0,2026-W36 2026-W39
+stored rows: fold,window,12,,,0,2026-W36 2026-W39
+stored rows: fold,metric_detectors,51,,,0,2026-W36 2026-W39
+stored rows: fold,log_detectors,30,,,0,2026-W36 2026-W39
+stored rows: fold,seq_detectors,12,,,0,2026-W36 2026-W39
+stored rows: fold,fusion,66,,,0,2026-W36 2026-W39
+stored rows: fold,predictor,137,,,0,2026-W36 2026-W37 2026-W38 2026-W39
+stored rows: fold,addons,10,,,0,2026-W36 2026-W39
+stored rows: fold,learning_curve,10,,,0,2026-W36 2026-W39
+stored rows: fold,a_plus_b,12,,,0,2026-W39
+stored rows: fold,calibration,32,,,0,2026-W39
+stored rows: fold,lists,72,,,0,2026-W39
+stored rows: fold,macs,15,,,0,2026-W36 2026-W39
+stored rows: fold,extras,5,,,0,2026-W36 2026-W39
+stored rows: fold,label_classifier,32,,,0,2026-W37
+stored rows: fold,fix_classifier,24,,,0,2026-W37
+stored rows: fold,issue_type,10,,,0,2026-W36 2026-W39
+stored rows: fold,vectordb,8,,,0,2026-W37
+stored rows: fold,retrieval,12,,,0,2026-W37
+stored rows: fold,duplicates,12,,,0,2026-W37
+stored rows: fold,kg,28,,,0,2026-W37
+stored rows: fold,variants,0,,,0,
+files: ref_day,gap: predictions,15,2026-08-31,2026-09-27,0,15735 dated values; boundary 2026-09-28
+files: ref_day,window: predictions,11,2026-08-31,2026-09-27,0,15531 dated values; boundary 2026-09-28
+files: ref_day,metric_detectors: predictions,51,2026-08-31,2026-09-27,0,48051 dated values; boundary 2026-09-28
+files: ref_day,log_detectors: predictions,30,2026-08-31,2026-09-27,0,39240 dated values; boundary 2026-09-28
+files: ref_day,seq_detectors: predictions,12,2026-08-31,2026-09-24,0,410 dated values; boundary 2026-09-28
+files: ref_day,fusion: predictions,41,2026-08-31,2026-09-27,0,2445 dated values; boundary 2026-09-28
+files: ref_day,predictor: predictions,137,2026-08-31,2026-09-27,0,135471 dated values; boundary 2026-09-28
+files: ref_day,addons: predictions,8,2026-09-21,2026-09-27,0,472 dated values; boundary 2026-09-28
+files: ref_day,learning_curve: predictions,10,2026-08-31,2026-09-27,0,642 dated values; boundary 2026-09-28
+files: ref_day,a_plus_b: predictions,12,2026-09-21,2026-09-27,0,708 dated values; boundary 2026-09-28
+files: ref_day,calibration: predictions,25,2026-09-21,2026-09-27,0,1475 dated values; boundary 2026-09-28
+files: ref_day,lists: predictions,72,2026-09-21,2026-09-27,0,4248 dated values; boundary 2026-09-28
+files: ref_day,macs: predictions,3,2026-09-01,2026-09-02,0,126 dated values; boundary 2026-09-28
+files: ref_day,extras: predictions,4,2026-09-21,2026-09-27,0,236 dated values; boundary 2026-09-28
+files: ref_day,label_classifier: predictions,32,2026-09-07,2026-09-13,0,2560 dated values; boundary 2026-09-28
+files: ref_day,fix_classifier: predictions,24,2026-09-07,2026-09-13,0,480 dated values; boundary 2026-09-28
+files: ref_day,issue_type: predictions,8,2026-09-24,2026-09-24,0,8 dated values; boundary 2026-09-28
+files: ref_day,retrieval: predictions,12,2026-09-07,2026-09-13,0,600 dated values; boundary 2026-09-28
+files: ref_day,duplicates: predictions,9,2026-09-07,2026-09-07,0,26835 dated values; boundary 2026-09-28
+files: ref_day,kg: predictions,28,2026-09-07,2026-09-13,0,560 dated values; boundary 2026-09-28
+files: opened_at,kg: other parquet files,2,2026-02-01,2026-09-06,0,4669 dated values; boundary 2026-09-28
+files: ref_day,detector score files,16,2026-01-31,2026-09-27,0,43916 dated values; boundary 2026-09-28
+files: fold in the file name,detector score files,16,,,0,2026-W36 2026-W39
+files: ref_day,"other feature files (log events, availability flags, add-on caches)",13,2026-01-31,2026-09-27,0,12118 dated values; boundary 2026-09-28
+files: ref_day,data/cases/g3_reproduction (gate G3 predictions),5,2026-08-31,2026-09-27,0,27996 dated values; boundary 2026-09-28

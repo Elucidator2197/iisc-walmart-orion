@@ -1,0 +1,11 @@
+list,measure,BASE tickets,I6 tickets,difference tickets [95% interval],BASE hours,I6 hours,difference hours [95% interval],median days of warning
+main list (per-issue budgets),top 3 named,1158.0,1164.0,"+6 [-7, +19]",88965,90897,"+1932 [-1071, +5293]",
+main list (per-issue budgets),top 1 named,786.0,789.0,"+3 [-18, +25]",49653,50684,"+1031 [-3487, +5460]",
+main list (per-issue budgets),caught at 0.25%,118.0,118.60312903225807,"+1 [-11, +13]",1628,1674,"+46 [-175, +316]",3.79 / 3.80
+main list (per-issue budgets),caught at 1%,264.0,268.0,"+4 [-10, +17]",6246,5183,"-1063 [-3385, +566]",3.81 / 3.81
+main list (per-issue budgets),caught at 5%,462.0,486.0,"+24 [+9, +41]",14009,16433,"+2425 [-106, +5549]",3.90 / 3.90
+fleet list (reference),top 3 named,1158.0,1164.0,"+6 [-7, +19]",88965,90897,"+1932 [-1071, +5293]",
+fleet list (reference),top 1 named,786.0,789.0,"+3 [-18, +25]",49653,50684,"+1031 [-3487, +5460]",
+fleet list (reference),caught at 0.25%,123.0,117.0,"-6 [-16, +4]",1397,1767,"+370 [-420, +1718]",3.79 / 3.77
+fleet list (reference),caught at 1%,240.0,263.0,"+23 [+9, +38]",4240,5425,"+1184 [-169, +3001]",3.80 / 3.84
+fleet list (reference),caught at 5%,423.0,447.0,"+24 [+6, +42]",13318,15187,"+1869 [-394, +4706]",3.93 / 3.96

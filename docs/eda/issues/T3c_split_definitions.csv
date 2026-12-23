@@ -1,0 +1,11 @@
+split,block,weeks,tickets_in_P
+A,train,W05-W31,87124
+A,val,W32-W36,18128
+A,test,W37-W41,17742
+B,train,W05-W26,68790
+B,val,W27-W33,25606
+B,test,W34-W41,28598
+C,train,W13-W31,65112
+C,val,W32-W36,18128
+C,test,W37-W41,17742
+live,live,W42-W43,6993

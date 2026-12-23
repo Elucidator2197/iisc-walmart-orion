@@ -1,0 +1,28 @@
+set,minutes_per_alert,best_budget_of_the_5,net_hours_there,best_budget_of_the_finer_grid,net_hours_there_grid
+random_forest | raw,15,1000,228.64638888889044,350,250.84277777777766
+random_forest | raw,30,50,6.856388888888887,25,69.35638888888889
+random_forest | raw,60,50,-118.14361111111111,25,6.856388888888887
+random_forest | per_training_rate,15,50,-62.5,25,-31.25
+random_forest | per_training_rate,30,50,-125.0,25,-62.5
+random_forest | per_training_rate,60,50,-250.0,25,-125.0
+xgboost | raw,15,250,267.8383333333332,150,375.98666666666657
+xgboost | raw,30,100,121.4969959461003,150,188.4866666666665
+xgboost | raw,60,50,-107.78277777777777,25,-22.64277777777778
+xgboost | per_training_rate,15,50,-62.5,25,-31.25
+xgboost | per_training_rate,30,50,-125.0,25,-62.5
+xgboost | per_training_rate,60,50,-250.0,25,-125.0
+logistic_regression | raw,15,50,-62.5,25,-31.25
+logistic_regression | raw,30,50,-125.0,25,-62.5
+logistic_regression | raw,60,50,-250.0,25,-125.0
+logistic_regression | per_training_rate,15,50,-62.5,25,-31.25
+logistic_regression | per_training_rate,30,50,-125.0,25,-62.5
+logistic_regression | per_training_rate,60,50,-250.0,25,-125.0
+"r1 own tickets of the previous 28 days, most recent first",15,500,608.588611111111,500,608.588611111111
+"r1 own tickets of the previous 28 days, most recent first",30,100,100.67499999999995,100,100.67499999999995
+"r1 own tickets of the previous 28 days, most recent first",60,100,-149.32500000000005,25,-125.0
+"r2 random PCs, most common training issue",15,50,-59.55592827028879,25,-29.777964135144394
+"r2 random PCs, most common training issue",30,50,-122.05592827028879,25,-61.027964135144394
+"r2 random PCs, most common training issue",60,50,-247.0559282702888,25,-123.5279641351444
+"r3 random PCs, random issue",15,50,-61.387373266274814,25,-30.693686633137407
+"r3 random PCs, random issue",30,50,-123.88737326627482,25,-61.94368663313741
+"r3 random PCs, random issue",60,50,-248.8873732662748,25,-124.4436866331374

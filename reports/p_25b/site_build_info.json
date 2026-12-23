@@ -1,0 +1,77 @@
+{
+ "weeks": {
+  "11": {
+   "example_rank": 229,
+   "example_stats": {
+    "alerts": 2898,
+    "fail_a_same_issue_ticket_14d": 246,
+    "pass_a": 2652,
+    "pass_c_ticket_followed": 40,
+    "pass_a_and_c": 35,
+    "above_pick_pass_a_and_c_but_no_clear_change": 2
+   },
+   "build_seconds": 134.1
+  },
+  "12": {
+   "example_rank": 245,
+   "example_stats": {
+    "alerts": 2896,
+    "fail_a_same_issue_ticket_14d": 191,
+    "pass_a": 2705,
+    "pass_c_ticket_followed": 46,
+    "pass_a_and_c": 39,
+    "above_pick_pass_a_and_c_but_no_clear_change": 5
+   },
+   "build_seconds": 136.1
+  },
+  "13": {
+   "example_rank": 213,
+   "example_stats": {
+    "alerts": 2890,
+    "fail_a_same_issue_ticket_14d": 181,
+    "pass_a": 2709,
+    "pass_c_ticket_followed": 56,
+    "pass_a_and_c": 45,
+    "above_pick_pass_a_and_c_but_no_clear_change": 4
+   },
+   "build_seconds": 143.6
+  },
+  "14": {
+   "example_rank": 328,
+   "example_stats": {
+    "alerts": 2886,
+    "fail_a_same_issue_ticket_14d": 178,
+    "pass_a": 2708,
+    "pass_c_ticket_followed": 52,
+    "pass_a_and_c": 43,
+    "above_pick_pass_a_and_c_but_no_clear_change": 13
+   },
+   "build_seconds": 132.1
+  },
+  "15": {
+   "example_rank": 249,
+   "example_stats": {
+    "alerts": 2890,
+    "fail_a_same_issue_ticket_14d": 170,
+    "pass_a": 2720,
+    "pass_c_ticket_followed": 48,
+    "pass_a_and_c": 42,
+    "above_pick_pass_a_and_c_but_no_clear_change": 2
+   },
+   "build_seconds": 122.7
+  },
+  "16": {
+   "example_rank": null,
+   "build_seconds": 0.1
+  },
+  "17": {
+   "example_rank": null,
+   "build_seconds": 0.1
+  },
+  "18": {
+   "example_rank": null,
+   "build_seconds": 0.1
+  }
+ },
+ "seconds": 670.7
+}

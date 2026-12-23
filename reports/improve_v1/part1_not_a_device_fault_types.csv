@@ -1,0 +1,12 @@
+kind,label,tickets
+resolution class,Access / account fix,66
+resolution class,User guidance / no fault,213
+fix type (access / license / browser requests),FT03,48
+fix type (chat / recovery confirmation (how-to)),FT12,35
+fix type (password / login steps),FT14,27
+fix type (caller closed (no fault)),FT17,31
+fix type (password / account lock),FT24,23
+fix type (recovery key / login),FT27,16
+fix type (customer follow-up (no fault)),FT47,4
+fix type (survey / opinion),FT49,3
+fix type (survey / feedback),FT50,0

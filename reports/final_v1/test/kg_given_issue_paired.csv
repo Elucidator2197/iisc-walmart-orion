@@ -1,0 +1,25 @@
+target,subset,a,b,measure,tickets,a_minus_b_points,lo_points,hi_points,a_minus_b_tickets
+right fix type,all tickets with a known label,LTRH,B3,hit_at_3,1197,1.0025062656641603,-0.9108822574288205,3.020683914604906,12
+right fix type,all tickets with a known label,LTRH,B3,hit_at_1,1197,-1.921470342522974,-4.4483335577052525,0.5061191314333315,-23
+right fix type,all tickets with a known label,LTRH,B1,hit_at_3,1197,15.037593984962406,10.925330544636665,19.748757934249905,180
+right fix type,all tickets with a known label,LTRH,B1,hit_at_1,1197,7.435254803675856,4.914585574323342,10.039901540054036,89
+right fix type,all tickets with a known label,LTRH,B2,hit_at_3,1197,0.0,-2.293862645585269,2.3850374429627883,0
+right fix type,all tickets with a known label,LTRH,B2,hit_at_1,1197,-1.0025062656641603,-2.9128926696107325,1.1386244578381115,-12
+right fix type,all tickets with a known label,LTRH,PRH,hit_at_3,1197,2.756892230576441,1.0653921660278585,4.538397510133178,33
+right fix type,all tickets with a known label,LTRH,PRH,hit_at_1,1197,1.5873015873015872,-1.277479503736487,4.326195606809119,19
+right fix type,real fixes only (9 note-only types out),LTRH,B3,hit_at_3,895,-0.33519553072625696,-2.621744199454217,1.9273104438388162,-3
+right fix type,real fixes only (9 note-only types out),LTRH,B3,hit_at_1,895,-3.4636871508379885,-6.184669489074389,-0.8976925903429247,-31
+right fix type,real fixes only (9 note-only types out),LTRH,B1,hit_at_3,895,12.625698324022347,7.28826195641799,18.181818181818183,113
+right fix type,real fixes only (9 note-only types out),LTRH,B1,hit_at_1,895,7.932960893854749,4.729858279945642,11.27423113501666,71
+right fix type,real fixes only (9 note-only types out),LTRH,B2,hit_at_3,895,-0.33519553072625696,-2.912675780399669,2.1616690969290966,-3
+right fix type,real fixes only (9 note-only types out),LTRH,B2,hit_at_1,895,-2.4581005586592175,-4.981358444568178,0.5145640432098764,-22
+right fix type,real fixes only (9 note-only types out),LTRH,PRH,hit_at_3,895,4.134078212290502,2.06407730078424,6.100248760783346,37
+right fix type,real fixes only (9 note-only types out),LTRH,PRH,hit_at_1,895,2.4581005586592175,-1.3262538935497807,5.743729958772332,22
+right team,all tickets with a known label,LTRH,B3,hit_at_3,1626,2.706027060270603,1.2974000560783834,4.1294998774997085,44
+right team,all tickets with a known label,LTRH,B3,hit_at_1,1626,2.337023370233702,0.8831029437778236,3.642336516366639,38
+right team,all tickets with a known label,LTRH,B1,hit_at_3,1626,30.25830258302583,27.597497777713752,32.95375598912359,492
+right team,all tickets with a known label,LTRH,B1,hit_at_1,1626,33.33333333333333,30.468842371150647,36.19213800405894,542
+right team,all tickets with a known label,LTRH,B2,hit_at_3,1626,4.059040590405904,2.3297867320076855,5.865368431501174,66
+right team,all tickets with a known label,LTRH,B2,hit_at_1,1626,4.797047970479705,2.82518258705017,6.999661182051116,78
+right team,all tickets with a known label,LTRH,PRH,hit_at_3,1626,0.5535055350553505,-0.8111066859494066,1.8085796642317136,9
+right team,all tickets with a known label,LTRH,PRH,hit_at_1,1626,2.952029520295203,1.3978027722505142,4.637089373374754,48

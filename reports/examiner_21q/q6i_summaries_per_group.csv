@@ -1,0 +1,8 @@
+group,inputs_kept,inputs_dropped,summaries_used,n_summaries_used
+CORE,117,0,"cusum, delta, first, last, max, mean, min, slope, std",9
+EVENTS,146,1,"last, max, mean",3
+HISTORY,49,0,"(none: static flag or count, no summary)",0
+NEW,361,175,"last, max, mean, ndays, trend",5
+PRESENCE,188,12,"(none: static flag or count, no summary)",0
+PROFILE,63,2,"(none: static flag or count, no summary)",0
+ALL,924,190,"cusum, delta, first, last, max, mean, min, ndays, slope, std, trend",11

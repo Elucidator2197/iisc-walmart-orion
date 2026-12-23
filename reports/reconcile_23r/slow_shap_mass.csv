@@ -1,0 +1,4 @@
+set,alerts,positive_push_PROFILE_HISTORY,positive_push_PRESENCE,positive_push_readings,abs_push_PROFILE_HISTORY,abs_push_PRESENCE,abs_push_readings,HISTORY_pos,PROFILE_pos
+"Slow alerts on the 1% list (72,305-alert file, in_1pct)",7724,0.33465624,0.2220855,0.44325826,0.33367828,0.21181166,0.45451015,0.277596,0.05706024
+Slow alerts on the 5% list,42413,0.2123374,0.2732255,0.514437,0.23150532,0.244736,0.52375865,0.14943713,0.06290027
+Slow validation tickets (first issue) whose PC is on the 1% list,140,0.32346937,0.22354063,0.45299008,0.3254422,0.21470155,0.45985627,0.26211926,0.061350103

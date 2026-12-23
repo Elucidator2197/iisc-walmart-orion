@@ -1,0 +1,6 @@
+alert,issue,unusual_families,likely_fixes,actual_fix_in_top_3,actual_fix_was_first,similar_past_tickets_about_the_issue_among_the_300_nearest_with_cosine_0.6_or_more,typical_words_of_the_best_matching_incident_group,pc_had_earlier_tickets,alert_saturday
+1,Driver reinstall,"Graphics card and Network (adapters, DHCP, Wi-Fi)",Known problem / workaround; Driver / patch update; User guidance / no fault,True,False,144,caption live language selected pop,True,2026-08-08
+2,Slow / unresponsive,Orion events and Windows system log and Graphics card,User guidance / no fault; Restart / power cycle; Software fix / reinstall,False,False,106,double suddenly gone setting option,True,2026-08-08
+3,Freezing / hanging,Driver errors and driver changes and CPU and kernel,Restart / power cycle; User guidance / no fault; Access / account fix,False,False,136,module language course exact associate,True,2026-08-22
+4,Disk space / storage,Disk space and CPU and kernel,Disk cleanup; User guidance / no fault; Software fix / reinstall,True,False,283,hoy sitio favor para solo,False,2026-08-22
+5,Driver reinstall,Driver errors and driver changes and Disk space,Known problem / workaround; User guidance / no fault; Driver / patch update,True,False,151,caption live language selected pop,True,2026-08-22

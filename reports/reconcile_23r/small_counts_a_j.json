@@ -1,0 +1,21 @@
+{
+ "a": {
+  "tickets_opened_sat_8_aug": 14,
+  "with_resolved_time": 13,
+  "hours": 315.07500000000005,
+  "scorable": 13
+ },
+ "j": {
+  "lr_setting": "0_C=0.001_class_weight=balanced_penalty=enet0.2",
+  "lr_named_top3": 1166,
+  "lr_named_first": 742,
+  "xgb_named_top3": 1158,
+  "xgb_named_first": 786,
+  "first_diff": -44,
+  "first_lo": -75.0,
+  "first_hi": -12.0,
+  "top3_diff": 8,
+  "top3_lo": -11.024999999999999,
+  "top3_hi": 27.0
+ }
+}

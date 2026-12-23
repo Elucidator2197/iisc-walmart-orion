@@ -1,0 +1,83 @@
+{
+ "id": "data__raw__phase1__temporal_features_incidents.csv",
+ "rows": 2711,
+ "ncols": 153,
+ "primary_date": "opened_at",
+ "pc_cols": [
+  "hostname"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "opened_at": {
+   "first": "2026-08-26 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "weeks_total": 3,
+   "weeks_with_rows": 3,
+   "missing_weeks": [],
+   "rows_parsed": 2711,
+   "rows_nonnull": 2711,
+   "unparsed": 0,
+   "min_rows_week": 630,
+   "median_rows_week": 899,
+   "max_rows_week": 1182,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per `hostname` (distinct = rows = 2,711, no nulls)",
+ "key_tests": [
+  {
+   "key": "hostname",
+   "rows_tested": 2711,
+   "distinct": 2711,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`label`: constant column (one distinct value, 0.0% null)",
+  "`perf_score_delta`: 1,083 negative values (min -98) in a column whose name suggests it cannot be negative",
+  "`perf_score_slope`: 1,346 negative values (min -9.1) in a column whose name suggests it cannot be negative",
+  "`cpu_util_max`: max 101 is above 100 in a percentage-named column",
+  "`cpu_util_delta`: 988 negative values (min -76) in a column whose name suggests it cannot be negative",
+  "`cpu_util_slope`: 1,180 negative values (min -9.5) in a column whose name suggests it cannot be negative",
+  "`cpu_util_cusum`: max 1152 is above 100 in a percentage-named column",
+  "`cpu_util_n`: max 12582 is above 100 in a percentage-named column",
+  "`mem_util_delta`: 1,177 negative values (min -66) in a column whose name suggests it cannot be negative",
+  "`mem_util_slope`: 1,213 negative values (min -7) in a column whose name suggests it cannot be negative",
+  "`mem_util_cusum`: max 8573 is above 100 in a percentage-named column",
+  "`mem_util_n`: max 12587 is above 100 in a percentage-named column",
+  "`disk_pct_delta`: 856 negative values (min -87.5) in a column whose name suggests it cannot be negative",
+  "`disk_pct_slope`: 1,072 negative values (min -1.769) in a column whose name suggests it cannot be negative",
+  "`disk_pct_cusum`: max 285 is above 100 in a percentage-named column",
+  "`disk_pct_n`: max 13085 is above 100 in a percentage-named column",
+  "`disk_free_delta`: 1,425 negative values (min -9817) in a column whose name suggests it cannot be negative",
+  "`disk_free_slope`: 1,446 negative values (min -142.1) in a column whose name suggests it cannot be negative",
+  "`uptime_delta`: 1,068 negative values (min -180) in a column whose name suggests it cannot be negative",
+  "`uptime_slope`: 1,164 negative values (min -32.1) in a column whose name suggests it cannot be negative",
+  "`event_total_mean`: 2,594 negative values (min -1.635e+04) in a column whose name suggests it cannot be negative",
+  "`event_total_min`: 2,618 negative values (min -25497) in a column whose name suggests it cannot be negative",
+  "`event_total_max`: 2,562 negative values (min -7388) in a column whose name suggests it cannot be negative",
+  "`event_total_first`: 2,609 negative values (min -8016) in a column whose name suggests it cannot be negative",
+  "`event_total_last`: 2,613 negative values (min -15024) in a column whose name suggests it cannot be negative",
+  "`event_total_delta`: 993 negative values (min -7008) in a column whose name suggests it cannot be negative",
+  "`event_total_slope`: 1,359 negative values (min -526.5) in a column whose name suggests it cannot be negative",
+  "`crash_count_delta`: 506 negative values (min -2290) in a column whose name suggests it cannot be negative",
+  "`crash_count_slope`: 663 negative values (min -458) in a column whose name suggests it cannot be negative"
+ ],
+ "notes": [],
+ "id_stored": [
+  "hostname"
+ ],
+ "seconds": 3.8
+}

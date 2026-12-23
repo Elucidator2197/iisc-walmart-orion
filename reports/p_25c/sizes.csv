@@ -1,0 +1,19 @@
+file,bytes,MB
+README.md,3213,0.003
+assets/app.js,16006,0.016
+assets/fonts/README.txt,143,0.0
+assets/style.css,4295,0.004
+data/common.js,4010,0.004
+data/fleet.js,6111,0.006
+data/results.js,6422,0.006
+data/week_11.js,1397163,1.397
+data/week_12.js,1436120,1.436
+data/week_13.js,1421716,1.422
+data/week_14.js,1417237,1.417
+data/week_15.js,1392360,1.392
+data/week_16.js,1358853,1.359
+data/week_17.js,1359362,1.359
+data/week_18.js,1326973,1.327
+index.html,709,0.001
+serve.py,557,0.001
+(whole folder),11151250,11.151

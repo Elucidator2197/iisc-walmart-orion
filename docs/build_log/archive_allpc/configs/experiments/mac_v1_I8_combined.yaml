@@ -1,0 +1,22 @@
+experiment: mac_v1_I8_combined
+contest: mac_v1
+frame: frame_mac_v1
+seed: 0
+parts:
+  classifier: xgboost
+  list: combined whole-fleet list, budgets split by platform and issue from the training
+    yield
+variant:
+  improvements:
+  - I8
+  mac_method: chosen Mac arm A2
+input_set: A4 (Windows) + A2 (Mac)
+improve:
+  I8: on (measured; the switch stays off, see MAC_V1.md)
+alert:
+  cadence: weekly
+  budget_pct:
+  - 0.25
+  - 1.0
+  - 5.0
+  list: combined per-issue budgets

@@ -1,0 +1,51 @@
+code,group,tickets,training_tickets,top5_words,top_issue,top_issue_tickets,top_issue_share,known_class_share,median_cosine_to_centre,why_generic
+FT06,usable,620,193,"problem, related, resolved",Driver reinstall,406,0.6548387096774193,0.9290322580645162,0.9644160791750878,
+FT02,usable,536,206,"para, local",Disk space / storage,532,0.9925373134328358,0.001865671641791,0.925381215650644,
+FT04,usable,486,153,"browser, task, ended, cache",Slow / unresponsive,289,0.5946502057613169,0.5740740740740741,0.6259734478200414,
+FT08,usable,454,142,"keyboard, battery, boot, booted, class",Slow / unresponsive,220,0.4845814977973568,0.8149779735682819,0.5990940416436888,
+FT12,usable,434,159,"duplicate, recovery, said, chat, confirmation",Slow / unresponsive,215,0.49539170506912444,0.456221198156682,0.7000614693087917,
+FT10,usable,404,142,"increase, storage, disk, virtual, free",Disk space / storage,327,0.8094059405940595,0.6163366336633663,0.6652886045377443,
+FT03,usable,401,138,"chat app, browser, license, search, access",Slow / unresponsive,226,0.5635910224438903,0.6733167082294265,0.5161920873973138,
+FT16,usable,387,121,"unnecessary, cleanup, disk, performance, clean",Slow / unresponsive,349,0.9018087855297158,0.834625322997416,0.6346776888583058,
+FT11,usable,380,108,"mouse, group, stable, sent, additional",Slow / unresponsive,226,0.5947368421052631,0.4947368421052631,0.5490989344684701,
+FT05,usable,365,110,"module, training, additional, service, cleanup",Slow / unresponsive,202,0.5534246575342465,0.4054794520547945,0.4854718479799897,
+FT13,usable,340,124,"booting, charger, button, press, charging",Boot / power,159,0.4676470588235294,0.8,0.6754832407130914,
+FT14,usable,313,137,"outlined, password, connect, step, login",Slow / unresponsive,132,0.4217252396166134,0.9297124600638976,0.6529961746340742,
+FT29,usable,296,60,"printer, internal tool, print, non, correct",Slow / unresponsive,227,0.7668918918918919,0.7263513513513513,0.6204408970032189,
+FT21,usable,287,90,"gladly, haven, charger, proceed, follow",Slow / unresponsive,152,0.5296167247386759,0.4285714285714285,0.669665756645103,
+FT19,usable,283,77,"camera, video app, internal tool, driver, meeting",Slow / unresponsive,128,0.45229681978798586,0.8904593639575972,0.5622972863933644,
+FT09,usable,272,139,"class, registry, control, value, remains",Wi-Fi,218,0.8014705882352942,0.9632352941176472,0.6397193923921269,
+FT20,usable,262,79,"launch, client, performance, type, version",Slow / unresponsive,126,0.48091603053435117,0.7748091603053435,0.6814855188131332,
+FT18,usable,255,117,"double, gone, setting, web, open",Slow / unresponsive,204,0.8,0.6431372549019608,0.7991033162556442,
+FT23,usable,240,73,"headset, microphone, audio, sound, voice",Slow / unresponsive,163,0.6791666666666667,0.8875,0.6796314593404531,
+FT24,usable,211,81,"preferred, caller, lock, category, password",Slow / unresponsive,191,0.9052132701421801,0.8957345971563981,0.7124567994432992,
+FT22,usable,205,69,"spreadsheet app, license, storage, account, correct",Slow / unresponsive,124,0.6048780487804878,0.6780487804878049,0.5359525751776811,
+FT33,usable,204,47,"para, hoy, favor, monitor, drive",Disk space / storage,81,0.39705882352941174,0.1127450980392156,0.5898759521397889,
+FT25,usable,193,66,"live, caption, learn, language, voice",Driver reinstall,171,0.8860103626943006,0.9896373056994818,0.9400067473013785,
+FT30,usable,190,67,"proxy, profile, policy, login, force",Freezing / hanging,73,0.38421052631578945,0.9526315789473684,0.6514789186025921,
+FT26,usable,178,65,"mouse, display, monitor, cable, plugged",Slow / unresponsive,132,0.7415730337078652,0.8314606741573034,0.6107687378365002,
+FT31,usable,169,64,"charger, faulty, charging, collected, cable",Battery / charger,125,0.7396449704142012,0.7218934911242604,0.7125078322443031,
+FT28,usable,164,55,"mail app, meeting, add, license, office suite",Slow / unresponsive,100,0.6097560975609756,0.6463414634146342,0.6384443090092845,
+FT35,usable,157,45,"module, language, course, reflect, progress",Freezing / hanging,155,0.9872611464968153,0.2165605095541401,0.7343631616443586,
+FT15,usable,139,118,"live, caption, language, pack, ready",Driver reinstall,92,0.6618705035971223,0.9928057553956836,0.962502081617177,
+FT34,usable,131,45,"disconnected, task, response, voice, closed",Freezing / hanging,56,0.42748091603053434,0.2519083969465648,0.6450680340746887,
+FT37,usable,130,40,"internal tool, freezing, slow, stated, login",Slow / unresponsive,85,0.6538461538461539,0.9615384615384616,0.7190804208700473,
+FT38,usable,126,36,"missing, temporary, fix, team, working",Slow / unresponsive,110,0.873015873015873,0.4365079365079365,0.6727079320994634,
+FT27,usable,115,63,"recovery, key, booted, given, login",Slow / unresponsive,64,0.5565217391304348,0.6695652173913044,0.7356701858665632,
+FT41,usable,112,33,"browser, prompt, additionally, proxy",Slow / unresponsive,94,0.8392857142857143,0.8392857142857143,0.6995896697044373,
+FT39,usable,103,35,"favor, hoy, para",Disk space / storage,99,0.9611650485436893,0.0,0.9562506978083584,
+FT40,usable,103,36,"configuration, change, restart, memory, software",Slow / unresponsive,87,0.8446601941747572,0.5631067961165048,0.6992597766582248,
+FT36,usable,72,40,"optimization, checker, cleanup, disk, clean",Slow / unresponsive,70,0.9722222222222222,0.9305555555555556,0.8241144948535495,
+FT45,usable,68,30,"number, serial, replacement, computer",Slow / unresponsive,46,0.6764705882352942,0.1323529411764706,0.8385745466632002,
+FT32,usable,59,51,"outlined, worked, resolved, perform, device",Wi-Fi,43,0.7288135593220338,0.2033898305084746,0.8119121138322152,
+FT46,usable,32,30,"making, export, class, registry, backup",Wi-Fi,29,0.90625,1.0,0.883817121386528,
+FT43,usable,29,29,"remains, path, stable, registry, temporary",Wi-Fi,29,1.0,1.0,0.9560684726156038,
+FT01,generic,711,429,resolved,Slow / unresponsive,360,0.5063291139240507,0.0,0.9944055925651274,"single closing word; notes near identical (cosine to centre 0.99), no fix described, no step-19 class known for any of its tickets"
+FT07,generic,474,155,"serial, battery, positive, opinion, negative",Slow / unresponsive,236,0.4978902953586498,0.8227848101265823,0.6168065878095003,"survey-feedback template (positive/negative opinion wording) mixed with a few device words; the note records a feedback form, not a fix"
+FT17,generic,307,109,"caller, closed",Slow / unresponsive,82,0.2671009771986971,0.977198697068404,0.9875379506656324,closing phrase (caller closed the ticket); cosine to centre 0.99; every ticket with a known class is 'User guidance / no fault'
+FT42,generic,304,32,"parent, closed, resolved",Slow / unresponsive,147,0.48355263157894735,0.5164473684210527,0.7998322702356075,"closure wording (parent, closed, resolved); says the ticket ended, not what was done; 98% of its known classes are 'Known problem / workaround'"
+FT48,generic,91,30,resolved,Boot / power,32,0.3516483516483517,0.1098901098901098,0.7589366530979073,single closing word (second 'resolved' type); only 11% of its tickets have a known class
+FT44,generic,84,31,"provided, resolved",Slow / unresponsive,67,0.7976190476190477,0.3214285714285714,0.8423590159841946,"closure wording (provided, resolved); says the ticket ended, not what was done; only 32% of its tickets have a known class"
+FT49,generic,70,19,"positive, negative, opinion, technician, important",Boot / power,22,0.3142857142857143,0.0,0.8121017656155995,"survey-feedback template (positive/negative opinion, technician); no ticket has a known class"
+FT47,generic,59,24,"customer, non",Slow / unresponsive,52,0.8813559322033898,0.5254237288135594,0.8454058054140059,"closing wording about the contact (customer, non); says why the ticket ended, not what was done"
+FT50,generic,20,17,"survey, greatly, delete, appreciate, feedback",Driver reinstall,17,0.85,0.85,0.90767819583416,"survey-feedback template (survey, feedback, appreciate); smallest type, 20 tickets"

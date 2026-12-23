@@ -1,0 +1,271 @@
+{
+ "id": "data__raw__orion__battery_daily_detail.jsonl_gz",
+ "rows": 31847977,
+ "profiled_rows": 1590703,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 11,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 31847977,
+   "rows_nonnull": 31847977,
+   "unparsed": null,
+   "min_rows_week": 1151,
+   "median_rows_week": 2565790,
+   "max_rows_week": 2591678,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:51:55.780103",
+   "last": "2026-09-13 13:27:59.241679",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 130671,
+   "rows_nonnull": 130671,
+   "unparsed": null,
+   "min_rows_week": 8512,
+   "median_rows_week": 20837,
+   "max_rows_week": 24049,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 12:00:30",
+   "last": "2026-09-13 12:22:02",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 130671,
+   "rows_nonnull": 130671,
+   "unparsed": null,
+   "min_rows_week": 8512,
+   "median_rows_week": 20837,
+   "max_rows_week": 24049,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + dataproc_processed_ts (day) -> 5,284 rows, 5,162 distinct, 122 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 1590703,
+   "distinct": 19724,
+   "surplus": 1570979,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 1590703,
+   "distinct": 1464221,
+   "surplus": 126482,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 5284,
+   "distinct": 142,
+   "surplus": 5142,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + computer_id",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + battery_condition",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + load_date",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + tanium_collected_ts",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + capacity_remaining",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + battery_cycle_count",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + designed_capacity_mwh",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day) + current_full_charge_capacity_mwh",
+   "rows_tested": 5284,
+   "distinct": 5162,
+   "surplus": 122,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 96816,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + dataproc_processed_ts (day)",
+  "groups_with_dups": 122,
+  "surplus_rows": 122,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 0,
+  "groups_identical_copies": 122
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 29479134,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 395446
+  },
+  {
+   "pull": "option_a",
+   "rows": 1141068,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 17193
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 493347,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "distinct_pc": 16654
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 430485,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 32329
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 144697,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 3565
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 130671,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 3060
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 28575,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 106159,
+  "rows_with_file_week": 31847977
+ },
+ "copies": [],
+ "odd": [
+  "`battery_model`: 0.0% blank strings (not null)",
+  "`battery_cycle_count`: stored as text but 100.0% of sampled values are numbers",
+  "`battery_cycle_count`: 57.6% blank strings (not null)",
+  "`capacity_remaining`: 57.1% blank strings (not null)",
+  "`designed_capacity_mwh`: stored as text but 100.0% of sampled values are numbers",
+  "`designed_capacity_mwh`: 57.6% blank strings (not null)",
+  "`current_full_charge_capacity_mwh`: stored as text but 100.0% of sampled values are numbers",
+  "`current_full_charge_capacity_mwh`: 57.6% blank strings (not null)",
+  "106,159 of 31,847,977 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "capacity_remaining",
+  "computer_id"
+ ],
+ "seconds": 22.3
+}

@@ -1,0 +1,99 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__backfill_extra__examples_window_coverage.parquet",
+ "rows": 46465,
+ "ncols": 9,
+ "primary_date": "week",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W35",
+   "last": "2026-W41",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 46465,
+   "rows_nonnull": 46465,
+   "unparsed": 0,
+   "min_rows_week": 2205,
+   "median_rows_week": 3497,
+   "max_rows_week": 16616,
+   "kind": "weekstr",
+   "is_primary": true
+  },
+  "end_date": {
+   "first": "2026-08-23 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "weeks_total": 8,
+   "weeks_with_rows": 8,
+   "missing_weeks": [],
+   "rows_parsed": 46465,
+   "rows_nonnull": 46465,
+   "unparsed": 0,
+   "min_rows_week": 796,
+   "median_rows_week": 3617,
+   "max_rows_week": 16676,
+   "kind": "date",
+   "is_primary": false
+  },
+  "ref_date": {
+   "first": "2026-08-26 00:00:00",
+   "last": "2026-10-10 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 46465,
+   "rows_nonnull": 46465,
+   "unparsed": 0,
+   "min_rows_week": 2205,
+   "median_rows_week": 3497,
+   "max_rows_week": 16616,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per host + week (day) (all 46,465 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 46465,
+   "distinct": 31243,
+   "surplus": 15222,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + week (day)",
+   "rows_tested": 46465,
+   "distinct": 46465,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + end_date (day)",
+   "rows_tested": 46465,
+   "distinct": 46465,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 0.6
+}

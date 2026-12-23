@@ -1,0 +1,116 @@
+77:| Raw event messages | Full message text | 28,426 PCs in all, 25,389 after excluding the pulls chosen by tickets (24,249 with text on or before the frame cut-off); 25 Jul to 21 Oct (L0, OQ-37) | Drain3 templates, then Markov and LSTM sequence models, on the restricted population only and not served (AG6 decisions 2 and 3) |
+334:- **AG6 correction (OQ-43).** None of the text pulls is neutral with respect to tickets. Case PCs are 17.9% of the in-frame PCs with text in the three remaining pulls, against 8.7% of all frame PCs (16.2% backfill_extra, 19.8% option_a, 17.1% oct_extend; 25.7%, 27.9% and 78.1% in new_pcs, sep_incident_pull and text_pcs). In W36 to W39 about 50 to 55 points more label-1 rows than label-0 rows have text. The S0 pull plan (27 Jul to 9 Oct, 16,211 devices to pull) was built from monitored devices plus ServiceNow ticket hosts, which is where the old 16,078 comes from.
+367:Inputs: top 1 or top 3 of each served detector contest (metric detectors; log detectors = event-ID counts and simple rules). A missing score is skipped by the methods without weights and counts as the median percentile in the learning methods. No flag or population is built from the availability of log data (AG6 decision 2); one population is reported, all R1 rows. Earlier, on older data, early fusion added +0.006 and late fusion (mean rank) +0.008 over metrics alone, both below the +0.02 rule.
+388:- **Reported on one population:** all R1 rows (AG6 decision 2).
+439:1. **Freeze (gate G6).** A, B and A+B are each fitted on all R1 rows of W05 to W39 with the chosen settings and hashed. The freeze marker unlocks W40 to W43.
+442:4. **Report (gate G7).** Every table and figure is built from saved result rows; no number is typed by hand.
+502:Index-study caveat (AG6, OQ-48): embedded Qdrant keeps the HNSW and quantization settings but searches exactly, so in this environment every setting has Recall@10 = 1.0 and the study cannot separate the settings; it needs a Qdrant server.
+556:| LOGGED | PC → Log template | Not built (AG6 decision 2: raw-text availability depends on the label) |
+569:- **K1. Orion nodes.** PCs, hardware models and OS from the registry; drivers and apps from their tables with first and last day seen; log templates are not built (AG6 decision 2).
+802:| smoke | 1% slice | 1 fold (W39: the slice has a case there, and none in W36 and W37), 1 seed; the predictor 2 folds (W38, W39) so calibration and lists have an earlier week | Tests; the whole chain in under 30 minutes (AG7: about 16 to 19 minutes). Never reported |
+814:**Runner commands (AG7).** `python -m ew <command>`: `smoke`, `plan`, `run --tier N`, `status`, `doctor`, `audit`, `snapshot`. The order of `make run` and `make smoke` is `run_order` in `configs/project.yaml` (the frame studies first, `variants` last). Files: `results/_progress.json` (per contest), `_status.json` (the job in progress), `_runs/` (one record per run, with the thread settings), `_smoke.json`, `_plan.json`, `_trim.json` (settings the trim order moved to Tier 2; `make run` applies them), `_audit.json`. A job that the data cannot judge (no rows, one class, no cases) is stored as `skipped` with the reason `not judged: ...`, not as a failure. `make audit` fails if a planned job has no row, an ok row lacks a column or its predictions, a winner does not trace to stored rows of its scale, or a counts CSV is missing; `make run` calls it after every contest and `make report` refuses to start while it fails.
+816:**Reports.** `make report` builds every table and figure from `results/`. The 15 figures and 12 tables the thesis plan still lists as deferred are generated here, and gate G7 checks that none is typed by hand.
+829:| P5 Freeze and report | Freeze A, B, A+B; locked test and live check once each; `make report`; mentor documents | under 1 hour | G6 and G7 pass |
+840:| G6 Freeze | Winners written and models hashed | Blocks the locked test until it passes |
+841:| G7 Report | Every number in `reports/` traced to a row in `results/` | No number typed by hand |
+888:| AG6 | `classifiers/` and `explain/` | Every study runs on the smoke slice |
+889:| AG7 | Runner commands, `make plan`, status, doctor, the two stages, serving and dashboard repoint | G4 passes |
+890:| AG8 | Report builder, freeze, the variants contest and the locked test, `docs/` and the data catalogue | G6 and G7 pass on smoke results |
+917:4. **Missing scores.** No no-log flag (AG6 decision 2); weight-free methods skip a missing score and learning methods use the median percentile.
+922:9. **Knowledge graph additions.** One graph instead of the two that exist, with HAS_APP and SHOWED added (LOGGED is not built, AG6 decision 2), so apps take part in the blast-radius test as they did in the earlier factor graph. Factors tested only if on at least 30 PCs; Fisher exact test per factor; a fix method beats the reference only with McNemar p below 0.05; text-plus-graph weights 0.3, 0.5, 0.7.
+---
+"""Gate G4 (AG7): the result of the last `make smoke` on the real results/, read-only. The chain itself takes about 16 minutes and is started with `make smoke`; this
+test checks what it wrote: every contest of run_order has a stored result (or says why not), the total is under 30 minutes, the audit finds nothing missing for the
+smoke scale, the API answers every endpoint on these results, and every dashboard view renders on them (headless Streamlit)."""
+
+import json
+import socket
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+import pytest
+
+from ew.contest.store import read_rows
+from ew.core import config, paths
+
+ROOT = Path(__file__).resolve().parents[2]
+REAL = ROOT / "results"
+pytestmark = pytest.mark.skipif(not (REAL / "_smoke.json").is_file(), reason="run `make smoke` first")
+
+
+@pytest.fixture()
+def real_results(monkeypatch):
+    monkeypatch.setenv(paths.RESULTS_ROOT_ENV, str(REAL))
+    return REAL
+
+
+def smoke():
+    return json.loads((REAL / "_smoke.json").read_text())
+---
+"""A temporary project root that holds a copy of the real smoke results, for the tests of gates G6 and G7 (AG8).
+
+The root has the five folders the commands use (data/, results/, models/, reports/, docs/). results/ is a copy of the real results/ (the stored smoke rows, predictions and
+winner files; the copy is the test's own, nothing is written back). data/ is built so that nothing the commands write can reach the real data: the store, the raw data
+and the incoming files are read-only links; every small file of data/cases/ and data/_build/ and the whole of data/features/ are copied; the big coverage tables of
+data/cases/ are links (they are only read). The real freeze marker is never copied. configs/ and src/ are the real ones (paths.get_root()), so the code, config and frame
+hashes of the copy are the real ones: rows that are stale in the real results/ are stale in the copy.
+"""
+
+from __future__ import annotations
+
+import os
+import shutil
+from pathlib import Path
+
+from ew.core import paths
+
+SMALL_FILE_BYTES = 5 * 1024 * 1024
+LINK_WHOLE = ("store", "raw", "incoming")            # read-only inputs of the real data/
+NEVER_COPIED = ("freeze.marker",)
+
+
+def real_data() -> Path:
+    return paths.get_root() / "data"
+
+
+def real_results() -> Path:
+    return paths.get_root() / "results"
+
+
+def build_data(root: Path) -> None:
+    """data/ of the temporary root: links for the read-only inputs and the big files, copies of everything a command could write next to them."""
+    src, dst = real_data(), root / "data"
+    dst.mkdir(parents=True, exist_ok=True)
+    for name in LINK_WHOLE:
+        if (src / name).exists():
+            os.symlink(src / name, dst / name)
+    for name in ("_build", "features"):
+        if (src / name).is_dir():
+            shutil.copytree(src / name, dst / name, symlinks=False)
+    if (src / "MANIFEST.csv").is_file():
+        shutil.copy2(src / "MANIFEST.csv", dst / "MANIFEST.csv")
+    cases = dst / "cases"
+    cases.mkdir(parents=True, exist_ok=True)
+    for p in sorted((src / "cases").iterdir()):
+        if p.name in NEVER_COPIED:
+            continue
+        if p.is_dir():
+            os.symlink(p, cases / p.name)
+        elif p.stat().st_size > SMALL_FILE_BYTES:
+            os.symlink(p, cases / p.name)
+        else:
+            shutil.copy2(p, cases / p.name)
+
+
+def fill_root(root: Path, with_data: bool = True, with_results: bool = True) -> Path:
+    """Fill a temporary root that already has its five empty folders (the `temp_root` fixture): the copy of the real results/ and the linked data/."""
+    for name in paths.FOLDERS_GUARDED:
+        (root / name).mkdir(parents=True, exist_ok=True)
+    if with_results and real_results().is_dir():
+        shutil.copytree(real_results(), root / "results", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.tmp", "_runner.lock"))
+    if with_data:
+        build_data(root)
+    return root

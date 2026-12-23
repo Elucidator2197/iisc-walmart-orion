@@ -1,0 +1,46 @@
+set,budget,issue_accuracy
+random_forest | raw,50,0.8333333333333334
+random_forest | raw,100,0.8151093074731107
+random_forest | raw,250,0.8888888888888888
+random_forest | raw,500,0.7510005259825236
+random_forest | raw,1000,0.6881720430107527
+random_forest | per_training_rate,50,0.0
+random_forest | per_training_rate,100,0.0
+random_forest | per_training_rate,250,0.0
+random_forest | per_training_rate,500,0.0
+random_forest | per_training_rate,1000,0.06451612903225806
+xgboost | raw,50,0.875
+xgboost | raw,100,0.9355792963908517
+xgboost | raw,250,0.8048780487804879
+xgboost | raw,500,0.726027397260274
+xgboost | raw,1000,0.7291785272826558
+xgboost | per_training_rate,50,
+xgboost | per_training_rate,100,0.0
+xgboost | per_training_rate,250,0.0
+xgboost | per_training_rate,500,0.0
+xgboost | per_training_rate,1000,0.03125
+logistic_regression | raw,50,0.0
+logistic_regression | raw,100,0.0
+logistic_regression | raw,250,0.0
+logistic_regression | raw,500,0.0
+logistic_regression | raw,1000,0.1111111111111111
+logistic_regression | per_training_rate,50,
+logistic_regression | per_training_rate,100,
+logistic_regression | per_training_rate,250,
+logistic_regression | per_training_rate,500,0.3333333333333333
+logistic_regression | per_training_rate,1000,0.1111111111111111
+"r1 own tickets of the previous 28 days, most recent first",50,0.8333333333333334
+"r1 own tickets of the previous 28 days, most recent first",100,0.8235294117647058
+"r1 own tickets of the previous 28 days, most recent first",250,0.7435897435897436
+"r1 own tickets of the previous 28 days, most recent first",500,0.7868852459016393
+"r1 own tickets of the previous 28 days, most recent first",1000,0.7547169811320755
+"r2 random PCs, most common training issue",50,0.4706802877712702
+"r2 random PCs, most common training issue",100,0.4706802877712702
+"r2 random PCs, most common training issue",250,0.4706802877712703
+"r2 random PCs, most common training issue",500,0.4706802877712703
+"r2 random PCs, most common training issue",1000,0.4706802877712703
+"r3 random PCs, random issue",50,0.1397599841847965
+"r3 random PCs, random issue",100,0.1397599841847965
+"r3 random PCs, random issue",250,0.13975998418479654
+"r3 random PCs, random issue",500,0.13975998418479654
+"r3 random PCs, random issue",1000,0.13975998418479654

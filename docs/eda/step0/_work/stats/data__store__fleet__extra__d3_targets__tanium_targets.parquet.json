@@ -1,0 +1,162 @@
+{
+ "id": "data__store__fleet__extra__d3_targets__tanium_targets.parquet",
+ "rows": 142873,
+ "ncols": 6,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-08-03 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 12,
+   "weeks_with_rows": 12,
+   "missing_weeks": [],
+   "rows_parsed": 142873,
+   "rows_nonnull": 142873,
+   "unparsed": 0,
+   "min_rows_week": 4271,
+   "median_rows_week": 12264,
+   "max_rows_week": 16925,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-08-03 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 12,
+   "weeks_with_rows": 12,
+   "missing_weeks": [],
+   "rows_parsed": 142873,
+   "rows_nonnull": 142873,
+   "unparsed": 0,
+   "min_rows_week": 4271,
+   "median_rows_week": 12264,
+   "max_rows_week": 16925,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: serial + date (day) + pc_key -> 142,873 rows, 142,867 distinct, 6 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 142873,
+   "distinct": 7365,
+   "surplus": 135508,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 142873,
+   "distinct": 142774,
+   "surplus": 99,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 142873,
+   "distinct": 142774,
+   "surplus": 99,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial",
+   "rows_tested": 142873,
+   "distinct": 7369,
+   "surplus": 135504,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "serial + date (day)",
+   "rows_tested": 142873,
+   "distinct": 142811,
+   "surplus": 62,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + day (day)",
+   "rows_tested": 142873,
+   "distinct": 142811,
+   "surplus": 62,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + date (day) + pc_key",
+   "rows_tested": 142873,
+   "distinct": 142867,
+   "surplus": 6,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + date (day) + tag_1",
+   "rows_tested": 142873,
+   "distinct": 142811,
+   "surplus": 62,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial + date (day) + day",
+   "rows_tested": 142873,
+   "distinct": 142811,
+   "surplus": 62,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 6,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "serial + date (day)",
+  "groups_with_dups": 46,
+  "surplus_rows": 62,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 40,
+  "groups_identical_copies": 6
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 142873,
+   "files": 12,
+   "first": "2026-08-03 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 7365
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 142873
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`tag_count`: constant column (one distinct value, 0.0% null)",
+  "`date` and `day` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "serial"
+ ],
+ "seconds": 0.5
+}

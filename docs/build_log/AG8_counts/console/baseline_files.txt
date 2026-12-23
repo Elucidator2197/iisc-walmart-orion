@@ -1,0 +1,13 @@
+./app/dashboard/common.py
+./tests/unit/test_docs_catalog.py
+./tests/unit/test_docs_studies.py
+./tests/unit/test_cli.py
+./docs/build_log/AG2_resume.md
+./docs/build_log/AG8_counts/console/archive_scripts.txt
+./docs/build_log/AG8_counts/console/grep_15fig_ctx.txt
+./docs/build_log/AG8_counts/console/explain_kg_eda.txt
+./docs/reference/PARAMETERS.md
+./docs/reference/ASSUMPTIONS.md
+./docs/DECISIONS.md
+./logs/tuning_profile_run.log
+./src/ew/cases/addons.py

@@ -1,0 +1,2 @@
+graph_day,nodes_PC,nodes_hardware model,nodes_issue,nodes_past ticket,nodes_fix type,nodes_team,nodes_driver,nodes_reading family,links_RAISED,links_ABOUT,links_FIXED_BY,links_HANDLED_BY,links_TICKET_MODEL,links_SEEN_IN,links_UNUSUAL_IN,links_HAS_INSTALLED,pagerank_alpha,half_life_days,tickets,sample_pcs_per_saturday,min_tickets_per_issue,min_tickets_all,min_pc_saturdays_model,min_sampled_pc_saturdays_driver
+2026-09-05,10240,142,8,12304,41,205,100,12,12304,14169,9880,12304,11180,12,23076,210244,0.5,90,1346,40000,5,10,30,200

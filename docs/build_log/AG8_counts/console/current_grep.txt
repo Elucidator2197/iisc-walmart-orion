@@ -1,0 +1,19 @@
+4:  1. its status is ok: a failed, skipped or trimmed row stays in results/ as a record of what happened but is never a result; a later ok run of the same job
+28:    def __init__(self, contest: str, code_hash_of: Callable[[str], str], config_hash: str,
+37:    def code_hash(self, candidate: str) -> str:
+42:    def frame_hash(self, scale: str, variant_json: str) -> Optional[str]:
+53:def reasons(rows: pd.DataFrame, current: Optional[Current] = None, status_only: bool = False) -> pd.Series:
+54:    """Per row: "" when it counts, else the reason it does not (`status failed`, `code hash differs`, `config hash differs`, `frame hash differs`).
+60:    status = rows["status"].astype(str).str.lower().tolist()
+63:        out = [f"status {s}" if s != "ok" else "" for s in status]
+70:            out.append(f"status {s}")
+72:            out.append("code hash differs")
+74:            out.append("config hash differs")
+76:            out.append("frame hash differs")
+82:def annotate(rows: pd.DataFrame, current: Optional[Current] = None) -> pd.DataFrame:
+91:def counted(rows: pd.DataFrame, current: Optional[Current] = None) -> pd.DataFrame:
+92:    """The rows that count as results: status ok and, when `current` is given, the current code, config and frame hash."""
+98:def fresh(rows: pd.DataFrame, current: Optional[Current] = None) -> pd.DataFrame:
+99:    """The rows of the current hashes whatever their status (the table of `rows.parquet` and of the status counts)."""
+103:    stale = r.str.endswith("hash differs")
+107:def for_contest(contest: str) -> Current:

@@ -1,0 +1,25 @@
+target,choices,ticket_set,list_pct,ranker_minus_B3_tickets,lo,hi,hours_diff,hours_lo,hours_hi
+fix type,skip the 9 note-only types,all tickets with a known label,0.1,-2,-5.0,0.0,-1.5363888888888888,-4.159722328186035,0.0
+fix type,skip the 9 note-only types,all tickets with a known label,0.25,1,-5.0,8.0,-0.10416666666666674,-4.625006675720215,4.215883731842041
+fix type,skip the 9 note-only types,all tickets with a known label,1.0,7,-3.0,16.0,-24.797222222222224,-144.57765197753906,66.95138549804688
+fix type,skip the 9 note-only types,all tickets with a known label,5.0,15,3.0,26.0250244140625,112.18416666666667,-148.79299926757812,509.2752380371094
+fix type,skip the 9 note-only types,tickets whose own fix type is a real fix,0.1,-2,-5.0,0.0,-1.5363888888888888,-4.159722328186035,0.0
+fix type,skip the 9 note-only types,tickets whose own fix type is a real fix,0.25,1,-5.0,8.0,-0.10416666666666674,-4.625006675720215,4.215883731842041
+fix type,skip the 9 note-only types,tickets whose own fix type is a real fix,1.0,7,-3.0,16.0,-24.797222222222224,-144.57765197753906,66.95138549804688
+fix type,skip the 9 note-only types,tickets whose own fix type is a real fix,5.0,15,3.0,26.0250244140625,112.18416666666667,-148.79299926757812,509.2752380371094
+fix type,all 41 types,all tickets with a known label,0.1,-2,-5.0,0.0,-1.5363888888888888,-4.159722328186035,0.0
+fix type,all 41 types,all tickets with a known label,0.25,1,-5.0,8.0,-0.10416666666666674,-4.625006675720215,4.215883731842041
+fix type,all 41 types,all tickets with a known label,1.0,8,-1.0,17.0,26.006111111111114,-1.286430835723877,74.98320007324219
+fix type,all 41 types,all tickets with a known label,5.0,18,5.0,30.0,569.3988888888889,-41.73161697387695,1539.5947265625
+fix type,all 41 types,tickets whose own fix type is a real fix,0.1,-2,-5.0,0.0,-1.5363888888888888,-4.159722328186035,0.0
+fix type,all 41 types,tickets whose own fix type is a real fix,0.25,1,-5.0,8.0,-0.10416666666666674,-4.625006675720215,4.215883731842041
+fix type,all 41 types,tickets whose own fix type is a real fix,1.0,7,-2.0,16.0,2.9000000000000004,-2.452256679534912,7.941027641296387
+fix type,all 41 types,tickets whose own fix type is a real fix,5.0,15,2.0,26.0250244140625,543.7119444444445,-68.65406799316406,1519.2303466796875
+team,all 205 teams,all tickets with a known label,0.1,0,0.0,0.0,0.0,0.0,0.0
+team,all 205 teams,all tickets with a known label,0.25,0,0.0,0.0,0.0,0.0,0.0
+team,all 205 teams,all tickets with a known label,1.0,3,0.0,7.0,17.066111111111113,0.0,51.09025573730469
+team,all 205 teams,all tickets with a known label,5.0,4,-5.0,13.0,-400.71916666666664,-2356.161865234375,784.10107421875
+team,all 205 teams,tickets whose own fix type is a real fix,0.1,0,0.0,0.0,0.0,0.0,0.0
+team,all 205 teams,tickets whose own fix type is a real fix,0.25,0,0.0,0.0,0.0,0.0,0.0
+team,all 205 teams,tickets whose own fix type is a real fix,1.0,3,0.0,7.0,17.066111111111113,0.0,51.09025573730469
+team,all 205 teams,tickets whose own fix type is a real fix,5.0,4,-3.0,11.0250244140625,-200.89416666666668,-687.3718872070312,67.8380126953125

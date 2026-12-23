@@ -1,0 +1,13 @@
+src/ew/report/aggregate.py [(13, 'Iterable'), (13, 'Sequence')]
+src/ew/report/figures_curves.py [(8, 'List'), (8, 'Optional')]
+src/ew/report/intervals.py [(10, 'field')]
+src/ew/report/tables_layers.py [(9, 'List')]
+src/ew/report/tables_selection.py [(10, 'np')]
+src/ew/freeze/g6.py [(19, 'Optional')]
+src/ew/freeze/locked_rows.py [(15, 'Path'), (16, 'List')]
+src/ew/freeze/model_b.py [(13, 'np')]
+src/ew/orchestrate/audit.py [(15, 'glob'), (17, 'Path')]
+src/ew/orchestrate/run_all.py [(19, 'paths')]
+src/ew/orchestrate/status.py [(16, 'steps')]
+src/ew/cases/locked.py [(24, 'np')]
+checked

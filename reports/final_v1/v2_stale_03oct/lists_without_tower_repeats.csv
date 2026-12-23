@@ -1,0 +1,9 @@
+list_pct,scope,base_tickets,tickets_predicted,lo,hi,pct_of_base,hours_predicted,removed_from_base
+1.0,all scorable tickets,269,57,42.974998474121094,73.0,21.189591078066915,871.0788888888889,0
+1.0,without the tower model's PCs,258,47,34.0,61.0,18.217054263565892,867.8188888888889,11
+1.0,without repeat tickets (same-issue ticket opened in the 14 days before the Saturday),261,52,38.0,67.0,19.92337164750958,845.1852777777777,8
+1.0,without both,250,42,30.0,55.0,16.8,841.9252777777779,19
+5.0,all scorable tickets,269,101,81.0,121.0,37.54646840148699,2715.839166666666,0
+5.0,without the tower model's PCs,258,91,73.0,110.0,35.27131782945737,2712.5791666666664,11
+5.0,without repeat tickets (same-issue ticket opened in the 14 days before the Saturday),261,93,74.0,112.0250244140625,35.632183908045974,2662.6455555555553,8
+5.0,without both,250,83,66.0,101.0,33.2,2659.3855555555556,19

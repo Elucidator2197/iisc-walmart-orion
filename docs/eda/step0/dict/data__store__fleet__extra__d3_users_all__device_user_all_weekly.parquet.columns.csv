@@ -1,0 +1,6 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,448957,exact,,,15,15,15,True,False,,hidden_id,"<id: 448,957 distinct>"
+week,VARCHAR,0.000000,0.000000,0.000000,39,exact,,,8,8,8,False,False,weekstr,sample,2026-W21 ; 2026-W19 ; 2026-W12 ; 2026-W28 ; 2026-W27
+wk,VARCHAR,0.000000,0.000000,0.000000,39,exact,,,8,8,8,False,False,weekstr,sample,2026-W21 ; 2026-W19 ; 2026-W12 ; 2026-W28 ; 2026-W27
+user,VARCHAR,0.000000,0.000000,0.000000,849058,exact,,,1,16,114,True,False,,hidden_id,"<id: 849,058 distinct>"
+days,BIGINT,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,1 ; 7 ; 3 ; 2 ; 5

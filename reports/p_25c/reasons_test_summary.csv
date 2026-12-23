@@ -1,0 +1,4 @@
+week,alerts,max_abs_diff_raw_vs_saved_test_score,max_abs_diff_calibrated_vs_saved_test_score,alerts_calibrated_diff_over_1e-3
+16,2896,2.980232238769531e-07,6.372109055519104e-06,0
+17,2903,2.384185791015625e-07,0.0002986490726470947,0
+18,2907,2.384185791015625e-07,3.0528753995895386e-05,0

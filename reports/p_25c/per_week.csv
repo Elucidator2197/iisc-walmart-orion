@@ -1,0 +1,9 @@
+week,kind,list_size,alerts_with_a_typical_fix_shown,share_typical_fix_pct,alerts_pointing_to_standard_steps,share_standard_steps_pct,clickable_rows,share_clickable_pct,example_pc_masked,scoring_seconds,why_rows_unclickable,data_file_bytes
+11,Validation,2898,2857,98.6,41,1.4,1840,63.5,PC 229,17.1,"{""no daily reading among the three saved reasons (no 43 daily values)"": 1058}",1397163
+12,Validation,2896,2844,98.2,52,1.8,1893,65.4,PC 245,17.8,"{""no daily reading among the three saved reasons (no 43 daily values)"": 1003}",1436120
+13,Validation,2890,2856,98.8,34,1.2,1869,64.7,PC 213,17.8,"{""no daily reading among the three saved reasons (no 43 daily values)"": 1021}",1421716
+14,Validation,2886,2836,98.3,50,1.7,1874,64.9,PC 328,18.1,"{""no daily reading among the three saved reasons (no 43 daily values)"": 1012}",1417237
+15,Validation,2890,2821,97.6,69,2.4,1851,64.0,PC 249,22.0,"{""no daily reading among the three saved reasons (no 43 daily values)"": 1039}",1392360
+16,Test,2896,2823,97.5,73,2.5,1805,62.3,PC 239,21.2,"{""no daily reading among the three reasons (no 43 daily values)"": 1091}",1358853
+17,Test,2903,2824,97.3,79,2.7,1796,61.9,PC 280,21.4,"{""no daily reading among the three reasons (no 43 daily values)"": 1107}",1359362
+18,Test,2907,2841,97.7,66,2.3,1756,60.4,PC 181,21.8,"{""no daily reading among the three reasons (no 43 daily values)"": 1151}",1326973

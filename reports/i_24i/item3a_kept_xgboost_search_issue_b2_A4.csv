@@ -1,0 +1,9 @@
+scaling,learning_rate,max_depth,n_estimators,subsample,min_child_weight,raw_top3_named,scorable_tickets,mean_roc_auc_over_issues,auc_rank,screened,cal_top3_named,is_best
+week,0.03,3,200,0.8,1,1108,1359,0.8645804434262521,1,True,1157.0,False
+raw,0.03,3,200,0.8,1,1112,1359,0.864109383584704,2,True,1160.0,True
+raw,0.03,3,500,0.8,1,1140,1359,0.8575086490938523,3,True,1134.0,False
+raw,0.03,6,200,0.8,1,1132,1359,0.8545246182815627,4,False,,False
+week,0.03,6,200,0.8,1,1133,1359,0.8543810224923397,5,False,,False
+week,0.03,3,500,0.8,1,1137,1359,0.8540049275881483,6,False,,False
+raw,0.03,6,500,0.8,1,1149,1359,0.8412327379608666,7,False,,False
+week,0.03,6,500,0.8,1,1133,1359,0.8354675010317557,8,False,,False

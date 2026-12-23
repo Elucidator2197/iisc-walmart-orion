@@ -1,0 +1,32 @@
+src/ew/explain/vector.py:10:ticket helper (build_collection, query), and the decision (decide_vector). The index STUDY itself is in ew.explain.hnsw_index (hnswlib, in process): the
+src/ew/explain/vector.py:116:                                                      "reason": "no HNSW job ran: hnswlib is not installed (OQ-51); the Qdrant server result is not measured (OQ-48)",
+Binary file src/ew/explain/__pycache__/vector.cpython-313.pyc matches
+Binary file src/ew/explain/__pycache__/hnsw_index.cpython-313.pyc matches
+src/ew/explain/hnsw_index.py:1:"""The HNSW index study (PLAN 8.4, contest vectordb), run in process with hnswlib (AG6 decision 3).
+src/ew/explain/hnsw_index.py:3:A job builds an hnswlib index (cosine) of the embeddings of the fold's index tickets with the setting's M and ef_construction, answers the fold's query
+src/ew/explain/hnsw_index.py:7:maximum over the index vectors before indexing (hnswlib has no quantizer), and the row says so. The Qdrant server entry is "not measured": there is no
+src/ew/explain/hnsw_index.py:9:hnswlib is pinned in requirements.txt but not installed here (OQ-51): the jobs are then written as skipped. Settings: configs/contests/vectordb.yaml.
+src/ew/explain/hnsw_index.py:37:        super().__init__(name=name, family="hnsw", simplicity_rank=simplicity_rank, requires=("hnswlib",))
+src/ew/explain/hnsw_index.py:48:        import hnswlib
+src/ew/explain/hnsw_index.py:56:        index = hnswlib.Index(space="cosine", dim=int(pool.shape[1]))
+src/ew/explain/hnsw_index.py:62:        ef = int(params["search_ef"]) if params.get("search_ef") else int(self.v["hnswlib_default_search_ef"])
+src/ew/explain/hnsw_index.py:81:             "index_used": "hnswlib", "hnswlib_version": getattr(hnswlib, "__version__", "?")}
+configs/contests/vectordb.yaml:2:# The collection `tickets` of the app is embedded Qdrant (no server), cosine distance; the INDEX STUDY runs in process with hnswlib (AG7: embedded Qdrant ignores the
+configs/contests/vectordb.yaml:3:# index settings, OQ-48; the Qdrant server entry is "not measured"; hnswlib is pinned but not installed, OQ-51, so the study rows are skipped). Embeddings: all-MiniLM-L6-v2 (384 numbers, 
+configs/contests/vectordb.yaml:40:  hnswlib_default_search_ef: 10                    # hnswlib's own default ef when a setting leaves it open
+configs/contests/vectordb.yaml:41:  defaults: {m: 16, ef_construct: 200, quantization: none, search_ef: null}       # hnswlib's own defaults (M 16, ef_construction 200, ef 10)
+configs/contests/vectordb.yaml:107:      - {params: {m: 16, ef_construct: 200, quantization: none, search_ef: null}, tier: 1, reference: true}   # hnswlib's own defaults
+tests/gates/test_g6_ticket_side.py:40:    allowed = {"ok", "skipped"} if contest == "vectordb" else {"ok"}                       # vectordb: hnswlib is not installed and the Qdrant server is not measured
+Binary file tests/unit/__pycache__/test_ticket_side.cpython-313-pytest-9.1.1.pyc matches
+tests/unit/test_ticket_side.py:187:def test_without_hnswlib_the_index_study_rows_are_skipped_and_the_qdrant_server_is_not_measured(tmp_path, monkeypatch):
+tests/unit/test_ticket_side.py:202:    if importlib.util.find_spec("hnswlib") is None:
+tests/unit/test_ticket_side.py:203:        assert (h["status"] == "skipped").all() and h["reason_or_traceback"].str.contains("hnswlib").all()
+tests/unit/test_ticket_side.py:210:def test_the_hnsw_study_recalls_exact_search_when_hnswlib_is_available(tmp_path):
+tests/unit/test_ticket_side.py:211:    pytest.importorskip("hnswlib")
+tests/unit/test_ticket_side.py:219:        assert m["recall_at_10"] > 0.9 and m["index_used"] == "hnswlib" and m["p95_query_ms"] >= 0
+requirements.lock.txt:123:hnswlib==0.8.0
+requirements.txt:30:hnswlib==0.8.0   # AG7 decision 3: HNSW index study in process; NOT installed in this environment (no pip, OQ-51)
+docs/PLAN.md:950:| Embedded Qdrant has no HNSW search (OQ-48) | The HNSW study runs in process with hnswlib; the Qdrant server result is "not measured" (no server in this environment) |
+docs/OPEN_QUESTIONS.md:165:qdrant-client's embedded (local) mode stores `hnsw_config` and `quantization_config` but answers every query by exact search (no HNSW code runs; no index library such as hnswlib or faiss is ins
+docs/OPEN_QUESTIONS.md:175:### OQ-51: hnswlib is not installed
+docs/OPEN_QUESTIONS.md:176:AG6 decision 3 asks for the HNSW study in process with hnswlib, pinned in requirements.txt. The package is not in the environment and nothing can be installed (rule 4), so `hnswlib==0.8.0` is p

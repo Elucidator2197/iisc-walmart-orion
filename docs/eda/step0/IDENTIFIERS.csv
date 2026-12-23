@@ -1,0 +1,716 @@
+source_id,column,type,role_guess,zone,archive_or_old,distinct_in_profile,distinct_hashed_exact,distinct_hashed_normalised,rows_with_value,mean_rows_per_value,max_rows_per_value,values_merged_by_normalising
+archive__artifacts.parquet,host,VARCHAR,pc/device,archive,True,2781,2781,2781,100667,36.198,49,0
+archive__artifacts.parquet_v10,host,VARCHAR,pc/device,archive,True,16078,16078,16078,37024977,2302.835,1033726,0
+archive__artifacts.parquet_v13,assignment_group,VARCHAR,other id,archive,True,2876,2875,2875,669596,232.903,64107,0
+archive__artifacts.parquet_v13,host,VARCHAR,pc/device,archive,True,47845,47844,47844,286116,5.98,6477,0
+archive__artifacts.parquet_v13,number,VARCHAR,ticket,archive,True,669597,669597,669597,669597,1.0,1,0
+archive__artifacts.parquet_v13,parent_incident,VARCHAR,ticket,archive,True,2267,2266,2266,20761,9.162,3242,0
+archive__artifacts.parquet_v14,assignment_group,VARCHAR,other id,archive,True,2874,2873,2873,669596,233.065,64534,0
+archive__artifacts.parquet_v14,ci_host,VARCHAR,pc/device,archive,True,44080,44079,44079,281943,6.396,6476,0
+archive__artifacts.parquet_v14,host,VARCHAR,pc/device,archive,True,49942,49941,49941,288681,5.78,6461,0
+archive__artifacts.parquet_v14,number,VARCHAR,ticket,archive,True,669597,669597,669597,669597,1.0,1,0
+archive__artifacts.parquet_v14,u_ci_class_name,VARCHAR,pc/device,archive,True,229,229,229,669147,2922.039,306916,0
+archive__artifacts.parquet_v14,u_serial_number,VARCHAR,pc/device,archive,True,79134,79132,75802,151476,1.914,4976,3330
+archive__artifacts.parquet_v2,host,VARCHAR,pc/device,archive,True,23108,23108,23108,1564336,67.697,75,0
+archive__artifacts.parquet_v3,host,VARCHAR,pc/device,archive,True,23108,23108,23108,26280,1.137,64,0
+archive__artifacts.parquet_v6,host,VARCHAR,pc/device,archive,True,16192,16192,16192,6174676,381.341,8692,0
+archive__artifacts.parquet_v8,host,VARCHAR,pc/device,archive,True,23108,23108,23108,23108,1.0,1,0
+archive__artifacts.parquet_v8,serial_number,VARCHAR,pc/device,archive,True,22743,22742,22742,23107,1.016,8,0
+archive__data_old__daily.parquet,host,VARCHAR,pc/device,archive,True,37228,37228,37228,37228,1.0,1,0
+archive__data_old__daily.parquet,pc_key,VARCHAR,pc/device,archive,True,37228,37228,37228,37228,1.0,1,0
+archive__data_old__daily__extra__application_performance_daily_summary.parquet,application_name,VARCHAR,other id,archive,True,88,88,77,89922907,1021851.216,5289864,11
+archive__data_old__daily__extra__application_performance_daily_summary.parquet,computer_name,VARCHAR,pc/device,archive,True,39423,39423,37013,89923818,2280.999,16764,2410
+archive__data_old__daily__extra__application_performance_daily_summary.parquet,host,VARCHAR,pc/device,archive,True,37013,37013,37013,89923818,2429.52,20222,0
+archive__data_old__daily__extra__application_performance_daily_summary.parquet,pc_key,VARCHAR,pc/device,archive,True,37013,37013,37013,89923818,2429.52,20222,0
+archive__data_old__daily__extra__battery_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,39424,39424,37013,2198504,55.766,16137,2411
+archive__data_old__daily__extra__battery_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,37013,37013,37013,2198504,59.398,16244,0
+archive__data_old__daily__extra__battery_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,37013,37013,37013,2198504,59.398,16244,0
+archive__data_old__daily__extra__device_daily_detail.parquet,ad_primary_user,VARCHAR,user/person,archive,True,24785,24784,24017,569730,22.988,87888,767
+archive__data_old__daily__extra__device_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,39701,39701,37228,5343521,134.594,16704,2473
+archive__data_old__daily__extra__device_daily_detail.parquet,device_ipv4_address,VARCHAR,pc/device,archive,True,80096,80095,29,569869,7.115,2209,80066
+archive__data_old__daily__extra__device_daily_detail.parquet,device_uptime_days,VARCHAR,pc/device,archive,True,480,479,479,2848970,5947.745,460308,0
+archive__data_old__daily__extra__device_daily_detail.parquet,fqdn,VARCHAR,pc/device,archive,True,19492,19492,13147,569915,29.238,2116,6345
+archive__data_old__daily__extra__device_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,37228,37228,37228,5343521,143.535,16812,0
+archive__data_old__daily__extra__device_daily_detail.parquet,last_logged_in_user,VARCHAR,user/person,archive,True,92285,92284,82375,3063410,33.195,211858,9909
+archive__data_old__daily__extra__device_daily_detail.parquet,network_dns_server,VARCHAR,other id,archive,True,8591,8590,1398,569830,66.336,37349,7192
+archive__data_old__daily__extra__device_daily_detail.parquet,network_gateway,VARCHAR,other id,archive,True,19433,19432,46,569869,29.326,5617,19386
+archive__data_old__daily__extra__device_daily_detail.parquet,operating_system_build_number,VARCHAR,other id,archive,True,288,287,105,2848841,9926.275,422375,182
+archive__data_old__daily__extra__device_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,37228,37228,37228,5343521,143.535,16812,0
+archive__data_old__daily__extra__device_daily_detail.parquet,primary_disk_free_space_gb,VARCHAR,other id,archive,True,2123,2123,1159,569915,268.448,6344,964
+archive__data_old__daily__extra__device_daily_detail.parquet,serial_number,VARCHAR,pc/device,archive,True,38642,38641,38641,2849341,73.739,469,0
+archive__data_old__daily__extra__device_driver_errors_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,29416,29416,29415,2049463,69.672,4293,1
+archive__data_old__daily__extra__device_driver_errors_daily_detail.parquet,config_manager_error_code,VARCHAR,user/person,archive,True,28,26,26,1473557,56675.269,631168,0
+archive__data_old__daily__extra__device_driver_errors_daily_detail.parquet,driver_id,VARCHAR,other id,archive,True,5353,5352,5329,2048044,382.669,810210,23
+archive__data_old__daily__extra__device_driver_errors_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,29415,29415,29415,2049463,69.674,4293,0
+archive__data_old__daily__extra__device_driver_errors_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,29415,29415,29415,2049463,69.674,4293,0
+archive__data_old__daily__extra__device_drivers_daily_detail.parquet,driver_name,VARCHAR,other id,archive,True,3253,3252,2960,9350783,2875.395,198600,292
+archive__data_old__daily__extra__device_drivers_daily_detail.parquet,driver_version,VARCHAR,other id,archive,True,4392,4391,223,9504669,2164.58,206060,4168
+archive__data_old__daily__extra__device_drivers_daily_detail.parquet,hardware_id,VARCHAR,other id,archive,True,3366,3365,3316,506452,150.506,10946,49
+archive__data_old__daily__extra__device_drivers_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,29044,29044,29044,9567684,329.42,1235,0
+archive__data_old__daily__extra__device_drivers_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,29044,29044,29044,9567684,329.42,1235,0
+archive__data_old__daily__extra__device_performance_category_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,37783,37783,35373,27711724,733.444,12128,2410
+archive__data_old__daily__extra__device_performance_category_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,35373,35373,35373,27711724,783.415,14008,0
+archive__data_old__daily__extra__device_performance_category_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,35373,35373,35373,27711724,783.415,14008,0
+archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,29417,29417,29416,1895221,64.426,348,1
+archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet,dhcp_server,VARCHAR,other id,archive,True,9276,9275,43,482590,52.031,23905,9232
+archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,29416,29416,29416,1895221,64.428,348,0
+archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet,ip_address,VARCHAR,other id,archive,True,32921,32920,4822,481680,14.632,6374,28098
+archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,29416,29416,29416,1895221,64.428,348,0
+archive__data_old__daily__extra__event_details_daily_log.parquet,host,VARCHAR,pc/device,archive,True,1832,1832,1832,4313082,2354.302,50915,0
+archive__data_old__daily__extra__event_details_daily_log.parquet,pc_key,VARCHAR,pc/device,archive,True,1832,1832,1832,4313082,2354.302,50915,0
+archive__data_old__daily__extra__hygiene_checks_daily_summary.parquet,computer_name,VARCHAR,pc/device,archive,True,29417,29417,29416,5050389,171.683,563,1
+archive__data_old__daily__extra__hygiene_checks_daily_summary.parquet,host,VARCHAR,pc/device,archive,True,29416,29416,29416,5050389,171.689,563,0
+archive__data_old__daily__extra__hygiene_checks_daily_summary.parquet,pc_key,VARCHAR,pc/device,archive,True,29416,29416,29416,5050389,171.689,563,0
+archive__data_old__daily__extra__installed_application_daily_detail.parquet,application_vendor,VARCHAR,other id,archive,True,14555,14555,8445,53777622,3694.787,29637374,6110
+archive__data_old__daily__extra__installed_application_daily_detail.parquet,application_version,VARCHAR,other id,archive,True,34433,34432,1565,52797366,1533.381,2065481,32867
+archive__data_old__daily__extra__installed_application_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,36513,36513,36513,53777622,1472.835,63852,0
+archive__data_old__daily__extra__installed_application_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,36440,36440,36440,53717191,1474.127,63852,0
+archive__data_old__daily__extra__network_adapter_daily_detail.parquet,adapter_name,VARCHAR,other id,archive,True,352,351,336,8316373,23693.37,1116735,15
+archive__data_old__daily__extra__network_adapter_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,39424,39424,37013,8317030,210.964,998,2411
+archive__data_old__daily__extra__network_adapter_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,37013,37013,37013,8317030,224.706,998,0
+archive__data_old__daily__extra__network_adapter_daily_detail.parquet,mac_address,VARCHAR,pc/device,archive,True,79011,79010,78889,2222473,28.129,41024,121
+archive__data_old__daily__extra__network_adapter_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,37013,37013,37013,8317030,224.706,998,0
+archive__data_old__daily__extra__system_events_daily_log.parquet,host,VARCHAR,pc/device,archive,True,1416,1416,1416,12527167,8846.869,604747,0
+archive__data_old__daily__extra__system_events_daily_log.parquet,pc_key,VARCHAR,pc/device,archive,True,1416,1416,1416,12527167,8846.869,604747,0
+archive__data_old__daily__extra__top_process_metric_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,39425,39425,37014,10558813,267.82,56828,2411
+archive__data_old__daily__extra__top_process_metric_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,37014,37014,37014,10558813,285.265,57340,0
+archive__data_old__daily__extra__top_process_metric_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,37014,37014,37014,10558813,285.265,57340,0
+archive__data_old__daily__extra__wireless_network_daily_detail.parquet,computer_name,VARCHAR,pc/device,archive,True,29417,29417,29416,1701827,57.852,112,1
+archive__data_old__daily__extra__wireless_network_daily_detail.parquet,host,VARCHAR,pc/device,archive,True,29416,29416,29416,1701827,57.854,112,0
+archive__data_old__daily__extra__wireless_network_daily_detail.parquet,ip_address,VARCHAR,other id,archive,True,164,163,6,1250,7.669,40,157
+archive__data_old__daily__extra__wireless_network_daily_detail.parquet,pc_key,VARCHAR,pc/device,archive,True,29416,29416,29416,1701827,57.854,112,0
+archive__data_old__daily__telemetry.parquet,host,VARCHAR,pc/device,archive,True,37228,37228,37228,2792664,75.015,89,0
+archive__data_old__daily__telemetry.parquet,pc_key,VARCHAR,pc/device,archive,True,37228,37228,37228,2792664,75.015,89,0
+archive__data_old__fleet.parquet,host,VARCHAR,pc/device,archive,True,373885,373885,373885,388628,1.039,42,0
+archive__data_old__fleet.parquet_v2,number,VARCHAR,ticket,archive,True,2109256,2109256,2109256,2109523,1.0,2,0
+archive__data_old__fleet.parquet_v2,pc_key_fleet,VARCHAR,pc/device,archive,True,87424,87424,87424,352069,4.027,4178,0
+archive__data_old__fleet.parquet_v3,host,VARCHAR,pc/device,archive,True,420305,420305,420305,420305,1.0,1,0
+archive__data_old__fleet.parquet_v3,pc_key,VARCHAR,pc/device,archive,True,420305,420305,420305,420305,1.0,1,0
+archive__data_old__fleet.parquet_v3,serials,VARCHAR[],pc/device,archive,True,369807,377204,377204,385347,1.022,1489,0
+archive__data_old__fleet__telemetry.parquet,host,VARCHAR,pc/device,archive,True,21551,21551,21551,4266377,197.967,259,0
+archive__data_old__fleet__telemetry.parquet,pc_key,VARCHAR,pc/device,archive,True,21551,21551,21551,4266377,197.967,259,0
+archive__data_old__tickets.parquet,additional_assignee_list,VARCHAR,user/person,archive,True,4423,4422,4398,35437,8.014,2168,24
+archive__data_old__tickets.parquet,affected_application,VARCHAR,other id,archive,True,2080,2079,2076,661759,318.306,79133,3
+archive__data_old__tickets.parquet,assigned_to,VARCHAR,user/person,archive,True,10281,10280,10271,1280157,124.529,28686,9
+archive__data_old__tickets.parquet,assignment_group,VARCHAR,other id,archive,True,4027,4026,4026,2109242,523.905,222905,0
+archive__data_old__tickets.parquet,caller_id,VARCHAR,user/person,archive,True,276492,276491,274764,2109226,7.629,466925,1727
+archive__data_old__tickets.parquet,ci_host,VARCHAR,pc/device,archive,True,107546,107545,107545,888904,8.265,17500,0
+archive__data_old__tickets.parquet,closed_by,VARCHAR,user/person,archive,True,42289,42288,42221,1747660,41.328,429466,67
+archive__data_old__tickets.parquet,cmdb_ci,VARCHAR,pc/device,archive,True,220625,220624,107545,888904,4.029,17500,113079
+archive__data_old__tickets.parquet,cmdb_ci_business_app,VARCHAR,pc/device,archive,True,1,,,,,,
+archive__data_old__tickets.parquet,contact_type,VARCHAR,user/person,archive,True,9,9,9,2109041,234337.889,1054514,0
+archive__data_old__tickets.parquet,correlation_id,VARCHAR,ticket,archive,True,850738,850737,850737,851700,1.001,504,0
+archive__data_old__tickets.parquet,group_list,VARCHAR,other id,archive,True,1,,,,,,
+archive__data_old__tickets.parquet,linked_host,VARCHAR,pc/device,archive,True,113083,113082,113082,898969,7.95,17483,0
+archive__data_old__tickets.parquet,major_incident_state,VARCHAR,ticket,archive,True,4,4,4,448,112.0,357,0
+archive__data_old__tickets.parquet,number,VARCHAR,ticket,archive,True,2109256,2109256,2109256,2109256,1.0,1,0
+archive__data_old__tickets.parquet,opened_by,VARCHAR,user/person,archive,True,62786,62785,62460,1628866,25.944,593774,325
+archive__data_old__tickets.parquet,parent_incident,VARCHAR,ticket,archive,True,6406,6405,6405,45253,7.065,3242,0
+archive__data_old__tickets.parquet,pc_key_v4,VARCHAR,pc/device,archive,True,12946,12946,12946,19576,1.512,1236,0
+archive__data_old__tickets.parquet,pc_key_v5,VARCHAR,pc/device,archive,True,45675,45675,45675,74339,1.628,3009,0
+archive__data_old__tickets.parquet,promoted_by,VARCHAR,user/person,archive,True,46,45,45,430,9.556,225,0
+archive__data_old__tickets.parquet,proposed_by,VARCHAR,user/person,archive,True,77,76,76,238,3.132,25,0
+archive__data_old__tickets.parquet,reopened_by,VARCHAR,user/person,archive,True,16350,16349,16328,46378,2.837,10694,21
+archive__data_old__tickets.parquet,resolved_by,VARCHAR,user/person,archive,True,23281,23280,23257,1518376,65.222,240878,23
+archive__data_old__tickets.parquet,sys_created_by,VARCHAR,user/person,archive,True,63217,63217,62390,2109256,33.365,593774,827
+archive__data_old__tickets.parquet,sys_id,VARCHAR,ticket,archive,True,2109256,2109256,2109256,2109256,1.0,1,0
+archive__data_old__tickets.parquet,sys_updated_by,VARCHAR,user/person,archive,True,48143,48143,47951,2109256,43.812,1597831,192
+archive__data_old__tickets.parquet,u_business_sign_off_poc,VARCHAR,user/person,archive,True,1,,,,,,
+archive__data_old__tickets.parquet,u_ci_class_name,VARCHAR,pc/device,archive,True,295,295,294,2108395,7147.102,929107,1
+archive__data_old__tickets.parquet,u_corporate_impacting_incident,VARCHAR,ticket,archive,True,2,2,2,2109256,1054628.0,2109162,0
+archive__data_old__tickets.parquet,u_department_city,VARCHAR,other id,archive,True,4672,4671,4650,1748668,374.367,60270,21
+archive__data_old__tickets.parquet,u_department_contact,VARCHAR,user/person,archive,True,7191,7190,7170,1387158,192.929,25137,20
+archive__data_old__tickets.parquet,u_department_id,VARCHAR,other id,archive,True,13778,13777,8030,1762725,127.947,21269,5747
+archive__data_old__tickets.parquet,u_department_phone,VARCHAR,user/person,archive,True,9340,9339,9339,1748651,187.242,155370,0
+archive__data_old__tickets.parquet,u_department_street,VARCHAR,other id,archive,True,13135,13134,12693,1748669,133.141,25110,441
+archive__data_old__tickets.parquet,u_department_zip,VARCHAR,other id,archive,True,9576,9575,9575,1748669,182.629,30812,0
+archive__data_old__tickets.parquet,u_knowledge_id,VARCHAR,other id,archive,True,10584,10583,10507,1553372,146.78,52348,76
+archive__data_old__tickets.parquet,u_major_incident,VARCHAR,ticket,archive,True,1,,,,,,
+archive__data_old__tickets.parquet,u_mi_manager,VARCHAR,user/person,archive,True,116,115,115,2325,20.217,576,0
+archive__data_old__tickets.parquet,u_mi_manager_group,VARCHAR,user/person,archive,True,27,26,26,2346,90.231,724,0
+archive__data_old__tickets.parquet,u_on_behalf_of,VARCHAR,user/person,archive,True,101793,101792,101536,403957,3.968,5801,256
+archive__data_old__tickets.parquet,u_serial_number,VARCHAR,pc/device,archive,True,220012,220010,211834,500717,2.276,21102,8176
+archive__data_old__tickets.parquet,user_input,VARCHAR,user/person,archive,True,115,114,108,230,2.018,50,6
+archive__data_old__tickets.parquet,watch_list,VARCHAR,user/person,archive,True,41551,41550,35536,81273,1.956,963,6014
+archive__data_old__tickets__labels.parquet,number,VARCHAR,ticket,archive,True,2109256,2109256,2109256,4218512,2.0,2,0
+archive__demo__data__monthly_pull.jsonl,cmdb_ci,VARCHAR,pc/device,archive,True,1380,1380,1380,2000,1.449,14,0
+archive__demo__data__monthly_pull.jsonl,number,VARCHAR,ticket,archive,True,2000,2000,2000,2000,1.0,1,0
+archive__demo__data__monthly_pull.jsonl,parent_incident,VARCHAR,ticket,archive,True,145,144,144,766,5.319,14,0
+archive__demo__data__monthly_pull.jsonl,u_serial_number,VARCHAR,pc/device,archive,True,144,143,143,660,4.615,14,0
+archive__demo__data__monthly_pull__controls.jsonl,computer_name,VARCHAR,pc/device,archive,True,150,150,150,8287,55.247,60,0
+archive__demo__data__monthly_pull__controls.jsonl_v2,computer_name,VARCHAR,pc/device,archive,True,150,150,150,8287,55.247,60,0
+archive__demo__data__monthly_pull__controls.jsonl_v2,device_uptime_days,BIGINT,pc/device,archive,True,41,41,41,8287,202.122,991,0
+archive__demo__data__monthly_pull__controls.jsonl_v2,serial_number,VARCHAR,pc/device,archive,True,150,150,150,8287,55.247,60,0
+archive__demo__data__monthly_pull__controls.jsonl_v3,computer_name,VARCHAR,pc/device,archive,True,150,150,150,2121,14.14,21,0
+archive__demo__data__monthly_pull__controls.jsonl_v4,computer_name,VARCHAR,pc/device,archive,True,150,150,150,13116,87.44,135,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl,computer_name,VARCHAR,pc/device,archive,True,150,150,150,8306,55.373,60,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl_v2,computer_name,VARCHAR,pc/device,archive,True,150,150,150,8306,55.373,60,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl_v2,device_uptime_days,BIGINT,pc/device,archive,True,48,48,48,8306,173.042,986,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl_v2,serial_number,VARCHAR,pc/device,archive,True,150,150,150,8306,55.373,60,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl_v3,computer_name,VARCHAR,pc/device,archive,True,150,150,150,2490,16.6,28,0
+archive__demo__data__monthly_pull__orion_week_demo.jsonl_v4,computer_name,VARCHAR,pc/device,archive,True,150,150,150,13938,92.92,154,0
+data__incoming__fleet_details__fleet_details.csv_gz,host,VARCHAR,pc/device,incoming,False,385644,385644,385644,385644,1.0,1,0
+data__incoming__fleet_names__apps_changes.parquet,host,VARCHAR,pc/device,incoming,False,355726,355726,355726,15446537,43.423,86,0
+data__incoming__fleet_names__apps_presence.parquet,host,VARCHAR,pc/device,incoming,False,377227,377227,377227,4649352,12.325,13,0
+data__incoming__fleet_names__apps_snapshots.parquet,host,VARCHAR,pc/device,incoming,False,18047,18047,18047,7356825,407.648,2707,0
+data__incoming__fleet_names__apps_snapshots.parquet,name,VARCHAR,other id,incoming,False,4808,4808,3623,7356825,1530.122,50912,1185
+data__incoming__fleet_names__apps_snapshots.parquet,version,VARCHAR,other id,incoming,False,8548,8547,580,7243477,847.488,341193,7967
+data__incoming__fleet_names__drivers_changes.parquet,host,VARCHAR,pc/device,incoming,False,238862,238862,238862,1545384,6.47,40,0
+data__incoming__fleet_names__drivers_presence.parquet,host,VARCHAR,pc/device,incoming,False,335381,335381,335381,3868946,11.536,13,0
+data__incoming__fleet_names__drivers_snapshots.parquet,host,VARCHAR,pc/device,incoming,False,327336,327336,327336,30907876,94.422,262,0
+data__incoming__fleet_names__drivers_snapshots.parquet,name,VARCHAR,other id,incoming,False,1394,1394,1256,30907876,22172.077,732376,138
+data__incoming__fleet_names__drivers_snapshots.parquet,version,VARCHAR,other id,incoming,False,2315,2314,167,30820377,13319.091,803072,2147
+data__incoming__retired_pcs__all_retired_hosts.csv_gz,host,VARCHAR,pc/device,incoming,False,65030,65030,65030,65030,1.0,1,0
+data__incoming__retired_pcs__readings.jsonl_gz,computer_name,VARCHAR,pc/device,incoming,False,46421,46421,46421,3250887,70.031,176,0
+data__incoming__retired_pcs__retired_pcs.csv_gz,host,VARCHAR,pc/device,incoming,False,46421,46421,46421,46421,1.0,1,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,additional_assignee_list,VARCHAR,user/person,incoming,False,209,208,208,312,1.5,17,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,assigned_to,VARCHAR,user/person,incoming,False,2004,2003,2003,10580,5.282,320,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,caller_id,VARCHAR,user/person,incoming,False,8489,8489,8488,16728,1.971,3578,1
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,caused_by,VARCHAR,ticket,incoming,False,12,11,11,57,5.182,26,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,closed_by,VARCHAR,user/person,incoming,False,2676,2675,2675,15036,5.621,3445,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,cmdb_ci,VARCHAR,pc/device,incoming,False,3215,3214,2115,6658,2.072,144,1099
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,cmdb_ci_business_app,VARCHAR,pc/device,incoming,False,1,,,,,,
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,contact_type,VARCHAR,user/person,incoming,False,7,7,7,16728,2389.714,8396,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,correlation_id,VARCHAR,ticket,incoming,False,6721,6720,6720,6720,1.0,1,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,group_list,VARCHAR,other id,incoming,False,1,,,,,,
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,major_incident_state,VARCHAR,ticket,incoming,False,2,2,2,3,1.5,2,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,number,VARCHAR,ticket,incoming,False,16728,16728,16728,16728,1.0,1,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,opened_by,VARCHAR,user/person,incoming,False,3028,3027,3027,13069,4.317,4167,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,parent_incident,VARCHAR,ticket,incoming,False,67,66,66,248,3.758,75,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,promoted_by,VARCHAR,user/person,incoming,False,3,2,2,3,1.5,2,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,proposed_by,VARCHAR,user/person,incoming,False,2,1,1,1,1.0,1,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,reopened_by,VARCHAR,user/person,incoming,False,273,272,272,415,1.526,82,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,resolved_by,VARCHAR,user/person,incoming,False,2191,2190,2190,12473,5.695,1819,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,rfc,VARCHAR,ticket,incoming,False,7,6,6,7,1.167,2,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,sys_created_by,VARCHAR,user/person,incoming,False,3028,3028,3028,16728,5.524,4167,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,sys_id,VARCHAR,ticket,incoming,False,16728,16728,16728,16728,1.0,1,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,sys_updated_by,VARCHAR,user/person,incoming,False,1551,1551,1551,16728,10.785,13568,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_business_sign_off_poc,VARCHAR,user/person,incoming,False,1,,,,,,
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_ci_class_name,VARCHAR,pc/device,incoming,False,94,94,94,16713,177.798,7808,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_corporate_impacting_incident,VARCHAR,ticket,incoming,False,2,2,2,16728,8364.0,16727,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_city,VARCHAR,other id,incoming,False,2792,2791,2790,13872,4.97,556,1
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_contact,VARCHAR,user/person,incoming,False,3891,3890,3889,10841,2.787,349,1
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_id,VARCHAR,other id,incoming,False,5595,5594,4525,13983,2.5,198,1069
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_phone,VARCHAR,user/person,incoming,False,4421,4420,4420,13872,3.138,1317,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_street,VARCHAR,other id,incoming,False,5304,5303,5179,13872,2.616,349,124
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_department_zip,VARCHAR,other id,incoming,False,4786,4785,4785,13872,2.899,355,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_knowledge_id,VARCHAR,other id,incoming,False,2200,2199,2197,12477,5.674,397,2
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_major_incident,VARCHAR,ticket,incoming,False,1,,,,,,
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_mi_manager,VARCHAR,user/person,incoming,False,13,12,12,21,1.75,9,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_mi_manager_group,VARCHAR,user/person,incoming,False,8,7,7,20,2.857,5,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_on_behalf_of,VARCHAR,user/person,incoming,False,2591,2590,2590,3443,1.329,63,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,u_serial_number,VARCHAR,pc/device,incoming,False,3007,3006,2950,4279,1.423,147,56
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,user_input,VARCHAR,user/person,incoming,False,2,1,1,2,2.0,2,0
+data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,watch_list,VARCHAR,user/person,incoming,False,589,588,582,723,1.23,13,6
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,additional_assignee_list,VARCHAR,user/person,incoming,False,115,114,114,247,2.167,49,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,assigned_to,VARCHAR,user/person,incoming,False,2142,2141,2141,14994,7.003,296,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,assignment_group,VARCHAR,other id,incoming,False,1169,1169,1169,28995,24.803,2246,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,caller_id,VARCHAR,user/person,incoming,False,14227,14227,14227,28995,2.038,6243,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,caused_by,VARCHAR,ticket,incoming,False,15,14,14,105,7.5,41,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,closed_by,VARCHAR,user/person,incoming,False,857,856,856,6114,7.143,4240,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,cmdb_ci,VARCHAR,pc/device,incoming,False,5015,5014,3335,11916,2.377,550,1679
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,cmdb_ci_business_app,VARCHAR,pc/device,incoming,False,1,,,,,,
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,contact_type,VARCHAR,user/person,incoming,False,7,7,7,28993,4141.857,14495,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,correlation_id,VARCHAR,ticket,incoming,False,11120,11119,11119,11131,1.001,13,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,group_list,VARCHAR,other id,incoming,False,1,,,,,,
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,major_incident_state,VARCHAR,ticket,incoming,False,2,2,2,3,1.5,2,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,number,VARCHAR,ticket,incoming,False,28995,28995,28995,28995,1.0,1,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,opened_by,VARCHAR,user/person,incoming,False,4620,4619,4619,22586,4.89,7128,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,parent_incident,VARCHAR,ticket,incoming,False,103,102,102,347,3.402,63,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,promoted_by,VARCHAR,user/person,incoming,False,3,2,2,3,1.5,2,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,proposed_by,VARCHAR,user/person,incoming,False,2,1,1,1,1.0,1,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,reopened_by,VARCHAR,user/person,incoming,False,152,151,151,188,1.245,24,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,resolved_by,VARCHAR,user/person,incoming,False,1687,1686,1686,13053,7.742,1883,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,rfc,VARCHAR,ticket,incoming,False,3,2,2,3,1.5,2,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,sys_created_by,VARCHAR,user/person,incoming,False,4620,4620,4620,28995,6.276,7128,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,sys_id,VARCHAR,ticket,incoming,False,28995,28995,28995,28995,1.0,1,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,sys_updated_by,VARCHAR,user/person,incoming,False,3561,3561,3561,28995,8.142,4754,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_business_sign_off_poc,VARCHAR,user/person,incoming,False,1,,,,,,
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_ci_class_name,VARCHAR,pc/device,incoming,False,106,106,106,28972,273.321,13900,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_corporate_impacting_incident,VARCHAR,ticket,incoming,False,1,1,1,28995,28995.0,28995,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_city,VARCHAR,other id,incoming,False,3380,3379,3376,23395,6.924,970,3
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_contact,VARCHAR,user/person,incoming,False,5068,5067,5061,17933,3.539,369,6
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_id,VARCHAR,other id,incoming,False,7370,7369,5586,23546,3.195,324,1783
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_phone,VARCHAR,user/person,incoming,False,5825,5824,5824,23394,4.017,2194,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_street,VARCHAR,other id,incoming,False,6971,6970,6813,23395,3.357,369,157
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_department_zip,VARCHAR,other id,incoming,False,6310,6309,6309,23395,3.708,529,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_knowledge_id,VARCHAR,other id,incoming,False,2805,2804,2803,20462,7.297,684,1
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_major_incident,VARCHAR,ticket,incoming,False,1,,,,,,
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_mi_manager,VARCHAR,user/person,incoming,False,20,19,19,30,1.579,7,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_mi_manager_group,VARCHAR,user/person,incoming,False,9,8,8,30,3.75,10,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_on_behalf_of,VARCHAR,user/person,incoming,False,4350,4349,4349,6172,1.419,82,0
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,u_serial_number,VARCHAR,pc/device,incoming,False,4441,4440,4387,5704,1.285,82,53
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,user_input,VARCHAR,user/person,incoming,False,1,,,,,,
+data__incoming__snow_incidents_week_W_ext.jsonl_gz,watch_list,VARCHAR,user/person,incoming,False,834,833,822,1054,1.265,35,11
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,additional_assignee_list,VARCHAR,user/person,incoming,False,282,281,281,632,2.249,42,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,assigned_to,VARCHAR,user/person,incoming,False,2754,2753,2753,27766,10.086,473,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,assignment_group,VARCHAR,other id,incoming,False,1323,1323,1323,46931,35.473,3886,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,caller_id,VARCHAR,user/person,incoming,False,21761,21761,21761,46931,2.157,9634,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,caused_by,VARCHAR,ticket,incoming,False,13,12,12,107,8.917,46,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,closed_by,VARCHAR,user/person,incoming,False,1924,1923,1922,12087,6.285,7763,1
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,cmdb_ci,VARCHAR,pc/device,incoming,False,7596,7595,4776,18697,2.462,538,2819
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,cmdb_ci_business_app,VARCHAR,pc/device,incoming,False,1,,,,,,
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,contact_type,VARCHAR,user/person,incoming,False,7,7,7,46931,6704.429,24176,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,correlation_id,VARCHAR,ticket,incoming,False,18034,18033,18033,18043,1.001,10,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,group_list,VARCHAR,other id,incoming,False,1,,,,,,
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,major_incident_state,VARCHAR,ticket,incoming,False,2,2,2,10,5.0,9,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,number,VARCHAR,ticket,incoming,False,46931,46931,46931,46931,1.0,1,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,opened_by,VARCHAR,user/person,incoming,False,7143,7142,7142,36915,5.169,11373,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,parent_incident,VARCHAR,ticket,incoming,False,201,200,200,1389,6.945,327,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,promoted_by,VARCHAR,user/person,incoming,False,4,3,3,11,3.667,9,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,proposed_by,VARCHAR,user/person,incoming,False,3,2,2,2,1.0,1,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,reopened_by,VARCHAR,user/person,incoming,False,477,476,476,660,1.387,102,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,resolved_by,VARCHAR,user/person,incoming,False,2603,2602,2602,28452,10.935,4223,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,rfc,VARCHAR,ticket,incoming,False,8,7,7,9,1.286,3,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,sys_created_by,VARCHAR,user/person,incoming,False,7143,7143,7143,46931,6.57,11373,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,sys_id,VARCHAR,ticket,incoming,False,46931,46931,46931,46931,1.0,1,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,sys_updated_by,VARCHAR,user/person,incoming,False,5050,5050,5049,46931,9.293,9352,1
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_business_sign_off_poc,VARCHAR,user/person,incoming,False,1,,,,,,
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_ci_class_name,VARCHAR,pc/device,incoming,False,110,110,110,46897,426.336,21743,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_corporate_impacting_incident,VARCHAR,ticket,incoming,False,1,1,1,46931,46931.0,46931,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_city,VARCHAR,other id,incoming,False,3781,3780,3775,38348,10.145,1652,5
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_contact,VARCHAR,user/person,incoming,False,5859,5858,5851,29178,4.981,555,7
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_id,VARCHAR,other id,incoming,False,8929,8928,6344,38613,4.325,514,2584
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_phone,VARCHAR,user/person,incoming,False,6950,6949,6949,38347,5.518,4123,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_street,VARCHAR,other id,incoming,False,8432,8431,8225,38348,4.548,555,206
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_department_zip,VARCHAR,other id,incoming,False,7491,7490,7490,38348,5.12,705,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_knowledge_id,VARCHAR,other id,incoming,False,3398,3397,3397,34200,10.068,1077,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_major_incident,VARCHAR,ticket,incoming,False,1,,,,,,
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_mi_manager,VARCHAR,user/person,incoming,False,20,19,19,38,2.0,6,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_mi_manager_group,VARCHAR,user/person,incoming,False,10,9,9,38,4.222,14,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_on_behalf_of,VARCHAR,user/person,incoming,False,7006,7005,7005,10421,1.488,164,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,u_serial_number,VARCHAR,pc/device,incoming,False,7216,7215,7102,10627,1.473,333,113
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,user_input,VARCHAR,user/person,incoming,False,6,5,5,6,1.2,2,0
+data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,watch_list,VARCHAR,user/person,incoming,False,1392,1391,1353,1823,1.311,43,38
+data__raw__orion___pulls__D__fleet_details__fleet_details.csv_gz,host,VARCHAR,pc/device,raw_orion,False,385644,385644,385644,385644,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__backfill_extra__example_pcs.csv,host,VARCHAR,pc/device,raw_orion,False,31243,31243,31243,31243,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__backfill_extra__example_pcs.csv,pc_key,VARCHAR,pc/device,raw_orion,False,31243,31243,31243,31243,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__backfill_extra__examples_window_coverage.parquet,host,VARCHAR,pc/device,raw_orion,False,31243,31243,31243,46465,1.487,2,0
+data__raw__orion___pulls__D__pc_lists__backfill_extra__missing_runs.csv,host,VARCHAR,pc/device,raw_orion,False,15769,15769,15769,16753,1.062,11,0
+data__raw__orion___pulls__D__pc_lists__backfill_extra__missing_runs.csv,pc_key,VARCHAR,pc/device,raw_orion,False,15769,15769,15769,16753,1.062,11,0
+data__raw__orion___pulls__D__pc_lists__fleet_uniform__fleet_pcs.csv_gz,host,VARCHAR,pc/device,raw_orion,False,385651,385651,385651,385651,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__new_pcs.csv,host,VARCHAR,pc/device,raw_orion,False,3221,3221,3221,3221,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__new_pcs.csv,pc_key,VARCHAR,pc/device,raw_orion,False,3221,3221,3221,3221,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__resolved_machines.csv,exact,VARCHAR,other id,raw_orion,False,7928,7928,7349,9120,1.15,783,579
+data__raw__orion___pulls__D__pc_lists__resolved_machines.csv,host,VARCHAR,pc/device,raw_orion,False,7349,7349,7349,9120,1.241,799,0
+data__raw__orion___pulls__D__pc_lists__resolved_machines.csv,serial,VARCHAR,pc/device,raw_orion,False,6445,6445,6445,9119,1.415,1789,0
+data__raw__orion___pulls__D__pc_lists__store_pcs.csv,host,VARCHAR,pc/device,raw_orion,False,33108,33108,33108,33108,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__text_pcs.csv,host,VARCHAR,pc/device,raw_orion,False,996,996,996,996,1.0,1,0
+data__raw__orion___pulls__D__pc_lists__text_tokens.csv,host,VARCHAR,pc/device,raw_orion,False,1440,1440,1440,1440,1.0,1,0
+data__raw__orion___pulls__fresh_controls__fresh_hosts.csv,host,VARCHAR,pc/device,raw_orion,False,10000,10000,10000,10000,1.0,1,0
+data__raw__orion___pulls__option_a__hosts.json,<root>[],json string list,pc/device?,raw_orion,False,,16211,16211,16211,1.0,1,0
+data__raw__orion___pulls__option_a__resolved_ticket_devices.csv,host,VARCHAR,pc/device,raw_orion,False,6296,6296,6296,7352,1.168,720,0
+data__raw__orion___pulls__option_a__resolved_ticket_devices.csv,serial,VARCHAR,pc/device,raw_orion,False,7010,7010,7010,7351,1.049,17,0
+data__raw__orion___pulls__option_a_topup__resolved_ticket_devices.csv,host,VARCHAR,pc/device,raw_orion,False,13368,13368,13368,14542,1.088,720,0
+data__raw__orion___pulls__option_a_topup__resolved_ticket_devices.csv,serial,VARCHAR,pc/device,raw_orion,False,13973,13973,13973,14541,1.041,25,0
+data__raw__orion___pulls__sep_controls__control_hosts.json,<root>[],json string list,pc/device?,raw_orion,False,,10000,10000,10000,1.0,1,0
+data__raw__orion__app_perf_by_app_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,22429,22429,22429,4435470,197.756,288,0
+data__raw__orion__app_perf_by_app_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435470,197.606,265,0
+data__raw__orion__app_perf_by_app_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435470,197.606,265,0
+data__raw__orion__app_perf_by_app_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,21744,21744,21744,4435470,203.986,123912,0
+data__raw__orion__app_perf_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,22429,22429,22429,4435470,197.756,288,0
+data__raw__orion__app_perf_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435470,197.606,265,0
+data__raw__orion__app_perf_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435470,197.606,265,0
+data__raw__orion__app_perf_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,21744,21744,21744,4435470,203.986,123912,0
+data__raw__orion__application_crash_daily_log.jsonl_gz,application_version,VARCHAR,other id,raw_orion,False,6417,6416,298,34996314,5454.538,23467344,6118
+data__raw__orion__application_crash_daily_log.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,14249,14249,14249,644653,45.242,399,0
+data__raw__orion__application_crash_daily_log.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,395456,395455,385677,36213993,91.576,61247,9778
+data__raw__orion__application_crash_daily_log.jsonl_gz,crash_count,VARCHAR,other id,raw_orion,False,3746,3745,3745,34996314,9344.81,23467344,0
+data__raw__orion__application_performance_daily_summary.jsonl_gz,application_name,VARCHAR,other id,raw_orion,False,51,51,50,13488641,264483.157,869066,1
+data__raw__orion__application_performance_daily_summary.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,142,142,142,205370,1446.268,3277,0
+data__raw__orion__application_performance_daily_summary.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,4612,4612,4438,13488735,2924.704,11885,174
+data__raw__orion__battery_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,142,142,142,5284,37.211,77,0
+data__raw__orion__battery_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19724,19724,19266,1590703,80.648,559,458
+data__raw__orion__core_readings_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,34914,34914,21616,4878548,139.73,383,13298
+data__raw__orion__device_daily_detail.jsonl_gz,ad_primary_user,VARCHAR,user/person,raw_orion,False,1216,1215,1174,28766,23.676,4102,41
+data__raw__orion__device_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,692,692,692,28772,41.578,77,0
+data__raw__orion__device_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19725,19725,19266,1771609,89.815,559,459
+data__raw__orion__device_daily_detail.jsonl_gz,device_ipv4_address,VARCHAR,pc/device,raw_orion,False,4183,4182,15,28769,6.879,95,4167
+data__raw__orion__device_daily_detail.jsonl_gz,device_uptime_days,VARCHAR,pc/device,raw_orion,False,414,413,413,1646148,3985.831,268264,0
+data__raw__orion__device_daily_detail.jsonl_gz,fqdn,VARCHAR,pc/device,raw_orion,False,981,981,659,28772,29.329,147,322
+data__raw__orion__device_daily_detail.jsonl_gz,last_logged_in_user,VARCHAR,user/person,raw_orion,False,5051,5050,4518,153936,30.482,10952,532
+data__raw__orion__device_daily_detail.jsonl_gz,network_gateway,VARCHAR,other id,raw_orion,False,1556,1555,17,28769,18.501,282,1538
+data__raw__orion__device_daily_detail.jsonl_gz,operating_system_build_number,VARCHAR,other id,raw_orion,False,232,231,81,1646125,7126.082,291518,150
+data__raw__orion__device_daily_detail.jsonl_gz,serial_number,VARCHAR,pc/device,raw_orion,False,19713,19712,19712,1646307,83.518,884,0
+data__raw__orion__device_driver_errors_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,2150,2150,2150,94127,43.78,542,0
+data__raw__orion__device_driver_errors_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,344634,344633,344609,33509383,97.232,17223,24
+data__raw__orion__device_driver_errors_daily_detail.jsonl_gz,config_manager_error_code,VARCHAR,user/person,raw_orion,False,39,,,,,,
+data__raw__orion__device_drivers_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,108,108,108,176776,1636.815,3599,0
+data__raw__orion__device_drivers_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,106,106,106,176776,1667.698,3599,0
+data__raw__orion__device_drivers_daily_detail.jsonl_gz,driver_name,VARCHAR,other id,raw_orion,False,510,509,465,155424,305.352,8740,44
+data__raw__orion__device_drivers_daily_detail.jsonl_gz,hardware_id,VARCHAR,other id,raw_orion,False,1096,1095,1082,154937,141.495,5766,13
+data__raw__orion__device_drivers_daily_detail.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,0,,,,,,
+data__raw__orion__device_extra_daily.jsonl_gz,ad_primary_user,VARCHAR,user/person,raw_orion,False,77744,77744,77103,4435182,57.049,470085,641
+data__raw__orion__device_extra_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,28425,28425,28425,4435524,156.043,265,0
+data__raw__orion__device_extra_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435524,197.609,265,0
+data__raw__orion__device_extra_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435524,197.609,265,0
+data__raw__orion__device_extra_daily.jsonl_gz,network_gateway,VARCHAR,other id,raw_orion,False,54155,54155,210,4435292,81.9,34756,53945
+data__raw__orion__device_extra_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,23240,23239,23239,4435430,190.861,2970,0
+data__raw__orion__device_performance_category_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,1653,1653,1653,1233249,746.067,2760,0
+data__raw__orion__device_performance_category_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,37783,37783,35373,30488009,806.924,928884,2410
+data__raw__orion__device_performance_daily_summary.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,14250,14250,14250,586783,41.178,115,0
+data__raw__orion__device_performance_daily_summary.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,395429,395428,385650,32966418,83.369,56599,9778
+data__raw__orion__device_performance_event_daily_summary.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,14249,14249,14249,1143871,80.277,464,0
+data__raw__orion__device_performance_event_daily_summary.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,395431,395430,385653,62225128,157.361,169224,9777
+data__raw__orion__device_user_all_weekly.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,557503,557503,557503,19642113,35.232,260,0
+data__raw__orion__device_user_all_weekly.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,448957,448957,448957,19642113,43.751,13257,0
+data__raw__orion__device_user_all_weekly.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,448957,448957,448957,19642113,43.751,13257,0
+data__raw__orion__device_user_all_weekly.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,448049,448048,448046,19642025,43.839,11070,2
+data__raw__orion__device_user_all_weekly.jsonl_gz,user,VARCHAR,user/person,raw_orion,False,849058,849058,828011,19642113,23.134,1002269,21047
+data__raw__orion__device_user_weekly.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,386581,386581,386581,8913857,23.058,27,0
+data__raw__orion__device_user_weekly.jsonl_gz,top_user,VARCHAR,user/person,raw_orion,False,489152,489152,481002,8913857,18.223,678835,8150
+data__raw__orion__device_user_weekly.jsonl_gz,user_days,BIGINT,user/person,raw_orion,False,209,209,209,8913857,42650.033,7675660,0
+data__raw__orion__dhcp_interface_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,2150,2150,2150,86963,40.448,156,0
+data__raw__orion__dhcp_interface_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,344633,344632,344608,30707843,89.103,816,24
+data__raw__orion__dhcp_interface_daily_detail.jsonl_gz,dhcp_server,VARCHAR,other id,raw_orion,False,9278,9277,43,508977,54.864,27340,9234
+data__raw__orion__dhcp_interface_daily_detail.jsonl_gz,ip_address,VARCHAR,other id,raw_orion,False,33036,33035,4866,508060,15.379,6374,28169
+data__raw__orion__disk_latency_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,413315,413315,413315,24432980,59.115,89,0
+data__raw__orion__disk_latency_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,379040,379040,379040,24433010,64.46,73,0
+data__raw__orion__disk_latency_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,379040,379040,379040,24433010,64.46,73,0
+data__raw__orion__driver_class_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,398593,398593,398593,16411701,41.174,164,0
+data__raw__orion__driver_class_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,401487,401487,401487,16411709,40.877,164,0
+data__raw__orion__driver_class_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,401487,401487,401487,16411709,40.877,164,0
+data__raw__orion__driver_class_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,371485,371485,371482,16411701,44.179,523826,3
+data__raw__orion__event_details_daily_log.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,142,142,142,306659,2159.57,14796,0
+data__raw__orion__event_details_daily_log.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,4613,4613,4438,19970070,4329.085,101672,175
+data__raw__orion__events_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,22399,22399,22399,4369403,195.071,284,0
+data__raw__orion__events_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22416,22416,22416,4369403,194.923,261,0
+data__raw__orion__events_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22416,22416,22416,4369403,194.923,261,0
+data__raw__orion__events_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,21716,21716,21716,4369403,201.207,122035,0
+data__raw__orion__gpu_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,20991,20991,20991,2857705,136.14,191,0
+data__raw__orion__gpu_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19099,19099,19099,2857705,149.626,191,0
+data__raw__orion__gpu_daily.jsonl_gz,gpu_name,VARCHAR,other id,raw_orion,False,87,87,87,2803275,32221.552,742015,0
+data__raw__orion__gpu_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,19099,19099,19099,2857705,149.626,191,0
+data__raw__orion__hygiene_checks_daily_summary.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,108,108,108,12102,112.056,231,0
+data__raw__orion__hygiene_checks_daily_summary.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,17241,17241,17240,4219869,244.758,1677,1
+data__raw__orion__installed_application_daily_detail.jsonl_gz,application_name,VARCHAR,other id,raw_orion,False,1505,1505,1255,832737,553.314,18723,250
+data__raw__orion__installed_application_daily_detail.jsonl_gz,application_version,VARCHAR,other id,raw_orion,False,2561,2560,226,812705,317.463,46231,2334
+data__raw__orion__installed_application_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,145,145,145,832737,5743.014,13212,0
+data__raw__orion__installed_application_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,138,138,138,832737,6034.326,14343,0
+data__raw__orion__installed_application_daily_detail.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,0,,,,,,
+data__raw__orion__intune_cert_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,302207,302207,302207,2948622,9.757,10,0
+data__raw__orion__intune_cert_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,301021,301021,301021,2948633,9.795,10,0
+data__raw__orion__intune_cert_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,301021,301021,301021,2948633,9.795,10,0
+data__raw__orion__intune_cert_daily.jsonl_gz,store_name_my,BIGINT,other id,raw_orion,False,41,41,41,2948633,71917.878,2736867,0
+data__raw__orion__netadapter_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,28439,28439,28439,4435878,155.979,265,0
+data__raw__orion__netadapter_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435880,197.625,265,0
+data__raw__orion__netadapter_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435880,197.625,265,0
+data__raw__orion__network_adapter_daily_detail.jsonl_gz,adapter_name,VARCHAR,other id,raw_orion,False,280,280,269,6191881,22113.861,896898,11
+data__raw__orion__network_adapter_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,142,142,142,16989,119.641,345,0
+data__raw__orion__network_adapter_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19725,19725,19266,6192151,313.924,1859,459
+data__raw__orion__network_adapter_daily_detail.jsonl_gz,mac_address,VARCHAR,pc/device,raw_orion,False,10374,10373,10373,107544,10.368,2100,0
+data__raw__orion__perf_category_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,21675,21675,21675,2305658,106.374,265,0
+data__raw__orion__perf_category_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,21684,21684,21684,2305658,106.33,265,0
+data__raw__orion__perf_category_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,21684,21684,21684,2305658,106.33,265,0
+data__raw__orion__perf_category_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,21013,21013,21013,2305658,109.725,59469,0
+data__raw__orion__perf_extra_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,28437,28437,28437,4435945,155.992,265,0
+data__raw__orion__perf_extra_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435945,197.627,265,0
+data__raw__orion__perf_extra_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,22446,22446,22446,4435945,197.627,265,0
+data__raw__orion__remediation_actions.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,9756,9756,9756,32460,3.327,39,0
+data__raw__orion__remediation_actions.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,9948,9948,9535,32460,3.263,39,413
+data__raw__orion__remediation_actions.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,9535,9535,9535,32460,3.404,39,0
+data__raw__orion__remediation_actions.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,9543,9543,9543,32460,3.401,39,0
+data__raw__orion__slowness_predictions.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,143791,143791,143791,2386344,16.596,45,0
+data__raw__orion__slowness_predictions.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,135243,135243,135243,2293714,16.96,659,0
+data__raw__orion__slowness_predictions.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,135243,135243,135243,2293714,16.96,659,0
+data__raw__orion__slowness_predictions.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,134872,134871,134871,2293500,17.005,776,0
+data__raw__orion__slowness_tanium_targets.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,29348,29348,29348,391078,13.326,328,0
+data__raw__orion__slowness_tanium_targets.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,29348,29348,29348,391078,13.326,328,0
+data__raw__orion__slowness_tanium_targets.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,29381,29380,29380,391054,13.31,68,0
+data__raw__orion__stability_predictions.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,85421,85421,85421,1194036,13.978,45,0
+data__raw__orion__stability_predictions.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,83534,83534,83534,1177977,14.102,64,0
+data__raw__orion__stability_predictions.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,83534,83534,83534,1177977,14.102,64,0
+data__raw__orion__stability_predictions.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,83678,83677,83677,1177975,14.078,539,0
+data__raw__orion__stability_tanium_targets.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,17285,17285,17285,271029,15.68,43,0
+data__raw__orion__stability_tanium_targets.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,17285,17285,17285,271029,15.68,43,0
+data__raw__orion__stability_tanium_targets.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,17306,17306,17306,271029,15.661,52,0
+data__raw__orion__storage_predictions.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,113003,113003,113003,3868387,34.233,86,0
+data__raw__orion__storage_predictions.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,108266,108266,108266,3868387,35.73,1057,0
+data__raw__orion__storage_predictions.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,108266,108266,108266,3868387,35.73,1057,0
+data__raw__orion__storage_predictions.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,110312,110311,110311,3868359,35.068,1849,0
+data__raw__orion__system_events_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,19410,19410,19410,3216189,165.698,238,0
+data__raw__orion__system_events_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19421,19421,19421,3216189,165.604,215,0
+data__raw__orion__system_events_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,19421,19421,19421,3216189,165.604,215,0
+data__raw__orion__system_events_daily.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,18750,18750,18750,3216189,171.53,97617,0
+data__raw__orion__system_events_daily_log.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,108,108,108,860856,7970.889,309140,0
+data__raw__orion__system_events_daily_log.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,1419,1419,1419,14407114,10153.005,876876,0
+data__raw__orion__system_events_daily_log.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,0,,,,,,
+data__raw__orion__tanium_targets.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,7365,7365,7365,142873,19.399,115,0
+data__raw__orion__tanium_targets.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,7365,7365,7365,142873,19.399,115,0
+data__raw__orion__tanium_targets.jsonl_gz,serial,VARCHAR,pc/device,raw_orion,False,7369,7369,7369,142873,19.388,113,0
+data__raw__orion__top_process_metric_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,142,142,142,25546,179.901,385,0
+data__raw__orion__top_process_metric_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,19725,19725,19266,7709566,390.853,2691,459
+data__raw__orion__top_process_metric_daily_detail.jsonl_gz,process_name,VARCHAR,other id,raw_orion,False,1742,1742,1563,7597330,4361.269,1266374,179
+data__raw__orion__user_profile_daily.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,302207,302207,302207,2948629,9.757,10,0
+data__raw__orion__user_profile_daily.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,301021,301021,301021,2948629,9.795,10,0
+data__raw__orion__user_profile_daily.jsonl_gz,host,VARCHAR,pc/device,raw_orion,False,301021,301021,301021,2948629,9.795,10,0
+data__raw__orion__wireless_network_daily_detail.jsonl_gz,computer_id,VARCHAR,pc/device,raw_orion,False,2150,2150,2150,77097,35.859,115,0
+data__raw__orion__wireless_network_daily_detail.jsonl_gz,computer_name,VARCHAR,pc/device,raw_orion,False,344638,344637,344613,28040495,81.362,813,24
+data__raw__orion__wireless_network_daily_detail.jsonl_gz,ip_address,VARCHAR,other id,raw_orion,False,164,163,6,1319,8.092,55,157
+data__raw__phase1__SNOW_Data_1.csv,additional_assignee_list,VARCHAR,user/person,raw_phase1,False,29,29,29,31,1.069,2,0
+data__raw__phase1__SNOW_Data_1.csv,additional_assignee_list_dv,VARCHAR,user/person,raw_phase1,False,29,29,29,31,1.069,2,0
+data__raw__phase1__SNOW_Data_1.csv,assigned_to,VARCHAR,user/person,raw_phase1,False,236,236,236,404,1.712,10,0
+data__raw__phase1__SNOW_Data_1.csv,assigned_to_dv,VARCHAR,user/person,raw_phase1,False,236,236,236,404,1.712,10,0
+data__raw__phase1__SNOW_Data_1.csv,assignment_group,VARCHAR,other id,raw_phase1,False,159,159,159,814,5.119,169,0
+data__raw__phase1__SNOW_Data_1.csv,assignment_group_dv,VARCHAR,other id,raw_phase1,False,159,159,159,814,5.119,169,0
+data__raw__phase1__SNOW_Data_1.csv,caller_id,VARCHAR,user/person,raw_phase1,False,607,607,607,814,1.341,59,0
+data__raw__phase1__SNOW_Data_1.csv,caller_id_dv,VARCHAR,user/person,raw_phase1,False,607,607,607,814,1.341,59,0
+data__raw__phase1__SNOW_Data_1.csv,caused_by,VARCHAR,ticket,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,caused_by_dv,VARCHAR,ticket,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,closed_by,VARCHAR,user/person,raw_phase1,False,227,227,227,699,3.079,146,0
+data__raw__phase1__SNOW_Data_1.csv,closed_by_dv,VARCHAR,user/person,raw_phase1,False,227,227,227,699,3.079,146,0
+data__raw__phase1__SNOW_Data_1.csv,cmdb_ci,VARCHAR,pc/device,raw_phase1,False,169,169,169,205,1.213,18,0
+data__raw__phase1__SNOW_Data_1.csv,cmdb_ci_business_app,VARCHAR,pc/device,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,cmdb_ci_business_app_dv,VARCHAR,pc/device,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,cmdb_ci_dv,VARCHAR,pc/device,raw_phase1,False,169,169,138,205,1.213,18,31
+data__raw__phase1__SNOW_Data_1.csv,company,VARCHAR,other id,raw_phase1,False,18,18,18,506,28.111,354,0
+data__raw__phase1__SNOW_Data_1.csv,company_dv,VARCHAR,other id,raw_phase1,False,15,15,13,125,8.333,96,2
+data__raw__phase1__SNOW_Data_1.csv,contact_type,VARCHAR,user/person,raw_phase1,False,7,7,7,814,116.286,560,0
+data__raw__phase1__SNOW_Data_1.csv,contact_type_dv,VARCHAR,user/person,raw_phase1,False,9,9,9,776,86.222,545,0
+data__raw__phase1__SNOW_Data_1.csv,correlation_display,VARCHAR,other id,raw_phase1,False,3,3,3,3,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,correlation_display_dv,VARCHAR,other id,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,delivery_task,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,delivery_task_dv,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,group_list,VARCHAR,other id,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,group_list_dv,VARCHAR,other id,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,incident_state,BIGINT,ticket,raw_phase1,False,4,4,4,814,203.5,787,0
+data__raw__phase1__SNOW_Data_1.csv,incident_state_dv,VARCHAR,ticket,raw_phase1,False,6,6,6,814,135.667,773,0
+data__raw__phase1__SNOW_Data_1.csv,location,VARCHAR,other id,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,location_dv,VARCHAR,other id,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,major_incident_state,VARCHAR,ticket,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,major_incident_state_dv,VARCHAR,ticket,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,number,VARCHAR,ticket,raw_phase1,False,814,814,814,814,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,number_dv,VARCHAR,other id,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,opened_by,VARCHAR,user/person,raw_phase1,False,237,237,237,814,3.435,408,0
+data__raw__phase1__SNOW_Data_1.csv,opened_by_dv,VARCHAR,user/person,raw_phase1,False,236,236,236,750,3.178,408,0
+data__raw__phase1__SNOW_Data_1.csv,parent,VARCHAR,other id,raw_phase1,False,21,21,21,74,3.524,48,0
+data__raw__phase1__SNOW_Data_1.csv,parent_dv,VARCHAR,other id,raw_phase1,False,20,20,20,73,3.65,48,0
+data__raw__phase1__SNOW_Data_1.csv,parent_incident,VARCHAR,ticket,raw_phase1,False,4,4,4,6,1.5,3,0
+data__raw__phase1__SNOW_Data_1.csv,parent_incident_dv,VARCHAR,ticket,raw_phase1,False,4,4,4,6,1.5,3,0
+data__raw__phase1__SNOW_Data_1.csv,problem_id,VARCHAR,ticket,raw_phase1,False,25,25,25,81,3.24,48,0
+data__raw__phase1__SNOW_Data_1.csv,problem_id_dv,VARCHAR,ticket,raw_phase1,False,24,24,24,80,3.333,48,0
+data__raw__phase1__SNOW_Data_1.csv,promoted_by,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,promoted_by_dv,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,proposed_by,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,proposed_by_dv,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,reopened_by,VARCHAR,user/person,raw_phase1,False,39,39,39,47,1.205,9,0
+data__raw__phase1__SNOW_Data_1.csv,reopened_by_dv,VARCHAR,user/person,raw_phase1,False,39,39,39,47,1.205,9,0
+data__raw__phase1__SNOW_Data_1.csv,resolved_by,VARCHAR,user/person,raw_phase1,False,204,204,204,665,3.26,157,0
+data__raw__phase1__SNOW_Data_1.csv,resolved_by_dv,VARCHAR,user/person,raw_phase1,False,204,204,204,665,3.26,157,0
+data__raw__phase1__SNOW_Data_1.csv,rfc,VARCHAR,ticket,raw_phase1,False,2,2,2,2,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,rfc_dv,VARCHAR,other id,raw_phase1,False,2,2,2,2,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,sys_created_by,VARCHAR,user/person,raw_phase1,False,237,237,237,814,3.435,408,0
+data__raw__phase1__SNOW_Data_1.csv,sys_created_by_dv,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,sys_id,VARCHAR,ticket,raw_phase1,False,814,814,814,814,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,sys_updated_by,VARCHAR,user/person,raw_phase1,False,78,78,78,814,10.436,734,0
+data__raw__phase1__SNOW_Data_1.csv,sys_updated_by_dv,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,task_effective_number,VARCHAR,ticket,raw_phase1,False,814,814,814,814,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,task_effective_number_dv,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_business_sign_off_poc,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_business_sign_off_poc_dv,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_ci_class_name,VARCHAR,pc/device,raw_phase1,False,45,45,45,814,18.089,420,0
+data__raw__phase1__SNOW_Data_1.csv,u_ci_class_name_dv,VARCHAR,pc/device,raw_phase1,False,44,44,44,812,18.455,420,0
+data__raw__phase1__SNOW_Data_1.csv,u_corporate_impacting_incident_dv,VARCHAR,ticket,raw_phase1,False,1,1,1,22,22.0,22,0
+data__raw__phase1__SNOW_Data_1.csv,u_estimated_task_time_dv,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_ext_supplier,VARCHAR,other id,raw_phase1,False,5,5,5,8,1.6,2,0
+data__raw__phase1__SNOW_Data_1.csv,u_ext_supplier_dv,VARCHAR,other id,raw_phase1,False,5,5,5,8,1.6,2,0
+data__raw__phase1__SNOW_Data_1.csv,u_major_incident,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_major_incident_completion_time_dv,VARCHAR,ticket,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_major_incident_dv,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_mi_manager,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_mi_manager_dv,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_mi_manager_group,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_mi_manager_group_dv,VARCHAR,user/person,raw_phase1,False,1,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_on_behalf_of,VARCHAR,user/person,raw_phase1,False,134,134,134,147,1.097,7,0
+data__raw__phase1__SNOW_Data_1.csv,u_on_behalf_of_dv,VARCHAR,user/person,raw_phase1,False,134,134,134,147,1.097,7,0
+data__raw__phase1__SNOW_Data_1.csv,u_record_producer,VARCHAR,other id,raw_phase1,False,23,23,23,81,3.522,19,0
+data__raw__phase1__SNOW_Data_1.csv,u_record_producer_dv,VARCHAR,other id,raw_phase1,False,23,23,23,81,3.522,19,0
+data__raw__phase1__SNOW_Data_1.csv,u_request,VARCHAR,other id,raw_phase1,False,29,29,29,29,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_request_dv,VARCHAR,other id,raw_phase1,False,29,29,29,29,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_requested_item,VARCHAR,other id,raw_phase1,False,29,29,29,29,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_requested_item_dv,VARCHAR,other id,raw_phase1,False,29,29,29,29,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,u_serial_number,VARCHAR,pc/device,raw_phase1,False,126,126,123,168,1.333,30,3
+data__raw__phase1__SNOW_Data_1.csv,u_serial_number_dv,VARCHAR,pc/device,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_task_cost,DOUBLE,ticket,raw_phase1,False,1,1,1,806,806.0,806,0
+data__raw__phase1__SNOW_Data_1.csv,u_task_cost_dv,VARCHAR,ticket,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,u_user_updated_dv,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,user_input,VARCHAR,user/person,raw_phase1,False,2,1,1,1,1.0,1,0
+data__raw__phase1__SNOW_Data_1.csv,user_input_dv,VARCHAR,user/person,raw_phase1,False,0,,,,,,
+data__raw__phase1__SNOW_Data_1.csv,watch_list,VARCHAR,user/person,raw_phase1,False,52,51,51,54,1.059,4,0
+data__raw__phase1__SNOW_Data_1.csv,watch_list_dv,VARCHAR,user/person,raw_phase1,False,52,51,51,54,1.059,4,0
+data__raw__phase1__temporal_features_incidents.csv,hostname,VARCHAR,pc/device,raw_phase1,False,2711,2711,2711,2711,1.0,1,0
+data__raw__snow__incidents.jsonl_gz,additional_assignee_list,VARCHAR,user/person,raw_snow,False,7089,7088,7046,73957,10.434,4304,42
+data__raw__snow__incidents.jsonl_gz,affected_application,VARCHAR,other id,raw_snow,False,2558,2557,2553,1364070,533.465,164761,4
+data__raw__snow__incidents.jsonl_gz,assigned_to,VARCHAR,user/person,raw_snow,False,13178,13177,13167,2677357,203.184,59198,10
+data__raw__snow__incidents.jsonl_gz,assignment_group,VARCHAR,other id,raw_snow,False,4783,4782,4781,4481254,937.109,449203,1
+data__raw__snow__incidents.jsonl_gz,caller_id,VARCHAR,user/person,raw_snow,False,371959,371958,369555,4481201,12.048,1085341,2403
+data__raw__snow__incidents.jsonl_gz,closed_by,VARCHAR,user/person,raw_snow,False,63789,63788,63668,3754686,58.862,999832,120
+data__raw__snow__incidents.jsonl_gz,cmdb_ci,VARCHAR,pc/device,raw_snow,False,339584,339583,175151,1917499,5.647,38841,164432
+data__raw__snow__incidents.jsonl_gz,cmdb_ci_business_app,VARCHAR,pc/device,raw_snow,False,1,,,,,,
+data__raw__snow__incidents.jsonl_gz,contact_type,VARCHAR,user/person,raw_snow,False,9,9,9,4481044,497893.778,2159246,0
+data__raw__snow__incidents.jsonl_gz,correlation_id,VARCHAR,ticket,raw_snow,False,1530292,1530291,1530291,1734859,1.134,1209,0
+data__raw__snow__incidents.jsonl_gz,group_list,VARCHAR,other id,raw_snow,False,4,3,3,3,1.0,1,0
+data__raw__snow__incidents.jsonl_gz,major_incident_state,VARCHAR,ticket,raw_snow,False,5,5,5,852,170.4,674,0
+data__raw__snow__incidents.jsonl_gz,number,VARCHAR,ticket,raw_snow,False,3954917,3954917,3954917,4481277,1.133,5,0
+data__raw__snow__incidents.jsonl_gz,opened_by,VARCHAR,user/person,raw_snow,False,83335,83334,82899,3367829,40.414,1217763,435
+data__raw__snow__incidents.jsonl_gz,parent_incident,VARCHAR,ticket,raw_snow,False,11242,11241,11241,97412,8.666,5403,0
+data__raw__snow__incidents.jsonl_gz,promoted_by,VARCHAR,user/person,raw_snow,False,67,66,66,827,12.53,440,0
+data__raw__snow__incidents.jsonl_gz,proposed_by,VARCHAR,user/person,raw_snow,False,113,112,112,456,4.071,35,0
+data__raw__snow__incidents.jsonl_gz,reopened_by,VARCHAR,user/person,raw_snow,False,26813,26812,26777,96988,3.617,21243,35
+data__raw__snow__incidents.jsonl_gz,resolved_by,VARCHAR,user/person,raw_snow,False,35010,35009,34968,3129508,89.392,483225,41
+data__raw__snow__incidents.jsonl_gz,sys_created_by,VARCHAR,user/person,raw_snow,False,84907,84907,82781,4481277,52.779,1217763,2126
+data__raw__snow__incidents.jsonl_gz,sys_id,VARCHAR,ticket,raw_snow,False,3954917,3954917,3954917,4481277,1.133,5,0
+data__raw__snow__incidents.jsonl_gz,sys_updated_by,VARCHAR,user/person,raw_snow,False,70825,70825,70128,4481277,63.273,3449854,697
+data__raw__snow__incidents.jsonl_gz,u_business_sign_off_poc,VARCHAR,user/person,raw_snow,False,2,1,1,1,1.0,1,0
+data__raw__snow__incidents.jsonl_gz,u_ci_class_name,VARCHAR,pc/device,raw_snow,False,344,344,343,4479874,13022.89,1929034,1
+data__raw__snow__incidents.jsonl_gz,u_corporate_impacting_incident,VARCHAR,ticket,raw_snow,False,2,2,2,4481277,2240638.5,4481077,0
+data__raw__snow__incidents.jsonl_gz,u_department_city,VARCHAR,other id,raw_snow,False,4712,4711,4683,3720748,789.8,144378,28
+data__raw__snow__incidents.jsonl_gz,u_department_contact,VARCHAR,user/person,raw_snow,False,7244,7243,7223,2974566,410.681,52462,20
+data__raw__snow__incidents.jsonl_gz,u_department_id,VARCHAR,other id,raw_snow,False,14158,14157,8201,3750022,264.888,30856,5956
+data__raw__snow__incidents.jsonl_gz,u_department_phone,VARCHAR,user/person,raw_snow,False,9430,9429,9429,3720714,394.603,319316,0
+data__raw__snow__incidents.jsonl_gz,u_department_street,VARCHAR,other id,raw_snow,False,13327,13326,12865,3720749,279.21,52396,461
+data__raw__snow__incidents.jsonl_gz,u_department_zip,VARCHAR,other id,raw_snow,False,9672,9671,9671,3720749,384.733,59935,0
+data__raw__snow__incidents.jsonl_gz,u_knowledge_id,VARCHAR,other id,raw_snow,False,14129,14128,14006,3272602,231.639,115734,122
+data__raw__snow__incidents.jsonl_gz,u_major_incident,VARCHAR,ticket,raw_snow,False,1,,,,,,
+data__raw__snow__incidents.jsonl_gz,u_mi_manager,VARCHAR,user/person,raw_snow,False,140,139,139,4382,31.525,939,0
+data__raw__snow__incidents.jsonl_gz,u_mi_manager_group,VARCHAR,user/person,raw_snow,False,29,28,28,4426,158.071,1439,0
+data__raw__snow__incidents.jsonl_gz,u_on_behalf_of,VARCHAR,user/person,raw_snow,False,138417,138416,138051,822084,5.939,12089,365
+data__raw__snow__incidents.jsonl_gz,u_serial_number,VARCHAR,pc/device,raw_snow,False,362332,362330,351893,1135198,3.133,45249,10437
+data__raw__snow__incidents.jsonl_gz,user_input,VARCHAR,user/person,raw_snow,False,213,212,202,488,2.302,94,10
+data__raw__snow__incidents.jsonl_gz,watch_list,VARCHAR,user/person,raw_snow,False,71519,71518,59223,167959,2.348,2163,12295
+data__store__fleet__extra__d3_app_perf__app_perf_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,449036,449036,449036,88635794,197.391,265,0
+data__store__fleet__extra__d3_app_perf_by_app__app_perf_by_app_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,449036,449036,449036,88635794,197.391,265,0
+data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet,ad_primary_user,VARCHAR,user/person,store_fleet,False,75305,75305,74713,4425022,58.761,472459,592
+data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet,computer_id,VARCHAR,pc/device,store_fleet,False,28575,28575,28575,4425374,154.869,265,0
+data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet,network_gateway,VARCHAR,other id,store_fleet,False,53078,53078,188,4425134,83.37,33140,52890
+data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,22414,22414,22414,4425374,197.438,265,0
+data__store__fleet__extra__d3_device_extra__device_extra_daily.parquet,serial,VARCHAR,pc/device,store_fleet,False,23233,23232,23232,4425322,190.484,1368,0
+data__store__fleet__extra__d3_drivers__driver_class_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,401487,401487,401487,16411709,40.877,164,0
+data__store__fleet__extra__d3_events__events_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,448365,448365,448365,87321504,194.755,261,0
+data__store__fleet__extra__d3_gpu_disk__disk_latency_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,379040,379040,379040,24433010,64.46,73,0
+data__store__fleet__extra__d3_gpu_disk__gpu_daily.parquet,gpu_name,VARCHAR,other id,store_fleet,False,175,175,175,55947264,319698.651,14939162,0
+data__store__fleet__extra__d3_gpu_disk__gpu_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,381241,381241,381241,57004251,149.523,191,0
+data__store__fleet__extra__d3_intune_profile__intune_cert_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,301021,301021,301021,2948633,9.795,10,0
+data__store__fleet__extra__d3_intune_profile__intune_cert_daily.parquet,store_name_my,BIGINT,other id,store_fleet,False,41,41,41,2948633,71917.878,2736867,0
+data__store__fleet__extra__d3_intune_profile__user_profile_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,301021,301021,301021,2948629,9.795,10,0
+data__store__fleet__extra__d3_netadapter__netadapter_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,449093,449093,449093,88643667,197.384,265,0
+data__store__fleet__extra__d3_perf_category__perf_category_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,434512,434512,434512,46148006,106.207,265,0
+data__store__fleet__extra__d3_perf_extra__perf_extra_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,449097,449097,449097,88644491,197.384,265,0
+data__store__fleet__extra__d3_predictions__slowness_predictions.parquet,computer_id,VARCHAR,pc/device,store_fleet,False,143791,143791,143791,2386344,16.596,45,0
+data__store__fleet__extra__d3_predictions__slowness_predictions.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,132767,132767,132767,1946568,14.662,556,0
+data__store__fleet__extra__d3_predictions__slowness_predictions.parquet,serial,VARCHAR,pc/device,store_fleet,False,209998,209997,209997,2293552,10.922,645,0
+data__store__fleet__extra__d3_predictions__stability_predictions.parquet,computer_id,VARCHAR,pc/device,store_fleet,False,85421,85421,85421,1194036,13.978,45,0
+data__store__fleet__extra__d3_predictions__stability_predictions.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,83534,83534,83534,1177977,14.102,64,0
+data__store__fleet__extra__d3_predictions__stability_predictions.parquet,serial,VARCHAR,pc/device,store_fleet,False,83678,83677,83677,1177975,14.078,539,0
+data__store__fleet__extra__d3_predictions__storage_predictions.parquet,computer_id,VARCHAR,pc/device,store_fleet,False,113003,113003,113003,3868387,34.233,86,0
+data__store__fleet__extra__d3_predictions__storage_predictions.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,108266,108266,108266,3868387,35.73,1057,0
+data__store__fleet__extra__d3_predictions__storage_predictions.parquet,serial,VARCHAR,pc/device,store_fleet,False,110312,110311,110311,3868359,35.068,1849,0
+data__store__fleet__extra__d3_remediation__remediation_actions.parquet,computer_id,VARCHAR,pc/device,store_fleet,False,9756,9756,9756,32460,3.327,39,0
+data__store__fleet__extra__d3_remediation__remediation_actions.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,9535,9535,9535,32460,3.404,39,0
+data__store__fleet__extra__d3_remediation__remediation_actions.parquet,serial,VARCHAR,pc/device,store_fleet,False,9543,9543,9543,32460,3.401,39,0
+data__store__fleet__extra__d3_system_events__system_events_daily.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,387954,387954,387954,64159579,165.379,215,0
+data__store__fleet__extra__d3_targets__slowness_tanium_targets.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,29348,29348,29348,391078,13.326,328,0
+data__store__fleet__extra__d3_targets__slowness_tanium_targets.parquet,serial,VARCHAR,pc/device,store_fleet,False,29381,29380,29380,391054,13.31,68,0
+data__store__fleet__extra__d3_targets__stability_tanium_targets.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,17285,17285,17285,271029,15.68,43,0
+data__store__fleet__extra__d3_targets__stability_tanium_targets.parquet,serial,VARCHAR,pc/device,store_fleet,False,17306,17306,17306,271029,15.661,52,0
+data__store__fleet__extra__d3_targets__tanium_targets.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,7365,7365,7365,142873,19.399,115,0
+data__store__fleet__extra__d3_targets__tanium_targets.parquet,serial,VARCHAR,pc/device,store_fleet,False,7369,7369,7369,142873,19.388,113,0
+data__store__fleet__extra__d3_users_all__device_user_all_weekly.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,448957,448957,448957,19642113,43.751,13257,0
+data__store__fleet__extra__d3_users_all__device_user_all_weekly.parquet,user,VARCHAR,user/person,store_fleet,False,849058,849058,828011,19642113,23.134,1002269,21047
+data__store__fleet__pcs.parquet,host,VARCHAR,pc/device,store_fleet,False,439223,439223,439223,439223,1.0,1,0
+data__store__fleet__pcs.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,439223,439223,439223,439223,1.0,1,0
+data__store__fleet__pcs.parquet,serials,VARCHAR[],pc/device,store_fleet,False,379724,387939,387939,398825,1.028,1789,0
+data__store__fleet__pcs_base.parquet,host,VARCHAR,pc/device,store_fleet,False,385644,385644,385644,385644,1.0,1,0
+data__store__fleet__pcs_base.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,385644,385644,385644,385644,1.0,1,0
+data__store__fleet__pcs_base.parquet,serials,VARCHAR[],pc/device,store_fleet,False,379724,387939,387939,398825,1.028,1789,0
+data__store__fleet__profile_history.parquet,host,VARCHAR,pc/device,store_fleet,False,385645,385645,385645,402226,1.043,47,0
+data__store__fleet__telemetry__W.parquet,host,VARCHAR,pc/device,store_fleet,False,21978,21978,21978,6340287,288.483,411,0
+data__store__fleet__telemetry__W.parquet,pc_key,VARCHAR,pc/device,store_fleet,False,21978,21978,21978,6340287,288.483,411,0
+data__store__tickets__W.parquet,additional_assignee_list,VARCHAR,user/person,store_tickets,False,7084,7083,7042,67047,9.466,3539,41
+data__store__tickets__W.parquet,affected_application,VARCHAR,other id,store_tickets,False,2557,2556,2552,1203402,470.815,148455,4
+data__store__tickets__W.parquet,assigned_to,VARCHAR,user/person,store_tickets,False,13155,13154,13144,2381261,181.029,55617,10
+data__store__tickets__W.parquet,assignment_group,VARCHAR,other id,store_tickets,False,4778,4777,4776,3954896,827.904,401951,1
+data__store__tickets__W.parquet,caller_id,VARCHAR,user/person,store_tickets,False,371689,371688,369535,3954885,10.64,964640,2153
+data__store__tickets__W.parquet,ci_host,VARCHAR,pc/device,store_tickets,False,175041,175040,175038,1693747,9.676,33077,2
+data__store__tickets__W.parquet,closed_by,VARCHAR,user/person,store_tickets,False,63743,63742,63649,3491975,54.783,900689,93
+data__store__tickets__W.parquet,cmdb_ci,VARCHAR,pc/device,store_tickets,False,339343,339342,175038,1693747,4.991,33077,164304
+data__store__tickets__W.parquet,cmdb_ci_business_app,VARCHAR,pc/device,store_tickets,False,1,,,,,,
+data__store__tickets__W.parquet,contact_type,VARCHAR,user/person,store_tickets,False,9,9,9,3954694,439410.444,1890432,0
+data__store__tickets__W.parquet,correlation_id,VARCHAR,ticket,store_tickets,False,1529457,1529456,1529456,1531509,1.001,1052,0
+data__store__tickets__W.parquet,group_list,VARCHAR,other id,store_tickets,False,4,3,3,3,1.0,1,0
+data__store__tickets__W.parquet,linked_host,VARCHAR,pc/device,store_tickets,False,180147,180146,180144,1705726,9.469,33060,2
+data__store__tickets__W.parquet,major_incident_state,VARCHAR,ticket,store_tickets,False,5,5,5,725,145.0,568,0
+data__store__tickets__W.parquet,number,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,3954917,1.0,1,0
+data__store__tickets__W.parquet,opened_by,VARCHAR,user/person,store_tickets,False,83263,83262,82892,2965323,35.614,1079661,370
+data__store__tickets__W.parquet,parent_incident,VARCHAR,ticket,store_tickets,False,11239,11238,11238,81878,7.286,3242,0
+data__store__tickets__W.parquet,pc_key_v4,VARCHAR,pc/device,store_tickets,False,13941,13941,13941,35046,2.514,5072,0
+data__store__tickets__W.parquet,pc_key_v5,VARCHAR,pc/device,store_tickets,False,78093,78093,78093,139987,1.793,5072,0
+data__store__tickets__W.parquet,promoted_by,VARCHAR,user/person,store_tickets,False,67,66,66,700,10.606,371,0
+data__store__tickets__W.parquet,proposed_by,VARCHAR,user/person,store_tickets,False,113,112,112,390,3.482,29,0
+data__store__tickets__W.parquet,reopened_by,VARCHAR,user/person,store_tickets,False,26786,26785,26754,89094,3.326,19566,31
+data__store__tickets__W.parquet,resolved_by,VARCHAR,user/person,store_tickets,False,34993,34992,34959,2817890,80.53,434443,33
+data__store__tickets__W.parquet,sys_created_by,VARCHAR,user/person,store_tickets,False,84907,84907,82781,3954917,46.579,1079661,2126
+data__store__tickets__W.parquet,sys_id,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,3954917,1.0,1,0
+data__store__tickets__W.parquet,sys_updated_by,VARCHAR,user/person,store_tickets,False,68597,68597,67925,3954917,57.654,3215932,672
+data__store__tickets__W.parquet,u_business_sign_off_poc,VARCHAR,user/person,store_tickets,False,2,1,1,1,1.0,1,0
+data__store__tickets__W.parquet,u_ci_class_name,VARCHAR,pc/device,store_tickets,False,344,344,343,3953926,11493.971,1689609,1
+data__store__tickets__W.parquet,u_corporate_impacting_incident,VARCHAR,ticket,store_tickets,False,2,2,2,3954917,1977458.5,3954757,0
+data__store__tickets__W.parquet,u_department_city,VARCHAR,other id,store_tickets,False,4712,4711,4683,3289077,698.17,129735,28
+data__store__tickets__W.parquet,u_department_contact,VARCHAR,user/person,store_tickets,False,7244,7243,7223,2638049,364.22,47196,20
+data__store__tickets__W.parquet,u_department_id,VARCHAR,other id,store_tickets,False,14158,14157,8201,3314770,234.144,27414,5956
+data__store__tickets__W.parquet,u_department_phone,VARCHAR,user/person,store_tickets,False,9403,9402,9402,3289044,349.824,276096,0
+data__store__tickets__W.parquet,u_department_street,VARCHAR,other id,store_tickets,False,13314,13313,12853,3289078,247.058,47131,460
+data__store__tickets__W.parquet,u_department_zip,VARCHAR,other id,store_tickets,False,9668,9667,9667,3289078,340.238,52605,0
+data__store__tickets__W.parquet,u_knowledge_id,VARCHAR,other id,store_tickets,False,14101,14100,13994,2898863,205.593,109755,106
+data__store__tickets__W.parquet,u_major_incident,VARCHAR,ticket,store_tickets,False,1,,,,,,
+data__store__tickets__W.parquet,u_mi_manager,VARCHAR,user/person,store_tickets,False,140,139,139,3725,26.799,809,0
+data__store__tickets__W.parquet,u_mi_manager_group,VARCHAR,user/person,store_tickets,False,29,28,28,3762,134.357,1229,0
+data__store__tickets__W.parquet,u_on_behalf_of,VARCHAR,user/person,store_tickets,False,138309,138308,138006,713402,5.158,10882,302
+data__store__tickets__W.parquet,u_serial_number,VARCHAR,pc/device,store_tickets,False,362213,362211,351778,1014106,2.8,41575,10433
+data__store__tickets__W.parquet,user_input,VARCHAR,user/person,store_tickets,False,213,212,202,412,1.943,75,10
+data__store__tickets__W.parquet,watch_list,VARCHAR,user/person,store_tickets,False,71297,71296,59124,148500,2.083,1948,12172
+data__store__tickets___by_folder__W.parquet,additional_assignee_list,VARCHAR,user/person,store_tickets,False,7084,7083,7042,67047,9.466,3539,41
+data__store__tickets___by_folder__W.parquet,affected_application,VARCHAR,other id,store_tickets,False,2557,2556,2552,1203402,470.815,148455,4
+data__store__tickets___by_folder__W.parquet,assigned_to,VARCHAR,user/person,store_tickets,False,13155,13154,13144,2381261,181.029,55617,10
+data__store__tickets___by_folder__W.parquet,assignment_group,VARCHAR,other id,store_tickets,False,4778,4777,4776,3954896,827.904,401951,1
+data__store__tickets___by_folder__W.parquet,caller_id,VARCHAR,user/person,store_tickets,False,371689,371688,369535,3954885,10.64,964640,2153
+data__store__tickets___by_folder__W.parquet,ci_host,VARCHAR,pc/device,store_tickets,False,175041,175040,175038,1693747,9.676,33077,2
+data__store__tickets___by_folder__W.parquet,closed_by,VARCHAR,user/person,store_tickets,False,63743,63742,63649,3491975,54.783,900689,93
+data__store__tickets___by_folder__W.parquet,cmdb_ci,VARCHAR,pc/device,store_tickets,False,339343,339342,175038,1693747,4.991,33077,164304
+data__store__tickets___by_folder__W.parquet,cmdb_ci_business_app,VARCHAR,pc/device,store_tickets,False,1,,,,,,
+data__store__tickets___by_folder__W.parquet,contact_type,VARCHAR,user/person,store_tickets,False,9,9,9,3954694,439410.444,1890432,0
+data__store__tickets___by_folder__W.parquet,correlation_id,VARCHAR,ticket,store_tickets,False,1529457,1529456,1529456,1531509,1.001,1052,0
+data__store__tickets___by_folder__W.parquet,group_list,VARCHAR,other id,store_tickets,False,4,3,3,3,1.0,1,0
+data__store__tickets___by_folder__W.parquet,linked_host,VARCHAR,pc/device,store_tickets,False,180147,180146,180144,1705726,9.469,33060,2
+data__store__tickets___by_folder__W.parquet,major_incident_state,VARCHAR,ticket,store_tickets,False,5,5,5,725,145.0,568,0
+data__store__tickets___by_folder__W.parquet,number,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,3954917,1.0,1,0
+data__store__tickets___by_folder__W.parquet,opened_by,VARCHAR,user/person,store_tickets,False,83263,83262,82892,2965323,35.614,1079661,370
+data__store__tickets___by_folder__W.parquet,parent_incident,VARCHAR,ticket,store_tickets,False,11239,11238,11238,81878,7.286,3242,0
+data__store__tickets___by_folder__W.parquet,pc_key_v4,VARCHAR,pc/device,store_tickets,False,13941,13941,13941,35046,2.514,5072,0
+data__store__tickets___by_folder__W.parquet,promoted_by,VARCHAR,user/person,store_tickets,False,67,66,66,700,10.606,371,0
+data__store__tickets___by_folder__W.parquet,proposed_by,VARCHAR,user/person,store_tickets,False,113,112,112,390,3.482,29,0
+data__store__tickets___by_folder__W.parquet,reopened_by,VARCHAR,user/person,store_tickets,False,26786,26785,26754,89094,3.326,19566,31
+data__store__tickets___by_folder__W.parquet,resolved_by,VARCHAR,user/person,store_tickets,False,34993,34992,34959,2817890,80.53,434443,33
+data__store__tickets___by_folder__W.parquet,sys_created_by,VARCHAR,user/person,store_tickets,False,84907,84907,82781,3954917,46.579,1079661,2126
+data__store__tickets___by_folder__W.parquet,sys_id,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,3954917,1.0,1,0
+data__store__tickets___by_folder__W.parquet,sys_updated_by,VARCHAR,user/person,store_tickets,False,68597,68597,67925,3954917,57.654,3215932,672
+data__store__tickets___by_folder__W.parquet,u_business_sign_off_poc,VARCHAR,user/person,store_tickets,False,2,1,1,1,1.0,1,0
+data__store__tickets___by_folder__W.parquet,u_ci_class_name,VARCHAR,pc/device,store_tickets,False,344,344,343,3953926,11493.971,1689609,1
+data__store__tickets___by_folder__W.parquet,u_corporate_impacting_incident,VARCHAR,ticket,store_tickets,False,2,2,2,3954917,1977458.5,3954757,0
+data__store__tickets___by_folder__W.parquet,u_department_city,VARCHAR,other id,store_tickets,False,4712,4711,4683,3289077,698.17,129735,28
+data__store__tickets___by_folder__W.parquet,u_department_contact,VARCHAR,user/person,store_tickets,False,7244,7243,7223,2638049,364.22,47196,20
+data__store__tickets___by_folder__W.parquet,u_department_id,VARCHAR,other id,store_tickets,False,14158,14157,8201,3314770,234.144,27414,5956
+data__store__tickets___by_folder__W.parquet,u_department_phone,VARCHAR,user/person,store_tickets,False,9403,9402,9402,3289044,349.824,276096,0
+data__store__tickets___by_folder__W.parquet,u_department_street,VARCHAR,other id,store_tickets,False,13314,13313,12853,3289078,247.058,47131,460
+data__store__tickets___by_folder__W.parquet,u_department_zip,VARCHAR,other id,store_tickets,False,9668,9667,9667,3289078,340.238,52605,0
+data__store__tickets___by_folder__W.parquet,u_knowledge_id,VARCHAR,other id,store_tickets,False,14101,14100,13994,2898863,205.593,109755,106
+data__store__tickets___by_folder__W.parquet,u_major_incident,VARCHAR,ticket,store_tickets,False,1,,,,,,
+data__store__tickets___by_folder__W.parquet,u_mi_manager,VARCHAR,user/person,store_tickets,False,140,139,139,3725,26.799,809,0
+data__store__tickets___by_folder__W.parquet,u_mi_manager_group,VARCHAR,user/person,store_tickets,False,29,28,28,3762,134.357,1229,0
+data__store__tickets___by_folder__W.parquet,u_on_behalf_of,VARCHAR,user/person,store_tickets,False,138309,138308,138006,713402,5.158,10882,302
+data__store__tickets___by_folder__W.parquet,u_serial_number,VARCHAR,pc/device,store_tickets,False,362213,362211,351778,1014106,2.8,41575,10433
+data__store__tickets___by_folder__W.parquet,user_input,VARCHAR,user/person,store_tickets,False,213,212,202,412,1.943,75,10
+data__store__tickets___by_folder__W.parquet,watch_list,VARCHAR,user/person,store_tickets,False,71297,71296,59124,148500,2.083,1948,12172
+data__store__tickets__labels__W.parquet,number,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,7909834,2.0,2,0
+data__store__tickets__ticket_links.parquet,number,VARCHAR,ticket,store_tickets,False,3954917,3954917,3954917,3954917,1.0,1,0
+data__store__tickets__ticket_links.parquet,pc_key_fleet,VARCHAR,pc/device,store_tickets,False,78093,78093,78093,139987,1.793,5072,0

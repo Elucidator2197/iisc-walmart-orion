@@ -1,0 +1,70 @@
+contest,scale,basis,jobs_measured,kb_per_job,valid_rows
+a_plus_b,smoke,measured,27,15.165141448539886,59.0
+a_plus_b,dev,measured,23,121.00968266617893,7527.0
+a_plus_b,full,measured,12,114.82579877804487,7527.0
+addons,smoke,measured,16,38.00847032335069,59.0
+addons,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.66771651714976,6999.0
+addons,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.66771651714976,6999.0
+calibration,smoke,measured,206,9.462990690995607,59.0
+calibration,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.2896274271543,6999.0
+calibration,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.2896274271543,6999.0
+duplicates,smoke,measured,21,157.66434151785717,4000.0
+duplicates,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,157.66434151785717,4000.0
+duplicates,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,157.66434151785717,4000.0
+extras,smoke,measured,8,53.166900634765625,59.0
+extras,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.408988489806,6999.0
+extras,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.408988489806,6999.0
+fix_classifier,smoke,measured,133,14.19397615131579,20.0
+fix_classifier,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,14.19397615131579,20.0
+fix_classifier,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,14.19397615131579,20.0
+fusion,smoke,measured,106,12.079608210400792,59.24528301886792
+fusion,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.89257579080837,6999.0
+fusion,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.89257579080837,6999.0
+gap,smoke,measured,21,22.31746329842033,51.285714285714285
+gap,dev,measured,2,152.53763521634616,7527.0
+gap,full,measured,2,151.30911959134616,7527.0
+issue_type,smoke,measured,18,22.850718557098766,59.0
+issue_type,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,22.850718557098766,59.0
+issue_type,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,22.850718557098766,59.0
+kg,smoke,measured,56,20.57692173549107,20.0
+kg,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,20.57692173549107,20.0
+kg,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,20.57692173549107,20.0
+label_classifier,smoke,measured,58,52.34950835129311,80.0
+label_classifier,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,52.34950835129311,80.0
+label_classifier,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,52.34950835129311,80.0
+learning_curve,smoke,measured,18,25.010595383986928,61.888888888888886
+learning_curve,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.52099478320878,6999.0
+learning_curve,full,measured,1,152.9127987132353,7527.0
+lists,smoke,measured,258,8.805103863856589,59.0
+lists,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,132.84291343832828,6999.0
+lists,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,132.84291343832828,6999.0
+log_detectors,smoke,measured,74,17.17016158885349,60.75675675675676
+log_detectors,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.95185826387694,6999.0
+log_detectors,full,measured,16,118.59007784686511,7527.0
+macs,smoke,measured,3,18.60199652777778,42.0
+macs,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.75363367209766,6999.0
+macs,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,134.75363367209766,6999.0
+metric_detectors,smoke,measured,102,15.912271774128284,61.294117647058826
+metric_detectors,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.6059238069016,6999.0
+metric_detectors,full,measured,20,118.25473817069576,7527.0
+predictor,smoke,measured,352,20.14934146765507,59.89772727272727
+predictor,dev,measured,49,139.33086341633006,7527.0
+predictor,full,measured,11,128.35669068615846,7527.0
+retrieval,smoke,measured,24,21.013468424479168,50.0
+retrieval,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,21.013468424479168,50.0
+retrieval,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,21.013468424479168,50.0
+seq_detectors,smoke,measured,18,75.7090603298611,2.3333333333333335
+seq_detectors,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.9909926130699,6999.0
+seq_detectors,full,measured,4,81.504052734375,192.0
+ticket_triage,smoke,measured,18,10.0400390625,60.0
+ticket_triage,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,10.0400390625,60.0
+ticket_triage,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,10.0400390625,60.0
+variants,smoke,measured,14,17.655343191964285,59.0
+variants,dev,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.763724817931,6999.0
+variants,full,"estimated: the row of the smoke job + 17.3 bytes per validation row (median of the jobs measured at dev and full) x 6,999 rows of a fold + the median run log",0,133.763724817931,6999.0
+vectordb,smoke,measured,2,39.851262019230774,50.0
+vectordb,dev,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,39.851262019230774,50.0
+vectordb,full,estimated: the smoke job (ticket contests score tens of tickets a fold at every scale),0,39.851262019230774,50.0
+window,smoke,measured,19,26.659294164922247,50.89473684210526
+window,dev,measured,2,157.29145951704544,7527.0
+window,full,measured,2,156.05561967329544,7527.0

@@ -1,0 +1,111 @@
+{
+ "id": "data__store__fleet__extra__d3_gpu_disk__gpu_daily.parquet",
+ "rows": 57004251,
+ "ncols": 16,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-04-16 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 28,
+   "weeks_with_rows": 28,
+   "missing_weeks": [],
+   "rows_parsed": 57004251,
+   "rows_nonnull": 57004251,
+   "unparsed": 0,
+   "min_rows_week": 1190610,
+   "median_rows_week": 2085998,
+   "max_rows_week": 2130696,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-04-16 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 28,
+   "weeks_with_rows": 28,
+   "missing_weeks": [],
+   "rows_parsed": 57004251,
+   "rows_nonnull": 57004251,
+   "unparsed": 0,
+   "min_rows_week": 1190610,
+   "median_rows_week": 2085998,
+   "max_rows_week": 2130696,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per pc_key + date (day) (all 57,004,251 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 57004251,
+   "distinct": 381241,
+   "surplus": 56623010,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 57004251,
+   "distinct": 57004251,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 57004251,
+   "distinct": 57004251,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 57004251,
+   "files": 28,
+   "first": "2026-04-16 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 381241
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 57004251
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`avg_utilization_max`: max 1.828e+14 is above 100 in a percentage-named column",
+  "`avg_utilization_mean`: max 1.828e+14 is above 100 in a percentage-named column",
+  "`min_utilization_max`: max 1.828e+14 is above 100 in a percentage-named column",
+  "`min_utilization_mean`: max 1.828e+14 is above 100 in a percentage-named column",
+  "`max_utilization_max`: max 3.561e+14 is above 100 in a percentage-named column",
+  "`max_utilization_mean`: max 3.561e+14 is above 100 in a percentage-named column",
+  "`date` and `day` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "gpu_name"
+ ],
+ "seconds": 33.2
+}

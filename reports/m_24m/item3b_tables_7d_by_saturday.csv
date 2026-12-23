@@ -1,0 +1,66 @@
+saturday,table,registry_pcs_with_a_row_in_7_days
+2026-08-08,fleet telemetry (13 readings),279547
+2026-08-08,D3 events,279543
+2026-08-08,D3 system events,279568
+2026-08-08,battery health,279541
+2026-08-08,disk health / hygiene checks,279508
+2026-08-08,network adapter (D3 aggregate),279544
+2026-08-08,DHCP,279541
+2026-08-08,application crashes,279493
+2026-08-08,top processes,279544
+2026-08-08,application performance (D3 aggregate),279542
+2026-08-08,driver errors,279524
+2026-08-08,"GPU (D3 aggregate, from 16 Apr)",279544
+2026-08-08,performance events,279435
+2026-08-15,fleet telemetry (13 readings),279478
+2026-08-15,D3 events,279475
+2026-08-15,D3 system events,279483
+2026-08-15,battery health,279462
+2026-08-15,disk health / hygiene checks,279475
+2026-08-15,network adapter (D3 aggregate),279477
+2026-08-15,DHCP,279463
+2026-08-15,application crashes,279462
+2026-08-15,top processes,279473
+2026-08-15,application performance (D3 aggregate),279464
+2026-08-15,driver errors,279477
+2026-08-15,"GPU (D3 aggregate, from 16 Apr)",279466
+2026-08-15,performance events,279470
+2026-08-22,fleet telemetry (13 readings),279947
+2026-08-22,D3 events,279934
+2026-08-22,D3 system events,279958
+2026-08-22,battery health,279929
+2026-08-22,disk health / hygiene checks,279929
+2026-08-22,network adapter (D3 aggregate),279939
+2026-08-22,DHCP,279929
+2026-08-22,application crashes,279938
+2026-08-22,top processes,279932
+2026-08-22,application performance (D3 aggregate),279930
+2026-08-22,driver errors,279929
+2026-08-22,"GPU (D3 aggregate, from 16 Apr)",279933
+2026-08-22,performance events,279929
+2026-08-29,fleet telemetry (13 readings),281086
+2026-08-29,D3 events,281093
+2026-08-29,D3 system events,281141
+2026-08-29,battery health,281075
+2026-08-29,disk health / hygiene checks,281077
+2026-08-29,network adapter (D3 aggregate),281076
+2026-08-29,DHCP,281076
+2026-08-29,application crashes,281075
+2026-08-29,top processes,281084
+2026-08-29,application performance (D3 aggregate),281078
+2026-08-29,driver errors,281071
+2026-08-29,"GPU (D3 aggregate, from 16 Apr)",281089
+2026-08-29,performance events,281071
+2026-09-05,fleet telemetry (13 readings),281591
+2026-09-05,D3 events,281587
+2026-09-05,D3 system events,281622
+2026-09-05,battery health,281587
+2026-09-05,disk health / hygiene checks,281596
+2026-09-05,network adapter (D3 aggregate),281587
+2026-09-05,DHCP,281587
+2026-09-05,application crashes,281587
+2026-09-05,top processes,281585
+2026-09-05,application performance (D3 aggregate),281596
+2026-09-05,driver errors,281596
+2026-09-05,"GPU (D3 aggregate, from 16 Apr)",281590
+2026-09-05,performance events,281587

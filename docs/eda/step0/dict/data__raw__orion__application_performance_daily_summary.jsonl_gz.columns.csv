@@ -1,0 +1,9 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,4612,exact,,,6,15,25,True,False,,hidden_id,"<id: 4,612 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-08-14 00:00:00 ; 2026-08-26 00:00:00 ; 2026-10-15 00:00:00 ; 2026-09-05 00:00:00 ; 2026-09-23 00:00:00
+application_name,VARCHAR,0.000007,0.000000,0.000007,51,exact,,,1,15,128,False,False,,hidden_id,<id: 51 distinct>
+metric_name,VARCHAR,0.000007,0.000547,0.000554,5,exact,,,0,25,25,False,False,,top_values,"Daily Application Crashes (8,630,757) ; Average Daily Memory (2,490,409) ; Average Daily CPU (2,351,612) ; [no results] (8,480) ;  (7,383)"
+metric_value,VARCHAR,0.000007,0.000547,0.000554,113,exact,,,0,1,12,False,False,,sample,0 ; 14 ; 1 ; 4 ; 25
+computer_id,VARCHAR,0.984775,0.000000,0.984775,142,exact,,,10,10,10,True,False,,hidden_id,<id: 142 distinct>
+dataproc_processed_ts,VARCHAR,0.984775,0.000000,0.984775,98,exact,,,32,32,32,False,False,str,sample,2026-08-14 13:24:44.903340+00:00 ; 2026-08-08 13:20:27.141357+00:00 ; 2026-09-01 13:23:01.914021+00:00 ; 2026-08-01 16:48:10.449250+00:00 ; 2026-08-10 13:17:29.584281+00:00
+tanium_collected_ts,VARCHAR,0.984775,0.000000,0.984775,98,exact,,,25,25,25,False,False,str,sample,2026-08-14 12:01:38+00:00 ; 2026-08-08 12:02:05+00:00 ; 2026-09-01 12:01:56+00:00 ; 2026-08-01 12:11:59+00:00 ; 2026-08-10 12:10:11+00:00

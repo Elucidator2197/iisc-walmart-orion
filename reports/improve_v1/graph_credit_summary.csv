@@ -1,0 +1,3 @@
+kind,setting,features_kept,cv_top3_tickets_without_pagerank,cv_top3_tickets_with_pagerank,cv_tickets_with_a_label,fit_seconds
+fixtype,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 20}","B1 share, B2 share, B3 own-last flag, B1 rank, B2 rank, issue, number of B3 flags (PageRank share and rank dropped)",1691,1757,3606,0.7253832817077637
+team,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 50}","B1 share, B2 share, B3 own-last flag, B1 rank, B2 rank, issue, number of B3 flags (PageRank share and rank dropped)",3176,3289,4617,2.636709213256836

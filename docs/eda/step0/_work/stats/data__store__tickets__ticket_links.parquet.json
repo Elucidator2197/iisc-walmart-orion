@@ -1,0 +1,40 @@
+{
+ "id": "data__store__tickets__ticket_links.parquet",
+ "rows": 3954917,
+ "ncols": 3,
+ "primary_date": null,
+ "pc_cols": [
+  "pc_key_fleet"
+ ],
+ "ticket_cols": [
+  "number"
+ ],
+ "other_id_cols": [],
+ "date_summary": {},
+ "one_row": "one row per `number` (distinct = rows = 3,954,917, no nulls)",
+ "key_tests": [
+  {
+   "key": "number",
+   "rows_tested": 3954917,
+   "distinct": 3954917,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "number",
+  "pc_key_fleet"
+ ],
+ "seconds": 1.5
+}

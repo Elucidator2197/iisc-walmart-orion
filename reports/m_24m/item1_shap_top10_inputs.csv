@@ -1,0 +1,21 @@
+run,family,summary,mean_abs_shap_sum_over_8_issues,rank
+m_logs_only,D3 system events | evid_219,mean,2.1604112293571234,1
+m_logs_only,D3 system events | evid_7026,mean,1.5732947662472725,2
+m_logs_only,D3 system events | evid_1010,mean,1.478344637900591,3
+m_logs_only,D3 system events | evid_219,max,1.069386979099363,4
+m_logs_only,driver errors | de_code_22,mean,0.994480803841725,5
+m_logs_only,driver and application change counts | hc_apps_names,,0.9524305062368512,6
+m_logs_only,D3 events | ev_no_results,mean,0.6034238182473928,7
+m_logs_only,D3 events | ev_disk_capacity,mean,0.5339432710316032,8
+m_logs_only,D3 system events | all_information,max,0.5109205823391676,9
+m_logs_only,performance events | pe_rows,ndays,0.4684658935293555,10
+m_metrics_only,disk health / hygiene checks | hyg_disk_errors,last,2.331113144115079,1
+m_metrics_only,DHCP | dh_wifi,mean,2.2110596644633915,2
+m_metrics_only,disk health / hygiene checks | hyg_disk_errors,mean,1.890214217826724,3
+m_metrics_only,"GPU (D3 aggregate, from 16 Apr) | sample_count_max",mean,1.0658448189496994,4
+m_metrics_only,fleet telemetry (13 readings) | disk_pct,max,0.858780350186862,5
+m_metrics_only,application performance (D3 aggregate) | app_cpu_rows,max,0.8503164979956637,6
+m_metrics_only,network adapter (D3 aggregate) | man_cisco,mean,0.6761160101741552,7
+m_metrics_only,fleet telemetry (13 readings) | perf_score,mean,0.6468613729812205,8
+m_metrics_only,network adapter (D3 aggregate) | adapters,mean,0.6429189515765756,9
+m_metrics_only,fleet telemetry (13 readings) | uptime,mean,0.5735880150459707,10

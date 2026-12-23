@@ -1,0 +1,1742 @@
+issue,group,local,training_tickets,words,known_fix_tickets,top_fix,all_tickets_assigned,issue_name
+0,0,0,3,,0,,9,Slow / unresponsive
+0,1,1,2,,2,Restart / power cycle,3,Slow / unresponsive
+0,2,2,12,powered booting battery power internal,11,Driver / patch update,19,Slow / unresponsive
+0,3,3,2,,1,Auto-cleared / monitoring,4,Slow / unresponsive
+0,4,4,14,latency related local network ask,14,Restart / power cycle,57,Slow / unresponsive
+0,5,5,33,apply distribution point path country,18,Disk cleanup,114,Slow / unresponsive
+0,6,6,2,,1,Restart / power cycle,3,Slow / unresponsive
+0,7,7,11,unexpectedly browser open software chrome,1,Network fix,18,Slow / unresponsive
+0,8,8,17,recovery key locker bit provide,9,User guidance / no fault,27,Slow / unresponsive
+0,9,9,4,,2,User guidance / no fault,19,Slow / unresponsive
+0,10,10,28,validation hardware ade replacement black,0,,61,Slow / unresponsive
+0,11,11,16,reassignment printing print printer pharmacy,3,Software fix / reinstall,61,Slow / unresponsive
+0,12,12,2,,2,Hardware replaced / repaired,11,Slow / unresponsive
+0,13,13,81,double suddenly gone setting option,48,Hardware replaced / repaired,150,Slow / unresponsive
+0,14,14,3,,0,,4,Slow / unresponsive
+0,15,15,12,listed non caller camera vendor,10,User guidance / no fault,25,Slow / unresponsive
+0,16,16,3,,2,Auto-cleared / monitoring,16,Slow / unresponsive
+0,17,17,5,personnel missing unit software edge,1,Restart / power cycle,9,Slow / unresponsive
+0,18,18,7,unresponsive operating chat validation good,4,Restart / power cycle,29,Slow / unresponsive
+0,19,19,2,,2,User guidance / no fault,2,Slow / unresponsive
+0,20,20,2,,1,User guidance / no fault,6,Slow / unresponsive
+0,21,21,3,,2,Hardware replaced / repaired,9,Slow / unresponsive
+0,22,22,2,,0,,3,Slow / unresponsive
+0,23,23,3,,2,Restart / power cycle,6,Slow / unresponsive
+0,24,24,2,,2,Restart / power cycle,4,Slow / unresponsive
+0,25,25,2,,1,Hardware replaced / repaired,8,Slow / unresponsive
+0,26,26,2,,1,Restart / power cycle,2,Slow / unresponsive
+0,27,27,5,browser access connect logged associate,5,Software fix / reinstall,20,Slow / unresponsive
+0,28,28,3,,4,Access / account fix,5,Slow / unresponsive
+0,29,29,3,,2,User guidance / no fault,6,Slow / unresponsive
+0,30,30,14,mouse suddenly persist damage enter,14,Restart / power cycle,18,Slow / unresponsive
+0,31,31,2,,2,Hardware replaced / repaired,3,Slow / unresponsive
+0,32,32,10,reassignment personnel software missing informed,4,Known problem / workaround,16,Slow / unresponsive
+0,33,33,20,headset audio input output hear,20,User guidance / no fault,28,Slow / unresponsive
+0,34,34,3,,0,,8,Slow / unresponsive
+0,35,35,2,,0,,13,Slow / unresponsive
+0,36,36,2,,2,Hardware replaced / repaired,3,Slow / unresponsive
+0,37,37,5,audio meeting permission hear associate,3,Access / account fix,19,Slow / unresponsive
+0,38,38,4,,4,User guidance / no fault,9,Slow / unresponsive
+0,39,39,2,,1,Restart / power cycle,3,Slow / unresponsive
+0,40,40,12,unresponsive visit bios dell cleanup,7,Driver / patch update,41,Slow / unresponsive
+0,41,41,7,domain needs lost latitude dell,0,,9,Slow / unresponsive
+0,42,42,2,,0,,3,Slow / unresponsive
+0,43,43,17,operating freezing stable policy group,8,Hardware replaced / repaired,106,Slow / unresponsive
+0,44,44,4,,3,Hardware replaced / repaired,5,Slow / unresponsive
+0,45,45,3,,3,Access / account fix,3,Slow / unresponsive
+0,46,46,3,,3,Network fix,4,Slow / unresponsive
+0,47,47,2,,2,Restart / power cycle,2,Slow / unresponsive
+0,48,48,20,unresponsive personnel purpose address slow,8,User guidance / no fault,55,Slow / unresponsive
+0,49,49,2,,0,,4,Slow / unresponsive
+0,50,50,5,power button disconnected did removed,5,Network fix,11,Slow / unresponsive
+0,51,51,2,,2,User guidance / no fault,2,Slow / unresponsive
+0,52,52,2,,2,User guidance / no fault,7,Slow / unresponsive
+0,53,53,7,latency source mart false host,4,User guidance / no fault,20,Slow / unresponsive
+0,54,54,2,,0,,5,Slow / unresponsive
+0,55,55,4,,0,,9,Slow / unresponsive
+0,56,56,2,,0,,7,Slow / unresponsive
+0,57,57,2,,2,Restart / power cycle,9,Slow / unresponsive
+0,58,58,2,,0,,2,Slow / unresponsive
+0,59,59,2,,0,,2,Slow / unresponsive
+0,60,60,2,,2,User guidance / no fault,4,Slow / unresponsive
+0,61,61,3,,0,,14,Slow / unresponsive
+0,62,62,9,unexpectedly browser software open apex,3,User guidance / no fault,22,Slow / unresponsive
+0,63,63,8,storage disk increase low performance,8,Disk cleanup,19,Slow / unresponsive
+0,64,64,12,printer asset protection print best,9,Known problem / workaround,23,Slow / unresponsive
+0,65,65,2,,1,Hardware replaced / repaired,5,Slow / unresponsive
+0,66,66,2,,2,Software fix / reinstall,5,Slow / unresponsive
+0,67,67,5,station keyboard monitor display mouse,4,Network fix,19,Slow / unresponsive
+0,68,68,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,69,69,5,locker recovery bit key screen,4,Access / account fix,6,Slow / unresponsive
+0,70,70,7,caller cisco client load group,6,Access / account fix,34,Slow / unresponsive
+0,71,71,5,hardware replacement validation ade boot,0,,18,Slow / unresponsive
+0,72,72,11,collaboration client apex search resolved,2,Auto-cleared / monitoring,20,Slow / unresponsive
+0,73,73,4,,3,Disk cleanup,21,Slow / unresponsive
+0,74,74,17,primary select tag area causing,8,Restart / power cycle,44,Slow / unresponsive
+0,75,75,55,unresponsive unnecessary cleanup disk ended,10,Restart / power cycle,92,Slow / unresponsive
+0,76,76,2,,2,Disk cleanup,2,Slow / unresponsive
+0,77,77,11,purpose training low room tag,9,Restart / power cycle,23,Slow / unresponsive
+0,78,78,3,,3,Restart / power cycle,16,Slow / unresponsive
+0,79,79,3,,3,Restart / power cycle,10,Slow / unresponsive
+0,80,80,34,checker optimization cleanup image scan,33,Driver / patch update,50,Slow / unresponsive
+0,81,81,3,,3,Hardware replaced / repaired,3,Slow / unresponsive
+0,82,82,13,unnecessary cleanup disk temporary date,13,Disk cleanup,27,Slow / unresponsive
+0,83,83,2,,2,User guidance / no fault,5,Slow / unresponsive
+0,84,84,2,,0,,2,Slow / unresponsive
+0,85,85,2,,0,,5,Slow / unresponsive
+0,86,86,6,service status lento word dell,1,Network fix,11,Slow / unresponsive
+0,87,87,3,,3,Driver / patch update,5,Slow / unresponsive
+0,88,88,2,,0,,2,Slow / unresponsive
+0,89,89,24,disk increase total storage company,12,Disk cleanup,76,Slow / unresponsive
+0,90,90,2,,2,Restart / power cycle,2,Slow / unresponsive
+0,91,91,3,,2,Software fix / reinstall,7,Slow / unresponsive
+0,92,92,2,,1,Network fix,2,Slow / unresponsive
+0,93,93,5,press validation power button login,3,Hardware replaced / repaired,16,Slow / unresponsive
+0,94,94,14,unresponsive temp facing phone clear,14,Driver / patch update,43,Slow / unresponsive
+0,95,95,2,,2,Disk cleanup,4,Slow / unresponsive
+0,96,96,7,drive needs group network caller,6,User guidance / no fault,11,Slow / unresponsive
+0,97,97,4,,5,Hardware replaced / repaired,12,Slow / unresponsive
+0,98,98,5,purpose training room script disk,5,Disk cleanup,22,Slow / unresponsive
+0,99,99,3,,2,Access / account fix,7,Slow / unresponsive
+0,100,100,2,,2,User guidance / no fault,3,Slow / unresponsive
+0,101,101,2,,1,Restart / power cycle,10,Slow / unresponsive
+0,102,102,2,,2,User guidance / no fault,4,Slow / unresponsive
+0,103,103,2,,2,User guidance / no fault,6,Slow / unresponsive
+0,104,104,4,,1,Restart / power cycle,27,Slow / unresponsive
+0,105,105,3,,3,User guidance / no fault,7,Slow / unresponsive
+0,106,106,2,,0,,3,Slow / unresponsive
+0,107,107,2,,0,,2,Slow / unresponsive
+0,108,108,2,,1,Disk cleanup,9,Slow / unresponsive
+0,109,109,3,,2,Restart / power cycle,9,Slow / unresponsive
+0,110,110,5,cleanup reinstall facing temp disk,5,Disk cleanup,6,Slow / unresponsive
+0,111,111,3,,0,,9,Slow / unresponsive
+0,112,112,2,,2,Access / account fix,2,Slow / unresponsive
+0,113,113,36,uplock password lock listed reset,33,Access / account fix,79,Slow / unresponsive
+0,114,114,1,,0,,1,Slow / unresponsive
+0,115,115,3,,3,Restart / power cycle,8,Slow / unresponsive
+0,116,116,2,,2,Driver / patch update,4,Slow / unresponsive
+0,117,117,2,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,118,118,2,,1,User guidance / no fault,3,Slow / unresponsive
+0,119,119,2,,1,Reimage / rebuild,3,Slow / unresponsive
+0,120,120,6,disabled registry affected class value,4,Driver / patch update,6,Slow / unresponsive
+0,121,121,10,admin local caller install assigned,10,Access / account fix,28,Slow / unresponsive
+0,122,122,47,significantly bios applied temporary plus,41,Driver / patch update,84,Slow / unresponsive
+0,123,123,2,,1,User guidance / no fault,6,Slow / unresponsive
+0,124,124,2,,1,User guidance / no fault,6,Slow / unresponsive
+0,125,125,2,,2,Software fix / reinstall,12,Slow / unresponsive
+0,126,126,3,,2,Access / account fix,6,Slow / unresponsive
+0,127,127,9,connexus specific pharmacy verify start,7,Software fix / reinstall,118,Slow / unresponsive
+0,128,128,30,unrelated excel add prod opening,2,User guidance / no fault,58,Slow / unresponsive
+0,129,129,6,verification step connected cisco slow,6,Access / account fix,18,Slow / unresponsive
+0,130,130,1,,1,Access / account fix,1,Slow / unresponsive
+0,131,131,3,,3,Hardware replaced / repaired,5,Slow / unresponsive
+0,132,132,11,printer printing connexus pharmacy specific,8,Software fix / reinstall,37,Slow / unresponsive
+0,133,133,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,134,134,2,,1,Software fix / reinstall,3,Slow / unresponsive
+0,135,135,3,,3,Software fix / reinstall,6,Slow / unresponsive
+0,136,136,8,disk related increase problem ade,7,Known problem / workaround,19,Slow / unresponsive
+0,137,137,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,138,138,1,,0,,1,Slow / unresponsive
+0,139,139,4,,0,,6,Slow / unresponsive
+0,140,140,3,,1,Driver / patch update,5,Slow / unresponsive
+0,141,141,3,,3,Software fix / reinstall,13,Slow / unresponsive
+0,142,142,2,,2,User guidance / no fault,6,Slow / unresponsive
+0,143,143,57,caption language live ready pop,56,Network fix,89,Slow / unresponsive
+0,144,144,2,,1,Known problem / workaround,4,Slow / unresponsive
+0,145,145,4,,4,Restart / power cycle,6,Slow / unresponsive
+0,146,146,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,147,147,4,,3,Restart / power cycle,22,Slow / unresponsive
+0,148,148,2,,0,,4,Slow / unresponsive
+0,149,149,2,,1,Disk cleanup,3,Slow / unresponsive
+0,150,150,25,validation hardware ade replacement power,6,Hardware replaced / repaired,60,Slow / unresponsive
+0,151,151,1,,0,,1,Slow / unresponsive
+0,152,152,6,low disk manager office apex,5,Disk cleanup,8,Slow / unresponsive
+0,153,153,1,,0,,1,Slow / unresponsive
+0,154,154,1,,0,,1,Slow / unresponsive
+0,155,155,4,,4,Hardware replaced / repaired,12,Slow / unresponsive
+0,156,156,2,,1,Access / account fix,10,Slow / unresponsive
+0,157,157,6,connexus reassignment pharmacy software login,5,Software fix / reinstall,29,Slow / unresponsive
+0,158,158,6,engineering gap knowledge know ade,1,Hardware replaced / repaired,18,Slow / unresponsive
+0,159,159,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,160,160,2,,0,,11,Slow / unresponsive
+0,161,161,5,key recovery provide machine associate,2,User guidance / no fault,11,Slow / unresponsive
+0,162,162,4,,3,Software fix / reinstall,8,Slow / unresponsive
+0,163,163,7,post unresponsive bios temp latest,7,Driver / patch update,26,Slow / unresponsive
+0,164,164,5,distribution center running freezing low,4,Auto-cleared / monitoring,13,Slow / unresponsive
+0,165,165,4,,3,Driver / patch update,7,Slow / unresponsive
+0,166,166,1,,1,Network fix,4,Slow / unresponsive
+0,167,167,1,,0,,2,Slow / unresponsive
+0,168,168,4,,1,Hardware replaced / repaired,8,Slow / unresponsive
+0,169,169,2,,2,Restart / power cycle,5,Slow / unresponsive
+0,170,170,4,,0,,10,Slow / unresponsive
+0,171,171,2,,2,Access / account fix,4,Slow / unresponsive
+0,172,172,4,,4,Restart / power cycle,8,Slow / unresponsive
+0,173,173,2,,2,Hardware replaced / repaired,4,Slow / unresponsive
+0,174,174,4,,1,Known problem / workaround,4,Slow / unresponsive
+0,175,175,1,,0,,1,Slow / unresponsive
+0,176,176,1,,0,,1,Slow / unresponsive
+0,177,177,4,,4,Hardware replaced / repaired,4,Slow / unresponsive
+0,178,178,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,179,179,15,increase disk media virtual hard,8,Disk cleanup,60,Slow / unresponsive
+0,180,180,1,,1,Access / account fix,1,Slow / unresponsive
+0,181,181,14,yes horizon latency client account,13,Software fix / reinstall,32,Slow / unresponsive
+0,182,182,2,,2,User guidance / no fault,3,Slow / unresponsive
+0,183,183,21,proxy prompt command chrome additionally,21,Software fix / reinstall,52,Slow / unresponsive
+0,184,184,2,,2,User guidance / no fault,6,Slow / unresponsive
+0,185,185,6,input headset sound set microphone,6,Restart / power cycle,7,Slow / unresponsive
+0,186,186,2,,0,,3,Slow / unresponsive
+0,187,187,1,,1,Driver / patch update,1,Slow / unresponsive
+0,188,188,2,,2,Access / account fix,2,Slow / unresponsive
+0,189,189,2,,2,Access / account fix,2,Slow / unresponsive
+0,190,190,2,,0,,6,Slow / unresponsive
+0,191,191,1,,0,,1,Slow / unresponsive
+0,192,192,5,notebook host self add para,1,Software fix / reinstall,29,Slow / unresponsive
+0,193,193,6,headset hear voice customer audio,6,Software fix / reinstall,7,Slow / unresponsive
+0,194,194,2,,2,Network fix,6,Slow / unresponsive
+0,195,195,2,,2,Software fix / reinstall,2,Slow / unresponsive
+0,196,196,2,,1,Hardware replaced / repaired,18,Slow / unresponsive
+0,197,197,2,,2,Access / account fix,2,Slow / unresponsive
+0,198,198,13,asset protection unresponsive tower running,2,Known problem / workaround,33,Slow / unresponsive
+0,199,199,2,,2,Hardware replaced / repaired,3,Slow / unresponsive
+0,200,200,2,,2,Hardware replaced / repaired,24,Slow / unresponsive
+0,201,201,5,camera validation hardware ade link,2,Restart / power cycle,10,Slow / unresponsive
+0,202,202,1,,0,,1,Slow / unresponsive
+0,203,203,1,,0,,5,Slow / unresponsive
+0,204,204,2,,0,,4,Slow / unresponsive
+0,205,205,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,206,206,1,,0,,1,Slow / unresponsive
+0,207,207,1,,1,Driver / patch update,1,Slow / unresponsive
+0,208,208,2,,1,Driver / patch update,5,Slow / unresponsive
+0,209,209,1,,1,Reimage / rebuild,1,Slow / unresponsive
+0,210,210,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,211,211,1,,0,,1,Slow / unresponsive
+0,212,212,1,,0,,1,Slow / unresponsive
+0,213,213,1,,0,,1,Slow / unresponsive
+0,214,214,1,,0,,1,Slow / unresponsive
+0,215,215,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,216,216,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,217,217,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,218,218,1,,0,,1,Slow / unresponsive
+0,219,219,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,220,220,1,,0,,2,Slow / unresponsive
+0,221,221,2,,2,User guidance / no fault,3,Slow / unresponsive
+0,222,222,2,,2,Hardware replaced / repaired,6,Slow / unresponsive
+0,223,223,2,,1,Known problem / workaround,7,Slow / unresponsive
+0,224,224,2,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,225,225,2,,2,User guidance / no fault,2,Slow / unresponsive
+0,226,226,10,para sitio server cam data,0,,10,Slow / unresponsive
+0,227,227,2,,2,Restart / power cycle,13,Slow / unresponsive
+0,228,228,3,,3,Driver / patch update,6,Slow / unresponsive
+0,229,229,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,230,230,1,,1,Network fix,1,Slow / unresponsive
+0,231,231,1,,0,,1,Slow / unresponsive
+0,232,232,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,233,233,3,,0,,7,Slow / unresponsive
+0,234,234,1,,0,,1,Slow / unresponsive
+0,235,235,2,,0,,4,Slow / unresponsive
+0,236,236,21,audio logged web non browser,20,Software fix / reinstall,52,Slow / unresponsive
+0,237,237,2,,1,Driver / patch update,4,Slow / unresponsive
+0,238,238,2,,0,,2,Slow / unresponsive
+0,239,239,1,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,240,240,1,,0,,1,Slow / unresponsive
+0,241,241,3,,2,Restart / power cycle,7,Slow / unresponsive
+0,242,242,2,,2,Driver / patch update,16,Slow / unresponsive
+0,243,243,7,automatically search associate correct selected,7,User guidance / no fault,11,Slow / unresponsive
+0,244,244,2,,2,Auto-cleared / monitoring,5,Slow / unresponsive
+0,245,245,1,,0,,1,Slow / unresponsive
+0,246,246,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,247,247,3,,0,,4,Slow / unresponsive
+0,248,248,2,,0,,8,Slow / unresponsive
+0,249,249,2,,2,User guidance / no fault,2,Slow / unresponsive
+0,250,250,1,,0,,1,Slow / unresponsive
+0,251,251,1,,0,,1,Slow / unresponsive
+0,252,252,1,,0,,3,Slow / unresponsive
+0,253,253,2,,2,Driver / patch update,10,Slow / unresponsive
+0,254,254,2,,0,,2,Slow / unresponsive
+0,255,255,1,,1,Software fix / reinstall,8,Slow / unresponsive
+0,256,256,2,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,257,257,2,,1,User guidance / no fault,5,Slow / unresponsive
+0,258,258,1,,1,Restart / power cycle,5,Slow / unresponsive
+0,259,259,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,260,260,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,261,261,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,262,262,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,263,263,1,,0,,1,Slow / unresponsive
+0,264,264,1,,0,,1,Slow / unresponsive
+0,265,265,2,,1,User guidance / no fault,4,Slow / unresponsive
+0,266,266,2,,2,Restart / power cycle,5,Slow / unresponsive
+0,267,267,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,268,268,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,269,269,1,,0,,1,Slow / unresponsive
+0,270,270,1,,0,,1,Slow / unresponsive
+0,271,271,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,272,272,3,,2,User guidance / no fault,6,Slow / unresponsive
+0,273,273,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,274,274,1,,0,,2,Slow / unresponsive
+0,275,275,1,,1,Network fix,1,Slow / unresponsive
+0,276,276,1,,0,,1,Slow / unresponsive
+0,277,277,1,,1,Hardware replaced / repaired,4,Slow / unresponsive
+0,278,278,1,,0,,1,Slow / unresponsive
+0,279,279,3,,3,Access / account fix,6,Slow / unresponsive
+0,280,280,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,281,281,1,,1,Driver / patch update,1,Slow / unresponsive
+0,282,282,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,283,283,1,,0,,1,Slow / unresponsive
+0,284,284,2,,0,,6,Slow / unresponsive
+0,285,285,1,,1,Access / account fix,1,Slow / unresponsive
+0,286,286,1,,0,,1,Slow / unresponsive
+0,287,287,1,,0,,1,Slow / unresponsive
+0,288,288,4,,1,Known problem / workaround,31,Slow / unresponsive
+0,289,289,1,,0,,1,Slow / unresponsive
+0,290,290,3,,0,,4,Slow / unresponsive
+0,291,291,1,,0,,1,Slow / unresponsive
+0,292,292,1,,0,,1,Slow / unresponsive
+0,293,293,1,,0,,2,Slow / unresponsive
+0,294,294,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,295,295,2,,2,User guidance / no fault,4,Slow / unresponsive
+0,296,296,1,,0,,2,Slow / unresponsive
+0,297,297,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,298,298,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,299,299,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,300,300,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,301,301,1,,0,,1,Slow / unresponsive
+0,302,302,3,,1,User guidance / no fault,7,Slow / unresponsive
+0,303,303,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,304,304,1,,1,Reimage / rebuild,4,Slow / unresponsive
+0,305,305,3,,0,,7,Slow / unresponsive
+0,306,306,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,307,307,1,,0,,1,Slow / unresponsive
+0,308,308,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,309,309,1,,1,Access / account fix,1,Slow / unresponsive
+0,310,310,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,311,311,1,,0,,1,Slow / unresponsive
+0,312,312,2,,2,User guidance / no fault,2,Slow / unresponsive
+0,313,313,3,,0,,3,Slow / unresponsive
+0,314,314,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,315,315,1,,1,Network fix,1,Slow / unresponsive
+0,316,316,7,mailbox prod outlook running slow,0,,8,Slow / unresponsive
+0,317,317,1,,1,Driver / patch update,1,Slow / unresponsive
+0,318,318,1,,0,,1,Slow / unresponsive
+0,319,319,1,,1,Software fix / reinstall,3,Slow / unresponsive
+0,320,320,1,,0,,1,Slow / unresponsive
+0,321,321,1,,1,Driver / patch update,11,Slow / unresponsive
+0,322,322,2,,2,Software fix / reinstall,3,Slow / unresponsive
+0,323,323,1,,0,,1,Slow / unresponsive
+0,324,324,2,,1,Restart / power cycle,19,Slow / unresponsive
+0,325,325,1,,0,,1,Slow / unresponsive
+0,326,326,2,,1,Restart / power cycle,2,Slow / unresponsive
+0,327,327,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,328,328,2,,2,Restart / power cycle,2,Slow / unresponsive
+0,329,329,2,,0,,3,Slow / unresponsive
+0,330,330,1,,1,Hardware replaced / repaired,5,Slow / unresponsive
+0,331,331,4,,4,User guidance / no fault,10,Slow / unresponsive
+0,332,332,5,battery replacement charging detailed regarding,4,Hardware replaced / repaired,7,Slow / unresponsive
+0,333,333,1,,0,,1,Slow / unresponsive
+0,334,334,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,335,335,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,336,336,1,,0,,1,Slow / unresponsive
+0,337,337,6,repair protection asset tower stuck,5,Hardware replaced / repaired,6,Slow / unresponsive
+0,338,338,2,,1,Restart / power cycle,2,Slow / unresponsive
+0,339,339,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,340,340,2,,1,Restart / power cycle,5,Slow / unresponsive
+0,341,341,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,342,342,1,,1,Reimage / rebuild,1,Slow / unresponsive
+0,343,343,1,,0,,3,Slow / unresponsive
+0,344,344,1,,0,,4,Slow / unresponsive
+0,345,345,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,346,346,1,,0,,1,Slow / unresponsive
+0,347,347,4,,1,Network fix,5,Slow / unresponsive
+0,348,348,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,349,349,1,,0,,1,Slow / unresponsive
+0,350,350,1,,0,,1,Slow / unresponsive
+0,351,351,1,,0,,3,Slow / unresponsive
+0,352,352,1,,1,Hardware replaced / repaired,4,Slow / unresponsive
+0,353,353,1,,1,Restart / power cycle,8,Slow / unresponsive
+0,354,354,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,355,355,1,,0,,1,Slow / unresponsive
+0,356,356,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,357,357,1,,0,,1,Slow / unresponsive
+0,358,358,1,,0,,1,Slow / unresponsive
+0,359,359,14,monitor display cable blank power,14,Hardware replaced / repaired,28,Slow / unresponsive
+0,360,360,18,connexus single specific start freezing,16,Software fix / reinstall,60,Slow / unresponsive
+0,361,361,1,,1,Reimage / rebuild,2,Slow / unresponsive
+0,362,362,1,,0,,1,Slow / unresponsive
+0,363,363,1,,0,,1,Slow / unresponsive
+0,364,364,8,scanner pharmacy connexus scan reference,4,Driver / patch update,104,Slow / unresponsive
+0,365,365,1,,1,Network fix,1,Slow / unresponsive
+0,366,366,2,,0,,6,Slow / unresponsive
+0,367,367,1,,0,,1,Slow / unresponsive
+0,368,368,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,369,369,1,,0,,3,Slow / unresponsive
+0,370,370,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,371,371,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,372,372,2,,0,,4,Slow / unresponsive
+0,373,373,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,374,374,2,,0,,3,Slow / unresponsive
+0,375,375,1,,1,Reimage / rebuild,1,Slow / unresponsive
+0,376,376,1,,0,,1,Slow / unresponsive
+0,377,377,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,378,378,2,,2,User guidance / no fault,8,Slow / unresponsive
+0,379,379,2,,0,,4,Slow / unresponsive
+0,380,380,2,,1,User guidance / no fault,5,Slow / unresponsive
+0,381,381,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,382,382,1,,0,,4,Slow / unresponsive
+0,383,383,1,,0,,1,Slow / unresponsive
+0,384,384,1,,0,,1,Slow / unresponsive
+0,385,385,6,blank login screen unable black,6,User guidance / no fault,12,Slow / unresponsive
+0,386,386,1,,1,Driver / patch update,3,Slow / unresponsive
+0,387,387,3,,3,User guidance / no fault,7,Slow / unresponsive
+0,388,388,8,server review asset protection restart,8,Restart / power cycle,31,Slow / unresponsive
+0,389,389,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,390,390,2,,2,User guidance / no fault,5,Slow / unresponsive
+0,391,391,2,,2,Restart / power cycle,8,Slow / unresponsive
+0,392,392,1,,1,Driver / patch update,1,Slow / unresponsive
+0,393,393,1,,0,,1,Slow / unresponsive
+0,394,394,2,,2,Driver / patch update,2,Slow / unresponsive
+0,395,395,1,,0,,1,Slow / unresponsive
+0,396,396,4,,4,Hardware replaced / repaired,14,Slow / unresponsive
+0,397,397,4,,4,Restart / power cycle,4,Slow / unresponsive
+0,398,398,8,puppy code connection associate update,0,,15,Slow / unresponsive
+0,399,399,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,400,400,3,,3,Access / account fix,4,Slow / unresponsive
+0,401,401,2,,2,Hardware replaced / repaired,2,Slow / unresponsive
+0,402,402,2,,2,Hardware replaced / repaired,19,Slow / unresponsive
+0,403,403,1,,0,,1,Slow / unresponsive
+0,404,404,1,,0,,1,Slow / unresponsive
+0,405,405,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,406,406,1,,1,Disk cleanup,1,Slow / unresponsive
+0,407,407,1,,0,,3,Slow / unresponsive
+0,408,408,1,,1,Access / account fix,1,Slow / unresponsive
+0,409,409,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,410,410,2,,2,User guidance / no fault,3,Slow / unresponsive
+0,411,411,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,412,412,1,,0,,2,Slow / unresponsive
+0,413,413,1,,1,Driver / patch update,3,Slow / unresponsive
+0,414,414,1,,0,,1,Slow / unresponsive
+0,415,415,1,,0,,1,Slow / unresponsive
+0,416,416,1,,0,,1,Slow / unresponsive
+0,417,417,1,,0,,1,Slow / unresponsive
+0,418,418,1,,1,Driver / patch update,2,Slow / unresponsive
+0,419,419,1,,0,,1,Slow / unresponsive
+0,420,420,1,,1,Access / account fix,1,Slow / unresponsive
+0,421,421,1,,0,,1,Slow / unresponsive
+0,422,422,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,423,423,1,,0,,1,Slow / unresponsive
+0,424,424,1,,0,,1,Slow / unresponsive
+0,425,425,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,426,426,1,,0,,1,Slow / unresponsive
+0,427,427,1,,1,Access / account fix,1,Slow / unresponsive
+0,428,428,1,,1,Access / account fix,1,Slow / unresponsive
+0,429,429,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,430,430,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,431,431,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,432,432,1,,0,,1,Slow / unresponsive
+0,433,433,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,434,434,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,435,435,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,436,436,1,,0,,1,Slow / unresponsive
+0,437,437,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,438,438,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,439,439,1,,1,Access / account fix,1,Slow / unresponsive
+0,440,440,1,,0,,2,Slow / unresponsive
+0,441,441,1,,0,,1,Slow / unresponsive
+0,442,442,1,,0,,1,Slow / unresponsive
+0,443,443,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,444,444,1,,0,,1,Slow / unresponsive
+0,445,445,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,446,446,1,,0,,2,Slow / unresponsive
+0,447,447,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,448,448,1,,0,,2,Slow / unresponsive
+0,449,449,1,,1,Network fix,4,Slow / unresponsive
+0,450,450,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,451,451,1,,0,,1,Slow / unresponsive
+0,452,452,1,,1,Network fix,1,Slow / unresponsive
+0,453,453,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,454,454,1,,0,,2,Slow / unresponsive
+0,455,455,1,,1,Access / account fix,1,Slow / unresponsive
+0,456,456,2,,0,,2,Slow / unresponsive
+0,457,457,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,458,458,1,,1,Access / account fix,3,Slow / unresponsive
+0,459,459,1,,0,,1,Slow / unresponsive
+0,460,460,1,,0,,1,Slow / unresponsive
+0,461,461,1,,0,,1,Slow / unresponsive
+0,462,462,1,,0,,1,Slow / unresponsive
+0,463,463,1,,0,,1,Slow / unresponsive
+0,464,464,1,,0,,1,Slow / unresponsive
+0,465,465,1,,0,,1,Slow / unresponsive
+0,466,466,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,467,467,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,468,468,1,,0,,1,Slow / unresponsive
+0,469,469,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,470,470,1,,0,,2,Slow / unresponsive
+0,471,471,1,,0,,1,Slow / unresponsive
+0,472,472,1,,1,Access / account fix,1,Slow / unresponsive
+0,473,473,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,474,474,1,,0,,1,Slow / unresponsive
+0,475,475,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,476,476,1,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,477,477,1,,0,,1,Slow / unresponsive
+0,478,478,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,479,479,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,480,480,1,,0,,1,Slow / unresponsive
+0,481,481,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,482,482,1,,0,,4,Slow / unresponsive
+0,483,483,1,,0,,1,Slow / unresponsive
+0,484,484,2,,2,Network fix,2,Slow / unresponsive
+0,485,485,1,,0,,1,Slow / unresponsive
+0,486,486,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,487,487,1,,0,,4,Slow / unresponsive
+0,488,488,1,,0,,3,Slow / unresponsive
+0,489,489,5,account correct excel sign word,5,Restart / power cycle,8,Slow / unresponsive
+0,490,490,2,,0,,2,Slow / unresponsive
+0,491,491,1,,0,,1,Slow / unresponsive
+0,492,492,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,493,493,1,,1,Driver / patch update,2,Slow / unresponsive
+0,494,494,1,,1,Software fix / reinstall,3,Slow / unresponsive
+0,495,495,1,,1,Driver / patch update,4,Slow / unresponsive
+0,496,496,1,,0,,1,Slow / unresponsive
+0,497,497,1,,1,Software fix / reinstall,9,Slow / unresponsive
+0,498,498,1,,0,,2,Slow / unresponsive
+0,499,499,1,,1,Access / account fix,1,Slow / unresponsive
+0,500,500,1,,0,,1,Slow / unresponsive
+0,501,501,1,,0,,1,Slow / unresponsive
+0,502,502,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,503,503,1,,0,,2,Slow / unresponsive
+0,504,504,1,,0,,1,Slow / unresponsive
+0,505,505,1,,0,,3,Slow / unresponsive
+0,506,506,1,,0,,1,Slow / unresponsive
+0,507,507,1,,0,,2,Slow / unresponsive
+0,508,508,2,,2,Network fix,3,Slow / unresponsive
+0,509,509,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,510,510,1,,0,,3,Slow / unresponsive
+0,511,511,1,,0,,1,Slow / unresponsive
+0,512,512,1,,0,,1,Slow / unresponsive
+0,513,513,1,,0,,2,Slow / unresponsive
+0,514,514,3,,3,Software fix / reinstall,3,Slow / unresponsive
+0,515,515,1,,0,,1,Slow / unresponsive
+0,516,516,1,,1,Driver / patch update,1,Slow / unresponsive
+0,517,517,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,518,518,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,519,519,1,,0,,1,Slow / unresponsive
+0,520,520,1,,0,,1,Slow / unresponsive
+0,521,521,1,,0,,2,Slow / unresponsive
+0,522,522,1,,1,Access / account fix,1,Slow / unresponsive
+0,523,523,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,524,524,1,,1,Network fix,1,Slow / unresponsive
+0,525,525,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,526,526,1,,1,Driver / patch update,1,Slow / unresponsive
+0,527,527,1,,0,,1,Slow / unresponsive
+0,528,528,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,529,529,1,,1,Access / account fix,1,Slow / unresponsive
+0,530,530,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,531,531,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,532,532,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,533,533,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,534,534,1,,0,,2,Slow / unresponsive
+0,535,535,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,536,536,1,,1,Driver / patch update,1,Slow / unresponsive
+0,537,537,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,538,538,1,,0,,1,Slow / unresponsive
+0,539,539,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,540,540,1,,0,,1,Slow / unresponsive
+0,541,541,1,,1,Access / account fix,2,Slow / unresponsive
+0,542,542,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,543,543,1,,0,,1,Slow / unresponsive
+0,544,544,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,545,545,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,546,546,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,547,547,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,548,548,1,,0,,5,Slow / unresponsive
+0,549,549,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,550,550,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,551,551,1,,0,,1,Slow / unresponsive
+0,552,552,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,553,553,1,,0,,1,Slow / unresponsive
+0,554,554,1,,0,,1,Slow / unresponsive
+0,555,555,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,556,556,1,,0,,2,Slow / unresponsive
+0,557,557,1,,0,,1,Slow / unresponsive
+0,558,558,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,559,559,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,560,560,1,,1,Access / account fix,1,Slow / unresponsive
+0,561,561,1,,0,,1,Slow / unresponsive
+0,562,562,1,,1,Disk cleanup,1,Slow / unresponsive
+0,563,563,1,,0,,1,Slow / unresponsive
+0,564,564,1,,1,Network fix,2,Slow / unresponsive
+0,565,565,1,,0,,1,Slow / unresponsive
+0,566,566,1,,1,Disk cleanup,1,Slow / unresponsive
+0,567,567,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,568,568,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,569,569,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,570,570,1,,0,,1,Slow / unresponsive
+0,571,571,1,,0,,1,Slow / unresponsive
+0,572,572,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,573,573,1,,0,,2,Slow / unresponsive
+0,574,574,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,575,575,1,,0,,1,Slow / unresponsive
+0,576,576,1,,0,,1,Slow / unresponsive
+0,577,577,1,,0,,1,Slow / unresponsive
+0,578,578,1,,0,,1,Slow / unresponsive
+0,579,579,1,,0,,1,Slow / unresponsive
+0,580,580,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,581,581,1,,1,Driver / patch update,1,Slow / unresponsive
+0,582,582,1,,1,Access / account fix,4,Slow / unresponsive
+0,583,583,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,584,584,1,,1,Network fix,1,Slow / unresponsive
+0,585,585,1,,0,,1,Slow / unresponsive
+0,586,586,1,,0,,3,Slow / unresponsive
+0,587,587,1,,0,,1,Slow / unresponsive
+0,588,588,1,,0,,1,Slow / unresponsive
+0,589,589,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,590,590,1,,0,,1,Slow / unresponsive
+0,591,591,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,592,592,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,593,593,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,594,594,1,,0,,1,Slow / unresponsive
+0,595,595,1,,1,Access / account fix,1,Slow / unresponsive
+0,596,596,1,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,597,597,1,,1,Software fix / reinstall,3,Slow / unresponsive
+0,598,598,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,599,599,1,,0,,3,Slow / unresponsive
+0,600,600,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,601,601,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,602,602,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,603,603,1,,1,Disk cleanup,1,Slow / unresponsive
+0,604,604,1,,0,,1,Slow / unresponsive
+0,605,605,1,,0,,1,Slow / unresponsive
+0,606,606,2,,0,,5,Slow / unresponsive
+0,607,607,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,608,608,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,609,609,1,,0,,1,Slow / unresponsive
+0,610,610,1,,1,Network fix,2,Slow / unresponsive
+0,611,611,5,mouse faulty validation ade hardware,3,Disk cleanup,9,Slow / unresponsive
+0,612,612,2,,0,,5,Slow / unresponsive
+0,613,613,1,,1,Network fix,1,Slow / unresponsive
+0,614,614,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,615,615,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,616,616,1,,1,Access / account fix,1,Slow / unresponsive
+0,617,617,1,,0,,1,Slow / unresponsive
+0,618,618,1,,0,,2,Slow / unresponsive
+0,619,619,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,620,620,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,621,621,1,,1,Auto-cleared / monitoring,2,Slow / unresponsive
+0,622,622,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,623,623,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,624,624,1,,0,,2,Slow / unresponsive
+0,625,625,1,,0,,1,Slow / unresponsive
+0,626,626,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,627,627,1,,0,,4,Slow / unresponsive
+0,628,628,1,,0,,1,Slow / unresponsive
+0,629,629,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,630,630,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,631,631,1,,0,,2,Slow / unresponsive
+0,632,632,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,633,633,1,,1,Network fix,1,Slow / unresponsive
+0,634,634,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,635,635,1,,0,,1,Slow / unresponsive
+0,636,636,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,637,637,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,638,638,1,,0,,1,Slow / unresponsive
+0,639,639,1,,0,,1,Slow / unresponsive
+0,640,640,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,641,641,1,,0,,1,Slow / unresponsive
+0,642,642,1,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,643,643,1,,0,,2,Slow / unresponsive
+0,644,644,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,645,645,1,,0,,1,Slow / unresponsive
+0,646,646,1,,0,,1,Slow / unresponsive
+0,647,647,1,,0,,2,Slow / unresponsive
+0,648,648,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,649,649,1,,0,,2,Slow / unresponsive
+0,650,650,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,651,651,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,652,652,1,,0,,1,Slow / unresponsive
+0,653,653,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,654,654,1,,1,Access / account fix,1,Slow / unresponsive
+0,655,655,1,,0,,1,Slow / unresponsive
+0,656,656,1,,0,,2,Slow / unresponsive
+0,657,657,1,,1,Access / account fix,1,Slow / unresponsive
+0,658,658,2,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,659,659,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,660,660,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,661,661,1,,0,,1,Slow / unresponsive
+0,662,662,1,,0,,1,Slow / unresponsive
+0,663,663,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,664,664,1,,0,,1,Slow / unresponsive
+0,665,665,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,666,666,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,667,667,1,,0,,1,Slow / unresponsive
+0,668,668,1,,0,,2,Slow / unresponsive
+0,669,669,1,,1,Access / account fix,1,Slow / unresponsive
+0,670,670,1,,1,Network fix,1,Slow / unresponsive
+0,671,671,1,,1,Software fix / reinstall,3,Slow / unresponsive
+0,672,672,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,673,673,1,,0,,1,Slow / unresponsive
+0,674,674,1,,1,Software fix / reinstall,2,Slow / unresponsive
+0,675,675,1,,0,,1,Slow / unresponsive
+0,676,676,1,,0,,2,Slow / unresponsive
+0,677,677,1,,0,,1,Slow / unresponsive
+0,678,678,1,,0,,1,Slow / unresponsive
+0,679,679,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,680,680,1,,1,Driver / patch update,2,Slow / unresponsive
+0,681,681,1,,0,,1,Slow / unresponsive
+0,682,682,1,,1,Driver / patch update,1,Slow / unresponsive
+0,683,683,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,684,684,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,685,685,1,,1,Hardware replaced / repaired,2,Slow / unresponsive
+0,686,686,1,,1,Access / account fix,2,Slow / unresponsive
+0,687,687,1,,1,Driver / patch update,1,Slow / unresponsive
+0,688,688,1,,0,,1,Slow / unresponsive
+0,689,689,1,,1,Driver / patch update,2,Slow / unresponsive
+0,690,690,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,691,691,1,,0,,1,Slow / unresponsive
+0,692,692,1,,1,Driver / patch update,1,Slow / unresponsive
+0,693,693,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,694,694,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,695,695,1,,0,,1,Slow / unresponsive
+0,696,696,1,,0,,1,Slow / unresponsive
+0,697,697,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,698,698,1,,1,Access / account fix,1,Slow / unresponsive
+0,699,699,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,700,700,1,,0,,1,Slow / unresponsive
+0,701,701,1,,0,,1,Slow / unresponsive
+0,702,702,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,703,703,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,704,704,1,,0,,1,Slow / unresponsive
+0,705,705,1,,0,,1,Slow / unresponsive
+0,706,706,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,707,707,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,708,708,1,,0,,1,Slow / unresponsive
+0,709,709,1,,0,,1,Slow / unresponsive
+0,710,710,1,,1,Access / account fix,7,Slow / unresponsive
+0,711,711,1,,0,,1,Slow / unresponsive
+0,712,712,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,713,713,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,714,714,1,,1,Disk cleanup,5,Slow / unresponsive
+0,715,715,1,,0,,1,Slow / unresponsive
+0,716,716,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,717,717,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,718,718,1,,0,,5,Slow / unresponsive
+0,719,719,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,720,720,1,,0,,1,Slow / unresponsive
+0,721,721,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,722,722,1,,0,,1,Slow / unresponsive
+0,723,723,1,,0,,1,Slow / unresponsive
+0,724,724,1,,0,,3,Slow / unresponsive
+0,725,725,1,,0,,1,Slow / unresponsive
+0,726,726,1,,0,,5,Slow / unresponsive
+0,727,727,1,,1,Known problem / workaround,1,Slow / unresponsive
+0,728,728,1,,1,Access / account fix,1,Slow / unresponsive
+0,729,729,1,,0,,2,Slow / unresponsive
+0,730,730,1,,0,,1,Slow / unresponsive
+0,731,731,1,,1,Software fix / reinstall,7,Slow / unresponsive
+0,732,732,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,733,733,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,734,734,1,,0,,2,Slow / unresponsive
+0,735,735,1,,0,,1,Slow / unresponsive
+0,736,736,1,,1,Access / account fix,1,Slow / unresponsive
+0,737,737,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,738,738,1,,0,,4,Slow / unresponsive
+0,739,739,1,,0,,1,Slow / unresponsive
+0,740,740,1,,0,,1,Slow / unresponsive
+0,741,741,1,,1,Driver / patch update,1,Slow / unresponsive
+0,742,742,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,743,743,1,,0,,1,Slow / unresponsive
+0,744,744,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,745,745,1,,0,,1,Slow / unresponsive
+0,746,746,1,,1,Restart / power cycle,3,Slow / unresponsive
+0,747,747,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,748,748,1,,0,,3,Slow / unresponsive
+0,749,749,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,750,750,1,,0,,1,Slow / unresponsive
+0,751,751,1,,1,Disk cleanup,1,Slow / unresponsive
+0,752,752,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,753,753,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,754,754,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,755,755,1,,0,,1,Slow / unresponsive
+0,756,756,1,,1,Access / account fix,2,Slow / unresponsive
+0,757,757,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,758,758,2,,2,Hardware replaced / repaired,4,Slow / unresponsive
+0,759,759,1,,0,,1,Slow / unresponsive
+0,760,760,1,,1,Driver / patch update,1,Slow / unresponsive
+0,761,761,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,762,762,2,,1,Restart / power cycle,36,Slow / unresponsive
+0,763,763,1,,1,Reimage / rebuild,1,Slow / unresponsive
+0,764,764,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,765,765,1,,1,Software fix / reinstall,1,Slow / unresponsive
+0,766,766,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,767,767,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,768,768,1,,0,,5,Slow / unresponsive
+0,769,769,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,770,770,1,,1,Driver / patch update,1,Slow / unresponsive
+0,771,771,1,,0,,1,Slow / unresponsive
+0,772,772,1,,0,,1,Slow / unresponsive
+0,773,773,1,,1,Restart / power cycle,2,Slow / unresponsive
+0,774,774,1,,0,,1,Slow / unresponsive
+0,775,775,1,,0,,1,Slow / unresponsive
+0,776,776,1,,1,Driver / patch update,1,Slow / unresponsive
+0,777,777,1,,0,,1,Slow / unresponsive
+0,778,778,1,,0,,1,Slow / unresponsive
+0,779,779,1,,0,,1,Slow / unresponsive
+0,780,780,1,,1,Driver / patch update,1,Slow / unresponsive
+0,781,781,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,782,782,1,,0,,4,Slow / unresponsive
+0,783,783,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,784,784,1,,0,,3,Slow / unresponsive
+0,785,785,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,786,786,1,,1,User guidance / no fault,2,Slow / unresponsive
+0,787,787,1,,0,,1,Slow / unresponsive
+0,788,788,1,,0,,1,Slow / unresponsive
+0,789,789,2,,0,,6,Slow / unresponsive
+0,790,790,1,,1,Restart / power cycle,1,Slow / unresponsive
+0,791,791,1,,1,Hardware replaced / repaired,3,Slow / unresponsive
+0,792,792,1,,0,,1,Slow / unresponsive
+0,793,793,1,,0,,1,Slow / unresponsive
+0,794,794,1,,1,Hardware replaced / repaired,1,Slow / unresponsive
+0,795,795,1,,0,,1,Slow / unresponsive
+0,796,796,1,,1,Driver / patch update,1,Slow / unresponsive
+0,797,797,1,,1,Auto-cleared / monitoring,1,Slow / unresponsive
+0,798,798,1,,1,User guidance / no fault,1,Slow / unresponsive
+0,799,799,1,,0,,1,Slow / unresponsive
+0,800,800,1,,0,,1,Slow / unresponsive
+0,801,801,1,,0,,1,Slow / unresponsive
+0,802,802,1,,1,Access / account fix,2,Slow / unresponsive
+0,803,803,1,,0,,1,Slow / unresponsive
+0,804,804,1,,0,,1,Slow / unresponsive
+0,805,805,1,,0,,1,Slow / unresponsive
+1,806,0,3,,0,,8,Freezing / hanging
+1,807,1,33,path apply distribution center point,18,Disk cleanup,113,Freezing / hanging
+1,808,2,9,outlook command station stuck send,8,Hardware replaced / repaired,11,Freezing / hanging
+1,809,3,2,,1,Software fix / reinstall,5,Freezing / hanging
+1,810,4,17,stable operating group install policy,8,Hardware replaced / repaired,98,Freezing / hanging
+1,811,5,2,,1,Restart / power cycle,2,Freezing / hanging
+1,812,6,2,,2,Hardware replaced / repaired,12,Freezing / hanging
+1,813,7,2,,1,Hardware replaced / repaired,3,Freezing / hanging
+1,814,8,2,,2,User guidance / no fault,4,Freezing / hanging
+1,815,9,53,disconnected disconnect verify security ade,21,Access / account fix,138,Freezing / hanging
+1,816,10,2,,0,,4,Freezing / hanging
+1,817,11,3,,0,,9,Freezing / hanging
+1,818,12,3,,1,User guidance / no fault,3,Freezing / hanging
+1,819,13,2,,2,Auto-cleared / monitoring,2,Freezing / hanging
+1,820,14,53,enable proxy ade got login,17,Restart / power cycle,99,Freezing / hanging
+1,821,15,4,,3,Access / account fix,20,Freezing / hanging
+1,822,16,51,module language course exact associate,15,Restart / power cycle,171,Freezing / hanging
+1,823,17,6,signature lane tasco pad pharmacy,6,Known problem / workaround,11,Freezing / hanging
+1,824,18,2,,2,Auto-cleared / monitoring,6,Freezing / hanging
+1,825,19,2,,2,Restart / power cycle,27,Freezing / hanging
+1,826,20,2,,1,Hardware replaced / repaired,5,Freezing / hanging
+1,827,21,5,associate seat schedule open indicate,4,Hardware replaced / repaired,13,Freezing / hanging
+1,828,22,5,disk purpose script room cleanup,5,Disk cleanup,16,Freezing / hanging
+1,829,23,3,,2,Access / account fix,7,Freezing / hanging
+1,830,24,3,,2,Access / account fix,11,Freezing / hanging
+1,831,25,1,,1,Hardware replaced / repaired,1,Freezing / hanging
+1,832,26,3,,3,Network fix,4,Freezing / hanging
+1,833,27,1,,0,,1,Freezing / hanging
+1,834,28,1,,1,Restart / power cycle,1,Freezing / hanging
+1,835,29,1,,1,Software fix / reinstall,1,Freezing / hanging
+1,836,30,1,,0,,1,Freezing / hanging
+1,837,31,1,,1,Access / account fix,1,Freezing / hanging
+1,838,32,1,,1,User guidance / no fault,1,Freezing / hanging
+1,839,33,1,,0,,1,Freezing / hanging
+1,840,34,2,,1,Restart / power cycle,12,Freezing / hanging
+1,841,35,20,connexus specific single start message,18,Software fix / reinstall,63,Freezing / hanging
+1,842,36,5,distribution center running low slow,4,Auto-cleared / monitoring,12,Freezing / hanging
+1,843,37,1,,1,Hardware replaced / repaired,3,Freezing / hanging
+1,844,38,1,,1,Restart / power cycle,3,Freezing / hanging
+1,845,39,1,,1,User guidance / no fault,2,Freezing / hanging
+1,846,40,1,,0,,1,Freezing / hanging
+1,847,41,2,,2,Disk cleanup,7,Freezing / hanging
+1,848,42,1,,1,Hardware replaced / repaired,4,Freezing / hanging
+1,849,43,2,,1,User guidance / no fault,4,Freezing / hanging
+1,850,44,1,,1,User guidance / no fault,5,Freezing / hanging
+1,851,45,1,,0,,1,Freezing / hanging
+1,852,46,2,,0,,3,Freezing / hanging
+1,853,47,2,,2,User guidance / no fault,6,Freezing / hanging
+1,854,48,2,,2,Restart / power cycle,3,Freezing / hanging
+1,855,49,1,,1,Restart / power cycle,1,Freezing / hanging
+1,856,50,1,,1,Software fix / reinstall,1,Freezing / hanging
+1,857,51,1,,0,,2,Freezing / hanging
+1,858,52,1,,1,Software fix / reinstall,1,Freezing / hanging
+1,859,53,1,,0,,1,Freezing / hanging
+1,860,54,1,,1,User guidance / no fault,1,Freezing / hanging
+1,861,55,1,,1,Access / account fix,1,Freezing / hanging
+1,862,56,1,,1,Restart / power cycle,1,Freezing / hanging
+1,863,57,1,,1,Hardware replaced / repaired,1,Freezing / hanging
+1,864,58,1,,0,,2,Freezing / hanging
+1,865,59,1,,1,Access / account fix,1,Freezing / hanging
+1,866,60,1,,0,,2,Freezing / hanging
+1,867,61,1,,1,User guidance / no fault,1,Freezing / hanging
+1,868,62,1,,0,,1,Freezing / hanging
+1,869,63,1,,1,User guidance / no fault,1,Freezing / hanging
+1,870,64,1,,1,User guidance / no fault,1,Freezing / hanging
+1,871,65,1,,1,User guidance / no fault,1,Freezing / hanging
+1,872,66,1,,1,Driver / patch update,1,Freezing / hanging
+1,873,67,1,,0,,1,Freezing / hanging
+1,874,68,1,,0,,1,Freezing / hanging
+1,875,69,1,,1,User guidance / no fault,1,Freezing / hanging
+1,876,70,6,zoom collaboration screen apex monitor,2,Software fix / reinstall,9,Freezing / hanging
+1,877,71,2,,1,User guidance / no fault,3,Freezing / hanging
+1,878,72,1,,1,Known problem / workaround,3,Freezing / hanging
+1,879,73,3,,1,Known problem / workaround,14,Freezing / hanging
+1,880,74,8,run function quit window facing,8,Restart / power cycle,45,Freezing / hanging
+1,881,75,1,,1,Restart / power cycle,1,Freezing / hanging
+1,882,76,1,,1,Driver / patch update,1,Freezing / hanging
+1,883,77,1,,1,Restart / power cycle,1,Freezing / hanging
+1,884,78,1,,1,Disk cleanup,1,Freezing / hanging
+1,885,79,1,,0,,1,Freezing / hanging
+1,886,80,1,,1,User guidance / no fault,2,Freezing / hanging
+1,887,81,1,,1,User guidance / no fault,1,Freezing / hanging
+1,888,82,1,,0,,1,Freezing / hanging
+1,889,83,1,,1,Known problem / workaround,1,Freezing / hanging
+1,890,84,1,,1,Software fix / reinstall,1,Freezing / hanging
+1,891,85,1,,0,,1,Freezing / hanging
+1,892,86,1,,1,Software fix / reinstall,6,Freezing / hanging
+1,893,87,1,,0,,1,Freezing / hanging
+1,894,88,1,,1,Restart / power cycle,1,Freezing / hanging
+1,895,89,1,,1,Access / account fix,4,Freezing / hanging
+1,896,90,1,,0,,1,Freezing / hanging
+1,897,91,1,,1,Software fix / reinstall,1,Freezing / hanging
+1,898,92,1,,1,Reimage / rebuild,3,Freezing / hanging
+1,899,93,1,,1,Restart / power cycle,1,Freezing / hanging
+1,900,94,1,,1,User guidance / no fault,1,Freezing / hanging
+1,901,95,1,,1,Restart / power cycle,1,Freezing / hanging
+1,902,96,1,,1,Network fix,1,Freezing / hanging
+1,903,97,1,,1,Hardware replaced / repaired,1,Freezing / hanging
+1,904,98,1,,1,Network fix,1,Freezing / hanging
+1,905,99,1,,1,Access / account fix,1,Freezing / hanging
+1,906,100,1,,0,,3,Freezing / hanging
+1,907,101,1,,1,Access / account fix,11,Freezing / hanging
+1,908,102,1,,1,Driver / patch update,1,Freezing / hanging
+1,909,103,1,,1,Restart / power cycle,1,Freezing / hanging
+1,910,104,1,,0,,1,Freezing / hanging
+1,911,105,1,,1,Auto-cleared / monitoring,2,Freezing / hanging
+1,912,106,1,,1,Driver / patch update,2,Freezing / hanging
+1,913,107,1,,0,,1,Freezing / hanging
+1,914,108,1,,1,User guidance / no fault,1,Freezing / hanging
+1,915,109,1,,1,Access / account fix,1,Freezing / hanging
+1,916,110,1,,1,Driver / patch update,1,Freezing / hanging
+1,917,111,1,,0,,1,Freezing / hanging
+1,918,112,1,,1,Software fix / reinstall,4,Freezing / hanging
+1,919,113,1,,1,Software fix / reinstall,1,Freezing / hanging
+2,920,0,8,worker knowledge office virtual mart,6,User guidance / no fault,33,Crash / blue screen / restart
+2,921,1,3,,3,User guidance / no fault,3,Crash / blue screen / restart
+2,922,2,14,software reset reinstall web default,10,User guidance / no fault,41,Crash / blue screen / restart
+2,923,3,3,,2,User guidance / no fault,5,Crash / blue screen / restart
+2,924,4,9,outlook freezing station stuck command,8,Hardware replaced / repaired,11,Crash / blue screen / restart
+2,925,5,11,unexpectedly slow browser apex chrome,1,Network fix,26,Crash / blue screen / restart
+2,926,6,9,recovery key blue screen locker,6,User guidance / no fault,18,Crash / blue screen / restart
+2,927,7,2,,2,Driver / patch update,7,Crash / blue screen / restart
+2,928,8,2,,1,Hardware replaced / repaired,2,Crash / blue screen / restart
+2,929,9,13,slack remotely load pst sign,7,User guidance / no fault,24,Crash / blue screen / restart
+2,930,10,2,,2,User guidance / no fault,3,Crash / blue screen / restart
+2,931,11,4,,3,Restart / power cycle,5,Crash / blue screen / restart
+2,932,12,4,,4,Known problem / workaround,8,Crash / blue screen / restart
+2,933,13,2,,2,Restart / power cycle,4,Crash / blue screen / restart
+2,934,14,3,,2,User guidance / no fault,9,Crash / blue screen / restart
+2,935,15,2,,2,Restart / power cycle,3,Crash / blue screen / restart
+2,936,16,10,unexpectedly tower slow protection asset,3,User guidance / no fault,43,Crash / blue screen / restart
+2,937,17,2,,2,Hardware replaced / repaired,27,Crash / blue screen / restart
+2,938,18,2,,0,,4,Crash / blue screen / restart
+2,939,19,5,select primary area tag causing,4,User guidance / no fault,14,Crash / blue screen / restart
+2,940,20,2,,0,,5,Crash / blue screen / restart
+2,941,21,2,,2,Restart / power cycle,3,Crash / blue screen / restart
+2,942,22,2,,2,Hardware replaced / repaired,2,Crash / blue screen / restart
+2,943,23,2,,2,Hardware replaced / repaired,2,Crash / blue screen / restart
+2,944,24,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,945,25,1,,1,Restart / power cycle,2,Crash / blue screen / restart
+2,946,26,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,947,27,6,zoom proxy meeting pro works,5,Restart / power cycle,12,Crash / blue screen / restart
+2,948,28,2,,2,Driver / patch update,4,Crash / blue screen / restart
+2,949,29,18,older prompt key recovery dell,10,Restart / power cycle,24,Crash / blue screen / restart
+2,950,30,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,951,31,30,prod unrelated excel add opening,2,User guidance / no fault,58,Crash / blue screen / restart
+2,952,32,1,,0,,1,Crash / blue screen / restart
+2,953,33,2,,1,Hardware replaced / repaired,3,Crash / blue screen / restart
+2,954,34,4,,3,Software fix / reinstall,6,Crash / blue screen / restart
+2,955,35,2,,2,User guidance / no fault,6,Crash / blue screen / restart
+2,956,36,1,,1,User guidance / no fault,2,Crash / blue screen / restart
+2,957,37,2,,1,User guidance / no fault,4,Crash / blue screen / restart
+2,958,38,2,,2,Restart / power cycle,5,Crash / blue screen / restart
+2,959,39,2,,1,User guidance / no fault,17,Crash / blue screen / restart
+2,960,40,11,acrobat adobe license pro copy,6,Software fix / reinstall,29,Crash / blue screen / restart
+2,961,41,2,,2,User guidance / no fault,6,Crash / blue screen / restart
+2,962,42,2,,0,,10,Crash / blue screen / restart
+2,963,43,5,copilot free removed provided work,4,User guidance / no fault,11,Crash / blue screen / restart
+2,964,44,2,,0,,9,Crash / blue screen / restart
+2,965,45,1,,0,,1,Crash / blue screen / restart
+2,966,46,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,967,47,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,968,48,1,,1,Access / account fix,1,Crash / blue screen / restart
+2,969,49,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,970,50,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,971,51,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,972,52,1,,0,,1,Crash / blue screen / restart
+2,973,53,1,,0,,1,Crash / blue screen / restart
+2,974,54,1,,0,,2,Crash / blue screen / restart
+2,975,55,1,,0,,1,Crash / blue screen / restart
+2,976,56,2,,2,User guidance / no fault,2,Crash / blue screen / restart
+2,977,57,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,978,58,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,979,59,3,,0,,23,Crash / blue screen / restart
+2,980,60,1,,0,,7,Crash / blue screen / restart
+2,981,61,1,,1,Access / account fix,1,Crash / blue screen / restart
+2,982,62,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,983,63,2,,1,Software fix / reinstall,4,Crash / blue screen / restart
+2,984,64,1,,0,,1,Crash / blue screen / restart
+2,985,65,1,,1,Hardware replaced / repaired,2,Crash / blue screen / restart
+2,986,66,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,987,67,2,,1,User guidance / no fault,3,Crash / blue screen / restart
+2,988,68,2,,0,,2,Crash / blue screen / restart
+2,989,69,1,,1,Software fix / reinstall,2,Crash / blue screen / restart
+2,990,70,1,,0,,1,Crash / blue screen / restart
+2,991,71,1,,0,,1,Crash / blue screen / restart
+2,992,72,1,,0,,1,Crash / blue screen / restart
+2,993,73,1,,0,,1,Crash / blue screen / restart
+2,994,74,1,,0,,1,Crash / blue screen / restart
+2,995,75,1,,0,,1,Crash / blue screen / restart
+2,996,76,2,,1,User guidance / no fault,4,Crash / blue screen / restart
+2,997,77,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,998,78,1,,0,,3,Crash / blue screen / restart
+2,999,79,1,,1,Hardware replaced / repaired,3,Crash / blue screen / restart
+2,1000,80,1,,1,Hardware replaced / repaired,16,Crash / blue screen / restart
+2,1001,81,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1002,82,3,,3,User guidance / no fault,3,Crash / blue screen / restart
+2,1003,83,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1004,84,1,,1,Access / account fix,1,Crash / blue screen / restart
+2,1005,85,2,,2,User guidance / no fault,2,Crash / blue screen / restart
+2,1006,86,1,,0,,1,Crash / blue screen / restart
+2,1007,87,1,,0,,3,Crash / blue screen / restart
+2,1008,88,5,drive software view correctly worked,1,Software fix / reinstall,12,Crash / blue screen / restart
+2,1009,89,1,,0,,2,Crash / blue screen / restart
+2,1010,90,2,,0,,2,Crash / blue screen / restart
+2,1011,91,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1012,92,1,,0,,3,Crash / blue screen / restart
+2,1013,93,1,,0,,1,Crash / blue screen / restart
+2,1014,94,1,,0,,2,Crash / blue screen / restart
+2,1015,95,1,,0,,2,Crash / blue screen / restart
+2,1016,96,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1017,97,1,,1,Driver / patch update,1,Crash / blue screen / restart
+2,1018,98,1,,0,,1,Crash / blue screen / restart
+2,1019,99,1,,0,,1,Crash / blue screen / restart
+2,1020,100,1,,0,,1,Crash / blue screen / restart
+2,1021,101,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1022,102,1,,1,Driver / patch update,2,Crash / blue screen / restart
+2,1023,103,1,,0,,1,Crash / blue screen / restart
+2,1024,104,1,,0,,3,Crash / blue screen / restart
+2,1025,105,1,,1,Auto-cleared / monitoring,1,Crash / blue screen / restart
+2,1026,106,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1027,107,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1028,108,1,,0,,1,Crash / blue screen / restart
+2,1029,109,1,,1,Access / account fix,1,Crash / blue screen / restart
+2,1030,110,1,,1,Software fix / reinstall,3,Crash / blue screen / restart
+2,1031,111,1,,1,Access / account fix,1,Crash / blue screen / restart
+2,1032,112,1,,0,,1,Crash / blue screen / restart
+2,1033,113,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,1034,114,3,,0,,8,Crash / blue screen / restart
+2,1035,115,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1036,116,1,,0,,1,Crash / blue screen / restart
+2,1037,117,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1038,118,1,,1,User guidance / no fault,2,Crash / blue screen / restart
+2,1039,119,1,,1,Hardware replaced / repaired,8,Crash / blue screen / restart
+2,1040,120,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1041,121,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1042,122,1,,0,,1,Crash / blue screen / restart
+2,1043,123,1,,0,,1,Crash / blue screen / restart
+2,1044,124,1,,1,Restart / power cycle,2,Crash / blue screen / restart
+2,1045,125,1,,0,,2,Crash / blue screen / restart
+2,1046,126,1,,1,User guidance / no fault,2,Crash / blue screen / restart
+2,1047,127,1,,0,,1,Crash / blue screen / restart
+2,1048,128,1,,0,,1,Crash / blue screen / restart
+2,1049,129,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1050,130,1,,1,Network fix,2,Crash / blue screen / restart
+2,1051,131,1,,1,Access / account fix,2,Crash / blue screen / restart
+2,1052,132,1,,1,Driver / patch update,1,Crash / blue screen / restart
+2,1053,133,1,,0,,7,Crash / blue screen / restart
+2,1054,134,1,,0,,1,Crash / blue screen / restart
+2,1055,135,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1056,136,1,,0,,1,Crash / blue screen / restart
+2,1057,137,1,,1,Software fix / reinstall,1,Crash / blue screen / restart
+2,1058,138,1,,1,Disk cleanup,1,Crash / blue screen / restart
+2,1059,139,1,,0,,1,Crash / blue screen / restart
+2,1060,140,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1061,141,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1062,142,1,,0,,3,Crash / blue screen / restart
+2,1063,143,1,,0,,1,Crash / blue screen / restart
+2,1064,144,1,,1,Network fix,1,Crash / blue screen / restart
+2,1065,145,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1066,146,1,,0,,1,Crash / blue screen / restart
+2,1067,147,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1068,148,1,,1,Auto-cleared / monitoring,8,Crash / blue screen / restart
+2,1069,149,1,,1,Reimage / rebuild,5,Crash / blue screen / restart
+2,1070,150,1,,0,,6,Crash / blue screen / restart
+2,1071,151,1,,0,,1,Crash / blue screen / restart
+2,1072,152,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1073,153,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1074,154,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1075,155,1,,0,,1,Crash / blue screen / restart
+2,1076,156,1,,1,Network fix,1,Crash / blue screen / restart
+2,1077,157,1,,0,,1,Crash / blue screen / restart
+2,1078,158,1,,1,Driver / patch update,2,Crash / blue screen / restart
+2,1079,159,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1080,160,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1081,161,1,,0,,1,Crash / blue screen / restart
+2,1082,162,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1083,163,1,,1,Access / account fix,5,Crash / blue screen / restart
+2,1084,164,1,,1,Known problem / workaround,4,Crash / blue screen / restart
+2,1085,165,1,,0,,2,Crash / blue screen / restart
+2,1086,166,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1087,167,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1088,168,1,,0,,3,Crash / blue screen / restart
+2,1089,169,1,,1,Network fix,1,Crash / blue screen / restart
+2,1090,170,1,,0,,2,Crash / blue screen / restart
+2,1091,171,1,,0,,2,Crash / blue screen / restart
+2,1092,172,1,,0,,1,Crash / blue screen / restart
+2,1093,173,1,,1,Hardware replaced / repaired,1,Crash / blue screen / restart
+2,1094,174,1,,0,,1,Crash / blue screen / restart
+2,1095,175,1,,0,,1,Crash / blue screen / restart
+2,1096,176,1,,1,User guidance / no fault,1,Crash / blue screen / restart
+2,1097,177,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1098,178,1,,1,Access / account fix,2,Crash / blue screen / restart
+2,1099,179,1,,1,Restart / power cycle,1,Crash / blue screen / restart
+2,1100,180,1,,0,,3,Crash / blue screen / restart
+2,1101,181,1,,1,Hardware replaced / repaired,3,Crash / blue screen / restart
+2,1102,182,1,,1,Access / account fix,1,Crash / blue screen / restart
+3,1103,0,7,address charging shipping response replacement,4,Hardware replaced / repaired,33,Boot / power
+3,1104,1,4,,1,Network fix,16,Boot / power
+3,1105,2,2,,0,,7,Boot / power
+3,1106,3,18,key recovery unexpectedly policy blue,13,User guidance / no fault,35,Boot / power
+3,1107,4,6,uninstalled software installation install open,1,Access / account fix,22,Boot / power
+3,1108,5,2,,1,Driver / patch update,2,Boot / power
+3,1109,6,2,,2,Hardware replaced / repaired,12,Boot / power
+3,1110,7,3,,1,Hardware replaced / repaired,10,Boot / power
+3,1111,8,12,port gen apex hardware disconnect,3,Known problem / workaround,21,Boot / power
+3,1112,9,7,menu run location booting login,5,Restart / power cycle,17,Boot / power
+3,1113,10,3,,2,Hardware replaced / repaired,12,Boot / power
+3,1114,11,3,,2,Hardware replaced / repaired,10,Boot / power
+3,1115,12,3,,2,Hardware replaced / repaired,10,Boot / power
+3,1116,13,38,pending loading normally internal powered,36,Restart / power cycle,64,Boot / power
+3,1117,14,4,,4,Hardware replaced / repaired,6,Boot / power
+3,1118,15,2,,1,Software fix / reinstall,8,Boot / power
+3,1119,16,7,selected certificate appear account way,6,Software fix / reinstall,11,Boot / power
+3,1120,17,17,detailed serial apex ist apple,16,Hardware replaced / repaired,48,Boot / power
+3,1121,18,3,,1,User guidance / no fault,18,Boot / power
+3,1122,19,5,boot replace support tech new,4,Hardware replaced / repaired,11,Boot / power
+3,1123,20,5,purpose training room loading drive,2,Software fix / reinstall,8,Boot / power
+3,1124,21,2,,0,,39,Boot / power
+3,1125,22,9,feedback survey value positive negative,0,,19,Boot / power
+3,1126,23,5,black button screen menu support,0,,12,Boot / power
+3,1127,24,2,,1,Known problem / workaround,3,Boot / power
+3,1128,25,2,,1,User guidance / no fault,9,Boot / power
+3,1129,26,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1130,27,2,,1,Access / account fix,3,Boot / power
+3,1131,28,2,,1,Hardware replaced / repaired,4,Boot / power
+3,1132,29,7,indicate disconnected removed include seat,7,Network fix,16,Boot / power
+3,1133,30,2,,1,Driver / patch update,5,Boot / power
+3,1134,31,2,,2,Hardware replaced / repaired,3,Boot / power
+3,1135,32,2,,0,,2,Boot / power
+3,1136,33,1,,0,,1,Boot / power
+3,1137,34,1,,0,,1,Boot / power
+3,1138,35,2,,1,Hardware replaced / repaired,2,Boot / power
+3,1139,36,1,,0,,1,Boot / power
+3,1140,37,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1141,38,1,,1,User guidance / no fault,1,Boot / power
+3,1142,39,1,,0,,1,Boot / power
+3,1143,40,1,,1,Hardware replaced / repaired,3,Boot / power
+3,1144,41,2,,1,User guidance / no fault,5,Boot / power
+3,1145,42,1,,1,Restart / power cycle,1,Boot / power
+3,1146,43,1,,0,,2,Boot / power
+3,1147,44,1,,1,Restart / power cycle,1,Boot / power
+3,1148,45,17,facing loaner apex machine faulty,15,Hardware replaced / repaired,52,Boot / power
+3,1149,46,1,,0,,1,Boot / power
+3,1150,47,2,,1,Network fix,8,Boot / power
+3,1151,48,2,,0,,2,Boot / power
+3,1152,49,3,,3,Access / account fix,6,Boot / power
+3,1153,50,3,,0,,12,Boot / power
+3,1154,51,1,,0,,1,Boot / power
+3,1155,52,1,,0,,1,Boot / power
+3,1156,53,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1157,54,1,,0,,1,Boot / power
+3,1158,55,2,,0,,4,Boot / power
+3,1159,56,1,,1,User guidance / no fault,5,Boot / power
+3,1160,57,1,,0,,1,Boot / power
+3,1161,58,3,,0,,6,Boot / power
+3,1162,59,1,,1,User guidance / no fault,1,Boot / power
+3,1163,60,1,,1,Restart / power cycle,2,Boot / power
+3,1164,61,2,,2,Restart / power cycle,5,Boot / power
+3,1165,62,1,,0,,1,Boot / power
+3,1166,63,1,,1,Driver / patch update,1,Boot / power
+3,1167,64,1,,1,Network fix,1,Boot / power
+3,1168,65,1,,0,,1,Boot / power
+3,1169,66,1,,1,Disk cleanup,2,Boot / power
+3,1170,67,1,,1,User guidance / no fault,1,Boot / power
+3,1171,68,1,,1,User guidance / no fault,1,Boot / power
+3,1172,69,1,,1,User guidance / no fault,1,Boot / power
+3,1173,70,1,,0,,1,Boot / power
+3,1174,71,1,,1,Software fix / reinstall,1,Boot / power
+3,1175,72,2,,2,Access / account fix,3,Boot / power
+3,1176,73,1,,0,,1,Boot / power
+3,1177,74,1,,0,,1,Boot / power
+3,1178,75,1,,0,,1,Boot / power
+3,1179,76,1,,0,,1,Boot / power
+3,1180,77,1,,1,Auto-cleared / monitoring,1,Boot / power
+3,1181,78,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1182,79,1,,1,Restart / power cycle,1,Boot / power
+3,1183,80,1,,0,,1,Boot / power
+3,1184,81,1,,1,User guidance / no fault,1,Boot / power
+3,1185,82,1,,0,,3,Boot / power
+3,1186,83,1,,1,Restart / power cycle,1,Boot / power
+3,1187,84,12,critical status site task closed,12,Auto-cleared / monitoring,20,Boot / power
+3,1188,85,1,,1,User guidance / no fault,1,Boot / power
+3,1189,86,1,,1,User guidance / no fault,1,Boot / power
+3,1190,87,1,,1,Access / account fix,1,Boot / power
+3,1191,88,1,,0,,1,Boot / power
+3,1192,89,1,,0,,1,Boot / power
+3,1193,90,1,,0,,4,Boot / power
+3,1194,91,1,,1,Restart / power cycle,1,Boot / power
+3,1195,92,1,,0,,1,Boot / power
+3,1196,93,1,,1,Driver / patch update,3,Boot / power
+3,1197,94,1,,1,User guidance / no fault,2,Boot / power
+3,1198,95,1,,0,,1,Boot / power
+3,1199,96,1,,1,Hardware replaced / repaired,3,Boot / power
+3,1200,97,1,,0,,1,Boot / power
+3,1201,98,1,,0,,3,Boot / power
+3,1202,99,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1203,100,1,,1,Software fix / reinstall,4,Boot / power
+3,1204,101,1,,1,User guidance / no fault,1,Boot / power
+3,1205,102,1,,0,,1,Boot / power
+3,1206,103,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1207,104,1,,0,,1,Boot / power
+3,1208,105,1,,0,,1,Boot / power
+3,1209,106,1,,0,,1,Boot / power
+3,1210,107,1,,1,User guidance / no fault,1,Boot / power
+3,1211,108,1,,1,Restart / power cycle,1,Boot / power
+3,1212,109,1,,0,,1,Boot / power
+3,1213,110,1,,0,,1,Boot / power
+3,1214,111,1,,0,,1,Boot / power
+3,1215,112,1,,0,,1,Boot / power
+3,1216,113,1,,0,,1,Boot / power
+3,1217,114,1,,1,User guidance / no fault,1,Boot / power
+3,1218,115,1,,0,,1,Boot / power
+3,1219,116,1,,0,,1,Boot / power
+3,1220,117,1,,1,User guidance / no fault,1,Boot / power
+3,1221,118,1,,0,,1,Boot / power
+3,1222,119,1,,1,Hardware replaced / repaired,3,Boot / power
+3,1223,120,1,,1,Restart / power cycle,1,Boot / power
+3,1224,121,1,,0,,1,Boot / power
+3,1225,122,1,,1,Restart / power cycle,7,Boot / power
+3,1226,123,1,,1,User guidance / no fault,6,Boot / power
+3,1227,124,2,,0,,9,Boot / power
+3,1228,125,1,,1,Restart / power cycle,2,Boot / power
+3,1229,126,1,,1,User guidance / no fault,2,Boot / power
+3,1230,127,1,,1,Restart / power cycle,1,Boot / power
+3,1231,128,1,,0,,1,Boot / power
+3,1232,129,1,,1,Hardware replaced / repaired,5,Boot / power
+3,1233,130,1,,1,Hardware replaced / repaired,1,Boot / power
+3,1234,131,1,,0,,1,Boot / power
+3,1235,132,1,,0,,1,Boot / power
+3,1236,133,1,,1,Access / account fix,1,Boot / power
+3,1237,134,1,,0,,1,Boot / power
+3,1238,135,1,,1,Access / account fix,1,Boot / power
+3,1239,136,1,,1,User guidance / no fault,1,Boot / power
+3,1240,137,1,,0,,2,Boot / power
+3,1241,138,1,,1,User guidance / no fault,1,Boot / power
+3,1242,139,1,,0,,1,Boot / power
+3,1243,140,1,,0,,1,Boot / power
+3,1244,141,1,,1,Software fix / reinstall,1,Boot / power
+3,1245,142,1,,0,,1,Boot / power
+3,1246,143,1,,0,,6,Boot / power
+3,1247,144,1,,0,,1,Boot / power
+3,1248,145,1,,1,User guidance / no fault,1,Boot / power
+3,1249,146,1,,1,User guidance / no fault,1,Boot / power
+3,1250,147,1,,1,Software fix / reinstall,1,Boot / power
+4,1251,0,10,stated media security advised increase,6,Disk cleanup,27,Disk space / storage
+4,1252,1,32,close additionally clean available day,13,Disk cleanup,85,Disk space / storage
+4,1253,2,8,mailbox prod usage size outlook,1,Software fix / reinstall,33,Disk space / storage
+4,1254,3,5,monitor pharmacy hardware confirmed display,2,Known problem / workaround,8,Disk space / storage
+4,1255,4,6,license collaboration storage attached increase,5,Software fix / reinstall,24,Disk space / storage
+4,1256,5,14,software office manager personnel low,9,Disk cleanup,40,Disk space / storage
+4,1257,6,2,,3,Access / account fix,10,Disk space / storage
+4,1258,7,4,,3,Known problem / workaround,7,Disk space / storage
+4,1259,8,7,para favor error mart sin,0,,20,Disk space / storage
+4,1260,9,3,,2,Software fix / reinstall,4,Disk space / storage
+4,1261,10,2,,0,,2,Disk space / storage
+4,1262,11,3,,0,,4,Disk space / storage
+4,1263,12,10,horizon performance disk media took,9,Disk cleanup,36,Disk space / storage
+4,1264,13,1,,1,Restart / power cycle,1,Disk space / storage
+4,1265,14,2,,1,Restart / power cycle,2,Disk space / storage
+4,1266,15,1,,0,,2,Disk space / storage
+4,1267,16,2,,1,User guidance / no fault,4,Disk space / storage
+4,1268,17,2,,2,Restart / power cycle,2,Disk space / storage
+4,1269,18,1,,1,Hardware replaced / repaired,1,Disk space / storage
+4,1270,19,2,,0,,2,Disk space / storage
+4,1271,20,278,hoy sitio favor para solo,0,,680,Disk space / storage
+4,1272,21,2,,0,,6,Disk space / storage
+4,1273,22,2,,1,Access / account fix,2,Disk space / storage
+4,1274,23,13,training room purpose freezing slow,9,Disk cleanup,43,Disk space / storage
+4,1275,24,3,,2,Software fix / reinstall,10,Disk space / storage
+4,1276,25,10,client yes impacted samp performance,9,Disk cleanup,28,Disk space / storage
+4,1277,26,3,,0,,7,Disk space / storage
+4,1278,27,1,,1,Driver / patch update,1,Disk space / storage
+4,1279,28,1,,1,Restart / power cycle,1,Disk space / storage
+4,1280,29,1,,0,,1,Disk space / storage
+4,1281,30,1,,0,,1,Disk space / storage
+4,1282,31,1,,0,,1,Disk space / storage
+4,1283,32,1,,1,Reimage / rebuild,1,Disk space / storage
+4,1284,33,2,,2,Disk cleanup,2,Disk space / storage
+4,1285,34,1,,0,,1,Disk space / storage
+4,1286,35,1,,0,,1,Disk space / storage
+4,1287,36,1,,0,,1,Disk space / storage
+4,1288,37,1,,1,User guidance / no fault,2,Disk space / storage
+4,1289,38,1,,1,User guidance / no fault,1,Disk space / storage
+4,1290,39,1,,0,,1,Disk space / storage
+4,1291,40,1,,1,Known problem / workaround,1,Disk space / storage
+4,1292,41,1,,0,,2,Disk space / storage
+4,1293,42,2,,0,,3,Disk space / storage
+4,1294,43,1,,0,,1,Disk space / storage
+4,1295,44,2,,2,Auto-cleared / monitoring,3,Disk space / storage
+4,1296,45,1,,0,,2,Disk space / storage
+4,1297,46,4,,0,,26,Disk space / storage
+4,1298,47,1,,0,,1,Disk space / storage
+4,1299,48,1,,1,User guidance / no fault,1,Disk space / storage
+4,1300,49,2,,1,Auto-cleared / monitoring,9,Disk space / storage
+4,1301,50,9,survey best greatly received added,3,Access / account fix,53,Disk space / storage
+4,1302,51,1,,0,,1,Disk space / storage
+4,1303,52,2,,2,Known problem / workaround,4,Disk space / storage
+4,1304,53,1,,1,User guidance / no fault,1,Disk space / storage
+4,1305,54,2,,1,Auto-cleared / monitoring,4,Disk space / storage
+4,1306,55,1,,0,,1,Disk space / storage
+4,1307,56,1,,1,Known problem / workaround,1,Disk space / storage
+4,1308,57,1,,0,,1,Disk space / storage
+4,1309,58,1,,1,Reimage / rebuild,4,Disk space / storage
+4,1310,59,1,,1,Software fix / reinstall,1,Disk space / storage
+4,1311,60,1,,1,User guidance / no fault,1,Disk space / storage
+4,1312,61,1,,0,,1,Disk space / storage
+4,1313,62,1,,0,,3,Disk space / storage
+4,1314,63,1,,0,,1,Disk space / storage
+4,1315,64,1,,1,Disk cleanup,1,Disk space / storage
+4,1316,65,1,,1,User guidance / no fault,1,Disk space / storage
+4,1317,66,1,,1,Auto-cleared / monitoring,1,Disk space / storage
+4,1318,67,1,,1,Driver / patch update,1,Disk space / storage
+4,1319,68,2,,2,Auto-cleared / monitoring,10,Disk space / storage
+4,1320,69,1,,1,Disk cleanup,1,Disk space / storage
+4,1321,70,1,,1,User guidance / no fault,2,Disk space / storage
+4,1322,71,1,,1,User guidance / no fault,1,Disk space / storage
+4,1323,72,1,,1,Auto-cleared / monitoring,3,Disk space / storage
+4,1324,73,1,,1,Hardware replaced / repaired,1,Disk space / storage
+4,1325,74,1,,0,,1,Disk space / storage
+4,1326,75,1,,1,User guidance / no fault,1,Disk space / storage
+4,1327,76,1,,1,Access / account fix,1,Disk space / storage
+4,1328,77,1,,1,Access / account fix,1,Disk space / storage
+4,1329,78,1,,0,,1,Disk space / storage
+4,1330,79,1,,0,,2,Disk space / storage
+4,1331,80,1,,1,Reimage / rebuild,1,Disk space / storage
+4,1332,81,1,,0,,1,Disk space / storage
+4,1333,82,1,,1,Disk cleanup,1,Disk space / storage
+4,1334,83,1,,0,,1,Disk space / storage
+4,1335,84,1,,0,,1,Disk space / storage
+4,1336,85,1,,1,Disk cleanup,1,Disk space / storage
+4,1337,86,1,,0,,1,Disk space / storage
+4,1338,87,1,,1,Auto-cleared / monitoring,1,Disk space / storage
+4,1339,88,1,,0,,1,Disk space / storage
+4,1340,89,1,,0,,1,Disk space / storage
+4,1341,90,1,,1,Hardware replaced / repaired,1,Disk space / storage
+4,1342,91,1,,0,,1,Disk space / storage
+4,1343,92,1,,1,Disk cleanup,1,Disk space / storage
+4,1344,93,1,,1,Known problem / workaround,1,Disk space / storage
+4,1345,94,1,,0,,1,Disk space / storage
+4,1346,95,1,,0,,2,Disk space / storage
+4,1347,96,1,,1,Software fix / reinstall,3,Disk space / storage
+4,1348,97,1,,0,,3,Disk space / storage
+4,1349,98,1,,0,,1,Disk space / storage
+4,1350,99,1,,0,,1,Disk space / storage
+4,1351,100,3,,3,Known problem / workaround,6,Disk space / storage
+4,1352,101,1,,1,Disk cleanup,1,Disk space / storage
+4,1353,102,2,,0,,2,Disk space / storage
+4,1354,103,1,,1,Restart / power cycle,1,Disk space / storage
+4,1355,104,1,,1,Software fix / reinstall,1,Disk space / storage
+4,1356,105,1,,0,,1,Disk space / storage
+4,1357,106,1,,0,,1,Disk space / storage
+4,1358,107,1,,1,User guidance / no fault,1,Disk space / storage
+4,1359,108,1,,0,,1,Disk space / storage
+4,1360,109,1,,1,Access / account fix,1,Disk space / storage
+4,1361,110,1,,0,,1,Disk space / storage
+4,1362,111,1,,0,,1,Disk space / storage
+4,1363,112,1,,0,,1,Disk space / storage
+4,1364,113,1,,1,User guidance / no fault,1,Disk space / storage
+5,1365,0,4,,4,Hardware replaced / repaired,4,Driver reinstall
+5,1366,1,7,unable bar visit network impacted,7,Hardware replaced / repaired,9,Driver reinstall
+5,1367,2,14,repair password disabled location confirmed,17,User guidance / no fault,20,Driver reinstall
+5,1368,3,28,fully shipping address process number,20,Hardware replaced / repaired,28,Driver reinstall
+5,1369,4,14,hear audio zoom sound microphone,1,Driver / patch update,23,Driver reinstall
+5,1370,5,60,disabled registry source step class,53,Known problem / workaround,62,Driver reinstall
+5,1371,6,2,,2,Restart / power cycle,15,Driver reinstall
+5,1372,7,25,ade reinstall booting hardware saying,2,Driver / patch update,43,Driver reinstall
+5,1373,8,4,,3,Access / account fix,5,Driver reinstall
+5,1374,9,4,,4,User guidance / no fault,6,Driver reinstall
+5,1375,10,2,,1,Known problem / workaround,7,Driver reinstall
+5,1376,11,2,,2,Driver / patch update,7,Driver reinstall
+5,1377,12,15,value apex affected class registry,10,Restart / power cycle,16,Driver reinstall
+5,1378,13,14,camera premium ade reinstall hardware,0,,32,Driver reinstall
+5,1379,14,6,security stated machine chat unable,6,Access / account fix,6,Driver reinstall
+5,1380,15,2,,1,Driver / patch update,10,Driver reinstall
+5,1381,16,10,plus recovery hard brand pro,10,User guidance / no fault,10,Driver reinstall
+5,1382,17,7,printer print store cloud work,5,Driver / patch update,46,Driver reinstall
+5,1383,18,129,remains stable temporary path operating,103,Restart / power cycle,126,Driver reinstall
+5,1384,19,3,,0,,5,Driver reinstall
+5,1385,20,6,adapter open affected registry select,5,Known problem / workaround,6,Driver reinstall
+5,1386,21,3,,3,User guidance / no fault,4,Driver reinstall
+5,1387,22,2,,0,,2,Driver reinstall
+5,1388,23,4,,4,Known problem / workaround,4,Driver reinstall
+5,1389,24,4,,4,Restart / power cycle,4,Driver reinstall
+5,1390,25,2,,1,Driver / patch update,4,Driver reinstall
+5,1391,26,10,best survey eagle disabled service,10,Known problem / workaround,10,Driver reinstall
+5,1392,27,2,,0,,2,Driver reinstall
+5,1393,28,3,,3,Known problem / workaround,3,Driver reinstall
+5,1394,29,2,,0,,4,Driver reinstall
+5,1395,30,4,,4,Network fix,4,Driver reinstall
+5,1396,31,2,,2,Hardware replaced / repaired,3,Driver reinstall
+5,1397,32,2,,0,,4,Driver reinstall
+5,1398,33,2,,0,,2,Driver reinstall
+5,1399,34,2,,1,User guidance / no fault,3,Driver reinstall
+5,1400,35,2,,2,Driver / patch update,9,Driver reinstall
+5,1401,36,13,monitor external ade reinstall stopped,0,,32,Driver reinstall
+5,1402,37,19,login unable outlined shipping address,12,User guidance / no fault,20,Driver reinstall
+5,1403,38,3,,4,User guidance / no fault,4,Driver reinstall
+5,1404,39,3,,3,Driver / patch update,6,Driver reinstall
+5,1405,40,4,,1,User guidance / no fault,4,Driver reinstall
+5,1406,41,5,disabled got pst shipping worked,4,User guidance / no fault,5,Driver reinstall
+5,1407,42,3,,2,Driver / patch update,15,Driver reinstall
+5,1408,43,2,,1,Driver / patch update,2,Driver reinstall
+5,1409,44,1,,0,,2,Driver reinstall
+5,1410,45,1,,0,,1,Driver reinstall
+5,1411,46,1,,1,Restart / power cycle,1,Driver reinstall
+5,1412,47,2,,2,Driver / patch update,3,Driver reinstall
+5,1413,48,4,,4,Access / account fix,4,Driver reinstall
+5,1414,49,2,,0,,2,Driver reinstall
+5,1415,50,1,,0,,1,Driver reinstall
+5,1416,51,2,,2,User guidance / no fault,13,Driver reinstall
+5,1417,52,1,,1,Driver / patch update,1,Driver reinstall
+5,1418,53,4,,0,,4,Driver reinstall
+5,1419,54,2,,2,Hardware replaced / repaired,5,Driver reinstall
+5,1420,55,1,,1,Driver / patch update,1,Driver reinstall
+5,1421,56,1,,1,User guidance / no fault,2,Driver reinstall
+5,1422,57,1,,1,Driver / patch update,1,Driver reinstall
+5,1423,58,1,,1,User guidance / no fault,1,Driver reinstall
+5,1424,59,1,,0,,1,Driver reinstall
+5,1425,60,1,,1,Driver / patch update,1,Driver reinstall
+5,1426,61,163,caption live language selected pop,162,Network fix,264,Driver reinstall
+5,1427,62,2,,1,Known problem / workaround,2,Driver reinstall
+5,1428,63,1,,0,,7,Driver reinstall
+5,1429,64,63,lane gold signature pharmacy newly,60,Known problem / workaround,326,Driver reinstall
+5,1430,65,1,,1,Restart / power cycle,1,Driver reinstall
+5,1431,66,8,browser headset button microphone cache,8,Software fix / reinstall,11,Driver reinstall
+5,1432,67,1,,1,Driver / patch update,1,Driver reinstall
+5,1433,68,1,,1,Driver / patch update,1,Driver reinstall
+5,1434,69,2,,2,Driver / patch update,2,Driver reinstall
+5,1435,70,1,,0,,1,Driver reinstall
+5,1436,71,1,,1,Restart / power cycle,1,Driver reinstall
+5,1437,72,1,,1,Network fix,1,Driver reinstall
+5,1438,73,4,,4,Disk cleanup,5,Driver reinstall
+5,1439,74,6,keyboard longer ade reinstall hardware,1,Driver / patch update,11,Driver reinstall
+5,1440,75,10,true mailbox speed false self,2,User guidance / no fault,10,Driver reinstall
+5,1441,76,3,,3,Network fix,6,Driver reinstall
+5,1442,77,1,,0,,1,Driver reinstall
+5,1443,78,11,morning eagle ade reinstall hardware,0,,17,Driver reinstall
+5,1444,79,20,register survey best greatly appreciate,20,Access / account fix,20,Driver reinstall
+5,1445,80,1,,1,User guidance / no fault,1,Driver reinstall
+5,1446,81,3,,1,Access / account fix,3,Driver reinstall
+5,1447,82,1,,0,,5,Driver reinstall
+5,1448,83,1,,0,,1,Driver reinstall
+5,1449,84,3,,0,,6,Driver reinstall
+5,1450,85,1,,1,User guidance / no fault,1,Driver reinstall
+5,1451,86,1,,1,User guidance / no fault,10,Driver reinstall
+5,1452,87,2,,2,Driver / patch update,2,Driver reinstall
+5,1453,88,1,,1,Hardware replaced / repaired,1,Driver reinstall
+5,1454,89,1,,1,Driver / patch update,8,Driver reinstall
+5,1455,90,1,,1,Driver / patch update,1,Driver reinstall
+5,1456,91,1,,1,Restart / power cycle,1,Driver reinstall
+5,1457,92,1,,1,Driver / patch update,2,Driver reinstall
+5,1458,93,1,,0,,1,Driver reinstall
+5,1459,94,1,,1,Driver / patch update,1,Driver reinstall
+5,1460,95,1,,1,User guidance / no fault,1,Driver reinstall
+5,1461,96,1,,0,,1,Driver reinstall
+5,1462,97,1,,1,User guidance / no fault,1,Driver reinstall
+5,1463,98,1,,1,User guidance / no fault,1,Driver reinstall
+5,1464,99,1,,1,User guidance / no fault,1,Driver reinstall
+5,1465,100,1,,1,Driver / patch update,1,Driver reinstall
+5,1466,101,1,,1,Hardware replaced / repaired,1,Driver reinstall
+5,1467,102,1,,0,,1,Driver reinstall
+5,1468,103,1,,0,,1,Driver reinstall
+5,1469,104,1,,1,Network fix,1,Driver reinstall
+5,1470,105,1,,1,Known problem / workaround,1,Driver reinstall
+5,1471,106,1,,0,,2,Driver reinstall
+5,1472,107,1,,0,,2,Driver reinstall
+5,1473,108,1,,1,Restart / power cycle,2,Driver reinstall
+5,1474,109,1,,0,,8,Driver reinstall
+5,1475,110,28,static causing feedback headset wired,11,Known problem / workaround,35,Driver reinstall
+5,1476,111,1,,1,Driver / patch update,1,Driver reinstall
+5,1477,112,1,,1,Disk cleanup,5,Driver reinstall
+5,1478,113,1,,0,,4,Driver reinstall
+5,1479,114,1,,1,Restart / power cycle,2,Driver reinstall
+5,1480,115,1,,1,Access / account fix,1,Driver reinstall
+5,1481,116,1,,1,User guidance / no fault,1,Driver reinstall
+5,1482,117,1,,1,Driver / patch update,1,Driver reinstall
+5,1483,118,1,,0,,1,Driver reinstall
+5,1484,119,1,,0,,3,Driver reinstall
+5,1485,120,1,,0,,1,Driver reinstall
+5,1486,121,1,,1,Driver / patch update,1,Driver reinstall
+5,1487,122,1,,1,Driver / patch update,1,Driver reinstall
+5,1488,123,1,,1,Driver / patch update,2,Driver reinstall
+5,1489,124,1,,1,Disk cleanup,1,Driver reinstall
+5,1490,125,1,,0,,3,Driver reinstall
+5,1491,126,1,,1,Hardware replaced / repaired,1,Driver reinstall
+5,1492,127,1,,1,Restart / power cycle,1,Driver reinstall
+5,1493,128,1,,1,Restart / power cycle,1,Driver reinstall
+5,1494,129,1,,1,Restart / power cycle,1,Driver reinstall
+5,1495,130,49,pharmacy instead primary execution printing,45,Known problem / workaround,67,Driver reinstall
+5,1496,131,1,,1,Access / account fix,2,Driver reinstall
+5,1497,132,1,,1,Restart / power cycle,1,Driver reinstall
+5,1498,133,1,,1,Driver / patch update,2,Driver reinstall
+5,1499,134,1,,0,,5,Driver reinstall
+5,1500,135,1,,0,,3,Driver reinstall
+5,1501,136,1,,1,Driver / patch update,1,Driver reinstall
+5,1502,137,1,,0,,1,Driver reinstall
+5,1503,138,1,,0,,1,Driver reinstall
+5,1504,139,1,,1,Restart / power cycle,1,Driver reinstall
+5,1505,140,2,,1,Known problem / workaround,8,Driver reinstall
+5,1506,141,1,,1,Restart / power cycle,1,Driver reinstall
+5,1507,142,1,,0,,3,Driver reinstall
+5,1508,143,1,,0,,1,Driver reinstall
+5,1509,144,1,,1,User guidance / no fault,1,Driver reinstall
+5,1510,145,1,,0,,1,Driver reinstall
+5,1511,146,1,,1,Driver / patch update,1,Driver reinstall
+5,1512,147,1,,1,User guidance / no fault,1,Driver reinstall
+5,1513,148,1,,0,,1,Driver reinstall
+5,1514,149,1,,0,,3,Driver reinstall
+5,1515,150,2,,0,,3,Driver reinstall
+5,1516,151,1,,0,,1,Driver reinstall
+5,1517,152,1,,1,Driver / patch update,2,Driver reinstall
+5,1518,153,1,,1,User guidance / no fault,4,Driver reinstall
+5,1519,154,1,,0,,2,Driver reinstall
+5,1520,155,1,,1,Known problem / workaround,2,Driver reinstall
+5,1521,156,1,,1,Restart / power cycle,4,Driver reinstall
+5,1522,157,1,,1,User guidance / no fault,1,Driver reinstall
+5,1523,158,5,longer logged select class connectivity,5,Restart / power cycle,5,Driver reinstall
+5,1524,159,1,,1,User guidance / no fault,1,Driver reinstall
+5,1525,160,1,,1,Hardware replaced / repaired,1,Driver reinstall
+5,1526,161,1,,1,Restart / power cycle,1,Driver reinstall
+5,1527,162,1,,1,User guidance / no fault,1,Driver reinstall
+5,1528,163,1,,1,Disk cleanup,1,Driver reinstall
+5,1529,164,1,,1,User guidance / no fault,2,Driver reinstall
+5,1530,165,1,,1,Known problem / workaround,1,Driver reinstall
+5,1531,166,1,,1,Driver / patch update,1,Driver reinstall
+5,1532,167,1,,0,,4,Driver reinstall
+5,1533,168,1,,1,Network fix,1,Driver reinstall
+5,1534,169,1,,1,Driver / patch update,3,Driver reinstall
+5,1535,170,3,,0,,5,Driver reinstall
+5,1536,171,1,,1,Access / account fix,1,Driver reinstall
+6,1537,0,4,,4,Hardware replaced / repaired,6,Wi-Fi
+6,1538,1,7,impacted message bar visit identity,7,Hardware replaced / repaired,7,Wi-Fi
+6,1539,2,3,,2,Known problem / workaround,3,Wi-Fi
+6,1540,3,28,fully number remote shipping disabled,20,Hardware replaced / repaired,28,Wi-Fi
+6,1541,4,2,,1,User guidance / no fault,8,Wi-Fi
+6,1542,5,5,certificate detailed policy apple eagle,5,Software fix / reinstall,13,Wi-Fi
+6,1543,6,14,repair password disabled location confirmed,17,User guidance / no fault,20,Wi-Fi
+6,1544,7,130,remains stable operating removed temporary,104,Restart / power cycle,125,Wi-Fi
+6,1545,8,14,parent building change tech support,5,Known problem / workaround,54,Wi-Fi
+6,1546,9,2,,1,Network fix,14,Wi-Fi
+6,1547,10,14,icon missing apex number fully,11,User guidance / no fault,20,Wi-Fi
+6,1548,11,66,disabled registry parent class navigate,57,Known problem / workaround,65,Wi-Fi
+6,1549,12,3,,3,Restart / power cycle,5,Wi-Fi
+6,1550,13,2,,2,Restart / power cycle,2,Wi-Fi
+6,1551,14,5,horizon client vendor mart ist,5,Access / account fix,10,Wi-Fi
+6,1552,15,3,,2,Known problem / workaround,7,Wi-Fi
+6,1553,16,4,,4,Restart / power cycle,14,Wi-Fi
+6,1554,17,4,,4,Network fix,4,Wi-Fi
+6,1555,18,4,,3,Known problem / workaround,5,Wi-Fi
+6,1556,19,4,,4,User guidance / no fault,4,Wi-Fi
+6,1557,20,27,office eagle building slack short,17,User guidance / no fault,76,Wi-Fi
+6,1558,21,2,,2,User guidance / no fault,3,Wi-Fi
+6,1559,22,11,gone value control class backup,10,Restart / power cycle,12,Wi-Fi
+6,1560,23,6,upgrade wired does brand data,4,Known problem / workaround,7,Wi-Fi
+6,1561,24,10,best survey disabled associate number,10,Known problem / workaround,10,Wi-Fi
+6,1562,25,6,stated machine security chat need,6,Access / account fix,6,Wi-Fi
+6,1563,26,3,,3,Restart / power cycle,6,Wi-Fi
+6,1564,27,3,,0,,5,Wi-Fi
+6,1565,28,5,configuration adapter domain number country,5,Restart / power cycle,8,Wi-Fi
+6,1566,29,3,,3,User guidance / no fault,9,Wi-Fi
+6,1567,30,21,number outlined shipping login disabled,14,User guidance / no fault,22,Wi-Fi
+6,1568,31,8,showing available brand display connect,2,Hardware replaced / repaired,8,Wi-Fi
+6,1569,32,6,knowledge gap apex profile location,4,Access / account fix,14,Wi-Fi
+6,1570,33,3,,3,User guidance / no fault,4,Wi-Fi
+6,1571,34,3,,2,User guidance / no fault,9,Wi-Fi
+6,1572,35,9,recovery account temp plus brand,9,User guidance / no fault,9,Wi-Fi
+6,1573,36,20,register survey ensure greatly appreciate,20,Access / account fix,20,Wi-Fi
+6,1574,37,6,detailed logged apex ist serial,2,Network fix,6,Wi-Fi
+6,1575,38,2,,2,User guidance / no fault,2,Wi-Fi
+6,1576,39,5,home self apple mobile ran,5,Network fix,20,Wi-Fi
+6,1577,40,2,,2,User guidance / no fault,9,Wi-Fi
+6,1578,41,1,,0,,1,Wi-Fi
+6,1579,42,4,,1,User guidance / no fault,16,Wi-Fi
+6,1580,43,1,,1,User guidance / no fault,1,Wi-Fi
+6,1581,44,2,,2,Hardware replaced / repaired,2,Wi-Fi
+6,1582,45,1,,0,,2,Wi-Fi
+6,1583,46,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1584,47,5,office eagle bar need does,5,User guidance / no fault,15,Wi-Fi
+6,1585,48,3,,2,Network fix,7,Wi-Fi
+6,1586,49,1,,0,,1,Wi-Fi
+6,1587,50,8,function sun registry export backup,8,Restart / power cycle,17,Wi-Fi
+6,1588,51,4,,4,Driver / patch update,4,Wi-Fi
+6,1589,52,1,,1,Access / account fix,1,Wi-Fi
+6,1590,53,2,,2,Driver / patch update,2,Wi-Fi
+6,1591,54,2,,2,User guidance / no fault,2,Wi-Fi
+6,1592,55,1,,1,User guidance / no fault,1,Wi-Fi
+6,1593,56,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1594,57,1,,1,Restart / power cycle,1,Wi-Fi
+6,1595,58,1,,0,,1,Wi-Fi
+6,1596,59,6,mouse order wireless keyboard service,1,Hardware replaced / repaired,22,Wi-Fi
+6,1597,60,4,,3,User guidance / no fault,4,Wi-Fi
+6,1598,61,2,,1,Network fix,4,Wi-Fi
+6,1599,62,4,,4,Access / account fix,9,Wi-Fi
+6,1600,63,1,,1,Driver / patch update,1,Wi-Fi
+6,1601,64,1,,0,,1,Wi-Fi
+6,1602,65,3,,2,Driver / patch update,3,Wi-Fi
+6,1603,66,1,,0,,1,Wi-Fi
+6,1604,67,10,true mailbox enter false test,2,User guidance / no fault,10,Wi-Fi
+6,1605,68,6,home pick plugged eagle gen,4,User guidance / no fault,12,Wi-Fi
+6,1606,69,1,,1,User guidance / no fault,1,Wi-Fi
+6,1607,70,5,logged longer select machine admin,5,Restart / power cycle,5,Wi-Fi
+6,1608,71,1,,1,Network fix,2,Wi-Fi
+6,1609,72,3,,4,User guidance / no fault,4,Wi-Fi
+6,1610,73,1,,1,User guidance / no fault,1,Wi-Fi
+6,1611,74,1,,0,,1,Wi-Fi
+6,1612,75,1,,1,Known problem / workaround,3,Wi-Fi
+6,1613,76,2,,0,,3,Wi-Fi
+6,1614,77,2,,0,,5,Wi-Fi
+6,1615,78,2,,2,Hardware replaced / repaired,16,Wi-Fi
+6,1616,79,1,,0,,1,Wi-Fi
+6,1617,80,2,,1,Known problem / workaround,4,Wi-Fi
+6,1618,81,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1619,82,2,,2,Known problem / workaround,2,Wi-Fi
+6,1620,83,1,,0,,3,Wi-Fi
+6,1621,84,1,,0,,1,Wi-Fi
+6,1622,85,2,,0,,2,Wi-Fi
+6,1623,86,1,,0,,1,Wi-Fi
+6,1624,87,1,,0,,1,Wi-Fi
+6,1625,88,1,,0,,1,Wi-Fi
+6,1626,89,1,,1,User guidance / no fault,1,Wi-Fi
+6,1627,90,1,,1,Restart / power cycle,1,Wi-Fi
+6,1628,91,1,,0,,1,Wi-Fi
+6,1629,92,1,,0,,1,Wi-Fi
+6,1630,93,1,,1,User guidance / no fault,1,Wi-Fi
+6,1631,94,1,,1,Known problem / workaround,1,Wi-Fi
+6,1632,95,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1633,96,2,,2,User guidance / no fault,2,Wi-Fi
+6,1634,97,1,,1,Known problem / workaround,1,Wi-Fi
+6,1635,98,4,,4,Known problem / workaround,4,Wi-Fi
+6,1636,99,1,,1,Known problem / workaround,1,Wi-Fi
+6,1637,100,1,,1,User guidance / no fault,2,Wi-Fi
+6,1638,101,1,,0,,1,Wi-Fi
+6,1639,102,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1640,103,1,,1,Network fix,1,Wi-Fi
+6,1641,104,1,,1,Network fix,1,Wi-Fi
+6,1642,105,1,,1,Network fix,2,Wi-Fi
+6,1643,106,1,,1,Driver / patch update,1,Wi-Fi
+6,1644,107,1,,0,,1,Wi-Fi
+6,1645,108,1,,0,,1,Wi-Fi
+6,1646,109,3,,3,Restart / power cycle,9,Wi-Fi
+6,1647,110,2,,2,User guidance / no fault,3,Wi-Fi
+6,1648,111,1,,0,,1,Wi-Fi
+6,1649,112,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1650,113,1,,1,Restart / power cycle,1,Wi-Fi
+6,1651,114,1,,1,Restart / power cycle,2,Wi-Fi
+6,1652,115,1,,1,Restart / power cycle,4,Wi-Fi
+6,1653,116,1,,1,Driver / patch update,1,Wi-Fi
+6,1654,117,1,,0,,1,Wi-Fi
+6,1655,118,1,,1,User guidance / no fault,1,Wi-Fi
+6,1656,119,1,,0,,1,Wi-Fi
+6,1657,120,1,,0,,1,Wi-Fi
+6,1658,121,1,,1,Access / account fix,2,Wi-Fi
+6,1659,122,1,,0,,1,Wi-Fi
+6,1660,123,1,,1,User guidance / no fault,1,Wi-Fi
+6,1661,124,3,,3,Network fix,13,Wi-Fi
+6,1662,125,1,,1,Access / account fix,1,Wi-Fi
+6,1663,126,1,,1,Known problem / workaround,1,Wi-Fi
+6,1664,127,1,,1,Software fix / reinstall,1,Wi-Fi
+6,1665,128,1,,1,Restart / power cycle,3,Wi-Fi
+6,1666,129,1,,1,Known problem / workaround,1,Wi-Fi
+6,1667,130,1,,1,Network fix,1,Wi-Fi
+6,1668,131,1,,0,,1,Wi-Fi
+6,1669,132,2,,2,Driver / patch update,9,Wi-Fi
+6,1670,133,1,,0,,1,Wi-Fi
+6,1671,134,1,,1,Network fix,1,Wi-Fi
+6,1672,135,1,,1,User guidance / no fault,1,Wi-Fi
+6,1673,136,1,,1,Network fix,1,Wi-Fi
+6,1674,137,1,,1,User guidance / no fault,1,Wi-Fi
+6,1675,138,2,,2,Restart / power cycle,4,Wi-Fi
+6,1676,139,1,,0,,1,Wi-Fi
+6,1677,140,1,,1,User guidance / no fault,1,Wi-Fi
+6,1678,141,1,,0,,1,Wi-Fi
+6,1679,142,1,,1,Network fix,1,Wi-Fi
+6,1680,143,1,,1,User guidance / no fault,1,Wi-Fi
+6,1681,144,1,,1,User guidance / no fault,1,Wi-Fi
+6,1682,145,1,,1,Known problem / workaround,1,Wi-Fi
+6,1683,146,1,,1,Hardware replaced / repaired,1,Wi-Fi
+6,1684,147,1,,0,,2,Wi-Fi
+6,1685,148,1,,1,Network fix,1,Wi-Fi
+6,1686,149,1,,1,Network fix,1,Wi-Fi
+6,1687,150,1,,1,Network fix,2,Wi-Fi
+6,1688,151,1,,1,Driver / patch update,1,Wi-Fi
+6,1689,152,1,,1,Access / account fix,1,Wi-Fi
+6,1690,153,1,,1,Restart / power cycle,1,Wi-Fi
+6,1691,154,2,,2,Hardware replaced / repaired,3,Wi-Fi
+6,1692,155,1,,1,Known problem / workaround,1,Wi-Fi
+6,1693,156,1,,1,Network fix,1,Wi-Fi
+6,1694,157,4,,1,Access / account fix,4,Wi-Fi
+6,1695,158,5,got disabled worked remote pst,4,User guidance / no fault,5,Wi-Fi
+6,1696,159,1,,1,Access / account fix,1,Wi-Fi
+6,1697,160,1,,1,Network fix,2,Wi-Fi
+6,1698,161,1,,1,User guidance / no fault,1,Wi-Fi
+7,1699,0,3,,2,Hardware replaced / repaired,7,Battery / charger
+7,1700,1,25,adaptor dell got working different,22,Hardware replaced / repaired,54,Battery / charger
+7,1701,2,5,cable working serial good different,5,Hardware replaced / repaired,12,Battery / charger
+7,1702,3,4,,3,Auto-cleared / monitoring,20,Battery / charger
+7,1703,4,7,cable end working collected close,7,Hardware replaced / repaired,25,Battery / charger
+7,1704,5,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1705,6,2,,1,Hardware replaced / repaired,3,Battery / charger
+7,1706,7,2,,1,Hardware replaced / repaired,6,Battery / charger
+7,1707,8,2,,2,Hardware replaced / repaired,4,Battery / charger
+7,1708,9,2,,0,,4,Battery / charger
+7,1709,10,1,,0,,1,Battery / charger
+7,1710,11,1,,0,,1,Battery / charger
+7,1711,12,1,,1,Hardware replaced / repaired,5,Battery / charger
+7,1712,13,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1713,14,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1714,15,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1715,16,2,,2,Hardware replaced / repaired,3,Battery / charger
+7,1716,17,3,,1,User guidance / no fault,9,Battery / charger
+7,1717,18,1,,0,,1,Battery / charger
+7,1718,19,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1719,20,4,,4,User guidance / no fault,5,Battery / charger
+7,1720,21,1,,1,Restart / power cycle,1,Battery / charger
+7,1721,22,1,,1,Hardware replaced / repaired,2,Battery / charger
+7,1722,23,1,,0,,1,Battery / charger
+7,1723,24,1,,0,,1,Battery / charger
+7,1724,25,1,,0,,1,Battery / charger
+7,1725,26,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1726,27,1,,1,Restart / power cycle,1,Battery / charger
+7,1727,28,1,,1,Hardware replaced / repaired,2,Battery / charger
+7,1728,29,1,,0,,1,Battery / charger
+7,1729,30,1,,0,,1,Battery / charger
+7,1730,31,1,,1,Software fix / reinstall,2,Battery / charger
+7,1731,32,1,,0,,1,Battery / charger
+7,1732,33,2,,2,Hardware replaced / repaired,2,Battery / charger
+7,1733,34,1,,1,Hardware replaced / repaired,2,Battery / charger
+7,1734,35,1,,0,,1,Battery / charger
+7,1735,36,1,,1,Hardware replaced / repaired,1,Battery / charger
+7,1736,37,1,,0,,2,Battery / charger
+7,1737,38,1,,1,User guidance / no fault,2,Battery / charger
+7,1738,39,1,,0,,1,Battery / charger
+7,1739,40,1,,1,Hardware replaced / repaired,2,Battery / charger
+7,1740,41,1,,1,Hardware replaced / repaired,1,Battery / charger

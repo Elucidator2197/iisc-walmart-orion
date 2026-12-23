@@ -1,0 +1,13 @@
+contrast,target,right_in_top3_tickets_difference,lo,hi,hours_difference,hours_lo,hours_hi,algorithm
+Robust z-score minus built choice: mixed_v2 F3,fixtype,9.0,0.0,18.024999999999977,716.1963888888889,-55.16788194444444,1835.8173541666667,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,team,2.0,-10.0,14.0,55.6225000000001,-1592.8794722222224,1749.868770833333,Robust z-score
+Isolation Forest minus built choice: mixed_v2 F3,fixtype,-2.0,-13.0,9.024999999999977,304.8705555555556,-1003.9584652777777,1622.7148055555551,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,team,-7.0,-20.0,6.0,-379.5958333333332,-2193.511479166666,1422.1344513888882,Isolation Forest
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,fixtype,-8.0,-20.0,4.024999999999977,-936.4255555555555,-2027.8284444444444,61.245611111110975,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,team,-7.0,-22.0,7.0,-164.64277777777767,-1258.0006736111113,1032.5823402777778,Local Outlier Factor (novelty)
+ECOD (PyOD) minus built choice: mixed_v2 F3,fixtype,1.0,-10.0,12.024999999999977,-307.48888888888894,-1317.4187638888886,700.4227430555551,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,team,-3.0,-15.0,10.0,-128.42194444444442,-1017.4510694444444,767.1133888888886,ECOD (PyOD)
+Autoencoder minus built choice: mixed_v2 F3,fixtype,-3.0,-12.024999999999999,7.0,56.50249999999994,-662.0886736111111,802.2437499999999,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,team,-5.0,-17.0,8.0,520.2530555555555,-345.82151388888894,1573.0945972222216,Autoencoder
+CUSUM change point minus built choice: mixed_v2 F3,fixtype,3.0,-9.024999999999999,16.0,-30.120277777777773,-976.5262569444444,864.7409513888886,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,team,5.0,-9.0,19.0,201.5788888888889,-714.3239374999998,1080.4340624999998,CUSUM change point

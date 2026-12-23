@@ -1,0 +1,181 @@
+budget,setup,issue,tickets_caught,median_days_of_warning,mean_days_of_warning,same day,same day share,1-2 days,1-2 days share,3-6 days,3-6 days share,7+ days,7+ days share
+1,weekly direct A4,TOTAL,210,3.0,3.2523809523809524,11,0.05238095238095238,64,0.3047619047619048,135,0.6428571428571429,0,0.0
+1,weekly direct A4,Slow / unresponsive,112,3.0,3.267857142857143,3,0.026785714285714284,37,0.33035714285714285,72,0.6428571428571429,0,0.0
+1,weekly direct A4,Freezing / hanging,0,,,0,,0,,0,,0,
+1,weekly direct A4,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,weekly direct A4,Boot / power,0,,,0,,0,,0,,0,
+1,weekly direct A4,Disk space / storage,66,3.0,3.1818181818181817,8,0.12121212121212122,18,0.2727272727272727,40,0.6060606060606061,0,0.0
+1,weekly direct A4,Driver reinstall,32,3.0,3.34375,0,0.0,9,0.28125,23,0.71875,0,0.0
+1,weekly direct A4,Wi-Fi,0,,,0,,0,,0,,0,
+1,weekly direct A4,Battery / charger,0,,,0,,0,,0,,0,
+1,F1 list,TOTAL,38,3.0,2.763157894736842,5,0.13157894736842105,13,0.34210526315789475,20,0.5263157894736842,0,0.0
+1,F1 list,Slow / unresponsive,26,3.0,2.8846153846153846,3,0.11538461538461539,9,0.34615384615384615,14,0.5384615384615384,0,0.0
+1,F1 list,Freezing / hanging,0,,,0,,0,,0,,0,
+1,F1 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,F1 list,Boot / power,0,,,0,,0,,0,,0,
+1,F1 list,Disk space / storage,12,2.5,2.5,2,0.16666666666666666,4,0.3333333333333333,6,0.5,0,0.0
+1,F1 list,Driver reinstall,0,,,0,,0,,0,,0,
+1,F1 list,Wi-Fi,0,,,0,,0,,0,,0,
+1,F1 list,Battery / charger,0,,,0,,0,,0,,0,
+1,F2 list,TOTAL,148,3.0,3.0,19,0.12837837837837837,33,0.22297297297297297,96,0.6486486486486487,0,0.0
+1,F2 list,Slow / unresponsive,47,3.0,3.0638297872340425,7,0.14893617021276595,7,0.14893617021276595,33,0.7021276595744681,0,0.0
+1,F2 list,Freezing / hanging,0,,,0,,0,,0,,0,
+1,F2 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,F2 list,Boot / power,0,,,0,,0,,0,,0,
+1,F2 list,Disk space / storage,41,3.0,3.0,6,0.14634146341463414,11,0.2682926829268293,24,0.5853658536585366,0,0.0
+1,F2 list,Driver reinstall,60,3.0,2.95,6,0.1,15,0.25,39,0.65,0,0.0
+1,F2 list,Wi-Fi,0,,,0,,0,,0,,0,
+1,F2 list,Battery / charger,0,,,0,,0,,0,,0,
+1,F3 list,TOTAL,188,3.0,3.2606382978723403,14,0.07446808510638298,57,0.30319148936170215,117,0.6223404255319149,0,0.0
+1,F3 list,Slow / unresponsive,96,3.0,3.3958333333333335,4,0.041666666666666664,30,0.3125,62,0.6458333333333334,0,0.0
+1,F3 list,Freezing / hanging,0,,,0,,0,,0,,0,
+1,F3 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,F3 list,Boot / power,0,,,0,,0,,0,,0,
+1,F3 list,Disk space / storage,59,3.0,3.1864406779661016,8,0.13559322033898305,16,0.2711864406779661,35,0.5932203389830508,0,0.0
+1,F3 list,Driver reinstall,33,3.0,3.0,2,0.06060606060606061,11,0.3333333333333333,20,0.6060606060606061,0,0.0
+1,F3 list,Wi-Fi,0,,,0,,0,,0,,0,
+1,F3 list,Battery / charger,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),TOTAL,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Slow / unresponsive,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Freezing / hanging,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Boot / power,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Disk space / storage,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Driver reinstall,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Wi-Fi,0,,,0,,0,,0,,0,
+1,triggers alone (20% of the budget),Battery / charger,0,,,0,,0,,0,,0,
+1,F3 list (80%) + daily triggers (20%),TOTAL,176,3.0,3.272727272727273,14,0.07954545454545454,51,0.2897727272727273,111,0.6306818181818182,0,0.0
+1,F3 list (80%) + daily triggers (20%),Slow / unresponsive,85,3.0,3.4235294117647057,4,0.047058823529411764,25,0.29411764705882354,56,0.6588235294117647,0,0.0
+1,F3 list (80%) + daily triggers (20%),Freezing / hanging,0,,,0,,0,,0,,0,
+1,F3 list (80%) + daily triggers (20%),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,F3 list (80%) + daily triggers (20%),Boot / power,0,,,0,,0,,0,,0,
+1,F3 list (80%) + daily triggers (20%),Disk space / storage,58,3.0,3.206896551724138,8,0.13793103448275862,15,0.25862068965517243,35,0.603448275862069,0,0.0
+1,F3 list (80%) + daily triggers (20%),Driver reinstall,33,3.0,3.0,2,0.06060606060606061,11,0.3333333333333333,20,0.6060606060606061,0,0.0
+1,F3 list (80%) + daily triggers (20%),Wi-Fi,0,,,0,,0,,0,,0,
+1,F3 list (80%) + daily triggers (20%),Battery / charger,0,,,0,,0,,0,,0,
+1,F2 list (80%) + daily triggers (20%),TOTAL,139,3.0,2.8920863309352516,19,0.1366906474820144,33,0.23741007194244604,87,0.6258992805755396,0,0.0
+1,F2 list (80%) + daily triggers (20%),Slow / unresponsive,45,3.0,3.0,7,0.15555555555555556,7,0.15555555555555556,31,0.6888888888888889,0,0.0
+1,F2 list (80%) + daily triggers (20%),Freezing / hanging,0,,,0,,0,,0,,0,
+1,F2 list (80%) + daily triggers (20%),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,F2 list (80%) + daily triggers (20%),Boot / power,0,,,0,,0,,0,,0,
+1,F2 list (80%) + daily triggers (20%),Disk space / storage,37,3.0,2.8378378378378377,6,0.16216216216216217,11,0.2972972972972973,20,0.5405405405405406,0,0.0
+1,F2 list (80%) + daily triggers (20%),Driver reinstall,57,3.0,2.8421052631578947,6,0.10526315789473684,15,0.2631578947368421,36,0.631578947368421,0,0.0
+1,F2 list (80%) + daily triggers (20%),Wi-Fi,0,,,0,,0,,0,,0,
+1,F2 list (80%) + daily triggers (20%),Battery / charger,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),TOTAL,2,5.5,5.5,0,0.0,0,0.0,2,1.0,0,0.0
+1,triggers alone (whole budget),Slow / unresponsive,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Freezing / hanging,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Boot / power,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Disk space / storage,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Driver reinstall,2,5.5,5.5,0,0.0,0,0.0,2,1.0,0,0.0
+1,triggers alone (whole budget),Wi-Fi,0,,,0,,0,,0,,0,
+1,triggers alone (whole budget),Battery / charger,0,,,0,,0,,0,,0,
+5,weekly direct A4,TOTAL,338,3.0,3.43491124260355,16,0.047337278106508875,93,0.27514792899408286,229,0.6775147928994083,0,0.0
+5,weekly direct A4,Slow / unresponsive,200,3.0,3.45,6,0.03,59,0.295,135,0.675,0,0.0
+5,weekly direct A4,Freezing / hanging,0,,,0,,0,,0,,0,
+5,weekly direct A4,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,weekly direct A4,Boot / power,0,,,0,,0,,0,,0,
+5,weekly direct A4,Disk space / storage,91,3.0,3.3626373626373627,10,0.10989010989010989,22,0.24175824175824176,59,0.6483516483516484,0,0.0
+5,weekly direct A4,Driver reinstall,47,3.0,3.5106382978723403,0,0.0,12,0.2553191489361702,35,0.7446808510638298,0,0.0
+5,weekly direct A4,Wi-Fi,0,,,0,,0,,0,,0,
+5,weekly direct A4,Battery / charger,0,,,0,,0,,0,,0,
+5,F1 list,TOTAL,98,3.0,3.193877551020408,9,0.09183673469387756,28,0.2857142857142857,61,0.6224489795918368,0,0.0
+5,F1 list,Slow / unresponsive,59,3.0,3.457627118644068,3,0.05084745762711865,13,0.22033898305084745,43,0.7288135593220338,0,0.0
+5,F1 list,Freezing / hanging,0,,,0,,0,,0,,0,
+5,F1 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,F1 list,Boot / power,0,,,0,,0,,0,,0,
+5,F1 list,Disk space / storage,36,2.0,2.6666666666666665,6,0.16666666666666666,14,0.3888888888888889,16,0.4444444444444444,0,0.0
+5,F1 list,Driver reinstall,3,5.0,4.333333333333333,0,0.0,1,0.3333333333333333,2,0.6666666666666666,0,0.0
+5,F1 list,Wi-Fi,0,,,0,,0,,0,,0,
+5,F1 list,Battery / charger,0,,,0,,0,,0,,0,
+5,F2 list,TOTAL,280,3.0,3.325,23,0.08214285714285714,64,0.22857142857142856,193,0.6892857142857143,0,0.0
+5,F2 list,Slow / unresponsive,127,3.0,3.354330708661417,8,0.06299212598425197,30,0.23622047244094488,89,0.7007874015748031,0,0.0
+5,F2 list,Freezing / hanging,0,,,0,,0,,0,,0,
+5,F2 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,F2 list,Boot / power,0,,,0,,0,,0,,0,
+5,F2 list,Disk space / storage,71,3.0,3.3943661971830985,9,0.1267605633802817,16,0.22535211267605634,46,0.647887323943662,0,0.0
+5,F2 list,Driver reinstall,82,3.0,3.2195121951219514,6,0.07317073170731707,18,0.21951219512195122,58,0.7073170731707317,0,0.0
+5,F2 list,Wi-Fi,0,,,0,,0,,0,,0,
+5,F2 list,Battery / charger,0,,,0,,0,,0,,0,
+5,F3 list,TOTAL,309,3.0,3.3689320388349513,19,0.061488673139158574,87,0.2815533980582524,203,0.656957928802589,0,0.0
+5,F3 list,Slow / unresponsive,164,3.0,3.3658536585365852,8,0.04878048780487805,49,0.29878048780487804,107,0.6524390243902439,0,0.0
+5,F3 list,Freezing / hanging,0,,,0,,0,,0,,0,
+5,F3 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,F3 list,Boot / power,0,,,0,,0,,0,,0,
+5,F3 list,Disk space / storage,75,3.0,3.3466666666666667,9,0.12,19,0.25333333333333335,47,0.6266666666666667,0,0.0
+5,F3 list,Driver reinstall,70,3.0,3.4,2,0.02857142857142857,19,0.2714285714285714,49,0.7,0,0.0
+5,F3 list,Wi-Fi,0,,,0,,0,,0,,0,
+5,F3 list,Battery / charger,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),TOTAL,2,5.5,5.5,0,0.0,0,0.0,2,1.0,0,0.0
+5,triggers alone (20% of the budget),Slow / unresponsive,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Freezing / hanging,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Boot / power,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Disk space / storage,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Driver reinstall,2,5.5,5.5,0,0.0,0,0.0,2,1.0,0,0.0
+5,triggers alone (20% of the budget),Wi-Fi,0,,,0,,0,,0,,0,
+5,triggers alone (20% of the budget),Battery / charger,0,,,0,,0,,0,,0,
+5,F3 list (80%) + daily triggers (20%),TOTAL,295,3.0,3.3559322033898304,19,0.06440677966101695,83,0.28135593220338984,193,0.6542372881355932,0,0.0
+5,F3 list (80%) + daily triggers (20%),Slow / unresponsive,149,3.0,3.3087248322147653,8,0.053691275167785234,45,0.30201342281879195,96,0.6442953020134228,0,0.0
+5,F3 list (80%) + daily triggers (20%),Freezing / hanging,0,,,0,,0,,0,,0,
+5,F3 list (80%) + daily triggers (20%),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,F3 list (80%) + daily triggers (20%),Boot / power,0,,,0,,0,,0,,0,
+5,F3 list (80%) + daily triggers (20%),Disk space / storage,75,3.0,3.3466666666666667,9,0.12,19,0.25333333333333335,47,0.6266666666666667,0,0.0
+5,F3 list (80%) + daily triggers (20%),Driver reinstall,71,3.0,3.464788732394366,2,0.028169014084507043,19,0.2676056338028169,50,0.704225352112676,0,0.0
+5,F3 list (80%) + daily triggers (20%),Wi-Fi,0,,,0,,0,,0,,0,
+5,F3 list (80%) + daily triggers (20%),Battery / charger,0,,,0,,0,,0,,0,
+5,F2 list (80%) + daily triggers (20%),TOTAL,256,3.0,3.27734375,22,0.0859375,60,0.234375,174,0.6796875,0,0.0
+5,F2 list (80%) + daily triggers (20%),Slow / unresponsive,103,3.0,3.2427184466019416,7,0.06796116504854369,26,0.2524271844660194,70,0.6796116504854369,0,0.0
+5,F2 list (80%) + daily triggers (20%),Freezing / hanging,0,,,0,,0,,0,,0,
+5,F2 list (80%) + daily triggers (20%),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,F2 list (80%) + daily triggers (20%),Boot / power,0,,,0,,0,,0,,0,
+5,F2 list (80%) + daily triggers (20%),Disk space / storage,69,3.0,3.3333333333333335,9,0.13043478260869565,16,0.2318840579710145,44,0.6376811594202898,0,0.0
+5,F2 list (80%) + daily triggers (20%),Driver reinstall,84,3.0,3.2738095238095237,6,0.07142857142857142,18,0.21428571428571427,60,0.7142857142857143,0,0.0
+5,F2 list (80%) + daily triggers (20%),Wi-Fi,0,,,0,,0,,0,,0,
+5,F2 list (80%) + daily triggers (20%),Battery / charger,0,,,0,,0,,0,,0,
+5,triggers alone (whole budget),TOTAL,8,3.0,2.875,2,0.25,0,0.0,6,0.75,0,0.0
+5,triggers alone (whole budget),Slow / unresponsive,1,4.0,4.0,0,0.0,0,0.0,1,1.0,0,0.0
+5,triggers alone (whole budget),Freezing / hanging,0,,,0,,0,,0,,0,
+5,triggers alone (whole budget),Crash / blue screen / restart,0,,,0,,0,,0,,0,
+5,triggers alone (whole budget),Boot / power,0,,,0,,0,,0,,0,
+5,triggers alone (whole budget),Disk space / storage,1,3.0,3.0,0,0.0,0,0.0,1,1.0,0,0.0
+5,triggers alone (whole budget),Driver reinstall,3,3.0,3.0,1,0.3333333333333333,0,0.0,2,0.6666666666666666,0,0.0
+5,triggers alone (whole budget),Wi-Fi,0,,,0,,0,,0,,0,
+5,triggers alone (whole budget),Battery / charger,3,3.0,2.3333333333333335,1,0.3333333333333333,0,0.0,2,0.6666666666666666,0,0.0
+split,weekly direct A4,TOTAL,188,3.0,3.0851063829787235,13,0.06914893617021277,55,0.2925531914893617,120,0.6382978723404256,0,0.0
+split,weekly direct A4,Slow / unresponsive,100,3.0,3.05,5,0.05,34,0.34,61,0.61,0,0.0
+split,weekly direct A4,Freezing / hanging,0,,,0,,0,,0,,0,
+split,weekly direct A4,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+split,weekly direct A4,Boot / power,1,5.0,5.0,0,0.0,0,0.0,1,1.0,0,0.0
+split,weekly direct A4,Disk space / storage,43,3.0,3.116279069767442,6,0.13953488372093023,11,0.2558139534883721,26,0.6046511627906976,0,0.0
+split,weekly direct A4,Driver reinstall,44,3.0,3.090909090909091,2,0.045454545454545456,10,0.22727272727272727,32,0.7272727272727273,0,0.0
+split,weekly direct A4,Wi-Fi,0,,,0,,0,,0,,0,
+split,weekly direct A4,Battery / charger,0,,,0,,0,,0,,0,
+split,F1 list,TOTAL,27,2.0,2.740740740740741,3,0.1111111111111111,11,0.4074074074074074,13,0.48148148148148145,0,0.0
+split,F1 list,Slow / unresponsive,22,3.0,2.909090909090909,2,0.09090909090909091,8,0.36363636363636365,12,0.5454545454545454,0,0.0
+split,F1 list,Freezing / hanging,0,,,0,,0,,0,,0,
+split,F1 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+split,F1 list,Boot / power,0,,,0,,0,,0,,0,
+split,F1 list,Disk space / storage,3,1.0,1.0,1,0.3333333333333333,2,0.6666666666666666,0,0.0,0,0.0
+split,F1 list,Driver reinstall,2,3.5,3.5,0,0.0,1,0.5,1,0.5,0,0.0
+split,F1 list,Wi-Fi,0,,,0,,0,,0,,0,
+split,F1 list,Battery / charger,0,,,0,,0,,0,,0,
+split,F2 list,TOTAL,136,3.0,2.8308823529411766,16,0.11764705882352941,37,0.27205882352941174,83,0.6102941176470589,0,0.0
+split,F2 list,Slow / unresponsive,75,3.0,2.7466666666666666,7,0.09333333333333334,26,0.3466666666666667,42,0.56,0,0.0
+split,F2 list,Freezing / hanging,0,,,0,,0,,0,,0,
+split,F2 list,Crash / blue screen / restart,0,,,0,,0,,0,,0,
+split,F2 list,Boot / power,0,,,0,,0,,0,,0,
+split,F2 list,Disk space / storage,21,2.0,2.5714285714285716,5,0.23809523809523808,6,0.2857142857142857,10,0.47619047619047616,0,0.0
+split,F2 list,Driver reinstall,40,3.0,3.125,4,0.1,5,0.125,31,0.775,0,0.0
+split,F2 list,Wi-Fi,0,,,0,,0,,0,,0,
+split,F2 list,Battery / charger,0,,,0,,0,,0,,0,
+split,F3 list,TOTAL,178,3.0,3.2247191011235956,12,0.06741573033707865,53,0.29775280898876405,113,0.6348314606741573,0,0.0
+split,F3 list,Slow / unresponsive,87,3.0,3.310344827586207,4,0.04597701149425287,28,0.3218390804597701,55,0.632183908045977,0,0.0
+split,F3 list,Freezing / hanging,0,,,0,,0,,0,,0,
+split,F3 list,Crash / blue screen / restart,1,3.0,3.0,0,0.0,0,0.0,1,1.0,0,0.0
+split,F3 list,Boot / power,1,3.0,3.0,0,0.0,0,0.0,1,1.0,0,0.0
+split,F3 list,Disk space / storage,47,3.0,3.382978723404255,5,0.10638297872340426,12,0.2553191489361702,30,0.6382978723404256,0,0.0
+split,F3 list,Driver reinstall,39,3.0,2.871794871794872,3,0.07692307692307693,12,0.3076923076923077,24,0.6153846153846154,0,0.0
+split,F3 list,Wi-Fi,3,3.0,3.0,0,0.0,1,0.3333333333333333,2,0.6666666666666666,0,0.0
+split,F3 list,Battery / charger,0,,,0,,0,,0,,0,

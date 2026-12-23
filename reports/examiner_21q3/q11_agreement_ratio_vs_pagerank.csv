@@ -1,0 +1,18 @@
+kind,issue,qualifying,spearman_ratio_vs_pagerank,in_both_top10
+hardware model,all 8 issues (each ticket once),27,0.4896214896214896,6
+driver,all 8 issues (each ticket once),99,0.6401887676709985,0
+hardware model,Slow,27,0.27594627594627597,6
+driver,Slow,99,0.6314060954836798,0
+hardware model,Freezing,12,-0.4125874125874127,8
+driver,Freezing,86,0.18277464683294742,0
+hardware model,Crash,7,0.6071428571428572,7
+driver,Crash,94,0.6833360457070488,0
+hardware model,Boot,7,0.42857142857142866,7
+driver,Boot,77,0.42811791428532037,0
+hardware model,Disk,7,0.6785714285714287,7
+driver,Disk,91,0.5937057038805739,1
+hardware model,Driver,10,0.12727272727272726,10
+driver,Driver,72,0.48619966199268894,0
+hardware model,Wi-Fi,5,-0.8999999999999998,5
+driver,Wi-Fi,76,0.36195853568262304,0
+driver,Battery,55,-0.19580041244684573,0

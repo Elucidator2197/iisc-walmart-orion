@@ -1,0 +1,7 @@
+measure,value
+validation-block tickets (window S..S+6),1798
+removed by the PC rule (PC has no ticket of the 8 issues in the table),220
+... of them opened on or after 7 Sep (not in the table),220
+... of them opened before 7 Sep,0
+block tickets that are themselves in the table,1504
+block tickets not in the table (opened 7-11 Sep),294

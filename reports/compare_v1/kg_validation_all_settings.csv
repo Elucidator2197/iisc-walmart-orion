@@ -1,0 +1,45 @@
+algorithm,target,setting_index,setting,validation_tickets,named_in_top3,hit_at_1,hit_at_3,mrr,chosen_by_training_weeks,note
+B1,fixtype,0,{},970,354,0.22989690721649483,0.3649484536082474,0.36363465793452954,True,validation not used for choosing
+B1,team,0,{},1305,604,0.2421455938697318,0.46283524904214557,0.39431676578773356,True,validation not used for choosing
+B2,fixtype,0,{'min_tickets': 5},970,488,0.3247422680412371,0.5030927835051546,0.4689711222225031,True,validation not used for choosing
+B2,fixtype,1,{'min_tickets': 10},970,482,0.32061855670103095,0.49690721649484537,0.46611485219556875,False,validation not used for choosing
+B2,fixtype,2,{'min_tickets': 20},970,474,0.311340206185567,0.488659793814433,0.4580662739334995,False,validation not used for choosing
+B2,team,0,{'min_tickets': 5},1305,921,0.5111111111111111,0.7057471264367816,0.6279295969105311,True,validation not used for choosing
+B2,team,1,{'min_tickets': 10},1305,908,0.49961685823754787,0.6957854406130268,0.6188102302971921,False,validation not used for choosing
+B2,team,2,{'min_tickets': 20},1305,881,0.4812260536398467,0.675095785440613,0.6015689427832853,False,validation not used for choosing
+B3,fixtype,0,{'lookback_days': 90},970,491,0.32783505154639175,0.5061855670103093,0.4725743577530125,False,validation not used for choosing
+B3,fixtype,1,{'lookback_days': None},970,492,0.32577319587628867,0.5072164948453608,0.47106355755664525,True,validation not used for choosing
+B3,team,0,{'lookback_days': 90},1305,925,0.5241379310344828,0.7088122605363985,0.6368580778661124,False,validation not used for choosing
+B3,team,1,{'lookback_days': None},1305,934,0.5325670498084292,0.7157088122605364,0.6439448044643332,True,validation not used for choosing
+PR,fixtype,0,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 5, 'w_model': 3}",970,501,0.3030927835051546,0.5164948453608248,0.4576753832280894,True,validation not used for choosing
+PR,fixtype,1,"{'alpha': 0.3, 'half_life': 90, 'w_hist': 3, 'w_model': 3}",970,494,0.3061855670103093,0.5092783505154639,0.458545619287919,False,validation not used for choosing
+PR,fixtype,2,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 1, 'w_model': 1}",970,495,0.31237113402061856,0.5103092783505154,0.46757104831718044,False,validation not used for choosing
+PR,fixtype,3,"{'alpha': 0.3, 'half_life': 30, 'w_hist': 3, 'w_model': 1}",970,522,0.33608247422680415,0.5381443298969072,0.48265365963643486,False,validation not used for choosing
+PR,fixtype,4,"{'alpha': 0.15, 'half_life': 30, 'w_hist': 5, 'w_model': 3}",970,505,0.32268041237113404,0.520618556701031,0.46823527852466174,False,validation not used for choosing
+PR,fixtype,5,"{'alpha': 0.15, 'half_life': None, 'w_hist': 3, 'w_model': 1}",970,503,0.29690721649484536,0.5185567010309279,0.4540204832734524,False,validation not used for choosing
+PR,fixtype,6,"{'alpha': 0.3, 'half_life': 90, 'w_hist': 3, 'w_model': 1}",970,500,0.31649484536082473,0.5154639175257731,0.4705937232838104,False,validation not used for choosing
+PR,fixtype,7,"{'alpha': 0.5, 'half_life': 30, 'w_hist': 1, 'w_model': 1}",970,519,0.33298969072164947,0.5350515463917526,0.481385939473351,False,validation not used for choosing
+PR,team,0,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 5, 'w_model': 3}",1305,946,0.5226053639846743,0.724904214559387,0.6441696531204207,True,validation not used for choosing
+PR,team,1,"{'alpha': 0.3, 'half_life': 90, 'w_hist': 3, 'w_model': 3}",1305,941,0.5195402298850574,0.7210727969348659,0.6400438503707101,False,validation not used for choosing
+PR,team,2,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 1, 'w_model': 1}",1305,943,0.5118773946360153,0.7226053639846743,0.6340218430014387,False,validation not used for choosing
+PR,team,3,"{'alpha': 0.3, 'half_life': 30, 'w_hist': 3, 'w_model': 1}",1305,936,0.5072796934865901,0.7172413793103448,0.6296415096357972,False,validation not used for choosing
+PR,team,4,"{'alpha': 0.15, 'half_life': 30, 'w_hist': 5, 'w_model': 3}",1305,938,0.5072796934865901,0.7187739463601532,0.6300855010380605,False,validation not used for choosing
+PR,team,5,"{'alpha': 0.15, 'half_life': None, 'w_hist': 3, 'w_model': 1}",1305,898,0.49731800766283524,0.6881226053639847,0.6162462760241735,False,validation not used for choosing
+PR,team,6,"{'alpha': 0.3, 'half_life': 90, 'w_hist': 3, 'w_model': 1}",1305,933,0.5103448275862069,0.7149425287356321,0.6294851072806805,False,validation not used for choosing
+PR,team,7,"{'alpha': 0.5, 'half_life': 30, 'w_hist': 1, 'w_model': 1}",1305,938,0.5195402298850574,0.7187739463601532,0.6373416697847025,False,validation not used for choosing
+LTR,fixtype,0,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 20}",970,524,0.34536082474226804,0.5402061855670103,0.4888339329456652,True,validation not used for choosing
+LTR,fixtype,1,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 50}",970,527,0.3515463917525773,0.5432989690721649,0.4935538435364167,False,validation not used for choosing
+LTR,fixtype,2,"{'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 20}",970,524,0.33298969072164947,0.5402061855670103,0.4838934960592755,False,validation not used for choosing
+LTR,fixtype,3,"{'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 50}",970,523,0.34329896907216495,0.5391752577319587,0.48989042826006,False,validation not used for choosing
+LTR,fixtype,4,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 20}",970,517,0.3463917525773196,0.5329896907216495,0.48937489094112174,False,validation not used for choosing
+LTR,fixtype,5,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 50}",970,523,0.3577319587628866,0.5391752577319587,0.4956903575719082,False,validation not used for choosing
+LTR,fixtype,6,"{'num_leaves': 31, 'learning_rate': 0.1, 'min_data_in_leaf': 20}",970,516,0.3463917525773196,0.5319587628865979,0.4862836028456069,False,validation not used for choosing
+LTR,fixtype,7,"{'num_leaves': 31, 'learning_rate': 0.1, 'min_data_in_leaf': 50}",970,518,0.3515463917525773,0.534020618556701,0.4898195617667544,False,validation not used for choosing
+LTR,team,0,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 20}",1305,976,0.5647509578544061,0.7478927203065134,0.6749064113121117,False,validation not used for choosing
+LTR,team,1,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 50}",1305,981,0.5632183908045977,0.7517241379310344,0.6749693759649331,False,validation not used for choosing
+LTR,team,2,"{'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 20}",1305,969,0.5724137931034483,0.7425287356321839,0.6793127481497507,False,validation not used for choosing
+LTR,team,3,"{'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 50}",1305,979,0.5655172413793104,0.750191570881226,0.6751602117326879,False,validation not used for choosing
+LTR,team,4,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 20}",1305,968,0.5678160919540229,0.7417624521072796,0.6768741450963565,False,validation not used for choosing
+LTR,team,5,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 50}",1305,983,0.5586206896551724,0.753256704980843,0.6728818201736607,True,validation not used for choosing
+LTR,team,6,"{'num_leaves': 31, 'learning_rate': 0.1, 'min_data_in_leaf': 20}",1305,966,0.5678160919540229,0.7402298850574712,0.673932731828189,False,validation not used for choosing
+LTR,team,7,"{'num_leaves': 31, 'learning_rate': 0.1, 'min_data_in_leaf': 50}",1305,971,0.5662835249042145,0.7440613026819923,0.6751938075984731,False,validation not used for choosing

@@ -1,0 +1,20 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+source,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,4,4,4,False,False,,top_values,snow (1)
+table,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,9,9,9,False,False,,top_values,incidents (1)
+pull,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,10,10,10,False,False,,top_values,D4_tickets (1)
+group,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,7,7,7,False,False,,top_values,tickets (1)
+week,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,13,13,13,False,False,,top_values,D4_2026-10-24 (1)
+file,VARCHAR,0.000000,0.000000,0.000000,1,exact (64-bit hash),,,45,45,45,False,True,,length_only,<text/list: length min 45 / median 45 / max 45>
+rows,BIGINT,0.000000,0.000000,0.000000,1,exact,8424,8424,,,,False,False,,sample,8424
+pcs,BIGINT,0.000000,0.000000,0.000000,1,exact,1145,1145,,,,False,False,,sample,1145
+first_day,DATE,0.000000,0.000000,0.000000,1,exact,2026-10-23,2026-10-23,,,,False,False,date,sample,2026-10-23 00:00:00
+last_day,DATE,0.000000,0.000000,0.000000,1,exact,2026-10-24,2026-10-24,,,,False,False,date,sample,2026-10-24 00:00:00
+size_bytes,BIGINT,0.000000,0.000000,0.000000,1,exact,4.87e+06,4.87e+06,,,,False,False,,sample,4870408
+sha256_gz,VARCHAR,0.000000,0.000000,0.000000,1,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+sha256_plain_before_gzip,VARCHAR,0.000000,0.000000,0.000000,1,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+verified,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,29,29,29,False,False,,top_values,gunzip sha256 == plain sha256 (1)
+bytes_scanned,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+cost_usd,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+query_job,VARCHAR,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,top_values,
+pulled_at,TIMESTAMP,0.000000,0.000000,0.000000,1,exact,2026-10-25 03:53:05,2026-10-25 03:53:05,,,,False,False,date,sample,2026-10-25 03:53:05
+notes,VARCHAR,0.000000,0.000000,0.000000,1,exact (64-bit hash),,,227,227,227,False,True,,length_only,<text/list: length min 227 / median 227 / max 227>

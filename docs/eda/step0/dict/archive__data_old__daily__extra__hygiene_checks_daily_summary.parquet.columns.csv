@@ -1,0 +1,12 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,29416,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,416 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-29 ; 2026-09-30 ; 2026-09-03 ; 2026-07-31 ; 2026-07-28
+computer_name,VARCHAR,0.000000,0.000000,0.000000,29417,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,417 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-29 ; 2026-09-30 ; 2026-09-03 ; 2026-07-31 ; 2026-07-28
+check_type,VARCHAR,0.209398,0.000000,0.209398,3,exact,,,18,20,24,False,False,,top_values,"Hard Disk Failures (1,333,446) ; Hard Disk Bad Blocks (1,330,433) ; Hard Disk SMART Failures (1,328,968)"
+status,VARCHAR,0.000126,0.000000,0.000126,37,exact,,,6,10,326,False,True,,length_only,<text/list: length min 6 / median 10 / max 326>
+status_message,VARCHAR,0.209510,0.000535,0.210044,15,exact,,,0,28,39,False,True,,length_only,<text/list: length min 0 / median 28 / max 39>
+additional_data,VARCHAR,0.000126,0.081705,0.081831,287,exact,,,0,22,167,False,False,,hidden_hicard,<string: 287 distinct>
+n_raw,BIGINT,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,1 ; 2 ; 3 ; 4 ; 5
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (2,389,333) ; backfill_extra (1,057,542) ; oct_extend (939,365) ; new_pcs (289,081) ; option_a+sep_incident_pull (222,051)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,29416,exact,,,15,15,15,True,False,,hidden_id,"<id: 29,416 distinct>"

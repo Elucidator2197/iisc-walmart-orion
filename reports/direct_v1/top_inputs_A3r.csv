@@ -1,0 +1,520 @@
+input,mean_gain_share_over_8_issues,largest_gain_share_in_one_issue,issue_where_largest,rank,plain_meaning,input_set
+ev__ev_disk_capacity_mean,0.02556933679722287,0.04662700202982649,Disk space / storage,1,disk-capacity events (D3 events): average over the 43 days,A3r
+nw_perfevent__pe_diskcap_ndays,0.016332075516113674,0.016332075516113674,Disk space / storage,2,"performance events: disk-capacity events, number of days with a reading",A3r
+se__evid_219_mean,0.015247801209686345,0.041185554833295675,Slow / unresponsive,3,Windows system event 219 (system events): average over the 43 days,A3r
+core__disk_pct_max,0.013527228249574174,0.036322682337435304,Disk space / storage,4,disk space used: highest value,A3r
+nw_battery__bat_health_pct_ndays,0.01318889411161483,0.023043082286512293,Battery / charger,5,"battery: battery health (% of design capacity), number of days with a reading",A3r
+se__evid_7026_max,0.011432865308926636,0.02101999157730645,Driver reinstall,6,Windows system event 7026 (system events): highest value,A3r
+nw_hygiene__hyg_disk_errors_last,0.01139500937622375,0.018954903672523435,Slow / unresponsive,7,"disk-health checks: disk errors in the hygiene check, latest value",A3r
+pf_has_battery_reading,0.011160519931900767,0.051978528216192484,Wi-Fi,8,the PC reports a battery (1) or not (0),A3r
+pf_role__Standard,0.01012376083125805,0.02250558740391098,Slow / unresponsive,9,device role is Standard,A3r
+pf_store_pc,0.009735489875054638,0.02244962225205841,Driver reinstall,10,store PC (1) or not (0),A3r
+se__evid_219_max,0.009109499971360482,0.03328143011628911,Driver reinstall,11,Windows system event 219 (system events): highest value,A3r
+se__evid_7026_mean,0.008331005580149506,0.025324780037699373,Driver reinstall,12,Windows system event 7026 (system events): average over the 43 days,A3r
+pf_ram_gb,0.007970787698146634,0.018271801685441846,Crash / blue screen / restart,13,memory (RAM) size in GB,A3r
+nw_perfevent__pe_netlat_max,0.00774675498296553,0.013587011222920492,Battery / charger,14,"performance events: network-latency events, highest value",A3r
+nw_appperf__app_cpu_rows_max,0.007462544922425483,0.020316851320311784,Slow / unresponsive,15,"application performance: applications measured for CPU, highest value",A3r
+nw_dhcp__dh_interfaces_last,0.007450576260996001,0.007450576260996001,Battery / charger,16,"DHCP: DHCP interfaces, latest value",A3r
+nw_hygiene__hyg_disk_errors_mean,0.0071023592985171875,0.013961402049833852,Wi-Fi,17,"disk-health checks: disk errors in the hygiene check, average over the 43 days",A3r
+core__event_netlat_std,0.007066756967844169,0.013822205049246332,Driver reinstall,18,network-latency events: day-to-day spread,A3r
+nw_gpu__gpus_last,0.006979686594877038,0.006979686594877038,Crash / blue screen / restart,19,"graphics (GPU): number of GPUs, latest value",A3r
+nw_topproc__metric_sum_last,0.006874578267984659,0.016176928881750523,Crash / blue screen / restart,20,"top processes: total top-process load, latest value",A3r
+nw_gpu__sample_count_sum_last,0.006487290004443126,0.010439700622208312,Boot / power,21,"graphics (GPU): GPU samples in all, latest value",A3r
+ev__ev_other_text_max,0.0064034739631561085,0.0064034739631561085,Boot / power,22,event reports of other kinds (D3 events): highest value,A3r
+pf_chassis__Notebook,0.0063326531109644335,0.016269905962235376,Battery / charger,23,PC type (chassis) is Notebook,A3r
+nw_netadapter__man_intel_max,0.006283080846619341,0.009487168660903477,Slow / unresponsive,24,"network adapters: network adapters made by intel, highest value",A3r
+nw_appperf__app_crashes_max_ndays,0.0061072786348960245,0.0061072786348960245,Battery / charger,25,"application performance: most crashes of one application, number of days with a reading",A3r
+se__evid_20003_last,0.006000528569658338,0.006000528569658338,Battery / charger,26,Windows system event 20003 (system events): latest value,A3r
+core__event_netoutage_std,0.005844464993379427,0.01031820444056621,Driver reinstall,27,network-outage events: day-to-day spread,A3r
+hc_drivers_days,0.005825907899634035,0.008981727130819291,Slow / unresponsive,28,hc drivers days,A3r
+pf_model__ThinkPad P1 Gen 7,0.005686436948167869,0.005686436948167869,Driver reinstall,29,hardware model is ThinkPad P1 Gen 7,A3r
+nw_gpu__sample_count_sum_max,0.0056344807724498765,0.01853732416254946,Slow / unresponsive,30,"graphics (GPU): GPU samples in all, highest value",A3r
+core__event_netoutage_max,0.005610333718344754,0.005610333718344754,Driver reinstall,31,network-outage events: highest value,A3r
+hc_drivers_names,0.005554709559172535,0.01332170378325316,Driver reinstall,32,hc drivers names,A3r
+nw_dhcp__dh_wifi_mean,0.0054874729722945515,0.008806747448593713,Battery / charger,33,"DHCP: wireless DHCP interfaces, average over the 43 days",A3r
+nw_gpu__gpus_mean,0.0054103975514758484,0.0054103975514758484,Crash / blue screen / restart,34,"graphics (GPU): number of GPUs, average over the 43 days",A3r
+nw_topproc__metric_max_ndays,0.005408793033723935,0.005408793033723935,Boot / power,35,"top processes: highest top-process load, number of days with a reading",A3r
+se__evid_1010_mean,0.005388465575407777,0.01392562321397476,Slow / unresponsive,36,Windows system event 1010 (system events): average over the 43 days,A3r
+nw_netadapter__adapters_mean,0.005383740333814479,0.013039018565256895,Battery / charger,37,"network adapters: number of network adapters, average over the 43 days",A3r
+nw_perfevent__pe_rows_ndays,0.005379798419358562,0.007909667976887073,Wi-Fi,38,"performance events: performance-event records, number of days with a reading",A3r
+nw_dhcp__dh_ethernet_mean,0.005342624735052777,0.012665012345653393,Battery / charger,39,"DHCP: wired DHCP interfaces, average over the 43 days",A3r
+nw_netadapter__man_missing_mean,0.00533964003644242,0.012559184546432095,Battery / charger,40,"network adapters: network adapters made by missing, average over the 43 days",A3r
+nw_drverr__de_rows_last,0.005326999858469144,0.005326999858469144,Crash / blue screen / restart,41,"driver errors: driver-error records, latest value",A3r
+nw_perfevent__pe_appcrash_mean,0.00527989546450358,0.007467221798727845,Disk space / storage,42,"performance events: application-crash events, average over the 43 days",A3r
+nw_perfevent__pe_appcrash_ndays,0.005202939186159455,0.008604002848006023,Battery / charger,43,"performance events: application-crash events, number of days with a reading",A3r
+core__disk_free_first,0.005191568552913726,0.01114334171003764,Driver reinstall,44,free disk space: first value in the window,A3r
+se__evid_none_max,0.005163594195492938,0.005261306164020821,Slow / unresponsive,45,evid none (system events): highest value,A3r
+core__disk_pct_min,0.005151452599104185,0.009989793461937025,Boot / power,46,disk space used: lowest value,A3r
+core__event_netoutage_last,0.00512804875530989,0.00512804875530989,Wi-Fi,47,network-outage events: latest value,A3r
+nw_appperf__app_mem_max_max,0.005127132695855515,0.01313715494692107,Slow / unresponsive,48,"application performance: highest application memory use, highest value",A3r
+se__evid_19_last,0.005086589421752541,0.011820951943271985,Battery / charger,49,Windows system event 19 (system events): latest value,A3r
+nw_gpu__max_utilization_max_max,0.0050483606231811065,0.01376546075023661,Slow / unresponsive,50,"graphics (GPU): highest peak GPU use, highest value",A3r
+nw_hygiene__hyg_noncompliant_ndays,0.005036023774370567,0.005036023774370567,Freezing / hanging,51,"disk-health checks: non-compliant hygiene checks, number of days with a reading",A3r
+nw_perfevent__pe_netoutage_mean,0.004976641654607447,0.009029038798788979,Wi-Fi,52,"performance events: network-outage events, average over the 43 days",A3r
+ev__ev_app_crash_mean,0.004970316000035256,0.010157838540554943,Battery / charger,53,application-crash events (D3 events): average over the 43 days,A3r
+nw_perfevent__pe_netlat_last,0.004955222693759926,0.009995963045403858,Battery / charger,54,"performance events: network-latency events, latest value",A3r
+nw_battery__bat_health_pct_mean,0.004915174941510985,0.013867808786589013,Battery / charger,55,"battery: battery health (% of design capacity), average over the 43 days",A3r
+nw_drverr__de_error_rows_max,0.004914635734244663,0.004914635734244663,Wi-Fi,56,"driver errors: driver records with an error, highest value",A3r
+nw_topproc__metric_top7_mean,0.004901917339419459,0.005776747166214936,Freezing / hanging,57,"top processes: metric top7, average over the 43 days",A3r
+ev__ev_logon_time_mean,0.004885393582551148,0.009456354711574605,Slow / unresponsive,58,slow-logon events (D3 events): average over the 43 days,A3r
+se__system_information_mean,0.004875497884877768,0.006816094950658869,Crash / blue screen / restart,59,System-log information entries (system events): average over the 43 days,A3r
+nw_appperf__app_mem_rows_max,0.004871846680757367,0.007507026003721328,Crash / blue screen / restart,60,"application performance: applications measured for memory, highest value",A3r
+se__evid_219_last,0.004848114034382209,0.01353150734591761,Battery / charger,61,Windows system event 219 (system events): latest value,A3r
+nw_gpu__periods_max,0.004818993268400664,0.004818993268400664,Freezing / hanging,62,"graphics (GPU): GPU measuring periods, highest value",A3r
+pf_chassis__Desktop,0.004789454456940312,0.009575029335019292,Wi-Fi,63,PC type (chassis) is Desktop,A3r
+nw_topproc__n_rows_trend,0.004784394730618424,0.005187590994521967,Boot / power,64,"top processes: top-process records, trend per day",A3r
+core__disk_free_last,0.004768744066888611,0.012950594724741443,Slow / unresponsive,65,free disk space: latest value,A3r
+nw_netadapter__man_intel_mean,0.0047437169459558165,0.009119945663400337,Driver reinstall,66,"network adapters: network adapters made by intel, average over the 43 days",A3r
+nw_perfevent__pe_rows_max,0.0047404299230257045,0.007353668045302231,Wi-Fi,67,"performance events: performance-event records, highest value",A3r
+core__crash_count_max,0.004722113215670476,0.008808390846041762,Driver reinstall,68,crash count: highest value,A3r
+core__uptime_mean,0.004669822739260769,0.008509630228753805,Battery / charger,69,time since the last restart: average over the 43 days,A3r
+core__event_total_min,0.004653505999630449,0.008444503282429742,Wi-Fi,70,all performance events: lowest value,A3r
+nw_gpu__avg_utilization_mean_mean,0.004650806006099996,0.006148222747526595,Crash / blue screen / restart,71,"graphics (GPU): average GPU use, average over the 43 days",A3r
+core__disk_free_max,0.004627702745517332,0.010496401296471058,Slow / unresponsive,72,free disk space: highest value,A3r
+pf_chassis__Convertible,0.004568950162940293,0.005024484790472049,Slow / unresponsive,73,PC type (chassis) is Convertible,A3r
+core__disk_pct_std,0.0045459485479847,0.00779687909584612,Crash / blue screen / restart,74,disk space used: day-to-day spread,A3r
+se__evid_17_max,0.004534091662161245,0.005711578037381475,Crash / blue screen / restart,75,Windows system event 17 (system events): highest value,A3r
+nw_appperf__app_cpu_rows_mean,0.004533534227269223,0.008477255786390067,Crash / blue screen / restart,76,"application performance: applications measured for CPU, average over the 43 days",A3r
+nw_topproc__metric_top6_trend,0.004529262953447979,0.006846556558920538,Wi-Fi,77,"top processes: metric top6, trend per day",A3r
+pf_first_seen_days,0.0045280598788622365,0.011146757180325841,Driver reinstall,78,days since the PC was first seen,A3r
+se__evid_37_last,0.0045247389397080565,0.01008392432572835,Battery / charger,79,Windows system event 37 (system events): latest value,A3r
+nw_drverr__de_code_14_max,0.004517407396413104,0.004517407396413104,Wi-Fi,80,"driver errors: driver error code 14, highest value",A3r
+se__evid_19_max,0.004511394992699262,0.011046871126216634,Driver reinstall,81,Windows system event 19 (system events): highest value,A3r
+nw_appperf__app_mem_mean_mean,0.004473439961535701,0.00907554537732072,Battery / charger,82,"application performance: average application memory use, average over the 43 days",A3r
+nw_gpu__sample_count_max_last,0.004465227709564055,0.008623018962224989,Driver reinstall,83,"graphics (GPU): most GPU samples, latest value",A3r
+core__disk_free_min,0.004442869144494127,0.008921334763843916,Disk space / storage,84,free disk space: lowest value,A3r
+nw_gpu__avg_utilization_max_max,0.004429120899987393,0.007620670100421405,Battery / charger,85,"graphics (GPU): highest average GPU use, highest value",A3r
+nw_topproc__metric_mean_mean,0.004397952317428678,0.008146511485089583,Crash / blue screen / restart,86,"top processes: average top-process load, average over the 43 days",A3r
+se__evid_1010_max,0.004394149039459744,0.0083943708480416,Crash / blue screen / restart,87,Windows system event 1010 (system events): highest value,A3r
+se__sys_rows_max,0.004391034304045683,0.007164843179303434,Crash / blue screen / restart,88,System-log records (system events): highest value,A3r
+pf_chassis__Mini PC,0.004368219002469699,0.004368219002469699,Disk space / storage,89,PC type (chassis) is Mini PC,A3r
+core__crash_count_mean,0.004360452575812424,0.00645231501069691,Wi-Fi,90,crash count: average over the 43 days,A3r
+nw_topproc__metric_top4_max,0.004359897901916534,0.004359897901916534,Disk space / storage,91,"top processes: metric top4, highest value",A3r
+nw_perfevent__pe_netlat_mean,0.00434598955226566,0.007736816466252276,Battery / charger,92,"performance events: network-latency events, average over the 43 days",A3r
+se__evid_none_mean,0.004305646218729766,0.005116495244858879,Boot / power,93,evid none (system events): average over the 43 days,A3r
+nw_gpu__max_utilization_mean_max,0.004294810607580704,0.008216506586786411,Boot / power,94,"graphics (GPU): average peak GPU use, highest value",A3r
+pf_model__OptiPlex SFF 7020,0.004288386183073364,0.006154774362370161,Driver reinstall,95,hardware model is OptiPlex SFF 7020,A3r
+nw_crash__cr_max_mean,0.004277871030646872,0.006979625254022849,Battery / charger,96,"application crashes: most crashes of one application, average over the 43 days",A3r
+core__cpu_util_min,0.004267149319592407,0.009983136312059646,Slow / unresponsive,97,CPU use: lowest value,A3r
+ev__ev_process_network_latency_mean,0.004252704441286539,0.0072670252539334046,Freezing / hanging,98,process network-latency events (D3 events): average over the 43 days,A3r
+nw_dhcp__dh_interfaces_mean,0.00424455903067038,0.005853184891482784,Boot / power,99,"DHCP: DHCP interfaces, average over the 43 days",A3r
+nw_crash__cr_total_max,0.004243578867616448,0.005079451950105163,Crash / blue screen / restart,100,"application crashes: application crashes, highest value",A3r
+core__disk_free_slope,0.004241199904380708,0.007986271614410725,Battery / charger,101,free disk space: trend per day,A3r
+core__disk_free_std,0.004234953295987629,0.007515759578706755,Disk space / storage,102,free disk space: day-to-day spread,A3r
+ev__ev_app_crash_max,0.004233851688951951,0.005794934593558101,Boot / power,103,application-crash events (D3 events): highest value,A3r
+nw_appperf__app_cpu_max_max,0.00423287411500286,0.013046931509912119,Boot / power,104,"application performance: highest application CPU use, highest value",A3r
+ev__ev_process_network_latency_last,0.004220843141129568,0.005584888270704701,Slow / unresponsive,105,process network-latency events (D3 events): latest value,A3r
+nw_appperf__app_mem_max_ndays,0.004202075476738852,0.004202075476738852,Disk space / storage,106,"application performance: highest application memory use, number of days with a reading",A3r
+nw_netadapter__adapters_max,0.004191595323537828,0.006860277472801407,Slow / unresponsive,107,"network adapters: number of network adapters, highest value",A3r
+core__event_total_last,0.004187351319970478,0.0066502308854604125,Driver reinstall,108,all performance events: latest value,A3r
+ev__ev_network_outage_last,0.00417315545854734,0.004973029296163701,Wi-Fi,109,network-outage events (D3 events): latest value,A3r
+nw_appperf__app_mem_rows_mean,0.004172505802097285,0.008610688975780822,Crash / blue screen / restart,110,"application performance: applications measured for memory, average over the 43 days",A3r
+core__crash_count_slope,0.004171737506682535,0.006469047338530337,Battery / charger,111,crash count: trend per day,A3r
+nw_drverr__de_code_28_max,0.004164093396458529,0.004164093396458529,Battery / charger,112,"driver errors: driver error code 28, highest value",A3r
+core__perf_score_std,0.004158748127684073,0.006324532293610146,Boot / power,113,performance score: day-to-day spread,A3r
+pf_model__other_model,0.004131812125087994,0.0053860758544616045,Slow / unresponsive,114,hardware model is other_model,A3r
+nw_topproc__metric_sum_mean,0.004116455037542086,0.004317536632419935,Freezing / hanging,115,"top processes: total top-process load, average over the 43 days",A3r
+nw_drverr__de_error_rows_trend,0.004114703957884636,0.007332836185606361,Freezing / hanging,116,"driver errors: driver records with an error, trend per day",A3r
+core__event_appcrash_std,0.004097548440670758,0.005757765256505702,Battery / charger,117,application-crash events: day-to-day spread,A3r
+ev__ev_no_results_max,0.004077946923573715,0.004077946923573715,Freezing / hanging,118,event reports with no result (D3 events): highest value,A3r
+core__cpu_kernel_mean,0.004063100691843359,0.005012153789637797,Slow / unresponsive,119,CPU use by the system (kernel): average over the 43 days,A3r
+nw_gpu__avg_utilization_max_mean,0.004060342490922675,0.009059016462170442,Battery / charger,120,"graphics (GPU): highest average GPU use, average over the 43 days",A3r
+nw_appperf__app_mem_max_mean,0.004051319074264412,0.006834198532285446,Battery / charger,121,"application performance: highest application memory use, average over the 43 days",A3r
+nw_hygiene__hyg_disk_errors_ndays,0.004031092061461506,0.004866483482697433,Freezing / hanging,122,"disk-health checks: disk errors in the hygiene check, number of days with a reading",A3r
+core__mem_util_std,0.004019955694760569,0.005690099368631904,Crash / blue screen / restart,123,memory use: day-to-day spread,A3r
+nw_topproc__metric_top4_mean,0.00400909054632542,0.00400909054632542,Disk space / storage,124,"top processes: metric top4, average over the 43 days",A3r
+nw_hygiene__hyg_bad_block_pct_max,0.004006045647800109,0.004006045647800109,Freezing / hanging,125,"disk-health checks: bad-block share of the disk, highest value",A3r
+nw_appperf__app_cpu_mean_mean,0.004004335601568596,0.0073159998399300345,Battery / charger,126,"application performance: average application CPU use, average over the 43 days",A3r
+core__cpu_util_mean,0.003997387471940253,0.013028882475132834,Slow / unresponsive,127,CPU use: average over the 43 days,A3r
+core__event_total_first,0.003970041844915119,0.006859833842977501,Freezing / hanging,128,all performance events: first value in the window,A3r
+nw_topproc__metric_mean_max,0.003953458307234297,0.006035399891058403,Boot / power,129,"top processes: average top-process load, highest value",A3r
+se__evid_19_mean,0.003921876465107832,0.00740450821591107,Crash / blue screen / restart,130,Windows system event 19 (system events): average over the 43 days,A3r
+pf_model__OptiPlex SFF 7010,0.003921820819152126,0.003921820819152126,Crash / blue screen / restart,131,hardware model is OptiPlex SFF 7010,A3r
+se__evid_17_mean,0.003910917047273424,0.005464548245178813,Crash / blue screen / restart,132,Windows system event 17 (system events): average over the 43 days,A3r
+se__all_warning_mean,0.003908723575574527,0.005739897496652302,Crash / blue screen / restart,133,warning system log entries (system events): average over the 43 days,A3r
+nw_appperf__app_cpu_max_trend,0.003904485027454933,0.006531826940334234,Battery / charger,134,"application performance: highest application CPU use, trend per day",A3r
+core__crash_count_cusum,0.003902152358131087,0.005330704309886664,Slow / unresponsive,135,crash count: cumulative shift from the window mean,A3r
+nw_perfevent__pe_wifisignal_ndays,0.0038984699709786854,0.007102642819698583,Battery / charger,136,"performance events: weak Wi-Fi-signal events, number of days with a reading",A3r
+se__sys_rows_mean,0.0038894887243283807,0.005855700671693178,Freezing / hanging,137,System-log records (system events): average over the 43 days,A3r
+core__event_appcrash_max,0.0038843861435983347,0.0038843861435983347,Wi-Fi,138,application-crash events: highest value,A3r
+nw_gpu__sample_count_sum_trend,0.0038842287747876806,0.005640481491763227,Freezing / hanging,139,"graphics (GPU): GPU samples in all, trend per day",A3r
+nw_gpu__avg_utilization_mean_max,0.00386815656797676,0.008068973434259684,Battery / charger,140,"graphics (GPU): average GPU use, highest value",A3r
+core__event_netoutage_first,0.003860566490657459,0.006007639372064697,Freezing / hanging,141,network-outage events: first value in the window,A3r
+core__mem_util_min,0.003855905120501247,0.006401783805904176,Driver reinstall,142,memory use: lowest value,A3r
+nw_netadapter__man_cisco_last,0.003846780460047529,0.006290146451311533,Driver reinstall,143,"network adapters: network adapters made by cisco, latest value",A3r
+nw_drverr__de_code_22_trend,0.0038300289608337416,0.006700243527700867,Battery / charger,144,"driver errors: driver error code 22, trend per day",A3r
+nw_gpu__min_utilization_max_mean,0.003820632310976755,0.007245910840716,Freezing / hanging,145,"graphics (GPU): highest minimum GPU use, average over the 43 days",A3r
+nw_gpu__sample_count_max_mean,0.0038204667207297747,0.01198704841939567,Wi-Fi,146,"graphics (GPU): most GPU samples, average over the 43 days",A3r
+nw_appperf__app_crashes_rows_trend,0.0038151563148871278,0.00464823626164129,Disk space / storage,147,"application performance: applications that crashed, trend per day",A3r
+core__event_netlat_mean,0.0038126307145264268,0.005412268313735889,Slow / unresponsive,148,network-latency events: average over the 43 days,A3r
+ev__ev_other_text_last,0.003800057962973853,0.003800057962973853,Disk space / storage,149,event reports of other kinds (D3 events): latest value,A3r
+nw_crash__cr_rows_max,0.0037998484255844975,0.005643716314091073,Disk space / storage,150,"application crashes: crash records, highest value",A3r
+hc_apps_names,0.0037983681573417545,0.006421805362513012,Disk space / storage,151,hc apps names,A3r
+nw_crash__cr_max_last,0.003792882475692658,0.003899921464818215,Disk space / storage,152,"application crashes: most crashes of one application, latest value",A3r
+core__perf_score_last,0.0037910431082236614,0.007762549596246117,Battery / charger,153,performance score: latest value,A3r
+ev__ev_rows_last,0.003786236563142874,0.0069874816883914274,Battery / charger,154,event records (D3 events): latest value,A3r
+ev__ev_network_outage_max,0.0037835413043468646,0.007893979396297698,Wi-Fi,155,network-outage events (D3 events): highest value,A3r
+ev__ev_wifi_signal_mean,0.003736094074859857,0.005101144202236625,Slow / unresponsive,156,Wi-Fi-signal events (D3 events): average over the 43 days,A3r
+core__event_total_cusum,0.0037356068781782457,0.0054852085646471625,Wi-Fi,157,all performance events: cumulative shift from the window mean,A3r
+pf_mfr__HP,0.0037316049851320973,0.00818041486599035,Slow / unresponsive,158,manufacturer is HP,A3r
+nw_perfevent__pe_rows_trend,0.003723600978691969,0.008891863061223498,Battery / charger,159,"performance events: performance-event records, trend per day",A3r
+nw_dhcp__dh_interfaces_trend,0.003715894433798236,0.005492496108371058,Battery / charger,160,"DHCP: DHCP interfaces, trend per day",A3r
+nw_crash__cr_processes_mean,0.003710793015323085,0.00493566123190134,Freezing / hanging,161,"application crashes: crashing applications, average over the 43 days",A3r
+nw_gpu__sample_count_max_trend,0.003701629923027904,0.007545572437329528,Disk space / storage,162,"graphics (GPU): most GPU samples, trend per day",A3r
+nw_drverr__de_rows_mean,0.0036962201429895387,0.00574533183851372,Battery / charger,163,"driver errors: driver-error records, average over the 43 days",A3r
+nw_appperf__app_crashes_rows_mean,0.0036948612737864733,0.00826782721808173,Wi-Fi,164,"application performance: applications that crashed, average over the 43 days",A3r
+pf_model__Latitude 7420,0.003694501527629962,0.003750680927881686,Freezing / hanging,165,hardware model is Latitude 7420,A3r
+nw_topproc__metric_mean_last,0.0036851762280787214,0.005179552167644384,Battery / charger,166,"top processes: average top-process load, latest value",A3r
+nw_appperf__app_cpu_rows_last,0.00368400260837394,0.011120556486986054,Boot / power,167,"application performance: applications measured for CPU, latest value",A3r
+se__evid_1010_last,0.0036834690277404995,0.006053855625819066,Boot / power,168,Windows system event 1010 (system events): latest value,A3r
+nw_drverr__de_rows_max,0.003666327607616124,0.003666327607616124,Disk space / storage,169,"driver errors: driver-error records, highest value",A3r
+core__event_netlat_max,0.0036605284915819758,0.004348142653300099,Boot / power,170,network-latency events: highest value,A3r
+nw_topproc__metric_top6_max,0.0036602957007845216,0.005962628348189767,Disk space / storage,171,"top processes: metric top6, highest value",A3r
+nw_drverr__de_code_14_mean,0.00365740504303685,0.0037395484144832716,Boot / power,172,"driver errors: driver error code 14, average over the 43 days",A3r
+se__all_error_mean,0.003656825783615104,0.007111768978244792,Boot / power,173,error system log entries (system events): average over the 43 days,A3r
+ev__ev_rows_max,0.0036481905570235583,0.013650996131000981,Battery / charger,174,event records (D3 events): highest value,A3r
+core__event_mem_mean,0.0036470864211817435,0.00399124869629616,Disk space / storage,175,memory events: average over the 43 days,A3r
+core__mem_util_slope,0.003641357540820947,0.005967501100966456,Crash / blue screen / restart,176,memory use: trend per day,A3r
+hc_drivers_maxday,0.0036376155867967833,0.005549168606150008,Freezing / hanging,177,hc drivers maxday,A3r
+se__all_error_last,0.0036364290220396397,0.004961039818500784,Slow / unresponsive,178,error system log entries (system events): latest value,A3r
+hc_apps_maxday,0.003633687074479878,0.004309344439468172,Boot / power,179,hc apps maxday,A3r
+nw_appperf__app_mem_max_last,0.003628970080646279,0.007647356026617006,Battery / charger,180,"application performance: highest application memory use, latest value",A3r
+nw_topproc__metric_max_mean,0.003623010901191178,0.008116467589921609,Battery / charger,181,"top processes: highest top-process load, average over the 43 days",A3r
+nw_appperf__app_mem_max_trend,0.0036118107268225657,0.006425813415818602,Battery / charger,182,"application performance: highest application memory use, trend per day",A3r
+nw_battery__bat_cycles_max,0.0036039071820647673,0.004111206124564467,Disk space / storage,183,"battery: battery charge cycles, highest value",A3r
+nw_gpu__max_utilization_max_mean,0.0036008796038057935,0.0045736064932256765,Wi-Fi,184,"graphics (GPU): highest peak GPU use, average over the 43 days",A3r
+nw_appperf__app_mem_rows_trend,0.0035951597434173777,0.00496633084120213,Wi-Fi,185,"application performance: applications measured for memory, trend per day",A3r
+pf_model__OptiPlex 3070,0.0035909507764671344,0.006858062792222175,Boot / power,186,hardware model is OptiPlex 3070,A3r
+core__uptime_min,0.003590853885674778,0.00530875750224456,Battery / charger,187,time since the last restart: lowest value,A3r
+nw_drverr__de_code_other_last,0.0035815135525912936,0.004539959483036965,Wi-Fi,188,"driver errors: driver error code other, latest value",A3r
+nw_netadapter__man_cisco_mean,0.003579859848142961,0.005032057979916449,Battery / charger,189,"network adapters: network adapters made by cisco, average over the 43 days",A3r
+nw_perfevent__pe_netlat_ndays,0.00357252578936324,0.006030217407566924,Disk space / storage,190,"performance events: network-latency events, number of days with a reading",A3r
+core__event_total_max,0.0035713826191553673,0.00606708970299008,Boot / power,191,all performance events: highest value,A3r
+se__all_information_max,0.0035711633078296667,0.005505054834405188,Boot / power,192,information system log entries (system events): highest value,A3r
+ev__ev_process_network_latency_max,0.003570416226379242,0.005194808308101257,Slow / unresponsive,193,process network-latency events (D3 events): highest value,A3r
+nw_netadapter__man_microsoft_max,0.003561335592687304,0.00432326314798095,Slow / unresponsive,194,"network adapters: network adapters made by microsoft, highest value",A3r
+core__perf_score_max,0.003555800258504056,0.00784522789626043,Freezing / hanging,195,performance score: highest value,A3r
+se__system_error_mean,0.003536446587895166,0.005323408492971812,Battery / charger,196,System-log errors (system events): average over the 43 days,A3r
+nw_perfevent__pe_wifisignal_last,0.0035363813729304963,0.0037987770042078165,Crash / blue screen / restart,197,"performance events: weak Wi-Fi-signal events, latest value",A3r
+nw_gpu__min_utilization_max_last,0.0035344706501177314,0.003897563606086311,Battery / charger,198,"graphics (GPU): highest minimum GPU use, latest value",A3r
+nw_drverr__de_code_22_last,0.003531328408883326,0.003531328408883326,Wi-Fi,199,"driver errors: driver error code 22, latest value",A3r
+core__mem_util_first,0.003522391599469621,0.004509314481488761,Freezing / hanging,200,memory use: first value in the window,A3r
+nw_netadapter__adapters_last,0.0035217228694345514,0.006372926217070326,Freezing / hanging,201,"network adapters: number of network adapters, latest value",A3r
+pf_model__HP EliteBook 840 14 inch G10 Notebook PC,0.0035063057140117776,0.0035063057140117776,Wi-Fi,202,hardware model is HP EliteBook 840 14 inch G10 Notebook PC,A3r
+nw_gpu__min_utilization_max_trend,0.003500870256606841,0.005156723711181942,Disk space / storage,203,"graphics (GPU): highest minimum GPU use, trend per day",A3r
+nw_perfevent__pe_rows_mean,0.0034962622918358424,0.005359267821054022,Crash / blue screen / restart,204,"performance events: performance-event records, average over the 43 days",A3r
+core__event_total_mean,0.0034931430655078467,0.0069599093508183555,Wi-Fi,205,all performance events: average over the 43 days,A3r
+ev__ev_cpu_max,0.0034870078983378888,0.005413573667446278,Disk space / storage,206,CPU events (D3 events): highest value,A3r
+nw_perfevent__pe_boottime_ndays,0.0034773109792595436,0.004067204155134534,Disk space / storage,207,"performance events: slow-boot events, number of days with a reading",A3r
+core__event_netoutage_slope,0.003459073688288328,0.004583056001634401,Driver reinstall,208,network-outage events: trend per day,A3r
+pf_model__OptiPlex 3080,0.0034551800028089653,0.004593537219840684,Freezing / hanging,209,hardware model is OptiPlex 3080,A3r
+nw_netadapter__man_realtek_mean,0.0034447761613633924,0.004479583656155094,Slow / unresponsive,210,"network adapters: network adapters made by realtek, average over the 43 days",A3r
+core__crash_count_std,0.0034372477261134246,0.004048930421197814,Disk space / storage,211,crash count: day-to-day spread,A3r
+core__perf_score_slope,0.003420580677484896,0.005523014948861522,Crash / blue screen / restart,212,performance score: trend per day,A3r
+nw_netadapter__man_realtek_trend,0.0034145925275166286,0.0053296379228783735,Battery / charger,213,"network adapters: network adapters made by realtek, trend per day",A3r
+core__event_netoutage_mean,0.0034130259385328154,0.007822550022728386,Driver reinstall,214,network-outage events: average over the 43 days,A3r
+nw_appperf__app_mem_mean_max,0.003410805746966723,0.007289334267191348,Battery / charger,215,"application performance: average application memory use, highest value",A3r
+core__uptime_last,0.003406504485989277,0.0061270316503058845,Crash / blue screen / restart,216,time since the last restart: latest value,A3r
+se__system_information_last,0.0034040289160175733,0.004692743273553568,Battery / charger,217,System-log information entries (system events): latest value,A3r
+nw_gpu__sample_count_sum_mean,0.003401411288155924,0.0048811680543968785,Driver reinstall,218,"graphics (GPU): GPU samples in all, average over the 43 days",A3r
+nw_topproc__metric_top1_max,0.0033987615912511476,0.0064843519485138145,Boot / power,219,"top processes: metric top1, highest value",A3r
+pf_os__win11_ent,0.0033972177754822137,0.004456200633161413,Slow / unresponsive,220,operating system is Windows 11 ent,A3r
+core__disk_pct_slope,0.0033887268814679914,0.0050701707820551105,Battery / charger,221,disk space used: trend per day,A3r
+core__event_total_std,0.0033862161224800665,0.004057072492515993,Driver reinstall,222,all performance events: day-to-day spread,A3r
+core__disk_free_cusum,0.0033841318868910947,0.005486212129489343,Crash / blue screen / restart,223,free disk space: cumulative shift from the window mean,A3r
+ev__ev_disk_latency_max,0.0033773382351436542,0.005523013770261323,Disk space / storage,224,disk-latency events (D3 events): highest value,A3r
+nw_appperf__app_cpu_mean_last,0.003372188770938337,0.00436163480500377,Boot / power,225,"application performance: average application CPU use, latest value",A3r
+nw_gpu__max_utilization_max_last,0.0033687133923470947,0.004430184463246761,Freezing / hanging,226,"graphics (GPU): highest peak GPU use, latest value",A3r
+nw_netadapter__man_microsoft_mean,0.0033676867469449047,0.005500496289029088,Battery / charger,227,"network adapters: network adapters made by microsoft, average over the 43 days",A3r
+se__all_error_max,0.0033555547446261396,0.0045353467248141635,Slow / unresponsive,228,error system log entries (system events): highest value,A3r
+nw_netadapter__man_intel_last,0.0033515647990669992,0.0033515647990669992,Disk space / storage,229,"network adapters: network adapters made by intel, latest value",A3r
+core__disk_free_delta,0.00334905260062158,0.004787769592414925,Boot / power,230,free disk space: change from first to last value,A3r
+se__all_critical_mean,0.003342262274050419,0.004334589050147298,Crash / blue screen / restart,231,critical system log entries (system events): average over the 43 days,A3r
+core__event_netlat_cusum,0.0033418267769406147,0.005425502704940555,Battery / charger,232,network-latency events: cumulative shift from the window mean,A3r
+nw_topproc__metric_top6_mean,0.0033160569919340483,0.003978501411194996,Crash / blue screen / restart,233,"top processes: metric top6, average over the 43 days",A3r
+nw_gpu__avg_utilization_max_ndays,0.003308082867258209,0.005893849105474319,Battery / charger,234,"graphics (GPU): highest average GPU use, number of days with a reading",A3r
+nw_appperf__app_crashes_mean_mean,0.0033053928351364,0.005777826719080742,Crash / blue screen / restart,235,"application performance: average crashes per application, average over the 43 days",A3r
+nw_netadapter__man_cisco_trend,0.0032934275992523403,0.0041388932726176084,Battery / charger,236,"network adapters: network adapters made by cisco, trend per day",A3r
+se__evid_7026_last,0.0032841604675804734,0.0037174403833069637,Driver reinstall,237,Windows system event 7026 (system events): latest value,A3r
+ev__ev_memory_max,0.003275603239288974,0.0038205541745869307,Disk space / storage,238,memory events (D3 events): highest value,A3r
+core__event_appcrash_mean,0.0032754502423443816,0.004812079640396611,Crash / blue screen / restart,239,application-crash events: average over the 43 days,A3r
+se__evid_13_mean,0.0032707801175069786,0.006675840368907212,Battery / charger,240,Windows system event 13 (system events): average over the 43 days,A3r
+nw_crash__cr_rows_last,0.003267555657661067,0.003267555657661067,Disk space / storage,241,"application crashes: crash records, latest value",A3r
+ev__ev_network_outage_mean,0.0032583385455052178,0.005316448206923464,Wi-Fi,242,network-outage events (D3 events): average over the 43 days,A3r
+core__cpu_util_std,0.0032567210604548405,0.0046524866375935005,Disk space / storage,243,CPU use: day-to-day spread,A3r
+nw_gpu__max_utilization_mean_last,0.0032559799631824275,0.004751152606530839,Battery / charger,244,"graphics (GPU): average peak GPU use, latest value",A3r
+nw_appperf__app_cpu_mean_max,0.0032511714962837764,0.00611455499574257,Battery / charger,245,"application performance: average application CPU use, highest value",A3r
+se__evid_none_last,0.003246876454225975,0.003246876454225975,Freezing / hanging,246,evid none (system events): latest value,A3r
+nw_dhcp__dh_wifi_max,0.0032467814141991223,0.004684220951981391,Crash / blue screen / restart,247,"DHCP: wireless DHCP interfaces, highest value",A3r
+nw_battery__bat_health_pct_last,0.003245133186059542,0.005588865719464661,Driver reinstall,248,"battery: battery health (% of design capacity), latest value",A3r
+nw_appperf__app_crashes_max_mean,0.0032432034347107327,0.0037489140569081617,Freezing / hanging,249,"application performance: most crashes of one application, average over the 43 days",A3r
+nw_gpu__periods_mean,0.0032427270967756946,0.0032427270967756946,Freezing / hanging,250,"graphics (GPU): GPU measuring periods, average over the 43 days",A3r
+se__all_other_level_mean,0.0032388390701966036,0.005098853767525124,Crash / blue screen / restart,251,other-level system log entries (system events): average over the 43 days,A3r
+nw_appperf__app_crashes_mean_max,0.00323589034253091,0.00323589034253091,Crash / blue screen / restart,252,"application performance: average crashes per application, highest value",A3r
+core__crash_count_min,0.0032259814728003476,0.0037832983965148397,Disk space / storage,253,crash count: lowest value,A3r
+nw_topproc__metric_max_trend,0.0032185301725681714,0.0045478095181775945,Freezing / hanging,254,"top processes: highest top-process load, trend per day",A3r
+se__system_information_max,0.0032171623871472647,0.005504312562200352,Battery / charger,255,System-log information entries (system events): highest value,A3r
+ev__ev_logon_time_max,0.003215544986465932,0.0034683000851198705,Disk space / storage,256,slow-logon events (D3 events): highest value,A3r
+se__all_warning_max,0.003210795078943106,0.0056291803143575314,Wi-Fi,257,warning system log entries (system events): highest value,A3r
+ev__ev_no_results_mean,0.0032098991227867066,0.0059283061891744334,Disk space / storage,258,event reports with no result (D3 events): average over the 43 days,A3r
+core__disk_pct_mean,0.0031886844630089643,0.007045694745827748,Slow / unresponsive,259,disk space used: average over the 43 days,A3r
+core__perf_score_mean,0.0031816321547496217,0.006773472016518115,Driver reinstall,260,performance score: average over the 43 days,A3r
+nw_battery__bat_cycles_last,0.003179121444527791,0.0036357654285464865,Slow / unresponsive,261,"battery: battery charge cycles, latest value",A3r
+nw_drverr__de_error_rows_mean,0.0031780094968920695,0.004113079065237458,Freezing / hanging,262,"driver errors: driver records with an error, average over the 43 days",A3r
+se__evid_20_mean,0.003177352485740373,0.004852124198141702,Battery / charger,263,Windows system event 20 (system events): average over the 43 days,A3r
+core__uptime_cusum,0.0031704358334892655,0.0046083832830116946,Battery / charger,264,time since the last restart: cumulative shift from the window mean,A3r
+core__cpu_util_last,0.003157346406234645,0.006311725101452369,Freezing / hanging,265,CPU use: latest value,A3r
+nw_gpu__min_utilization_mean_last,0.003144023814398968,0.004308688657701169,Boot / power,266,"graphics (GPU): average minimum GPU use, latest value",A3r
+nw_appperf__app_cpu_mean_trend,0.0031438956357620626,0.00534934026698655,Crash / blue screen / restart,267,"application performance: average application CPU use, trend per day",A3r
+se__evid_41_last,0.0031422149260447,0.004040626413584768,Boot / power,268,Windows system event 41 (system events): latest value,A3r
+ev__ev_cpu_mean,0.0031406483533424285,0.0031406483533424285,Wi-Fi,269,CPU events (D3 events): average over the 43 days,A3r
+nw_gpu__gpu_rows_trend,0.0031400943837845406,0.0034369473265431594,Driver reinstall,270,"graphics (GPU): GPU records, trend per day",A3r
+core__mem_util_last,0.003137060414369731,0.00499957410657141,Freezing / hanging,271,memory use: latest value,A3r
+core__cpu_kernel_last,0.00313436797494333,0.003858623892957766,Wi-Fi,272,CPU use by the system (kernel): latest value,A3r
+nw_topproc__metric_mean_trend,0.003132203899165809,0.00418456361698546,Driver reinstall,273,"top processes: average top-process load, trend per day",A3r
+se__system_error_last,0.003129926070303286,0.003129926070303286,Freezing / hanging,274,System-log errors (system events): latest value,A3r
+nw_gpu__avg_utilization_mean_last,0.0031290028647850895,0.004583175704950007,Disk space / storage,275,"graphics (GPU): average GPU use, latest value",A3r
+nw_drverr__de_error_rows_last,0.0031163841430232203,0.0031163841430232203,Driver reinstall,276,"driver errors: driver records with an error, latest value",A3r
+core__event_netoutage_cusum,0.003115206672176953,0.008222137367118704,Disk space / storage,277,network-outage events: cumulative shift from the window mean,A3r
+nw_gpu__min_utilization_mean_mean,0.0031032267569395347,0.003766669061772353,Freezing / hanging,278,"graphics (GPU): average minimum GPU use, average over the 43 days",A3r
+nw_topproc__metric_max_last,0.0030963275240108285,0.004263659127665784,Slow / unresponsive,279,"top processes: highest top-process load, latest value",A3r
+nw_netadapter__man_microsoft_trend,0.0030960206751077376,0.0038140097850124077,Freezing / hanging,280,"network adapters: network adapters made by microsoft, trend per day",A3r
+nw_gpu__avg_utilization_max_last,0.003092385738162543,0.004853816017421527,Crash / blue screen / restart,281,"graphics (GPU): highest average GPU use, latest value",A3r
+pf_model__HP ProDesk 400 G5 SFF,0.0030868484055367826,0.0030868484055367826,Boot / power,282,hardware model is HP ProDesk 400 G5 SFF,A3r
+nw_drverr__de_code_10_mean,0.0030845262711851383,0.004389218683699291,Freezing / hanging,283,"driver errors: driver error code 10, average over the 43 days",A3r
+nw_crash__cr_max_ndays,0.0030828362023358345,0.004298345990410507,Freezing / hanging,284,"application crashes: most crashes of one application, number of days with a reading",A3r
+pf_model__None,0.0030771993196745304,0.003591752349019901,Slow / unresponsive,285,hardware model is None,A3r
+core__cpu_util_slope,0.003075522060283948,0.00422811932947561,Battery / charger,286,CPU use: trend per day,A3r
+hc_apps_days,0.003064515581267156,0.004684737660285879,Freezing / hanging,287,hc apps days,A3r
+core__uptime_first,0.0030499075149091684,0.005275971302918136,Freezing / hanging,288,time since the last restart: first value in the window,A3r
+nw_topproc__metric_sum_max,0.0030337304329672563,0.0038770457575372824,Boot / power,289,"top processes: total top-process load, highest value",A3r
+nw_perfevent__pe_logontime_ndays,0.00303210452087746,0.005806298213176244,Disk space / storage,290,"performance events: slow-logon events, number of days with a reading",A3r
+core__cpu_kernel_slope,0.0030274408223776137,0.004344537934827818,Boot / power,291,CPU use by the system (kernel): trend per day,A3r
+nw_gpu__max_utilization_mean_trend,0.0030151287971355856,0.004698536164237971,Freezing / hanging,292,"graphics (GPU): average peak GPU use, trend per day",A3r
+nw_battery__bat_health_pct_max,0.0030017686373508537,0.004856561165264624,Wi-Fi,293,"battery: battery health (% of design capacity), highest value",A3r
+nw_appperf__app_crashes_mean_trend,0.0030005677044244346,0.00433505804744932,Boot / power,294,"application performance: average crashes per application, trend per day",A3r
+nw_topproc__metric_sum_trend,0.003000309005133544,0.0040750981499669756,Crash / blue screen / restart,295,"top processes: total top-process load, trend per day",A3r
+nw_gpu__min_utilization_max_max,0.0029992862386733717,0.004330944748079837,Boot / power,296,"graphics (GPU): highest minimum GPU use, highest value",A3r
+pf_model__OptiPlex 3050,0.0029906026279672175,0.003473275429611614,Freezing / hanging,297,hardware model is OptiPlex 3050,A3r
+nw_appperf__app_crashes_rows_ndays,0.0029894865496227874,0.0029894865496227874,Driver reinstall,298,"application performance: applications that crashed, number of days with a reading",A3r
+nw_perfevent__pe_cpu_ndays,0.00298426608989902,0.003411903459354064,Disk space / storage,299,"performance events: CPU events, number of days with a reading",A3r
+core__event_total_delta,0.0029838485832262046,0.004743094642488842,Crash / blue screen / restart,300,all performance events: change from first to last value,A3r
+core__uptime_std,0.002973168878661318,0.004560224685062599,Freezing / hanging,301,time since the last restart: day-to-day spread,A3r
+core__perf_score_cusum,0.002972987384261854,0.003817930039950831,Slow / unresponsive,302,performance score: cumulative shift from the window mean,A3r
+core__uptime_max,0.0029598834266382364,0.004059485531705861,Boot / power,303,time since the last restart: highest value,A3r
+ev__ev_no_results_last,0.0029482098460379166,0.004409156650242381,Battery / charger,304,event reports with no result (D3 events): latest value,A3r
+ev__ev_boot_time_mean,0.0029320102490353337,0.0036510683254560488,Crash / blue screen / restart,305,slow-boot events (D3 events): average over the 43 days,A3r
+nw_netadapter__man_missing_last,0.002927827570777454,0.002927827570777454,Boot / power,306,"network adapters: network adapters made by missing, latest value",A3r
+nw_perfevent__pe_mem_trend,0.002927179009609672,0.0033735760226705803,Boot / power,307,"performance events: memory events, trend per day",A3r
+ev__ev_memory_mean,0.0029256966861082537,0.003747577105626079,Boot / power,308,memory events (D3 events): average over the 43 days,A3r
+nw_gpu__periods_trend,0.002917951111745832,0.0031037175937734278,Crash / blue screen / restart,309,"graphics (GPU): GPU measuring periods, trend per day",A3r
+core__crash_count_first,0.002914477500820721,0.0037529130009250266,Crash / blue screen / restart,310,crash count: first value in the window,A3r
+nw_netadapter__adapters_trend,0.0029137410711923975,0.004422467497501128,Crash / blue screen / restart,311,"network adapters: number of network adapters, trend per day",A3r
+nw_appperf__app_mem_mean_trend,0.0029121029473446938,0.0042485369709719415,Disk space / storage,312,"application performance: average application memory use, trend per day",A3r
+se__all_information_mean,0.002906798919367599,0.005224408001218073,Disk space / storage,313,information system log entries (system events): average over the 43 days,A3r
+nw_drverr__de_rows_trend,0.0029032251910300136,0.004699984036617805,Wi-Fi,314,"driver errors: driver-error records, trend per day",A3r
+ev__ev_other_text_mean,0.0028927124926473253,0.004801330613290928,Disk space / storage,315,event reports of other kinds (D3 events): average over the 43 days,A3r
+nw_dhcp__dh_ethernet_last,0.002890228928379864,0.002890228928379864,Freezing / hanging,316,"DHCP: wired DHCP interfaces, latest value",A3r
+core__event_netlat_last,0.0028870015901481436,0.0028870015901481436,Disk space / storage,317,network-latency events: latest value,A3r
+nw_crash__cr_processes_trend,0.0028698088058611484,0.004369254579427869,Crash / blue screen / restart,318,"application crashes: crashing applications, trend per day",A3r
+nw_appperf__app_cpu_rows_trend,0.0028671147048336108,0.005251075437513687,Boot / power,319,"application performance: applications measured for CPU, trend per day",A3r
+core__crash_count_delta,0.0028596992051759316,0.003910473356655501,Freezing / hanging,320,crash count: change from first to last value,A3r
+nw_drverr__de_code_other_trend,0.002856229548144367,0.004389641527766764,Driver reinstall,321,"driver errors: driver error code other, trend per day",A3r
+nw_hygiene__hyg_bad_block_pct_trend,0.0028561420226772037,0.004923673079264313,Boot / power,322,"disk-health checks: bad-block share of the disk, trend per day",A3r
+nw_netadapter__man_missing_trend,0.0028551013899767727,0.003971586902721049,Battery / charger,323,"network adapters: network adapters made by missing, trend per day",A3r
+se__evid_37_mean,0.0028475983211365984,0.0033879614421670375,Disk space / storage,324,Windows system event 37 (system events): average over the 43 days,A3r
+core__mem_util_cusum,0.002846743454917779,0.004729010112274426,Freezing / hanging,325,memory use: cumulative shift from the window mean,A3r
+core__mem_util_mean,0.002843211912719712,0.0035231534594499583,Disk space / storage,326,memory use: average over the 43 days,A3r
+nw_gpu__avg_utilization_mean_trend,0.0028408240471542857,0.0050823999970027265,Freezing / hanging,327,"graphics (GPU): average GPU use, trend per day",A3r
+nw_perfevent__pe_syscrash_ndays,0.002838512842195374,0.002838512842195374,Wi-Fi,328,"performance events: system-crash events, number of days with a reading",A3r
+core__perf_score_min,0.002837757942296224,0.0056050971409779575,Wi-Fi,329,performance score: lowest value,A3r
+se__evid_20003_mean,0.0028357929051500957,0.006730771168888874,Battery / charger,330,Windows system event 20003 (system events): average over the 43 days,A3r
+nw_drverr__de_code_other_mean,0.0028343789405617385,0.005104264736999973,Wi-Fi,331,"driver errors: driver error code other, average over the 43 days",A3r
+core__cpu_kernel_first,0.0028239097651604796,0.0043940031835475795,Battery / charger,332,CPU use by the system (kernel): first value in the window,A3r
+core__cpu_kernel_delta,0.0028180921577906633,0.003957702070561516,Freezing / hanging,333,CPU use by the system (kernel): change from first to last value,A3r
+core__cpu_util_first,0.0027958577860425515,0.003858540970663922,Wi-Fi,334,CPU use: first value in the window,A3r
+core__uptime_slope,0.002781118933164501,0.0037019712500960373,Freezing / hanging,335,time since the last restart: trend per day,A3r
+nw_appperf__app_cpu_max_mean,0.0027785667490028984,0.004359903630646229,Crash / blue screen / restart,336,"application performance: highest application CPU use, average over the 43 days",A3r
+nw_drverr__de_code_10_last,0.002776517913661917,0.004264969932647925,Crash / blue screen / restart,337,"driver errors: driver error code 10, latest value",A3r
+se__evid_510_max,0.0027709722371020468,0.0027709722371020468,Wi-Fi,338,Windows system event 510 (system events): highest value,A3r
+nw_hygiene__hyg_noncompliant_mean,0.0027705775152537383,0.0027705775152537383,Slow / unresponsive,339,"disk-health checks: non-compliant hygiene checks, average over the 43 days",A3r
+nw_drverr__de_drivers_trend,0.0027649945117013343,0.004202426071353192,Wi-Fi,340,"driver errors: drivers listed, trend per day",A3r
+se__all_warning_last,0.0027628932757870154,0.007723922551297628,Battery / charger,341,warning system log entries (system events): latest value,A3r
+nw_perfevent__pe_mem_ndays,0.002757233752148511,0.002757233752148511,Freezing / hanging,342,"performance events: memory events, number of days with a reading",A3r
+nw_perfevent__pe_netoutage_ndays,0.002751456131453389,0.004189663973248952,Wi-Fi,343,"performance events: network-outage events, number of days with a reading",A3r
+core__cpu_util_cusum,0.0027475891210864745,0.003453495718418806,Crash / blue screen / restart,344,CPU use: cumulative shift from the window mean,A3r
+nw_appperf__app_mem_rows_last,0.002737873940334623,0.005240222592090467,Slow / unresponsive,345,"application performance: applications measured for memory, latest value",A3r
+nw_perfevent__pe_netlat_trend,0.0027349097175862237,0.0034796384074389786,Crash / blue screen / restart,346,"performance events: network-latency events, trend per day",A3r
+nw_battery__bat_cycles_trend,0.002733504260626435,0.005336461027411273,Disk space / storage,347,"battery: battery charge cycles, trend per day",A3r
+se__evid_20_max,0.0027295577038406772,0.003027646890110634,Wi-Fi,348,Windows system event 20 (system events): highest value,A3r
+nw_gpu__max_utilization_max_trend,0.0027287956987105963,0.0041927779568126195,Driver reinstall,349,"graphics (GPU): highest peak GPU use, trend per day",A3r
+se__logs_max,0.002724154468700677,0.002724154468700677,Wi-Fi,350,log types present (system events): highest value,A3r
+nw_dhcp__dh_interfaces_ndays,0.0027201305512894627,0.0027201305512894627,Freezing / hanging,351,"DHCP: DHCP interfaces, number of days with a reading",A3r
+nw_topproc__metric_max_max,0.0027022671955176315,0.0032349893247789214,Wi-Fi,352,"top processes: highest top-process load, highest value",A3r
+nw_perfevent__pe_rows_last,0.002690891898725938,0.0033041302214455097,Freezing / hanging,353,"performance events: performance-event records, latest value",A3r
+nw_hygiene__hyg_disk_errors_trend,0.0026876713385914812,0.003795861639779401,Boot / power,354,"disk-health checks: disk errors in the hygiene check, trend per day",A3r
+core__event_netlat_slope,0.0026865566469957505,0.0033670184787675137,Wi-Fi,355,network-latency events: trend per day,A3r
+nw_drverr__de_code_22_mean,0.0026833729443895378,0.004716234486874633,Crash / blue screen / restart,356,"driver errors: driver error code 22, average over the 43 days",A3r
+nw_crash__cr_total_mean,0.002677214895781556,0.002677214895781556,Wi-Fi,357,"application crashes: application crashes, average over the 43 days",A3r
+core__event_total_slope,0.002666672614606569,0.0035232951773854293,Crash / blue screen / restart,358,all performance events: trend per day,A3r
+core__event_appcrash_min,0.0026620099102745813,0.0026620099102745813,Freezing / hanging,359,application-crash events: lowest value,A3r
+ev__ev_rows_mean,0.002655735550024116,0.004600875231663975,Wi-Fi,360,event records (D3 events): average over the 43 days,A3r
+core__disk_pct_last,0.002652887318053548,0.0037999418884185152,Wi-Fi,361,disk space used: latest value,A3r
+nw_topproc__n_processes_trend,0.0026486662756497205,0.0026486662756497205,Disk space / storage,362,"top processes: processes listed, trend per day",A3r
+core__event_mem_slope,0.002647067736743097,0.003962737283259649,Battery / charger,363,memory events: trend per day,A3r
+pf_model__OptiPlex 3060,0.002645672604544798,0.002645672604544798,Driver reinstall,364,hardware model is OptiPlex 3060,A3r
+core__cpu_kernel_min,0.0026442799035907264,0.004498125751436388,Freezing / hanging,365,CPU use by the system (kernel): lowest value,A3r
+nw_gpu__min_utilization_mean_trend,0.0026431757205727722,0.004222561393145553,Disk space / storage,366,"graphics (GPU): average minimum GPU use, trend per day",A3r
+nw_crash__cr_total_trend,0.002641310642184737,0.0031473962971415716,Crash / blue screen / restart,367,"application crashes: application crashes, trend per day",A3r
+nw_appperf__app_mem_mean_last,0.0026269435593115754,0.0035469122219634968,Disk space / storage,368,"application performance: average application memory use, latest value",A3r
+nw_netadapter__man_microsoft_last,0.0026266449814281484,0.0033390679811521264,Freezing / hanging,369,"network adapters: network adapters made by microsoft, latest value",A3r
+nw_gpu__max_utilization_mean_mean,0.0026217631782082637,0.00560035643597203,Freezing / hanging,370,"graphics (GPU): average peak GPU use, average over the 43 days",A3r
+pf_model__Precision 5820 Tower,0.0026187730792402754,0.003340532455914791,Disk space / storage,371,hardware model is Precision 5820 Tower,A3r
+pf_model__Dell Pro Micro Plus QBM1250,0.002612257281763811,0.002612257281763811,Freezing / hanging,372,hardware model is Dell Pro Micro Plus QBM1250,A3r
+nw_crash__cr_max_trend,0.0026107467775564963,0.004342835193995047,Driver reinstall,373,"application crashes: most crashes of one application, trend per day",A3r
+core__event_appcrash_slope,0.002595975596514584,0.0032842632217295886,Driver reinstall,374,application-crash events: trend per day,A3r
+nw_drverr__de_code_10_trend,0.0025854252596656147,0.003953975008701086,Wi-Fi,375,"driver errors: driver error code 10, trend per day",A3r
+pf_mfr__Dell Inc.,0.002565675364912766,0.006241107231448879,Slow / unresponsive,376,manufacturer is Dell Inc.,A3r
+nw_perfevent__pe_wifisignal_trend,0.002555111746681298,0.003712820901308399,Freezing / hanging,377,"performance events: weak Wi-Fi-signal events, trend per day",A3r
+core__disk_pct_cusum,0.0025537741647016442,0.0057078801666420416,Freezing / hanging,378,disk space used: cumulative shift from the window mean,A3r
+nw_appperf__app_cpu_max_ndays,0.0025526254485283666,0.0053823220537324995,Disk space / storage,379,"application performance: highest application CPU use, number of days with a reading",A3r
+core__cpu_kernel_std,0.0025507060269778664,0.004572526350376825,Boot / power,380,CPU use by the system (kernel): day-to-day spread,A3r
+nw_drverr__de_code_14_trend,0.002549830752126481,0.003066137666325134,Disk space / storage,381,"driver errors: driver error code 14, trend per day",A3r
+se__all_information_last,0.0025381495377421073,0.004827467283027098,Boot / power,382,information system log entries (system events): latest value,A3r
+pf_role__Kiosk,0.0025281389391389776,0.0038222726544521737,Boot / power,383,device role is Kiosk,A3r
+nw_hygiene__hyg_smart_errors_mean,0.002518505554845646,0.002782951136124717,Wi-Fi,384,"disk-health checks: SMART disk errors, average over the 43 days",A3r
+nw_perfevent__pe_wifisignal_mean,0.002517720185811384,0.0028004758536380623,Crash / blue screen / restart,385,"performance events: weak Wi-Fi-signal events, average over the 43 days",A3r
+nw_perfevent__pe_mem_max,0.002508292680997906,0.002508292680997906,Disk space / storage,386,"performance events: memory events, highest value",A3r
+core__event_netlat_min,0.00250351141145967,0.004481531997027041,Driver reinstall,387,network-latency events: lowest value,A3r
+core__event_netlat_delta,0.0024857423980122555,0.003293831340753307,Disk space / storage,388,network-latency events: change from first to last value,A3r
+se__logs_mean,0.002482775339551323,0.003336976802952776,Wi-Fi,389,log types present (system events): average over the 43 days,A3r
+nw_battery__bat_health_pct_trend,0.0024788573519230524,0.0032763344201652803,Wi-Fi,390,"battery: battery health (% of design capacity), trend per day",A3r
+nw_gpu__min_utilization_mean_max,0.0024432885868303287,0.00382725591474626,Boot / power,391,"graphics (GPU): average minimum GPU use, highest value",A3r
+nw_perfevent__pe_appcrash_trend,0.002433599142135712,0.0034451681780055384,Wi-Fi,392,"performance events: application-crash events, trend per day",A3r
+se__evid_500_mean,0.00242763662148006,0.0029287187959031475,Disk space / storage,393,Windows system event 500 (system events): average over the 43 days,A3r
+core__event_mem_std,0.002426931939928945,0.002466832816693671,Driver reinstall,394,memory events: day-to-day spread,A3r
+se__system_error_max,0.002422393531570469,0.003671859479381951,Disk space / storage,395,System-log errors (system events): highest value,A3r
+nw_appperf__app_crashes_max_last,0.0024208532321082733,0.0024208532321082733,Driver reinstall,396,"application performance: most crashes of one application, latest value",A3r
+nw_appperf__app_crashes_sum_trend,0.002416186265066418,0.0027628093448605635,Crash / blue screen / restart,397,"application performance: application crashes in all, trend per day",A3r
+nw_hygiene__hyg_smart_errors_ndays,0.002415499476529091,0.0036175388755975263,Freezing / hanging,398,"disk-health checks: SMART disk errors, number of days with a reading",A3r
+nw_netadapter__man_intel_trend,0.0024110130093084564,0.002923132178132468,Crash / blue screen / restart,399,"network adapters: network adapters made by intel, trend per day",A3r
+nw_gpu__gpus_trend,0.0024033012014444567,0.0028661150552172898,Wi-Fi,400,"graphics (GPU): number of GPUs, trend per day",A3r
+pf_model__Dell Pro 14 Plus PB14250,0.0023949531057109777,0.0033641944434883984,Disk space / storage,401,hardware model is Dell Pro 14 Plus PB14250,A3r
+nw_crash__cr_rows_mean,0.0023922205840957436,0.004038414382645347,Disk space / storage,402,"application crashes: crash records, average over the 43 days",A3r
+se__evid_20003_max,0.0023921230567327525,0.0036836857605598962,Crash / blue screen / restart,403,Windows system event 20003 (system events): highest value,A3r
+pf_model__Latitude 7450,0.0023850239336272792,0.003937903312319953,Disk space / storage,404,hardware model is Latitude 7450,A3r
+nw_drverr__de_drivers_mean,0.0023728751334846834,0.0037253399356676933,Boot / power,405,"driver errors: drivers listed, average over the 43 days",A3r
+nw_hygiene__hyg_smart_errors_trend,0.0023670327480725386,0.0023670327480725386,Wi-Fi,406,"disk-health checks: SMART disk errors, trend per day",A3r
+ev__ev_wifi_signal_max,0.002365130705750258,0.0034321042959466353,Crash / blue screen / restart,407,Wi-Fi-signal events (D3 events): highest value,A3r
+se__all_critical_last,0.0023649668170342038,0.0027550570773944055,Boot / power,408,critical system log entries (system events): latest value,A3r
+core__mem_util_max,0.002358402215922958,0.003640975208635174,Slow / unresponsive,409,memory use: highest value,A3r
+nw_drverr__de_code_28_trend,0.0023529502049806183,0.0035038259820963104,Battery / charger,410,"driver errors: driver error code 28, trend per day",A3r
+core__perf_score_first,0.002345260458796705,0.004954993916871048,Crash / blue screen / restart,411,performance score: first value in the window,A3r
+se__evid_17_last,0.002339075340977785,0.003945800507750599,Disk space / storage,412,Windows system event 17 (system events): latest value,A3r
+nw_gpu__avg_utilization_max_trend,0.0023352492180128315,0.00410712165050211,Freezing / hanging,413,"graphics (GPU): highest average GPU use, trend per day",A3r
+nw_perfevent__pe_mem_mean,0.002334530802396062,0.0037480354155952304,Freezing / hanging,414,"performance events: memory events, average over the 43 days",A3r
+se__evid_507_mean,0.002308026409901136,0.002476731435500941,Freezing / hanging,415,Windows system event 507 (system events): average over the 43 days,A3r
+nw_perfevent__pe_netoutage_last,0.00229977804358393,0.00229977804358393,Freezing / hanging,416,"performance events: network-outage events, latest value",A3r
+core__cpu_kernel_cusum,0.0022991231702520834,0.0036193554711468,Disk space / storage,417,CPU use by the system (kernel): cumulative shift from the window mean,A3r
+nw_perfevent__pe_netoutage_trend,0.0022973683329620773,0.00292611886745295,Battery / charger,418,"performance events: network-outage events, trend per day",A3r
+core__cpu_util_delta,0.002287212832822385,0.0039762594457913355,Freezing / hanging,419,CPU use: change from first to last value,A3r
+core__uptime_delta,0.002286887168265515,0.003974853009523067,Freezing / hanging,420,time since the last restart: change from first to last value,A3r
+se__evid_510_mean,0.0022805453355186065,0.0030895174353890104,Wi-Fi,421,Windows system event 510 (system events): average over the 43 days,A3r
+core__event_appcrash_cusum,0.0022770472447188675,0.003585989669951743,Crash / blue screen / restart,422,application-crash events: cumulative shift from the window mean,A3r
+ev__ev_system_crash_last,0.0022721833416379966,0.0023808225174060675,Driver reinstall,423,system-crash events (D3 events): latest value,A3r
+nw_crash__cr_rows_trend,0.0022679256109114808,0.003268708206014828,Disk space / storage,424,"application crashes: crash records, trend per day",A3r
+core__event_mem_delta,0.002267110341510087,0.0032122716716835842,Freezing / hanging,425,memory events: change from first to last value,A3r
+se__evid_502_mean,0.002264188929987344,0.002264188929987344,Freezing / hanging,426,Windows system event 502 (system events): average over the 43 days,A3r
+core__event_netoutage_delta,0.0022637568029060125,0.0033354826146340367,Wi-Fi,427,network-outage events: change from first to last value,A3r
+core__cpu_util_max,0.002257054852108252,0.0033168714978618215,Disk space / storage,428,CPU use: highest value,A3r
+core__disk_free_mean,0.002247140678186476,0.004522066112209869,Freezing / hanging,429,free disk space: average over the 43 days,A3r
+se__sys_rows_last,0.002243465493800387,0.0033114946630272983,Wi-Fi,430,System-log records (system events): latest value,A3r
+core__disk_pct_first,0.0022371375881586764,0.004228563378623255,Driver reinstall,431,disk space used: first value in the window,A3r
+nw_perfevent__pe_disklat_ndays,0.002234592751809901,0.002234592751809901,Wi-Fi,432,"performance events: disk-latency events, number of days with a reading",A3r
+nw_hygiene__hyg_bad_block_pct_mean,0.002211615331390936,0.0030303290702279892,Freezing / hanging,433,"disk-health checks: bad-block share of the disk, average over the 43 days",A3r
+nw_netadapter__man_marvell_mean,0.0021913439427550595,0.0021913439427550595,Disk space / storage,434,"network adapters: network adapters made by marvell, average over the 43 days",A3r
+nw_hygiene__hyg_noncompliant_trend,0.0021909414748769378,0.00270611352029435,Driver reinstall,435,"disk-health checks: non-compliant hygiene checks, trend per day",A3r
+se__all_other_level_last,0.002183346604610353,0.0029500338613034477,Battery / charger,436,other-level system log entries (system events): latest value,A3r
+nw_crash__cr_total_last,0.0021554835578241334,0.0026101700728116137,Freezing / hanging,437,"application crashes: application crashes, latest value",A3r
+pf_chassis__Mini Tower,0.002153311938179708,0.002153311938179708,Slow / unresponsive,438,PC type (chassis) is Mini Tower,A3r
+nw_dhcp__dh_wifi_trend,0.0021507136803543187,0.0035179168817408833,Boot / power,439,"DHCP: wireless DHCP interfaces, trend per day",A3r
+core__crash_count_last,0.0021400578310297254,0.0037437671204535576,Disk space / storage,440,crash count: latest value,A3r
+core__perf_score_delta,0.0021320414648885485,0.0028764366820221003,Boot / power,441,performance score: change from first to last value,A3r
+nw_crash__cr_max_max,0.0021267166831833912,0.00409681564930831,Crash / blue screen / restart,442,"application crashes: most crashes of one application, highest value",A3r
+nw_drverr__de_code_24_trend,0.0021238076308944423,0.002715111718480731,Boot / power,443,"driver errors: driver error code 24, trend per day",A3r
+nw_hygiene__hyg_bad_block_pct_ndays,0.002120360078912163,0.002819574953741972,Boot / power,444,"disk-health checks: bad-block share of the disk, number of days with a reading",A3r
+core__mem_util_delta,0.002109908562474625,0.002778601408479282,Crash / blue screen / restart,445,memory use: change from first to last value,A3r
+nw_topproc__metric_top7_trend,0.0021053881253938435,0.004822962235999275,Driver reinstall,446,"top processes: metric top7, trend per day",A3r
+core__disk_pct_delta,0.0021026316288087457,0.0026070111875327695,Driver reinstall,447,disk space used: change from first to last value,A3r
+core__event_mem_cusum,0.002089700194349325,0.00356977916222474,Disk space / storage,448,memory events: cumulative shift from the window mean,A3r
+nw_battery__bat_cycles_mean,0.002080468045138563,0.0034450195296584665,Boot / power,449,"battery: battery charge cycles, average over the 43 days",A3r
+nw_dhcp__dh_ethernet_trend,0.002077344603596874,0.002722990680005643,Crash / blue screen / restart,450,"DHCP: wired DHCP interfaces, trend per day",A3r
+nw_gpu__gpu_names_mean,0.002075511725885147,0.005566556202787058,Crash / blue screen / restart,451,"graphics (GPU): number of GPU types, average over the 43 days",A3r
+se__evid_500_max,0.0020726432444292055,0.002520768393284832,Driver reinstall,452,Windows system event 500 (system events): highest value,A3r
+core__event_mem_max,0.0020540078228181782,0.0020540078228181782,Driver reinstall,453,memory events: highest value,A3r
+nw_drverr__de_code_14_last,0.002048930487954484,0.002048930487954484,Slow / unresponsive,454,"driver errors: driver error code 14, latest value",A3r
+nw_drverr__de_code_other_max,0.0020247818367277776,0.0031902422331793316,Wi-Fi,455,"driver errors: driver error code other, highest value",A3r
+core__event_netlat_first,0.0019773731045000936,0.003220232680307073,Battery / charger,456,network-latency events: first value in the window,A3r
+nw_appperf__app_crashes_sum_mean,0.0019701402118916696,0.0019701402118916696,Battery / charger,457,"application performance: application crashes in all, average over the 43 days",A3r
+nw_drverr__de_code_28_mean,0.0019427214996726905,0.0021237003658253315,Battery / charger,458,"driver errors: driver error code 28, average over the 43 days",A3r
+ev__ev_cpu_last,0.0019176091958794483,0.002086870605803965,Driver reinstall,459,CPU events (D3 events): latest value,A3r
+nw_gpu__sample_count_max_max,0.001895006912649734,0.004105613698154238,Wi-Fi,460,"graphics (GPU): most GPU samples, highest value",A3r
+pf_role__Not Provided,0.0018813680211021127,0.0018813680211021127,Driver reinstall,461,device role is Not Provided,A3r
+se__evid_10110_mean,0.0018631944245413212,0.0018631944245413212,Freezing / hanging,462,Windows system event 10110 (system events): average over the 43 days,A3r
+se__evid_500_last,0.001843505315182883,0.0018632559332500053,Boot / power,463,Windows system event 500 (system events): latest value,A3r
+nw_drverr__de_code_43_trend,0.0018285121711137963,0.0028452781007943045,Freezing / hanging,464,"driver errors: driver error code 43, trend per day",A3r
+pf_model__ThinkPad T14s Gen 6,0.0018266130884895255,0.002586152782691946,Boot / power,465,hardware model is ThinkPad T14s Gen 6,A3r
+se__evid_37_max,0.0018155610709100522,0.002240983824576489,Disk space / storage,466,Windows system event 37 (system events): highest value,A3r
+ev__ev_boot_time_max,0.0018108984338476265,0.0021174422946130763,Crash / blue screen / restart,467,slow-boot events (D3 events): highest value,A3r
+nw_netadapter__man_realtek_last,0.0018031936847528848,0.0018031936847528848,Battery / charger,468,"network adapters: network adapters made by realtek, latest value",A3r
+se__all_other_level_max,0.0017882505051518042,0.002970665647470956,Slow / unresponsive,469,other-level system log entries (system events): highest value,A3r
+core__cpu_kernel_max,0.0017773044656038336,0.0029703408091319113,Boot / power,470,CPU use by the system (kernel): highest value,A3r
+pf_mfr__LENOVO,0.0017746184898264404,0.0035372754053542717,Wi-Fi,471,manufacturer is LENOVO,A3r
+se__evid_20_last,0.0017656405280197349,0.002984319404841053,Boot / power,472,Windows system event 20 (system events): latest value,A3r
+nw_netadapter__man_asix_trend,0.0017598828541797113,0.0017598828541797113,Wi-Fi,473,"network adapters: network adapters made by asix, trend per day",A3r
+se__evid_507_max,0.0017538389308926234,0.0017538389308926234,Driver reinstall,474,Windows system event 507 (system events): highest value,A3r
+nw_gpu__gpu_names_trend,0.0017167940100783078,0.0017167940100783078,Wi-Fi,475,"graphics (GPU): number of GPU types, trend per day",A3r
+nw_netadapter__man_asix_mean,0.001707525111288506,0.0021717163019374483,Boot / power,476,"network adapters: network adapters made by asix, average over the 43 days",A3r
+nw_dhcp__dh_wifi_last,0.0017061921349868512,0.0033401732561370444,Freezing / hanging,477,"DHCP: wireless DHCP interfaces, latest value",A3r
+se__evid_41_mean,0.0016692935913974955,0.0017906819697467687,Driver reinstall,478,Windows system event 41 (system events): average over the 43 days,A3r
+nw_appperf__app_cpu_max_last,0.0016641946251108948,0.0021715440036742598,Crash / blue screen / restart,479,"application performance: highest application CPU use, latest value",A3r
+nw_topproc__metric_top4_trend,0.0016000515398758208,0.0020475349352998356,Wi-Fi,480,"top processes: metric top4, trend per day",A3r
+nw_drverr__de_code_43_mean,0.0015831241851610386,0.002481538069530055,Crash / blue screen / restart,481,"driver errors: driver error code 43, average over the 43 days",A3r
+core__event_appcrash_delta,0.001560808880521475,0.0032576344056829613,Crash / blue screen / restart,482,application-crash events: change from first to last value,A3r
+nw_perfevent__pe_cpu_last,0.0015269077955971046,0.0015269077955971046,Disk space / storage,483,"performance events: CPU events, latest value",A3r
+ev__ev_system_crash_mean,0.001491952134963596,0.0020154519363337763,Battery / charger,484,system-crash events (D3 events): average over the 43 days,A3r
+ev__ev_wifi_signal_last,0.0014868763046268767,0.0024242122452878224,Disk space / storage,485,Wi-Fi-signal events (D3 events): latest value,A3r
+se__evid_10111_mean,0.0014399307692624902,0.0021742484217838966,Boot / power,486,Windows system event 10111 (system events): average over the 43 days,A3r
+ev__ev_app_crash_last,0.00136685423687831,0.0019621316063188707,Slow / unresponsive,487,application-crash events (D3 events): latest value,A3r
+pf_model__OptiPlex Micro 7020,0.001364277260259598,0.0022519800230118825,Slow / unresponsive,488,hardware model is OptiPlex Micro 7020,A3r
+se__evid_4101_mean,0.0013601150431906224,0.0013601150431906224,Driver reinstall,489,Windows system event 4101 (system events): average over the 43 days,A3r
+nw_appperf__app_crashes_max_trend,0.0013489558070780806,0.0025483599446495565,Crash / blue screen / restart,490,"application performance: most crashes of one application, trend per day",A3r
+core__event_netoutage_min,0.0013463033176855706,0.0013463033176855706,Boot / power,491,network-outage events: lowest value,A3r
+nw_drverr__de_code_24_mean,0.0013392706201351954,0.0017758377269760923,Driver reinstall,492,"driver errors: driver error code 24, average over the 43 days",A3r
+nw_topproc__metric_top7_last,0.0013311969400075022,0.0013311969400075022,Freezing / hanging,493,"top processes: metric top7, latest value",A3r
+nw_crash__cr_processes_last,0.0013196951717554576,0.0013196951717554576,Slow / unresponsive,494,"application crashes: crashing applications, latest value",A3r
+pf_model__Latitude 7430,0.0012968678102936893,0.0025699914447141407,Slow / unresponsive,495,hardware model is Latitude 7430,A3r
+ev__ev_disk_latency_mean,0.0012934590424871733,0.0012934590424871733,Slow / unresponsive,496,disk-latency events (D3 events): average over the 43 days,A3r
+pf_model__HP EliteDesk 800 G6 Desktop Mini PC,0.0012746811591359392,0.0012746811591359392,Disk space / storage,497,hardware model is HP EliteDesk 800 G6 Desktop Mini PC,A3r
+pf_model__Latitude 7440,0.0011105057351047524,0.0030486321818139687,Wi-Fi,498,hardware model is Latitude 7440,A3r
+nw_appperf__app_crashes_rows_last,0.001059744923245745,0.0014748157243070611,Disk space / storage,499,"application performance: applications that crashed, latest value",A3r
+nw_appperf__app_crashes_mean_last,0.0010198970237860257,0.0010198970237860257,Slow / unresponsive,500,"application performance: average crashes per application, latest value",A3r
+ev__ev_disk_capacity_last,0.0010180204104614787,0.0016341377335176582,Freezing / hanging,501,disk-capacity events (D3 events): latest value,A3r
+nw_netadapter__man_fortinet_trend,0.0009132425974870135,0.0009132425974870135,Battery / charger,502,"network adapters: network adapters made by fortinet, trend per day",A3r
+nw_perfevent__pe_boottime_trend,0.0008061693216104022,0.0008602461920297445,Wi-Fi,503,"performance events: slow-boot events, trend per day",A3r
+nw_netadapter__man_broadcom_mean,0.000779614539290982,0.000779614539290982,Driver reinstall,504,"network adapters: network adapters made by broadcom, average over the 43 days",A3r
+nw_topproc__n_rows_mean,0.0006895738307399601,0.001378386190761793,Battery / charger,505,"top processes: top-process records, average over the 43 days",A3r
+nw_drverr__de_drivers_last,0.000646958943056138,0.000646958943056138,Wi-Fi,506,"driver errors: drivers listed, latest value",A3r
+nw_topproc__metric_top1_mean,0.0005774856625633053,0.0005774856625633053,Driver reinstall,507,"top processes: metric top1, average over the 43 days",A3r
+nw_perfevent__pe_boottime_mean,0.0005393018907186189,0.0005393018907186189,Driver reinstall,508,"performance events: slow-boot events, average over the 43 days",A3r
+ev__ev_disk_capacity_max,0.0004652795300749652,0.0004652795300749652,Disk space / storage,509,disk-capacity events (D3 events): highest value,A3r
+se__evid_505_mean,0.00046424817560375875,0.00046424817560375875,Disk space / storage,510,Windows system event 505 (system events): average over the 43 days,A3r
+nw_drverr__de_code_10_max,0.0003610920093802864,0.0003610920093802864,Disk space / storage,511,"driver errors: driver error code 10, highest value",A3r
+pf_model__ThinkPad P1 Gen 8,0.00027997390443182613,0.0005449012378777987,Battery / charger,512,hardware model is ThinkPad P1 Gen 8,A3r
+nw_topproc__metric_top4_last,0.0002519401723437613,0.0002519401723437613,Disk space / storage,513,"top processes: metric top4, latest value",A3r
+nw_topproc__n_rows_max,5.2908502393180235e-05,5.2908502393180235e-05,Freezing / hanging,514,"top processes: top-process records, highest value",A3r
+core__event_appcrash_first,5.248766459502996e-05,5.248766459502996e-05,Disk space / storage,515,application-crash events: first value in the window,A3r
+core__event_appcrash_last,3.724324687558074e-05,3.724324687558074e-05,Disk space / storage,516,application-crash events: latest value,A3r
+nw_hygiene__hyg_disk_errors_max,3.2500213150134374e-05,3.2500213150134374e-05,Crash / blue screen / restart,517,"disk-health checks: disk errors in the hygiene check, highest value",A3r
+nw_gpu__gpu_rows_ndays,2.8120008685689715e-05,2.8120008685689715e-05,Freezing / hanging,518,"graphics (GPU): GPU records, number of days with a reading",A3r
+nw_crash__cr_rows_ndays,2.4625273880261896e-05,2.4625273880261896e-05,Freezing / hanging,519,"application crashes: crash records, number of days with a reading",A3r

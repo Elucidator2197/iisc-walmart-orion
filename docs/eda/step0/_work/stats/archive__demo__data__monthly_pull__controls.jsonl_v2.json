@@ -1,0 +1,87 @@
+{
+ "id": "archive__demo__data__monthly_pull__controls.jsonl_v2",
+ "rows": 8287,
+ "ncols": 15,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "serial_number",
+  "device_uptime_days"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-20 06:00:00",
+   "last": "2026-09-17 06:00:00",
+   "weeks_total": 9,
+   "weeks_with_rows": 9,
+   "missing_weeks": [],
+   "rows_parsed": 8287,
+   "rows_nonnull": 8287,
+   "unparsed": 0,
+   "min_rows_week": 562,
+   "median_rows_week": 965,
+   "max_rows_week": 977,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + load_date (day) (all 8,287 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 8287,
+   "distinct": 150,
+   "surplus": 8137,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 8287,
+   "distinct": 8287,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number",
+   "rows_tested": 8287,
+   "distinct": 150,
+   "surplus": 8137,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "serial_number + load_date (day)",
+   "rows_tested": 8287,
+   "distinct": 8287,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`country`: constant column (one distinct value, 0.0% null)",
+  "`ram_gb`: constant column (one distinct value, 0.0% null)",
+  "`reboot_required`: constant column (one distinct value, 0.0% null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "disk_used_percent",
+  "disk_free_space_gb",
+  "device_uptime_days",
+  "serial_number"
+ ],
+ "seconds": 1.2
+}

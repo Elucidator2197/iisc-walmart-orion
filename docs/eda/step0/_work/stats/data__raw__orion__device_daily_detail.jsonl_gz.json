@@ -1,0 +1,365 @@
+{
+ "id": "data__raw__orion__device_daily_detail.jsonl_gz",
+ "rows": 35486450,
+ "profiled_rows": 1771609,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 58,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "serial_number",
+  "device_last_online_ts",
+  "device_last_reboot_ts"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "operating_system_build_number",
+  "network_gateway"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 35486450,
+   "rows_nonnull": 35486450,
+   "unparsed": null,
+   "min_rows_week": 1151,
+   "median_rows_week": 2871021,
+   "max_rows_week": 2916903,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 12:51:27.171543",
+   "last": "2026-09-13 13:27:44.707722",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 586743,
+   "rows_nonnull": 586743,
+   "unparsed": null,
+   "min_rows_week": 74383,
+   "median_rows_week": 85396,
+   "max_rows_week": 89127,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 12:21:26",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 586743,
+   "rows_nonnull": 586743,
+   "unparsed": null,
+   "min_rows_week": 74383,
+   "median_rows_week": 85396,
+   "max_rows_week": 89127,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: serial_number + dataproc_processed_ts (day) -> 28,772 rows, 28,648 distinct, 124 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 1771609,
+   "distinct": 19725,
+   "surplus": 1751884,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 1771609,
+   "distinct": 1464230,
+   "surplus": 307379,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 28772,
+   "distinct": 28571,
+   "surplus": 201,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number",
+   "rows_tested": 1646399,
+   "distinct": 19713,
+   "surplus": 1626686,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "serial_number + load_date (day)",
+   "rows_tested": 1646399,
+   "distinct": 1471900,
+   "surplus": 174499,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number + dataproc_processed_ts (day)",
+   "rows_tested": 28772,
+   "distinct": 28648,
+   "surplus": 124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "operating_system_build_number",
+   "rows_tested": 1646399,
+   "distinct": 232,
+   "surplus": 1646167,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "operating_system_build_number + load_date (day)",
+   "rows_tested": 1646399,
+   "distinct": 12783,
+   "surplus": 1633616,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "operating_system_build_number + dataproc_processed_ts (day)",
+   "rows_tested": 28772,
+   "distinct": 1994,
+   "surplus": 26778,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_gateway",
+   "rows_tested": 28772,
+   "distinct": 1556,
+   "surplus": 27216,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "network_gateway + load_date (day)",
+   "rows_tested": 28772,
+   "distinct": 25024,
+   "surplus": 3748,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_gateway + dataproc_processed_ts (day)",
+   "rows_tested": 28772,
+   "distinct": 25024,
+   "surplus": 3748,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number + dataproc_processed_ts (day) + cpu_system_type",
+   "rows_tested": 28772,
+   "distinct": 28648,
+   "surplus": 124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number + dataproc_processed_ts (day) + cpu_physical_processors",
+   "rows_tested": 28772,
+   "distinct": 28648,
+   "surplus": 124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "serial_number + dataproc_processed_ts (day) + win11_processor_compatible",
+   "rows_tested": 28772,
+   "distinct": 28648,
+   "surplus": 124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 143057,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "serial_number + dataproc_processed_ts (day)",
+  "groups_with_dups": 124,
+  "surplus_rows": 124,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 2,
+  "groups_identical_copies": 122
+ },
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 29467669,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 395423
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 2520425,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 33344
+  },
+  {
+   "pull": "option_a",
+   "rows": 1140982,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 17193
+  },
+  {
+   "pull": "fresh_controls",
+   "rows": 701029,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 10229
+  },
+  {
+   "pull": "option_a_topup",
+   "rows": 466002,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 7723
+  },
+  {
+   "pull": "sep_controls",
+   "rows": 456059,
+   "files": 1,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 10194
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 430336,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 32329
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 144687,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 3565
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 130684,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 3060
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 28577,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 496364,
+  "rows_with_file_week": 35486450
+ },
+ "copies": [],
+ "odd": [
+  "`os_version`: 0.1% blank strings (not null)",
+  "`operating_system_build_number`: 0.0% blank strings (not null)",
+  "`os_release_id`: 0.0% blank strings (not null)",
+  "`bios_version`: 0.0% blank strings (not null)",
+  "`device_uptime_days`: 0.0% blank strings (not null)",
+  "`disk_used_percent`: 0.0% blank strings (not null)",
+  "`disk_free_space_gb`: 0.0% blank strings (not null)",
+  "`disk_total_space_gb`: 0.0% blank strings (not null)",
+  "`ram_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu`: 0.0% blank strings (not null)",
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)",
+  "`is_virtual`: 0.0% blank strings (not null)",
+  "`country`: 76.3% blank strings (not null)",
+  "`serial_number`: 0.0% blank strings (not null)",
+  "`reboot_required`: 0.0% blank strings (not null)",
+  "`domain`: 0.0% blank strings (not null)",
+  "`last_logged_in_user`: 0.0% blank strings (not null)",
+  "`device_ipv4_address`: 0.0% blank strings (not null)",
+  "`network_dns_server`: 0.0% blank strings (not null)",
+  "`network_gateway`: 0.0% blank strings (not null)",
+  "`device_last_online_ts`: 0.0% blank strings (not null)",
+  "`device_last_reboot_ts`: 0.0% blank strings (not null)",
+  "`ad_primary_user`: 0.0% blank strings (not null)",
+  "`custom_tags`: 0.0% blank strings (not null)",
+  "`win11_tpm_compatible`: 1.3% blank strings (not null)",
+  "`primary_disk_total_space_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`win11_secure_boot_compatible`: 1.3% blank strings (not null)",
+  "`os_available_ram_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`primary_disk_free_space_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`win11_processor_compatible`: 1.3% blank strings (not null)",
+  "`bios_release_date`: 0.0% blank strings (not null)",
+  "`win11_memory_compatible`: 1.3% blank strings (not null)",
+  "`last_managed_reboot_triggered_ts`: 1.3% blank strings (not null)",
+  "`cpu_total_cores`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_total_cores`: 0.0% blank strings (not null)",
+  "`ram_slots_unused`: stored as text but 100.0% of sampled values are numbers",
+  "`ram_slots_unused`: 0.2% blank strings (not null)",
+  "`cpu_speed`: 0.0% blank strings (not null)",
+  "`cpu_logical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_logical_processors`: 0.0% blank strings (not null)",
+  "`ram_max_capacity_gb`: 0.0% blank strings (not null)",
+  "`action_lock_status`: 0.0% blank strings (not null)",
+  "`cpu_physical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_physical_processors`: 0.0% blank strings (not null)",
+  "496,364 of 35,486,450 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "operating_system_build_number",
+  "bios_version",
+  "device_uptime_days",
+  "cpu",
+  "serial_number",
+  "domain",
+  "last_logged_in_user",
+  "computer_id",
+  "device_ipv4_address",
+  "network_dns_server",
+  "network_gateway",
+  "device_last_online_ts",
+  "device_last_reboot_ts",
+  "os_install_date",
+  "ad_primary_user",
+  "provisioning_method",
+  "device_first_seen_ts",
+  "fqdn",
+  "bios_release_date",
+  "last_managed_reboot_triggered_ts",
+  "cpu_speed"
+ ],
+ "seconds": 44.6
+}

@@ -1,0 +1,270 @@
+time,name,kind,dry_run_bytes,billed_bytes,status,rows
+2026-11-01T14:40:21,q0_tables,dry,10485760,,dry run,
+2026-11-01T14:40:23,q0_tables,run,10485760,10485760,done,28
+2026-11-01T14:40:24,q0_columns,dry,10485760,,dry run,
+2026-11-01T14:40:26,q0_columns,run,10485760,10485760,done,380
+2026-11-01T14:40:26,q0_table_options,dry,10485760,,dry run,
+2026-11-01T14:40:31,q0_table_options,run,10485760,10485760,done,0
+2026-11-01T14:40:35,q0_column_descriptions,dry,10485760,,dry run,
+2026-11-01T14:40:38,q0_column_descriptions,run,10485760,10485760,done,0
+2026-11-01T14:42:02,q1a_os_names,dry,2201988856,,dry run,
+2026-11-01T14:42:09,q1a_os_names,run,2201988856,2202009600,done,29
+2026-11-01T14:42:10,q1b_mac_signals,dry,3128481025,,dry run,
+2026-11-01T14:42:14,q1b_mac_signals,run,3128481025,3128950784,done,7
+2026-11-01T14:42:14,q1c_mac_attributes,dry,5027075913,,dry run,
+2026-11-01T14:42:17,q1c_mac_attributes,run,5027075913,5027921920,done,131
+2026-11-01T14:43:46,plan:application_crash_daily_log:A_full,dry,3517397432,,dry run,
+2026-11-01T14:43:47,plan:application_crash_daily_log:A_EL,dry,2992588759,,dry run,
+2026-11-01T14:43:48,plan:application_crash_daily_log:B_fill,dry,2659695299,,dry run,
+2026-11-01T14:43:49,plan:application_performance_daily_summary:A_full,dry,43491230686,,dry run,
+2026-11-01T14:43:50,plan:application_performance_daily_summary:A_EL,dry,26907334908,,dry run,
+2026-11-01T14:43:51,plan:application_performance_daily_summary:B_fill,dry,20527921773,,dry run,
+2026-11-01T14:43:52,plan:battery_daily_detail:A_full,dry,3373205639,,dry run,
+2026-11-01T14:43:53,plan:battery_daily_detail:A_EL,dry,2909215097,,dry run,
+2026-11-01T14:43:54,plan:battery_daily_detail:B_fill,dry,2706700922,,dry run,
+2026-11-01T14:43:55,plan:device_daily_detail:A_full,dry,2201988856,,dry run,
+2026-11-01T14:43:55,plan:device_daily_detail:A_EL,dry,2201988856,,dry run,
+2026-11-01T14:43:57,plan:device_daily_detail:B_fill,dry,53730174023,,dry run,
+2026-11-01T14:43:58,plan:device_disk_latency_daily_detail:A_full,dry,3147767088,,dry run,
+2026-11-01T14:43:59,plan:device_disk_latency_daily_detail:A_EL,dry,3076286677,,dry run,
+2026-11-01T14:44:00,plan:device_disk_latency_daily_detail:B_fill,dry,3068966561,,dry run,
+2026-11-01T14:44:01,plan:device_driver_errors_daily_detail:A_full,dry,3516071683,,dry run,
+2026-11-01T14:44:02,plan:device_driver_errors_daily_detail:A_EL,dry,2999808709,,dry run,
+2026-11-01T14:44:02,plan:device_driver_errors_daily_detail:B_fill,dry,2798546661,,dry run,
+2026-11-01T14:44:03,plan:device_drivers_daily_detail:A_full,dry,49625865939,,dry run,
+2026-11-01T14:44:04,plan:device_drivers_daily_detail:A_EL,dry,30837668417,,dry run,
+2026-11-01T14:44:04,plan:device_drivers_daily_detail:B_fill,dry,49006484648,,dry run,
+2026-11-01T14:44:05,plan:device_performance_category_daily_detail:A_full,dry,18999452457,,dry run,
+2026-11-01T14:44:06,plan:device_performance_category_daily_detail:A_EL,dry,12824700450,,dry run,
+2026-11-01T14:44:07,plan:device_performance_category_daily_detail:B_fill,dry,10767960976,,dry run,
+2026-11-01T14:44:08,plan:device_performance_daily_summary:A_full,dry,3373257457,,dry run,
+2026-11-01T14:44:10,plan:device_performance_daily_summary:A_EL,dry,2909226966,,dry run,
+2026-11-01T14:44:10,plan:device_performance_daily_summary:B_fill,dry,3053763103,,dry run,
+2026-11-01T14:44:11,plan:device_performance_event_daily_summary:A_full,dry,4374429488,,dry run,
+2026-11-01T14:44:12,plan:device_performance_event_daily_summary:A_EL,dry,3516436378,,dry run,
+2026-11-01T14:44:13,plan:device_performance_event_daily_summary:B_fill,dry,2809434326,,dry run,
+2026-11-01T14:44:14,plan:dhcp_interface_daily_detail:A_full,dry,3354445088,,dry run,
+2026-11-01T14:44:14,plan:dhcp_interface_daily_detail:A_EL,dry,2897848156,,dry run,
+2026-11-01T14:44:15,plan:dhcp_interface_daily_detail:B_fill,dry,2661570358,,dry run,
+2026-11-01T14:44:15,plan:event_details_daily_log:A_full,dry,85515654374,,dry run,
+2026-11-01T14:44:17,plan:event_details_daily_log:A_EL,dry,46609530890,,dry run,
+2026-11-01T14:44:18,plan:event_details_daily_log:B_fill,dry,49679394035,,dry run,
+2026-11-01T14:44:18,plan:gpu_utilization_daily_detail:A_full,dry,3314712164,,dry run,
+2026-11-01T14:44:19,plan:gpu_utilization_daily_detail:A_EL,dry,2873290163,,dry run,
+2026-11-01T14:44:20,plan:gpu_utilization_daily_detail:B_fill,dry,2776673330,,dry run,
+2026-11-01T14:44:20,plan:hygiene_checks_daily_summary:A_full,dry,5369081165,,dry run,
+2026-11-01T14:44:21,plan:hygiene_checks_daily_summary:A_EL,dry,4114873625,,dry run,
+2026-11-01T14:44:22,plan:hygiene_checks_daily_summary:B_fill,dry,4007026434,,dry run,
+2026-11-01T14:44:23,plan:installed_application_daily_detail:A_full,dry,255562338793,,dry run,
+2026-11-01T14:44:24,plan:installed_application_daily_detail:A_EL,dry,154344060832,,dry run,
+2026-11-01T14:44:24,plan:installed_application_daily_detail:B_fill,dry,110525060659,,dry run,
+2026-11-01T14:44:25,plan:intune_mdm_certificate_status_daily_detail:A_full,dry,2357984524,,dry run,
+2026-11-01T14:44:26,plan:intune_mdm_certificate_status_daily_detail:A_EL,dry,2357984524,,dry run,
+2026-11-01T14:44:26,plan:intune_mdm_certificate_status_daily_detail:B_fill,dry,3538571388,,dry run,
+2026-11-01T14:44:27,plan:network_adapter_daily_detail:A_full,dry,6696681465,,dry run,
+2026-11-01T14:44:28,plan:network_adapter_daily_detail:A_EL,dry,4915550206,,dry run,
+2026-11-01T14:44:28,plan:network_adapter_daily_detail:B_fill,dry,4908543324,,dry run,
+2026-11-01T14:44:29,plan:remediation_action_log:A_full,dry,2204004734,,dry run,
+2026-11-01T14:44:30,plan:remediation_action_log:A_EL,dry,2204004734,,dry run,
+2026-11-01T14:44:31,plan:remediation_action_log:B_fill,dry,,,dry run failed: BadRequest,
+2026-11-01T14:44:31,plan:slowness_predictions_daily:A_full,dry,2201988856,,dry run,
+2026-11-01T14:44:32,plan:slowness_predictions_daily:A_EL,dry,2201988856,,dry run,
+2026-11-01T14:44:33,plan:slowness_predictions_daily:B_fill,dry,2201988856,,dry run,
+2026-11-01T14:44:34,plan:slowness_tanium_targets_daily:A_full,dry,2201988856,,dry run,
+2026-11-01T14:44:34,plan:slowness_tanium_targets_daily:A_EL,dry,2201988856,,dry run,
+2026-11-01T14:44:35,plan:slowness_tanium_targets_daily:B_fill,dry,2201988856,,dry run,
+2026-11-01T14:44:36,plan:stability_predictions_daily:A_full,dry,2201988856,,dry run,
+2026-11-01T14:44:37,plan:stability_predictions_daily:A_EL,dry,2201988856,,dry run,
+2026-11-01T14:44:38,plan:stability_predictions_daily:B_fill,dry,2201988856,,dry run,
+2026-11-01T14:44:39,plan:stability_tanium_targets_daily:A_full,dry,2201988856,,dry run,
+2026-11-01T14:44:39,plan:stability_tanium_targets_daily:A_EL,dry,2201988856,,dry run,
+2026-11-01T14:44:40,plan:stability_tanium_targets_daily:B_fill,dry,2201988856,,dry run,
+2026-11-01T14:44:41,plan:storage_predictions_daily:A_full,dry,2241789216,,dry run,
+2026-11-01T14:44:42,plan:storage_predictions_daily:A_EL,dry,2239820146,,dry run,
+2026-11-01T14:44:42,plan:storage_predictions_daily:B_fill,dry,2266388304,,dry run,
+2026-11-01T14:44:43,plan:system_events_daily_log:A_full,dry,223241442786,,dry run,
+2026-11-01T14:44:44,plan:system_events_daily_log:A_EL,dry,144696642549,,dry run,
+2026-11-01T14:44:44,plan:system_events_daily_log:B_fill,dry,160291902575,,dry run,
+2026-11-01T14:44:45,plan:tanium_targets_daily:A_full,dry,2203965867,,dry run,
+2026-11-01T14:44:46,plan:tanium_targets_daily:A_EL,dry,2203879274,,dry run,
+2026-11-01T14:44:46,plan:tanium_targets_daily:B_fill,dry,2202983752,,dry run,
+2026-11-01T14:44:47,plan:top_process_metric_daily_detail:A_full,dry,7874892988,,dry run,
+2026-11-01T14:44:48,plan:top_process_metric_daily_detail:A_EL,dry,5627997853,,dry run,
+2026-11-01T14:44:48,plan:top_process_metric_daily_detail:B_fill,dry,4313563906,,dry run,
+2026-11-01T14:44:49,plan:user_profile_daily_detail:A_full,dry,3748255141,,dry run,
+2026-11-01T14:44:50,plan:user_profile_daily_detail:A_EL,dry,3748255141,,dry run,
+2026-11-01T14:44:50,plan:user_profile_daily_detail:B_fill,dry,6975958857,,dry run,
+2026-11-01T14:44:51,plan:wireless_network_daily_detail:A_full,dry,3257863707,,dry run,
+2026-11-01T14:44:52,plan:wireless_network_daily_detail:A_EL,dry,2839710851,,dry run,
+2026-11-01T14:44:52,plan:wireless_network_daily_detail:B_fill,dry,2557672559,,dry run,
+2026-11-01T14:45:01,plan:remediation_action_log:A_full,dry,2204004734,,dry run,
+2026-11-01T14:45:02,plan:remediation_action_log:A_EL,dry,2204004734,,dry run,
+2026-11-01T14:45:03,plan:remediation_action_log:B_fill,dry,,,dry run failed: BadRequest,
+2026-11-01T14:46:15,plan:application_crash_daily_log:B_fill2,dry,2659695299,,dry run,
+2026-11-01T14:46:16,plan:application_performance_daily_summary:B_fill2,dry,20527921773,,dry run,
+2026-11-01T14:46:16,plan:battery_daily_detail:B_fill2,dry,2706700922,,dry run,
+2026-11-01T14:46:17,plan:device_daily_detail:B_fill2,dry,53730174023,,dry run,
+2026-11-01T14:46:18,plan:device_disk_latency_daily_detail:B_fill2,dry,3068966561,,dry run,
+2026-11-01T14:46:18,plan:device_driver_errors_daily_detail:B_fill2,dry,2798546661,,dry run,
+2026-11-01T14:46:19,plan:device_drivers_daily_detail:B_fill2,dry,22574030710,,dry run,
+2026-11-01T14:46:20,plan:device_performance_category_daily_detail:B_fill2,dry,10767960976,,dry run,
+2026-11-01T14:46:21,plan:device_performance_daily_summary:B_fill2,dry,3053763103,,dry run,
+2026-11-01T14:46:22,plan:device_performance_event_daily_summary:B_fill2,dry,2809434326,,dry run,
+2026-11-01T14:46:22,plan:dhcp_interface_daily_detail:B_fill2,dry,2661570358,,dry run,
+2026-11-01T14:46:24,plan:event_details_daily_log:B_fill2,dry,23084580826,,dry run,
+2026-11-01T14:46:25,plan:gpu_utilization_daily_detail:B_fill2,dry,2776673330,,dry run,
+2026-11-01T14:46:26,plan:hygiene_checks_daily_summary:B_fill2,dry,4007026434,,dry run,
+2026-11-01T14:46:27,plan:installed_application_daily_detail:B_fill2,dry,48600135716,,dry run,
+2026-11-01T14:46:28,plan:intune_mdm_certificate_status_daily_detail:B_fill2,dry,3538571388,,dry run,
+2026-11-01T14:46:28,plan:network_adapter_daily_detail:B_fill2,dry,4908543324,,dry run,
+2026-11-01T14:46:29,plan:remediation_action_log:B_fill2,dry,2610228822,,dry run,
+2026-11-01T14:46:30,plan:slowness_predictions_daily:B_fill2,dry,2201988856,,dry run,
+2026-11-01T14:46:31,plan:slowness_tanium_targets_daily:B_fill2,dry,2201988856,,dry run,
+2026-11-01T14:46:32,plan:stability_predictions_daily:B_fill2,dry,2201988856,,dry run,
+2026-11-01T14:46:32,plan:stability_tanium_targets_daily:B_fill2,dry,2201988856,,dry run,
+2026-11-01T14:46:33,plan:storage_predictions_daily:B_fill2,dry,2266388304,,dry run,
+2026-11-01T14:46:34,plan:system_events_daily_log:B_fill2,dry,70832372399,,dry run,
+2026-11-01T14:46:35,plan:tanium_targets_daily:B_fill2,dry,2202983752,,dry run,
+2026-11-01T14:46:36,plan:top_process_metric_daily_detail:B_fill2,dry,4313563906,,dry run,
+2026-11-01T14:46:37,plan:user_profile_daily_detail:B_fill2,dry,6975958857,,dry run,
+2026-11-01T14:46:37,plan:wireless_network_daily_detail:B_fill2,dry,2557672559,,dry run,
+2026-11-01T14:47:29,c0_count__intune_mdm_certificate_status_daily_detail,dry,65650464,,dry run,
+2026-11-01T14:47:31,c0_count__intune_mdm_certificate_status_daily_detail,run,65650464,66060288,done,1
+2026-11-01T14:47:31,c0_count__slowness_predictions_daily,dry,0,,dry run,
+2026-11-01T14:47:35,c0_count__slowness_predictions_daily,run,0,0,done,1
+2026-11-01T14:47:36,c0_count__slowness_tanium_targets_daily,dry,0,,dry run,
+2026-11-01T14:47:38,c0_count__slowness_tanium_targets_daily,run,0,0,done,1
+2026-11-01T14:47:39,c0_count__stability_predictions_daily,dry,0,,dry run,
+2026-11-01T14:47:41,c0_count__stability_predictions_daily,run,0,0,done,1
+2026-11-01T14:47:42,c0_count__stability_tanium_targets_daily,dry,0,,dry run,
+2026-11-01T14:47:44,c0_count__stability_tanium_targets_daily,run,0,0,done,1
+2026-11-01T14:47:46,c0_count__user_profile_daily_detail,dry,650217600,,dry run,
+2026-11-01T14:47:49,c0_count__user_profile_daily_detail,run,650217600,651165696,done,1
+2026-11-01T14:47:50,a_cov__application_crash_daily_log,dry,2992588759,,dry run,
+2026-11-01T14:48:04,a_cov__application_crash_daily_log,run,2992588759,2992635904,done,440
+2026-11-01T14:48:05,a_cov__application_performance_daily_summary,dry,26907334908,,dry run,
+2026-11-01T14:48:17,a_cov__application_performance_daily_summary,run,26907334908,26907508736,done,458
+2026-11-01T14:48:17,a_cov__battery_daily_detail,dry,2909215097,,dry run,
+2026-11-01T14:48:29,a_cov__battery_daily_detail,run,2909215097,2909798400,done,449
+2026-11-01T14:48:30,plan:q2_sysevents_logs,dry,26288893588,,dry run,
+2026-11-01T14:48:30,a_cov__device_daily_detail,dry,2201988856,,dry run,
+2026-11-01T14:48:37,q2_sysevents_logs,dry,26288893588,,dry run,
+2026-11-01T14:48:37,a_cov__device_daily_detail,run,2201988856,2202009600,done,400
+2026-11-01T14:48:37,a_cov__device_disk_latency_daily_detail,dry,3076286677,,dry run,
+2026-11-01T14:48:44,q2_sysevents_logs,run,26288893588,26289897472,done,36
+2026-11-01T14:48:44,a_cov__device_disk_latency_daily_detail,run,3076286677,3076521984,done,121
+2026-11-01T14:48:45,a_cov__device_driver_errors_daily_detail,dry,2999808709,,dry run,
+2026-11-01T14:48:55,a_cov__device_driver_errors_daily_detail,run,2999808709,2999975936,done,266
+2026-11-01T14:48:55,a_cov__device_drivers_daily_detail,dry,30837668417,,dry run,
+2026-11-01T14:49:09,a_cov__device_drivers_daily_detail,run,30837668417,30838620160,done,271
+2026-11-01T14:49:10,a_cov__device_performance_category_daily_detail,dry,12824700450,,dry run,
+2026-11-01T14:49:18,a_cov__device_performance_category_daily_detail,run,12824700450,12825133056,done,260
+2026-11-01T14:49:20,a_cov__device_performance_daily_summary,dry,2909226966,,dry run,
+2026-11-01T14:49:32,a_cov__device_performance_daily_summary,run,2909226966,2909798400,done,443
+2026-11-01T14:49:33,a_cov__device_performance_event_daily_summary,dry,3516436378,,dry run,
+2026-11-01T14:49:45,a_cov__device_performance_event_daily_summary,run,3516436378,3516923904,done,430
+2026-11-01T14:49:46,a_cov__dhcp_interface_daily_detail,dry,2897848156,,dry run,
+2026-11-01T14:49:57,a_cov__dhcp_interface_daily_detail,run,2897848156,2898264064,done,269
+2026-11-01T14:49:58,a_cov__event_details_daily_log,dry,46609530890,,dry run,
+2026-11-01T14:50:10,a_cov__event_details_daily_log,run,46609530890,46610251776,done,457
+2026-11-01T14:50:10,a_cov__gpu_utilization_daily_detail,dry,2873290163,,dry run,
+2026-11-01T14:50:20,a_cov__gpu_utilization_daily_detail,run,2873290163,2874146816,done,282
+2026-11-01T14:50:21,a_cov__hygiene_checks_daily_summary,dry,4114873625,,dry run,
+2026-11-01T14:50:38,a_cov__hygiene_checks_daily_summary,run,4114873625,4115660800,done,254
+2026-11-01T14:50:39,a_cov__installed_application_daily_detail,dry,154344060832,,dry run,
+2026-11-01T14:51:17,a_cov__installed_application_daily_detail,run,154344060832,154344095744,done,544
+2026-11-01T14:51:18,a_cov__network_adapter_daily_detail,dry,4915550206,,dry run,
+2026-11-01T14:51:28,a_cov__network_adapter_daily_detail,run,4915550206,4915724288,done,446
+2026-11-01T14:51:29,a_cov__storage_predictions_daily,dry,2239820146,,dry run,
+2026-11-01T14:51:35,a_cov__storage_predictions_daily,run,2239820146,2240806912,done,161
+2026-11-01T14:51:36,a_cov__system_events_daily_log,dry,144696642549,,dry run,
+2026-11-01T14:51:58,a_cov__system_events_daily_log,run,144696642549,144697196544,done,283
+2026-11-01T14:51:58,a_cov__tanium_targets_daily,dry,2203879274,,dry run,
+2026-11-01T14:52:07,a_cov__tanium_targets_daily,run,2203879274,2204106752,done,132
+2026-11-01T14:52:08,a_cov__top_process_metric_daily_detail,dry,5627997853,,dry run,
+2026-11-01T14:52:19,a_cov__top_process_metric_daily_detail,run,5627997853,5628755968,done,451
+2026-11-01T14:52:20,a_cov__wireless_network_daily_detail,dry,2839710851,,dry run,
+2026-11-01T14:52:30,a_cov__wireless_network_daily_detail,run,2839710851,2840592384,done,271
+2026-11-01T14:52:31,a_cov__remediation_action_log,dry,2204004734,,dry run,
+2026-11-01T14:52:35,a_cov__remediation_action_log,run,2204004734,2204106752,done,12
+2026-11-01T14:52:36,b_fill__application_crash_daily_log,dry,2659695299,,dry run,
+2026-11-01T14:52:44,b_fill__application_crash_daily_log,run,2659695299,2660237312,done,70
+2026-11-01T14:52:45,b_fill__application_performance_daily_summary,dry,20527921773,,dry run,
+2026-11-01T14:53:08,b_fill__application_performance_daily_summary,run,20527921773,20527972352,done,70
+2026-11-01T14:53:09,b_fill__battery_daily_detail,dry,2706700922,,dry run,
+2026-11-01T14:53:16,b_fill__battery_daily_detail,run,2706700922,2707423232,done,70
+2026-11-01T14:53:17,b_fill__device_daily_detail,dry,53730174023,,dry run,
+2026-11-01T14:53:28,b_fill__device_daily_detail,run,53730174023,7465861120,done,56
+2026-11-01T14:53:29,b_fill__device_disk_latency_daily_detail,dry,3068966561,,dry run,
+2026-11-01T14:53:44,b_fill__device_disk_latency_daily_detail,run,3068966561,3069181952,done,35
+2026-11-01T14:53:45,b_fill__device_driver_errors_daily_detail,dry,2798546661,,dry run,
+2026-11-01T14:53:52,b_fill__device_driver_errors_daily_detail,run,2798546661,2798649344,done,56
+2026-11-01T14:53:52,b_fill__device_drivers_daily_detail,dry,22574030710,,dry run,
+2026-11-01T14:54:09,b_fill__device_drivers_daily_detail,run,22574030710,22574792704,done,24
+2026-11-01T14:54:10,b_fill__device_performance_category_daily_detail,dry,10767960976,,dry run,
+2026-11-01T14:54:26,b_fill__device_performance_category_daily_detail,run,10767960976,10768875520,done,39
+2026-11-01T14:54:27,b_fill__device_performance_daily_summary,dry,3053763103,,dry run,
+2026-11-01T14:54:36,b_fill__device_performance_daily_summary,run,3053763103,3054501888,done,63
+2026-11-01T14:54:38,b_fill__device_performance_event_daily_summary,dry,2809434326,,dry run,
+2026-11-01T14:54:45,b_fill__device_performance_event_daily_summary,run,2809434326,2810183680,done,68
+2026-11-01T14:54:46,b_fill__dhcp_interface_daily_detail,dry,2661570358,,dry run,
+2026-11-01T14:54:54,b_fill__dhcp_interface_daily_detail,run,2661570358,2662334464,done,56
+2026-11-01T14:54:54,b_fill__event_details_daily_log,dry,23084580826,,dry run,
+2026-11-01T14:55:15,b_fill__event_details_daily_log,run,23084580826,23085449216,done,30
+2026-11-01T14:55:15,b_fill__gpu_utilization_daily_detail,dry,2776673330,,dry run,
+2026-11-01T14:55:28,b_fill__gpu_utilization_daily_detail,run,2776673330,2777677824,done,56
+2026-11-01T14:55:28,b_fill__hygiene_checks_daily_summary,dry,4007026434,,dry run,
+2026-11-01T14:55:36,b_fill__hygiene_checks_daily_summary,run,4007026434,4007657472,done,56
+2026-11-01T14:55:37,b_fill__installed_application_daily_detail,dry,48600135716,,dry run,
+2026-11-01T14:56:31,b_fill__installed_application_daily_detail,run,48600135716,48600449024,done,30
+2026-11-01T14:56:33,b_fill__network_adapter_daily_detail,dry,4908543324,,dry run,
+2026-11-01T14:56:49,b_fill__network_adapter_daily_detail,run,4908543324,4909432832,done,70
+2026-11-01T14:56:50,b_fill__storage_predictions_daily,dry,2266388304,,dry run,
+2026-11-01T14:56:56,b_fill__storage_predictions_daily,run,2266388304,2267021312,done,21
+2026-11-01T14:56:57,b_fill__system_events_daily_log,dry,70832372399,,dry run,
+2026-11-01T14:57:29,b_fill__system_events_daily_log,run,70832372399,70833405952,done,24
+2026-11-01T14:57:30,b_fill__tanium_targets_daily,dry,2202983752,,dry run,
+2026-11-01T14:57:33,b_fill__tanium_targets_daily,run,2202983752,2203058176,done,14
+2026-11-01T14:57:36,b_fill__top_process_metric_daily_detail,dry,4313563906,,dry run,
+2026-11-01T14:57:49,b_fill__top_process_metric_daily_detail,run,4313563906,4313841664,done,70
+2026-11-01T14:57:50,b_fill__wireless_network_daily_detail,dry,2557672559,,dry run,
+2026-11-01T14:57:57,b_fill__wireless_network_daily_detail,run,2557672559,2558525440,done,56
+2026-11-01T14:57:59,b_fill__remediation_action_log,dry,2610228822,,dry run,
+2026-11-01T14:58:03,b_fill__remediation_action_log,run,2610228822,2610954240,done,12
+2026-11-01T15:05:45,q3_apps_unmatched,dry,4901882772,,dry run,
+2026-11-01T15:05:50,q3_apps_unmatched,run,4901882772,4902092800,done,5
+2026-11-01T15:10:14,plan:device_driver_errors_daily_detail:mid,dry,2700628914,,dry run,
+2026-11-01T15:10:15,plan:dhcp_interface_daily_detail:mid,dry,2642362610,,dry run,
+2026-11-01T15:10:16,plan:gpu_utilization_daily_detail:mid,dry,2627846697,,dry run,
+2026-11-01T15:10:17,plan:hygiene_checks_daily_summary:mid,dry,3411761788,,dry run,
+2026-11-01T15:10:19,plan:wireless_network_daily_detail:mid,dry,2605330126,,dry run,
+2026-11-01T15:10:20,plan:device_drivers_daily_detail:mid,dry,20319748854,,dry run,
+2026-11-01T15:10:21,plan:system_events_daily_log:mid,dry,78869635980,,dry run,
+2026-11-01T15:10:28,a_mid__device_driver_errors_daily_detail,dry,2700628914,,dry run,
+2026-11-01T15:10:37,a_mid__device_driver_errors_daily_detail,run,2700628914,2701131776,done,84
+2026-11-01T15:10:38,a_mid__dhcp_interface_daily_detail,dry,2642362610,,dry run,
+2026-11-01T15:10:47,a_mid__dhcp_interface_daily_detail,run,2642362610,2642411520,done,85
+2026-11-01T15:10:47,a_mid__gpu_utilization_daily_detail,dry,2627846697,,dry run,
+2026-11-01T15:10:55,a_mid__gpu_utilization_daily_detail,run,2627846697,2628780032,done,89
+2026-11-01T15:10:56,a_mid__hygiene_checks_daily_summary,dry,3411761788,,dry run,
+2026-11-01T15:11:04,a_mid__hygiene_checks_daily_summary,run,3411761788,3412066304,done,82
+2026-11-01T15:11:05,a_mid__wireless_network_daily_detail,dry,2605330126,,dry run,
+2026-11-01T15:11:13,a_mid__wireless_network_daily_detail,run,2605330126,2605711360,done,87
+2026-11-01T15:11:14,a_mid__device_drivers_daily_detail,dry,20319748854,,dry run,
+2026-11-01T15:11:19,a_mid__device_drivers_daily_detail,run,20319748854,20320354304,done,83
+2026-11-01T15:11:20,a_mid__system_events_daily_log,dry,78869635980,,dry run,
+2026-11-01T15:11:29,a_mid__system_events_daily_log,run,78869635980,78869692416,done,89
+2026-11-01T15:13:43,a_tail__device_driver_errors_daily_detail,dry,2219611772,,dry run,
+2026-11-01T15:13:47,a_tail__device_driver_errors_daily_detail,run,2219611772,2219835392,done,14
+2026-11-01T15:13:50,a_tail__dhcp_interface_daily_detail,dry,2218212034,,dry run,
+2026-11-01T15:13:53,a_tail__dhcp_interface_daily_detail,run,2218212034,2218786816,done,14
+2026-11-01T15:13:54,a_tail__gpu_utilization_daily_detail,dry,2217553016,,dry run,
+2026-11-01T15:13:58,a_tail__gpu_utilization_daily_detail,run,2217553016,2217738240,done,14
+2026-11-01T15:14:00,a_tail__hygiene_checks_daily_summary,dry,2246423464,,dry run,
+2026-11-01T15:14:03,a_tail__hygiene_checks_daily_summary,run,2246423464,2247098368,done,14
+2026-11-01T15:14:04,a_tail__wireless_network_daily_detail,dry,2216800442,,dry run,
+2026-11-01T15:14:08,a_tail__wireless_network_daily_detail,run,2216800442,2217738240,done,14
+2026-11-01T15:14:09,a_tail__device_drivers_daily_detail,dry,2872426380,,dry run,
+2026-11-01T15:14:14,a_tail__device_drivers_daily_detail,run,2872426380,2873098240,done,15
+2026-11-01T15:14:15,a_tail__system_events_daily_log,dry,4079141969,,dry run,
+2026-11-01T15:14:20,a_tail__system_events_daily_log,run,4079141969,4080009216,done,15

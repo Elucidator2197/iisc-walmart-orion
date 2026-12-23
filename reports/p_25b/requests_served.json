@@ -1,0 +1,21 @@
+{
+ "opened_from": "served",
+ "files_requested_inside": [
+  "assets/app.js",
+  "assets/style.css",
+  "data/common.js",
+  "data/fleet.js",
+  "data/results.js",
+  "data/week_11.js",
+  "data/week_12.js",
+  "data/week_13.js",
+  "data/week_14.js",
+  "data/week_15.js",
+  "data/week_16.js",
+  "data/week_17.js",
+  "data/week_18.js",
+  "index.html"
+ ],
+ "requests_outside_the_folder": [],
+ "network_events_urls_not_in_folder": []
+}

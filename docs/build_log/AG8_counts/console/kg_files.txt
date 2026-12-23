@@ -1,0 +1,71 @@
+{
+ "2026-W37": {
+  "nodes": {
+   "pc": 4177,
+   "ticket": 4669,
+   "issue_type": 5,
+   "symptom": 28,
+   "fix": 11,
+   "app": 6087,
+   "driver": 2246,
+   "operating_system": 7,
+   "hardware_model": 83
+  },
+  "relations": {
+   "HAD": 4669,
+   "SHOWED": 29984,
+   "IS_TYPE": 4669,
+   "PRECEDED_BY": 29984,
+   "INDICATES": 21,
+   "RESOLVED_BY": 1799,
+   "HAS_APP": 135915,
+   "HAS_DRIVER": 39588,
+   "RUNS": 895,
+   "IS_MODEL": 895
+  },
+  "blast": {
+   "train_pcs": 4360,
+   "train_cases": 841,
+   "valid_pcs": 7173,
+   "valid_cases": 157,
+   "factors_total": 13640,
+   "factors_tested": 2684,
+   "significant_after_bh": 921,
+   "hold_within_model": 259,
+   "flagged_replicated": 840,
+   "flagged_within_model": 240,
+   "train_units": 12279,
+   "train_units_with_data": 4360,
+   "valid_units": 7544,
+   "valid_units_with_data": 7173
+  }
+ }
+}
+----
+factor_set,flagged_factors,valid_pcs,valid_cases,pairs,roc_auc,fold
+model_only,12,7173,157,1101512,0.6588698080456681,2026-W37
+plus_os,13,7173,157,1101512,0.668399890332561,2026-W37
+plus_drivers,318,7173,157,1101512,0.6847982591201911,2026-W37
+plus_apps,823,7173,157,1101512,0.7392484149060564,2026-W37
+all,840,7173,157,1101512,0.7396437805489182,2026-W37
+all_within_same_model,240,7173,157,27456,0.6304997086247086,2026-W37
+
+----
+factor,type,pcs,cases,rate_with,rate_without,lift,odds_ratio,fisher_p,bh_q,significant,mh_applicable,mh_p,mh_odds_ratio,holds_within_model,valid_pcs,valid_cases,valid_lift,replicates,flagged,flagged_within_model,fold
+app:3D Builder@20.0.4.0,app,51,14,0.2745098039215686,0.1919238802506382,1.423142384183162,1.5931239582992909,0.1519444591226069,0.2198484788598797,False,True,,,False,95,2,0.961850486087831,False,False,False,2026-W37
+app:64 Bit HP CIO Components Installer@22.2.1,app,362,104,0.287292817679558,0.1843421710855427,1.489413418647887,1.7835978669022752,5.467710340654546e-06,2.79530181986
+dev_vs_full_order.csv
+family_verdicts.csv
+status_counts.csv
+summary_by_candidate.csv
+tier2_queue.csv
+blast_aucs.csv
+blast_aucs_2026-W37.csv
+blast_counts_2026-W37.json
+factor_tests.csv
+factor_tests_2026-W37.csv
+graph_2026-W37.graphml
+graph_2026-W37.json
+graph_counts.json
+kg_cases.parquet
+patterns.parquet

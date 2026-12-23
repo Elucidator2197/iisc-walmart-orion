@@ -1,0 +1,12 @@
+{
+ "graph_build_s": 26.428333044052124,
+ "walk_full_s": 7.426059007644653,
+ "ablate_copy_one_day_s": 0.01848602294921875,
+ "estimate_four_runs_s": 56.40985941886902,
+ "ran_all_variants": true,
+ "estimate_each_ablation_s": 7.518489122390747,
+ "walk_PC -> unusual family_s": 6.596110820770264,
+ "walk_PC -> driver_s": 3.4106099605560303,
+ "walk_ticket -> hardware model_s": 5.298110008239746,
+ "total_s": 56.5029411315918
+}

@@ -1,0 +1,144 @@
+=== src/ew/freeze/command.py
+`python -m ew freeze [--scale full|dev|smoke]` (PLAN 7.7, gate G6).
+
+Order: refuse if already frozen; check gate G6 (refused: exit code 4 and nothing is fitted or written but the check CSV); load the R1 rows of W05 to W39; fit the detectors
+that feed A and A+B (final detector and out-of-fold scores); fit B, A+B (only if adopted) and A; fit each variant's calibrator on its own saved validation predictions;
+only then write models/<variant>/model.joblib and manifest.json, models/freeze_record.json, models/MANIFEST.sha256, and last the freeze marker that unlocks W40 to W43.
+A failure before the writes leaves nothing but results/freeze/freeze_failed_<time>.json. A scale other than full never runs on the real folders (the guard refuses it): it
+exists so that tests can check the whole command on the smoke results of a temporary root. Settings: configs/freeze.yaml.
+=== src/ew/freeze/locked_command.py
+`python -m ew score-locked [--scale full|dev|smoke]` (PLAN 7.7): each frozen model is scored once on the locked test (W40 to W41) and once on the live check (W42 to W43).
+
+Order, for each of the two sets that has no marker yet:
+  1. checks that need no locked data: the freeze marker and models/MANIFEST.sha256 (every model file must match its hash), the freeze record (same scale, gate G6 passed, at
+     least one model fitted), the free disk; any failure is a refusal (exit code 4) and nothing is read or written;
+  2. the rows of the set are built (ew.cases.locked: tickets of W35 to W43, readings up to telemetry_end) and every model's columns are checked against them; a failure here
+     leaves one note (results/locked_test/failed_<set>_<time>.json) and no marker: nothing was scored;
+  3. results/locked_test/scored_<set>.marker is created exclusively: from this moment the set counts as scored, and a second call is refused whatever happens next;
+  4. the rows and their counts are saved (data/cases/locked_<set>.parquet and counts CSV), each model is scored (raw score and calibrated probability), and one row per model
+     with its predictions goes to results/locked_test (a model that fails gets a failed row with its traceback, a model not fitted at the freeze a skipped row);
+  5. results/locked_test/summary_<set>.json and report_<set>.md are written, and the report states that the v6 model was scored on these weeks on 23 Oct 2026.
+Nothing is chosen on these weeks and nothing is fitted. A scale other than full never runs on the real folders (the guard refuses it): it exists so that tests can check the whole
+command on a temporary root with a synthetic store. Settings: configs/freeze.yaml (locked).
+=== src/ew/freeze/winners.py
+What the freeze fits: the setting of each variant, read from the winner files (PLAN 7.7).
+
+B      the winner of the predictor contest (family and parameters; ew.freeze.model_b raises the trees of a forest to the production number).
+A+B    the winner of the A+B contest when it was adopted (family, parameters and the chosen score set); when it was not adopted there is nothing to fit and the reason
+       is kept.
+A      the best fusion of the fusion contest (method and input set; fitted whether or not it beat the best single detector: the variants contest decides what is served).
+The detectors behind A and A+B are the first `n` entries of the `top3` list of each detector contest's winner file (n = 1 for top1, 3 for top3), in the order the
+contests exported their score files; the columns are named the way ew.predictor.a_plus_b names them. Nothing here fits or writes anything.
+=== src/ew/freeze/g6.py
+Gate G6 (PLAN 12): the freeze starts only when every winner is final.
+
+For every contest of run_order (configs/freeze.yaml, g6) the check reads the winner file of the freeze scale and refuses when
+  - the file is missing;
+  - the file says it was chosen at another scale (`scale`), or is marked `not_for_freeze` at the full scale: it was chosen from a dev or smoke row;
+  - no stored row of the scale counts (ew.contest.results.counted_rows: status ok, and the current code, config and frame hash);
+  - the winner file names a setting that has no counted row at the scale;
+  - a per-fold score the file states differs from the one recomputed from the counted rows of that setting by more than the tolerance (the file was written from other
+    rows: another scale or an older run). When the stated scores equal those of the dev or smoke rows the reason says so;
+  - the A+B contest is adopted but has no winner of its finalist rerun.
+A winner file that records a study that could not be measured (status "not measured": the vector index study) needs no counted row. One CSV per attempt, refused or
+not, is written to results/freeze/ (never overwritten). Nothing here fits or changes anything.
+=== src/ew/freeze/manifest.py
+Writing and checking what the freeze leaves behind: model files, their manifests, MANIFEST.sha256 and the freeze marker (PLAN 7.7).
+
+models/<variant>/model.joblib       the fitted model (never overwritten: an existing file stops the freeze)
+models/<variant>/manifest.json      sha256 of the model file and what it was fitted on (ew.serving.predict refuses a file whose hash differs)
+models/freeze_record.json           the record of the freeze (written by ew.freeze.command)
+models/MANIFEST.sha256              one line per file of the scale: "<sha256>  <path inside models/>" (written last, once)
+data/cases/freeze.marker            written only after all of the above exists; its presence unlocks W40 to W43 (ew.cases.folds.assert_readable)
+`verify` recomputes every hash of the manifest. Every write is atomic (temporary file, then rename); an existing file is never replaced.
+=== src/ew/freeze/training_rows.py
+The rows the frozen models are fitted on: all R1 rows of W05 to W39 at the scale of the freeze (PLAN 7.7).
+
+The frame is read the way a fold is (ew.cases.provider.FrameProvider: data gate checked, profile codes left in their side file, the frame path kept for it). Rows whose
+label window reaches the Monday of the first unread week (W40) would be purged, as the Saturday rows are purged from a fold's training; the frame has none (its last
+label window ends on the Sunday of W39), and the count is stored in the freeze record so this stays visible. The locked weeks are never read here.
+=== src/ew/freeze/locked_rows.py
+One stored row of the locked test per model and set (rule 11): the schema of every contest row (ew.contest.store.REQUIRED_COLUMNS) filled for a frozen model scored once
+on the rows of the locked test or of the live check.
+
+The row says which model (variant, family, the winner setting, the sha256 of the model file, the calibration method), which set (fold = its weeks, stage 1 for the locked
+test and 2 for the live check, scale), how many rows and cases the model was fitted on and scored on, every measure with its thresholds and confusion matrices, seconds and
+peak memory, the status with its reason or traceback, the frame, data, code and config hashes, the package versions and the start and finish times. The scores and the
+calibrated probabilities of every row are the predictions file of the row. A model that was not fitted at the freeze (A+B when not adopted) is a skipped row with the reason.
+Locked rows count when their status is ok whatever the code is later (ew.contest.results.counted_rows(..., hashes=False)): they cannot be recomputed.
+=== src/ew/freeze/locked_metrics.py
+The measures of one scored locked set (PLAN 7.4): what a validation fold gets (ew.evaluation.metrics.fold_metrics) on the whole set and on each of its weeks, the
+ROC-AUC and PR-AUC on the PCs the models had seen in training and on those they had not, and the Brier scores of the calibrated probability.
+
+Rows with no score (A declares a row missing when none of its detectors can score it) are left out of every measure and counted in `rows_scored` and `rows_missing`.
+The thresholds block is the one of the contest named in configs/freeze.yaml (locked.thresholds_from), so every number is worked out the way the validation rows were.
+Nothing is fitted or chosen here.
+=== src/ew/freeze/locked_text.py
+The generated text of one scored set: results/locked_test/report_<set>.md (PLAN 7.7, AG8).
+
+Every number in it is read from the stored rows of the set (results/locked_test rows, status ok or not) or from the counts CSV saved beside the rows; none is typed.
+The text states what the weeks are: the v6 model was scored on them once on 23 Oct 2026 (configs/freeze.yaml, locked.statement), so they are not untouched, and nothing in the
+project was chosen on them. A row that is skipped or failed is listed with its reason. The file is written once and never replaced.
+=== src/ew/freeze/calibrate.py
+The calibrator of each frozen variant (PLAN 7.1, 7.7).
+
+The method is the winner of the calibration contest. Each variant's calibrator is fitted on that variant's own saved validation predictions of the forward folds (the
+counted rows of its winner's chosen setting at the calibration seed, one score per PC and day), so a variant is never calibrated on another variant's scores. A score the
+variant did not give (a detector declared the row missing) is left out of the fit. A calibrator that cannot be fitted (one class only) stops the freeze: a model is never
+frozen with a calibrator that was not fitted on its own predictions.
+=== src/ew/freeze/detector_fit.py
+Fit one detector for the freeze: the final detector and the out-of-fold scores of the training rows (PLAN 7.7).
+
+The final detector is fitted on all healthy rows of the training table (W05 to W39) and is what scores new rows. The training rows themselves are scored out of fold,
+the way the contests' score files are (ew.detectors.scores.oof_train_scores: 5 groups by a salted hash of the PC key; group g is scored by a detector fitted on the other
+four), so A's combiner and the extra columns of A+B never see a score a detector gave to a row of its own training data. `score_matrix` puts the out-of-fold scores of
+several detectors beside the training rows (NaN where a detector declared the row missing).
+=== src/ew/freeze/model_a.py
+Fit A for the freeze: the best fusion of the fusion contest on the out-of-fold detector scores of all R1 rows of W05 to W39 (PLAN 5.4, 7.7).
+
+The combiner is the contest's (ew.fusion.contest.registry) with the winner's parameters and the freeze seed; it learns only from out-of-fold scores of the training rows
+(ew.freeze.detector_fit). The frozen model keeps the final detectors (fitted on all healthy training rows), which score new rows, and the combiner.
+=== src/ew/freeze/model_b.py
+Fit B for the freeze: the winner of the predictor contest on all R1 rows of W05 to W39, with the production number of trees (PLAN 4.1, 7.7).
+
+The setting is the winner's, unchanged, except that a forest family (random forest, extra trees) gets `production.trees` trees ("the final served model uses 2,000
+trees if a forest wins"). The table is prepared the way the contest prepares a fold (profile codes attached when the setting asks, the KNN training sample), the model is
+built by ew.predictor.families.build_model with the freeze seed, and every parameter of the fitted model (library defaults included) is returned for the record.
+`fit_pipeline` is shared with the A+B fit (ew.freeze.model_ab), which adds the detector score columns.
+=== src/ew/freeze/model_ab.py
+Fit A+B for the freeze: B's family with the detector scores of the chosen score set as extra columns (PLAN 6, 7.7).
+
+Only when the A+B contest was adopted (its winner file names a family, its parameters and a score set). The extra columns of the training rows are the out-of-fold
+scores of the detectors (ew.freeze.detector_fit), in the order of ew.predictor.a_plus_b.score_columns; a missing score stays NaN and the model's median imputer fills it,
+as in the contest. The frozen model keeps the final detectors, which compute the same columns for new rows. Trees: as in B (ew.freeze.model_b).
+=== src/ew/cases/locked.py
+The rows of the locked test (W40 to W41) and of the live check (W42 to W43): one row per PC and set, built like the v6 rows of W35 to W39 (PLAN 2.6 and 7.7).
+
+Ported from _archive/old_src/orion_ew/features/v5_dataset.py (`assign`: the test and live roles) and ew.cases.frame (v6_assign, v6_sample_healthy, known_flag):
+  * every PC of the v6 population gets one row per set (at smoke scale: the PCs of the 1% slice);
+  * label: a device-health ticket (v5 label, linked to the PC) opened in the days of the set -> 1, the reference day is the day of the PC's first such ticket;
+    else any other linked ticket in those days -> 0 on the day of the first one; else a PC without a ticket -> 0 on a day drawn from the set's days by a salted hash
+    of its key (the `salt_day` of the set in configs/freeze.yaml);
+  * a PC with a physical-damage ticket in the set's days is left out (v5 labels);
+  * healthy rows are sampled like the validation rows (ew.cases.frame.v6_sample_healthy: per week, rate min(1, healthy_per_case x cases / others), weight 1 / rate);
+  * known_problem is the alert list's rule (ew.cases.frame.known_flag): any linked ticket in the recent-ticket days up to the window end;
+  * seen: the PC has at least one row among the R1 rows of W05 to W39 the models were fitted on; the others are unseen;
+  * inputs: the 135 inputs of the window that ends gap days before the reference day (rows with fewer than min_days days of readings are dropped and counted),
+    and the four profile codes as of the window end.
+Tickets of W35 to W43 are read here without the 28 Sep cutoff of ew.cases.frame (this module exists for that); ew.cases.folds.assert_readable refuses until the freeze
+marker exists. No reading after `telemetry_end` is ever loaded. Every count is returned as a table (scope, item, value) and saved as CSV beside the rows.
+Settings: configs/freeze.yaml (locked) and configs/frame.yaml (r1).
+=== src/ew/contest/variants.py
+The variants contest (PLAN 7.6, decision 9): which of B, A+B and A is served. It trains nothing: it reads the saved fold predictions of the winners of the predictor
+contest (B), the A+B contest and the fusion contest (A), scores each fold the way the source contest did, and applies the rule.
+
+  1. B is served unless a rule below says otherwise.
+  2. A+B replaces B if it passes the add-on rule: at least +0.02 mean ROC-AUC over the four forward folds and better on 3 of the 4 folds.
+     If the A+B test failed there is no A+B winner: A+B is reported as not adopted and B stays.
+  3. A replaces the current choice (B, or A+B when it was adopted) only if it passes the switching rule: at least +0.008 and better on 3 of 4 folds.
+  4. PR-AUC, Recall@50 and Precision@50 are reported beside ROC-AUC. If they order the variants differently the file says so; the rule does not change.
+  5. A is reported in full whatever happens (RQ1 and RQ2 are answered by its detectors and fusion).
+
+`apply_rules` is the rule on plain numbers (hand-worked examples in tests/unit/test_variants.py); `decide_variants` reads the counted rows of the contest and writes
+results/variants/winner.json (winner_<scale>.json for smoke: never for a freeze) with the key `served` that the freeze, the API and the dashboard read.
+All thresholds come from the YAML (the selection block of configs/contests/variants.yaml).

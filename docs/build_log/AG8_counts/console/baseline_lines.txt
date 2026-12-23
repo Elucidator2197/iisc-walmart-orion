@@ -1,0 +1,7 @@
+Lines that hold the banned word (rule 8), found by a search of the project (88 lines; the captured text itself is not kept here so that no file of mine repeats the word):
+app/dashboard/common.py:156      a CSS keyword (align-items value), not a word of the project
+docs/DECISIONS.md:68, :175       two lines of the decisions file: rewritten in AG8
+src/ew/cases/addons.py:232       a data label of the store table (the string is a value in the data, OQ-60)
+docs/reference/PARAMETERS.md, docs/reference/ASSUMPTIONS.md   the older record: left alone by the AG8 prompt
+docs/build_log/AG2_resume.md:30  an older build log: left as it is
+logs/tuning_profile_run.log      an older run log: left as it is

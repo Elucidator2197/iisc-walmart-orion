@@ -1,0 +1,115 @@
+period,list_pct,method,measure,count,of,denominator,hours
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,a1 PCs alerted a week (mean of the Saturdays),290.3,290189,mean scored PCs a week,
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,a2 alerted PC-Saturdays,871.0,870568,scored PC-Saturdays,
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,b tickets whose PC was on the list (any issue),22.0,747,scorable tickets (hours of base in 'hours_base'),207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,"c predicted tickets (PC on list, ticket issue in top 3)",22.0,747,scorable tickets,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,d1 predicted with any recorded fix type (50 types),22.0,22,predicted,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,d2 predicted with a real fix type (32 types),13.0,22,predicted,18.45888888888889
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,d2b predicted with a note-only type (9 types),9.0,22,predicted,188.55166666666665
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",0.0,22,predicted,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,d3 predicted with no fix label,0.0,22,predicted,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,-,d4 predicted with a known team,22.0,22,predicted,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,e1 right fix in top 3 (41 types in the choices),11.0,22,predicted,189.0447222222222
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,e2 right fix among predicted with a real fix type (41 in the choices),2.0,13,predicted with a real fix type,0.4930555555555556
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),2.0,13,predicted with a real fix type,0.4930555555555556
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,f1 right team in top 3,22.0,22,predicted,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,f2 right team among predicted with a known team,22.0,22,predicted with a known team,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,g1 right fix AND right team (41 in the choices),11.0,22,predicted,189.0447222222222
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",2.0,13,predicted with a real fix type,0.4930555555555556
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",2.0,13,predicted with a real fix type,0.4930555555555556
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,e1 right fix in top 3 (41 types in the choices),13.0,22,predicted,190.6697222222222
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,e2 right fix among predicted with a real fix type (41 in the choices),4.0,13,predicted with a real fix type,2.1180555555555554
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),4.0,13,predicted with a real fix type,2.1180555555555554
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,f1 right team in top 3,22.0,22,predicted,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,f2 right team among predicted with a known team,22.0,22,predicted with a known team,207.0105555555555
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,g1 right fix AND right team (41 in the choices),13.0,22,predicted,190.6697222222222
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,"g2 right fix AND right team, real fix type (41 in the choices)",4.0,13,predicted with a real fix type,2.1180555555555554
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",4.0,13,predicted with a real fix type,2.1180555555555554
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,random,"i random list of the same size, predicted tickets (seed 0 draw)",0.0,747,scorable tickets,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",0.1,random,"i random list, expected predicted tickets (exact)",0.31,747,scorable tickets,17.9
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,a1 PCs alerted a week (mean of the Saturdays),725.7,290189,mean scored PCs a week,
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,a2 alerted PC-Saturdays,2177.0,870568,scored PC-Saturdays,
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,b tickets whose PC was on the list (any issue),77.0,747,scorable tickets (hours of base in 'hours_base'),341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,"c predicted tickets (PC on list, ticket issue in top 3)",77.0,747,scorable tickets,341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,d1 predicted with any recorded fix type (50 types),77.0,77,predicted,341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,d2 predicted with a real fix type (32 types),60.0,77,predicted,53.16888888888889
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,d2b predicted with a note-only type (9 types),17.0,77,predicted,288.13972222222225
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",0.0,77,predicted,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,d3 predicted with no fix label,0.0,77,predicted,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,-,d4 predicted with a known team,77.0,77,predicted,341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,e1 right fix in top 3 (41 types in the choices),44.0,77,predicted,307.64194444444456
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,e2 right fix among predicted with a real fix type (41 in the choices),27.0,60,predicted with a real fix type,19.502222222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),27.0,60,predicted with a real fix type,19.502222222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,f1 right team in top 3,76.0,77,predicted,340.74500000000006
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,f2 right team among predicted with a known team,76.0,77,predicted with a known team,340.74500000000006
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,g1 right fix AND right team (41 in the choices),44.0,77,predicted,307.64194444444456
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",27.0,60,predicted with a real fix type,19.502222222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",27.0,60,predicted with a real fix type,19.502222222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,e1 right fix in top 3 (41 types in the choices),45.0,77,predicted,307.8644444444445
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,e2 right fix among predicted with a real fix type (41 in the choices),28.0,60,predicted with a real fix type,19.724722222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),28.0,60,predicted with a real fix type,19.724722222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,f1 right team in top 3,77.0,77,predicted,341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,f2 right team among predicted with a known team,77.0,77,predicted with a known team,341.30861111111113
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,g1 right fix AND right team (41 in the choices),45.0,77,predicted,307.8644444444445
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,"g2 right fix AND right team, real fix type (41 in the choices)",28.0,60,predicted with a real fix type,19.724722222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",28.0,60,predicted with a real fix type,19.724722222222223
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,random,"i random list of the same size, predicted tickets (seed 0 draw)",1.0,747,scorable tickets,0.36027777777777775
+"test weeks 16-18 (12, 19, 26 Sep)",0.25,random,"i random list, expected predicted tickets (exact)",0.77,747,scorable tickets,44.8
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,a1 PCs alerted a week (mean of the Saturdays),2902.0,290189,mean scored PCs a week,
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,a2 alerted PC-Saturdays,8706.0,870568,scored PC-Saturdays,
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,b tickets whose PC was on the list (any issue),190.0,747,scorable tickets (hours of base in 'hours_base'),3750.799722222222
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",181.0,747,scorable tickets,3426.425
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,d1 predicted with any recorded fix type (50 types),180.0,181,predicted,3426.4249999999997
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,d2 predicted with a real fix type (32 types),132.0,181,predicted,2169.303611111111
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,d2b predicted with a note-only type (9 types),40.0,181,predicted,1230.8797222222222
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",8.0,181,predicted,26.241666666666667
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,d3 predicted with no fix label,1.0,181,predicted,0.0
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,-,d4 predicted with a known team,180.0,181,predicted,3426.4249999999997
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,e1 right fix in top 3 (41 types in the choices),92.0,181,predicted,1894.0675
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),55.0,132,predicted with a real fix type,1203.8925000000002
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),56.0,132,predicted with a real fix type,1204.4291666666666
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,f1 right team in top 3,173.0,181,predicted,3069.119722222222
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,f2 right team among predicted with a known team,173.0,180,predicted with a known team,3069.119722222222
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,g1 right fix AND right team (41 in the choices),90.0,181,predicted,1705.7850000000003
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",53.0,132,predicted with a real fix type,1015.61
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",54.0,132,predicted with a real fix type,1016.1466666666665
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,e1 right fix in top 3 (41 types in the choices),93.0,181,predicted,1888.6977777777777
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),56.0,132,predicted with a real fix type,1198.5227777777775
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),56.0,132,predicted with a real fix type,1198.5227777777775
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,f1 right team in top 3,172.0,181,predicted,2852.5019444444442
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,f2 right team among predicted with a known team,172.0,180,predicted with a known team,2852.5019444444442
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,g1 right fix AND right team (41 in the choices),90.0,181,predicted,1699.9205555555554
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",53.0,132,predicted with a real fix type,1009.7455555555554
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",53.0,132,predicted with a real fix type,1009.7455555555554
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",2.0,747,scorable tickets,70.5125
+"test weeks 16-18 (12, 19, 26 Sep)",1.0,random,"i random list, expected predicted tickets (exact)",3.09,747,scorable tickets,179.0
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,a1 PCs alerted a week (mean of the Saturdays),14509.7,290189,mean scored PCs a week,
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,a2 alerted PC-Saturdays,43529.0,870568,scored PC-Saturdays,
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,b tickets whose PC was on the list (any issue),343.0,747,scorable tickets (hours of base in 'hours_base'),12684.416666666668
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",309.0,747,scorable tickets,8320.673333333334
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,d1 predicted with any recorded fix type (50 types),303.0,309,predicted,7250.235833333333
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,d2 predicted with a real fix type (32 types),210.0,309,predicted,4015.2830555555556
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,d2b predicted with a note-only type (9 types),52.0,309,predicted,1851.6555555555556
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",41.0,309,predicted,1383.2972222222224
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,d3 predicted with no fix label,6.0,309,predicted,1070.4375
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,-,d4 predicted with a known team,307.0,309,predicted,8320.673333333332
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,e1 right fix in top 3 (41 types in the choices),134.0,309,predicted,3192.118333333333
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),90.0,210,predicted with a real fix type,2345.7580555555555
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),92.0,210,predicted with a real fix type,2534.249722222222
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,f1 right team in top 3,268.0,309,predicted,6248.834444444445
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,f2 right team among predicted with a known team,268.0,307,predicted with a known team,6248.834444444445
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,g1 right fix AND right team (41 in the choices),127.0,309,predicted,2551.4744444444436
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",83.0,210,predicted with a real fix type,1705.1141666666667
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",85.0,210,predicted with a real fix type,1893.6058333333333
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,e1 right fix in top 3 (41 types in the choices),134.0,309,predicted,3506.5213888888884
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),89.0,210,predicted with a real fix type,2362.1013888888892
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),92.0,210,predicted with a real fix type,2555.8238888888886
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,f1 right team in top 3,265.0,309,predicted,6042.333333333334
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,f2 right team among predicted with a known team,265.0,307,predicted with a known team,6042.333333333334
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,g1 right fix AND right team (41 in the choices),125.0,309,predicted,2865.0325
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",80.0,210,predicted with a real fix type,1720.6125000000002
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",83.0,210,predicted with a real fix type,1914.3350000000003
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",8.0,747,scorable tickets,648.9483333333333
+"test weeks 16-18 (12, 19, 26 Sep)",5.0,random,"i random list, expected predicted tickets (exact)",15.43,747,scorable tickets,895.0
+"test weeks 16-18 (12, 19, 26 Sep)",,-,base: scorable tickets,747.0,747,scorable tickets,43061.90305555555
+"test weeks 16-18 (12, 19, 26 Sep)",,-,base: scorable tickets with no resolved time,25.0,747,scorable tickets,

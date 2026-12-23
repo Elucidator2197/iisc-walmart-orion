@@ -1,0 +1,8 @@
+date_col,is_primary,iso_week,rows,days_present,distinct_pc,distinct_ticket
+day,True,2026-W37,252737,5,69910,
+day,True,2026-W38,344229,7,74955,
+day,True,2026-W39,351478,7,75781,
+day,True,2026-W40,370059,7,77614,
+day,True,2026-W41,378364,7,81143,
+day,True,2026-W42,401501,7,84826,
+day,True,2026-W43,287976,5,80244,

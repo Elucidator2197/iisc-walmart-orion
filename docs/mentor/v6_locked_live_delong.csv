@@ -1,0 +1,46 @@
+group,comparison (first minus second),AUC first,AUC second,difference,z,DeLong p (two-sided),rows
+locked test W40-W41: all PCs,v6_vs_pc_model_rate,0.7327,0.7149,0.0178,0.7874,0.431,177862
+locked test W40-W41: all PCs,v6_vs_v4,0.7396,0.6081,0.1314,5.6128,1.99e-08,175510
+locked test W40-W41: all PCs,v6_vs_v5.3,0.7396,0.6989,0.0406,2.4864,0.0129,175510
+locked test W40-W41: unseen PCs,v6_vs_pc_model_rate,0.7308,0.6986,0.0322,1.1687,0.243,140780
+locked test W40-W41: unseen PCs,v6_vs_v4,0.7352,0.6031,0.1321,4.6402,3.48e-06,138924
+locked test W40-W41: unseen PCs,v6_vs_v5.3,0.7352,0.706,0.0291,1.417,0.156,138924
+locked test W40-W41: all PCs vs clean negatives,v6_vs_pc_model_rate,0.7337,0.7159,0.0178,0.7882,0.431,175987
+locked test W40-W41: all PCs vs clean negatives,v6_vs_v4,0.7406,0.6094,0.1312,5.61,2.02e-08,173648
+locked test W40-W41: all PCs vs clean negatives,v6_vs_v5.3,0.7406,0.6999,0.0407,2.494,0.0126,173648
+live check W42-W43: all PCs,v6_vs_pc_model_rate,0.8117,0.7509,0.0608,3.2646,0.0011,175519
+live check W42-W43: all PCs,v6_vs_v4,0.8119,0.6294,0.1825,7.8755,3.39e-15,173020
+live check W42-W43: all PCs,v6_vs_v5.3,0.8119,0.7154,0.0965,5.2316,1.68e-07,173020
+live check W42-W43: unseen PCs,v6_vs_pc_model_rate,0.8151,0.7345,0.0806,3.5913,0.000329,138559
+live check W42-W43: unseen PCs,v6_vs_v4,0.816,0.6131,0.2029,7.4392,1.01e-13,136592
+live check W42-W43: unseen PCs,v6_vs_v5.3,0.816,0.7127,0.1034,4.8525,1.22e-06,136592
+live check W42-W43: all PCs vs clean negatives,v6_vs_pc_model_rate,0.8126,0.7516,0.0609,3.274,0.00106,174108
+live check W42-W43: all PCs vs clean negatives,v6_vs_v4,0.8128,0.6305,0.1823,7.8747,3.41e-15,171624
+live check W42-W43: all PCs vs clean negatives,v6_vs_v5.3,0.8128,0.7163,0.0965,5.2382,1.62e-07,171624
+locked test W40-W41: inside the sep_incident_pull pull (device health vs other tickets),v6_vs_pc_model_rate,0.8413,0.7143,0.127,0.6309,0.528,24
+locked test W40-W41: inside the sep_incident_pull pull (device health vs other tickets),v6_vs_v4,0.85,0.75,0.1,0.6796,0.497,23
+locked test W40-W41: inside the sep_incident_pull pull (device health vs other tickets),v6_vs_v5.3,0.85,0.95,-0.1,-0.6264,0.531,23
+locked test W40-W41: inside the option_a_topup pull (device health vs other tickets),v6_vs_pc_model_rate,0.5606,0.5412,0.0194,0.4148,0.678,925
+locked test W40-W41: inside the option_a_topup pull (device health vs other tickets),v6_vs_v4,0.5591,0.5774,-0.0183,-0.5493,0.583,919
+locked test W40-W41: inside the option_a_topup pull (device health vs other tickets),v6_vs_v5.3,0.5591,0.6248,-0.0657,-2.1194,0.0341,919
+live check W42-W43: inside the option_a_topup pull (device health vs other tickets),v6_vs_pc_model_rate,0.5588,0.3382,0.2206,0.0,0.0,35
+live check W42-W43: inside the option_a_topup pull (device health vs other tickets),v6_vs_v4,0.5588,0.9118,-0.3529,0.0,0.0,35
+live check W42-W43: inside the option_a_topup pull (device health vs other tickets),v6_vs_v5.3,0.5588,0.5,0.0588,0.0,0.0,35
+locked test W40-W41: never-store PCs,v6_vs_pc_model_rate,0.759,0.4101,0.3489,0.0,0.0,163990
+locked test W40-W41: never-store PCs,v6_vs_v4,0.7567,0.7556,0.0011,0.0,0.0,161750
+locked test W40-W41: never-store PCs,v6_vs_v5.3,0.7567,0.6759,0.0808,0.0,0.0,161750
+"locked test W40-W41: never-store PCs, unseen",v6_vs_pc_model_rate,0.7572,0.4091,0.348,0.0,0.0,131040
+"locked test W40-W41: never-store PCs, unseen",v6_vs_v4,0.7548,0.7554,-0.0005,0.0,0.0,129265
+"locked test W40-W41: never-store PCs, unseen",v6_vs_v5.3,0.7548,0.6757,0.0792,0.0,0.0,129265
+locked test W40-W41: store PCs,v6_vs_pc_model_rate,0.6819,0.6622,0.0197,0.8516,0.394,13872
+locked test W40-W41: store PCs,v6_vs_v4,0.6888,0.5606,0.1282,5.1951,2.05e-07,13760
+locked test W40-W41: store PCs,v6_vs_v5.3,0.6888,0.655,0.0338,1.9596,0.05,13760
+live check W42-W43: never-store PCs,v6_vs_pc_model_rate,0.7026,0.6546,0.048,1.1803,0.238,162268
+live check W42-W43: never-store PCs,v6_vs_v4,0.7944,0.411,0.3835,1.5923,0.111,159896
+live check W42-W43: never-store PCs,v6_vs_v5.3,0.7944,0.497,0.2974,0.9801,0.327,159896
+"live check W42-W43: never-store PCs, unseen",v6_vs_pc_model_rate,0.7013,0.6536,0.0477,1.1675,0.243,129675
+"live check W42-W43: never-store PCs, unseen",v6_vs_v4,0.7935,0.4108,0.3826,1.5958,0.111,127800
+"live check W42-W43: never-store PCs, unseen",v6_vs_v5.3,0.7935,0.4969,0.2966,0.98,0.327,127800
+live check W42-W43: store PCs,v6_vs_pc_model_rate,0.7696,0.7016,0.068,3.3814,0.000721,13251
+live check W42-W43: store PCs,v6_vs_v4,0.7678,0.5936,0.1742,7.1273,1.02e-12,13124
+live check W42-W43: store PCs,v6_vs_v5.3,0.7678,0.6792,0.0886,4.5937,4.35e-06,13124

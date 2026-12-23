@@ -1,0 +1,14 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,449097,exact,,,15,15,15,True,False,,hidden_id,"<id: 449,097 distinct>"
+date,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-09-11 00:00:00 ; 2026-06-13 00:00:00 ; 2026-04-23 00:00:00 ; 2026-06-16 00:00:00 ; 2026-03-27 00:00:00
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-09-11 00:00:00 ; 2026-06-13 00:00:00 ; 2026-04-23 00:00:00 ; 2026-06-16 00:00:00 ; 2026-03-27 00:00:00
+memory_pressure_sample_count,JSON,0.923394,0.000000,0.923394,306,exact,,,,,,False,False,,type_only,<nested>
+memory_pressure_min,JSON,0.923394,0.000000,0.923394,1091,exact,,,,,,False,False,,type_only,<nested>
+memory_pressure_max,JSON,0.923394,0.000000,0.923394,37851,exact,,,,,,False,False,,type_only,<nested>
+memory_pressure_lookback_hours,JSON,0.923394,0.000000,0.923394,1,exact,,,,,,False,False,,type_only,<nested>
+max_cpu_queue_length,JSON,0.764472,0.000000,0.764472,2477,exact,,,,,,False,False,,type_only,<nested>
+max_cpu_kernel_utilization,JSON,0.734693,0.000000,0.734693,101,exact,,,,,,False,False,,type_only,<nested>
+avg_cpu_interrupt,JSON,0.764540,0.000000,0.764540,34,exact,,,,,,False,False,,type_only,<nested>
+max_cpu_interrupt,JSON,0.764503,0.000000,0.764503,101,exact,,,,,,False,False,,type_only,<nested>
+avg_cpu_dpc,JSON,0.763694,0.000000,0.763694,36,exact,,,,,,False,False,,type_only,<nested>
+max_cpu_utilization,JSON,0.734699,0.000000,0.734699,201,exact,,,,,,False,False,,type_only,<nested>

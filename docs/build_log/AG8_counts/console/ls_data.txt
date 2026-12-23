@@ -1,0 +1,82 @@
+== data
+MANIFEST.csv
+_build
+cases
+features
+incoming
+raw
+store
+== cases
+ 
+1152 .
+288 ..
+838 folds.json
+547 frame_R1.json
+70549402 frame_R1.parquet
+554 frame_R1_dev.json
+32727204 frame_R1_dev.parquet
+514 frame_R1_smoke.json
+911888 frame_R1_smoke.parquet
+508 frame_comparison_R1.csv
+560 frame_comparison_R1.json
+450 frame_dropped_low_coverage_R1.csv
+444 frame_dropped_low_coverage_R1_dev.csv
+26 frame_dropped_low_coverage_R1_smoke.csv
+986 frame_hashes.json
+65 frame_purge_counts_R1.csv
+64 frame_purge_counts_R1_dev.csv
+63 frame_purge_counts_R1_smoke.csv
+1025 frame_rows_per_week_R1.csv
+965 frame_rows_per_week_R1_dev.csv
+813 frame_rows_per_week_R1_smoke.csv
+2356 frame_saturday_counts_R1.csv
+2338 frame_saturday_counts_R1_dev.csv
+1 frame_saturday_counts_R1_smoke.csv
+256 frame_v6_sampling_counts_R1.csv
+256 frame_v6_sampling_counts_R1_dev.csv
+1 frame_v6_sampling_counts_R1_smoke.csv
+192 g3_reproduction
+580 g3_reproduction_summary.json
+192 g4_reproduction
+602 g4_reproduction_summary.json
+165838151 sat_coverage_d6_g14_w45.parquet
+168113176 sat_coverage_d6_g1_w45.parquet
+139634731 sat_coverage_d6_g3_w30.parquet
+167697664 sat_coverage_d6_g3_w45.parquet
+288 variants
+== features
+addons
+detector_scores
+log_availability
+log_events
+ticket_embeddings
+== _build
+checks.json
+checks_AG3
+cleaning_log.csv
+data_gate.json
+extra.json
+pc_keys.json
+raw_check.json
+raw_stats_cache.json
+telemetry.json
+tickets.json
+== tests/fixtures
+tests/fixtures:
+__init__.py
+__pycache__
+raw.py
+store.py
+tables.py
+
+tests/gates:
+__init__.py
+__pycache__
+test_g1_data.py
+test_g2_cases.py
+test_g3_reproduction.py
+test_g4_predictor.py
+test_g5_detectors.py
+test_g6_ticket_side.py
+test_g7_smoke_chain.py
+test_gate_g5.py

@@ -1,0 +1,15 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,449036,exact,,,15,15,15,True,False,,hidden_id,"<id: 449,036 distinct>"
+date,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-09-29 00:00:00 ; 2026-06-05 00:00:00 ; 2026-05-27 00:00:00 ; 2026-08-12 00:00:00 ; 2026-05-25 00:00:00
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-09-29 00:00:00 ; 2026-06-05 00:00:00 ; 2026-05-27 00:00:00 ; 2026-08-12 00:00:00 ; 2026-05-25 00:00:00
+app_crashes_rows,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,6580,,,,False,False,,sample,28 ; 25 ; 2 ; 19 ; 24
+app_crashes_max,DOUBLE,0.047787,0.000000,0.047787,,not computed (light profile),0,6658,,,,False,False,,sample,0 ; 1 ; 2 ; 4 ; 10
+app_crashes_mean,DOUBLE,0.047787,0.000000,0.047787,,not computed (light profile),0,1288,,,,False,False,,sample,0 ; 0.0357 ; 0.04 ; 0.0417 ; 0.0526
+app_cpu_rows,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,1994,,,,False,False,,sample,12 ; 10 ; 3 ; 11 ; 2
+app_cpu_max,DOUBLE,0.078595,0.000000,0.078595,,not computed (light profile),0,100,,,,False,False,,sample,3 ; 2 ; 1 ; 0 ; 8
+app_cpu_mean,DOUBLE,0.078595,0.000000,0.078595,,not computed (light profile),0,100,,,,False,False,,sample,0.75 ; 0.4 ; 0.3333 ; 0.1818 ; 0.5
+app_mem_rows,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,2152,,,,False,False,,sample,12 ; 11 ; 4 ; 2 ; 8
+app_mem_max,DOUBLE,0.077125,0.000000,0.077125,,not computed (light profile),0,326,,,,False,False,,sample,14 ; 11 ; 7 ; 24 ; 3
+app_mem_mean,DOUBLE,0.077125,0.000000,0.077125,,not computed (light profile),0,114,,,,False,False,,sample,3.5 ; 1.727 ; 2.75 ; 2.818 ; 2
+app_crashes_sum,DOUBLE,0.047787,0.000000,0.047787,,not computed (light profile),0,6658,,,,False,False,,sample,0 ; 1 ; 2 ; 4 ; 10
+app_other_rows,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0

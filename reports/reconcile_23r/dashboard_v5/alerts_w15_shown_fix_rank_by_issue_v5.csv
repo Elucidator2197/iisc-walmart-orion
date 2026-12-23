@@ -1,0 +1,5 @@
+issue,alerts,shown_fix_was_rank_1,rank_2,rank_3,rank_4_or_lower,no_real_fix
+Slow,1748,1671,73,4,0,0
+Freezing,10,8,2,0,0,0
+Disk space,894,33,130,98,633,0
+Driver reinstall,238,178,55,4,1,0

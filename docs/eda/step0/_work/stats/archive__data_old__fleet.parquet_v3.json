@@ -1,0 +1,93 @@
+{
+ "id": "archive__data_old__fleet.parquet_v3",
+ "rows": 420305,
+ "profiled_rows": 420305,
+ "sample": null,
+ "ncols": 17,
+ "primary_date": "first_day",
+ "pc_cols": [
+  "pc_key",
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-09-27 00:00:00",
+   "weeks_total": 35,
+   "weeks_with_rows": 35,
+   "missing_weeks": [],
+   "rows_parsed": 420305,
+   "rows_nonnull": 420305,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 76,
+   "median_rows_week": 728,
+   "max_rows_week": 344925,
+   "kind": "str",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-09-27 00:00:00",
+   "weeks_total": 35,
+   "weeks_with_rows": 35,
+   "missing_weeks": [],
+   "rows_parsed": 420305,
+   "rows_nonnull": 420305,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 150,
+   "median_rows_week": 1834,
+   "max_rows_week": 336363,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `pc_key` (distinct = rows = 420,305, no nulls)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 420305,
+   "distinct": 420305,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "host",
+   "rows_tested": 420305,
+   "distinct": 420305,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`is_virtual`: 11.1% blank strings (not null)",
+  "`model`: 10.7% blank strings (not null)",
+  "`manufacturer`: 10.7% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)",
+  "`operating_system`: 11.0% blank strings (not null)",
+  "`names_for_short_host`: constant column (one distinct value, 0.0% null)",
+  "`country`: 84.1% blank strings (not null)",
+  "`device_role_type`: 13.3% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "host",
+  "serials",
+  "model"
+ ],
+ "seconds": 1.6
+}

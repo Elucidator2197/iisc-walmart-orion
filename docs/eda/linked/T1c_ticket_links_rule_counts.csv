@@ -1,0 +1,8 @@
+stored_rule,tickets,has_pc
+none,3813403,False
+full name,57925,True
+text name,40418,True
+serial,35986,True
+short name,5658,True
+serial matches several machines,1525,False
+ambiguous machine,2,False

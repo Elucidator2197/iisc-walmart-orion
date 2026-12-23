@@ -1,0 +1,110 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__backfill_extra__missing_runs.csv",
+ "rows": 16753,
+ "ncols": 4,
+ "primary_date": "from_day",
+ "pc_cols": [
+  "pc_key",
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "from_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 16753,
+   "rows_nonnull": 16753,
+   "unparsed": 0,
+   "min_rows_week": 23,
+   "median_rows_week": 430,
+   "max_rows_week": 5668,
+   "kind": "date",
+   "is_primary": true
+  },
+  "to_day": {
+   "first": "2026-07-29 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 16753,
+   "rows_nonnull": 16753,
+   "unparsed": 0,
+   "min_rows_week": 3,
+   "median_rows_week": 240,
+   "max_rows_week": 8021,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per pc_key + from_day (day) (all 16,753 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 16753,
+   "distinct": 15769,
+   "surplus": 984,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + from_day (day)",
+   "rows_tested": 16753,
+   "distinct": 16753,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + to_day (day)",
+   "rows_tested": 16753,
+   "distinct": 16753,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 16753,
+   "distinct": 15769,
+   "surplus": 984,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + from_day (day)",
+   "rows_tested": 16753,
+   "distinct": 16753,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + to_day (day)",
+   "rows_tested": 16753,
+   "distinct": 16753,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "host"
+ ],
+ "seconds": 0.9
+}

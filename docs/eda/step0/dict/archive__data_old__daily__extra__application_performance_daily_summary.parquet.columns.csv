@@ -1,0 +1,11 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,37013,exact,,,2,15,52,True,False,,hidden_id,"<id: 37,013 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-13 ; 2026-09-06 ; 2026-09-17 ; 2026-10-03 ; 2026-10-16
+computer_name,VARCHAR,0.000000,0.000000,0.000000,39423,exact,,,2,15,52,True,False,,hidden_id,"<id: 39,423 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-13 ; 2026-09-06 ; 2026-09-17 ; 2026-10-03 ; 2026-10-16
+application_name,VARCHAR,0.000010,0.000000,0.000010,88,exact,,,1,15,272,False,False,,hidden_id,<id: 88 distinct>
+metric_name,VARCHAR,0.000010,0.000638,0.000648,5,exact,,,0,25,25,False,False,,top_values,"Daily Application Crashes (55,653,871) ; Average Daily Memory (17,580,062) ; Average Daily CPU (16,565,653) ; [no results] (65,984) ;  (57,337)"
+metric_value,VARCHAR,0.000010,0.000638,0.000648,170,exact,,,0,1,12,False,False,,sample,0 ; 1 ; 23 ; 4 ; 2
+n_raw,BIGINT,0.000000,0.000000,0.000000,230,exact,1,346,,,,False,False,,sample,1 ; 2 ; 63 ; 44 ; 10
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,8,26,False,False,,top_values,"option_a (39,661,962) ; backfill_extra (20,858,286) ; oct_extend (16,933,359) ; new_pcs (6,277,811) ; option_a+sep_incident_pull (3,951,783)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,37013,exact,,,15,15,15,True,False,,hidden_id,"<id: 37,013 distinct>"

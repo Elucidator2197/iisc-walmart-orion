@@ -1,0 +1,9 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,37783,exact,,,2,14,52,True,False,,hidden_id,"<id: 37,783 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-09-26 00:00:00 ; 2026-10-08 00:00:00 ; 2026-08-12 00:00:00 ; 2026-10-16 00:00:00 ; 2026-09-13 00:00:00
+performance_key,VARCHAR,0.000015,0.000000,0.000015,76,exact,,,1,17,266,False,False,,hidden_hicard,<string: 76 distinct>
+performance_value,VARCHAR,0.188474,0.001205,0.189679,86,exact,,,0,2,12,False,False,,sample,100 ; 10 ; 5 ; 33 ; 86400
+health_status,VARCHAR,0.000015,0.043145,0.043160,6,exact,,,0,9,12,False,False,,top_values,"Very Poor (15,830,717) ; Good (12,083,689) ;  (1,315,400) ; Poor (1,056,802) ; Fair (200,259)"
+computer_id,VARCHAR,0.959550,0.000000,0.959550,1653,exact,,,10,10,10,True,False,,hidden_id,"<id: 1,653 distinct>"
+dataproc_processed_ts,VARCHAR,0.959550,0.000000,0.959550,49,exact,,,32,32,32,False,False,str,sample,2026-08-23 13:14:23.470124+00:00 ; 2026-09-06 13:14:41.795738+00:00 ; 2026-08-11 13:18:23.141297+00:00 ; 2026-08-03 13:15:27.867339+00:00 ; 2026-08-12 13:40:08.762507+00:00
+tanium_collected_ts,VARCHAR,0.959550,0.000000,0.959550,49,exact,,,25,25,25,False,False,str,sample,2026-08-23 12:11:35+00:00 ; 2026-09-06 12:11:46+00:00 ; 2026-08-11 12:11:45+00:00 ; 2026-08-03 12:11:21+00:00 ; 2026-08-12 12:11:46+00:00

@@ -1,0 +1,146 @@
+page,item,expected,shown,same?
+4.7(a) tiles,Tickets predicted ahead,"About 70 | a week, at the validation rate","About 70 | a week, at the validation rate",yes
+4.7(a) tiles,Ticket hours of predicted tickets,"About 1,200 h | a week; upper bound","About 1,200 h | a week; upper bound",yes
+4.7(a) tiles,Median warning,3 days | before the ticket is raised,3 days | before the ticket is raised,yes
+4.7(a) tiles,Right issue in top 3,"85% | of all 1,346 scorable tickets, against 76% for always naming the three most common issues","85% | of all 1,346 scorable tickets, against 76% for always naming the three most common issues",yes
+4.7(a) rows,"1,971 PC line","PC 1,971, Desktop · Model D","PC 1,971, Desktop · Model D",yes
+4.7(a) rows,"1,971 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,971 chance",1.2%,1.2%,yes
+4.7(a) rows,"1,971 main reason",Disk used on its fullest day: 99% (most PCs: 43%),Disk used on its fullest day: 99% (most PCs: 43%),yes
+4.7(a) rows,"1,971 reading line",–,–,yes
+4.7(a) rows,"1,971 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,971 team",Team D,Team D,yes
+4.7(a) rows,"1,971 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,972 PC line","PC 1,972, Mini PC · Model B","PC 1,972, Mini PC · Model B",yes
+4.7(a) rows,"1,972 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,972 chance",1.2%,1.2%,yes
+4.7(a) rows,"1,972 main reason","Disk capacity events per day, on average: 0.07 (most PCs: 0)","Disk capacity events per day, on average: 0.07 (most PCs: 0)",yes
+4.7(a) rows,"1,972 reading line",–,–,yes
+4.7(a) rows,"1,972 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,972 team",Team D,Team D,yes
+4.7(a) rows,"1,972 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,973 PC line","PC 1,973, Mini PC · Model B","PC 1,973, Mini PC · Model B",yes
+4.7(a) rows,"1,973 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,973 chance",1.2%,1.2%,yes
+4.7(a) rows,"1,973 main reason",Disk used on its fullest day: 99% (most PCs: 43%),Disk used on its fullest day: 99% (most PCs: 43%),yes
+4.7(a) rows,"1,973 reading line",–,–,yes
+4.7(a) rows,"1,973 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,973 team",Team D,Team D,yes
+4.7(a) rows,"1,973 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,974 PC line","PC 1,974, Desktop · Hardware model X","PC 1,974, Desktop · Hardware model X",yes
+4.7(a) rows,"1,974 issue",Driver reinstall,Driver reinstall,yes
+4.7(a) rows,"1,974 chance",1.2%,1.2%,yes
+4.7(a) rows,"1,974 main reason",Installed software: App 55 missing (on 85% of PCs),Installed software: App 55 missing (on 85% of PCs),yes
+4.7(a) rows,"1,974 reading line",Reading: Fewest problem events on any day: 74 (most PCs: 0),Reading: Fewest problem events on any day: 74 (most PCs: 0),yes
+4.7(a) rows,"1,974 fix shown","Reinstall the speech and captions accessibility feature, and show the user how to use it (ranker's #1)","Reinstall the speech and captions accessibility feature, and show the user how to use it (ranker's #1)",yes
+4.7(a) rows,"1,974 team",Team E,Team E,yes
+4.7(a) rows,"1,974 what happened",Ticket followed,Ticket followed,yes
+4.7(a) rows,"1,975 PC line","PC 1,975, Mini PC · Model B","PC 1,975, Mini PC · Model B",yes
+4.7(a) rows,"1,975 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,975 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,975 main reason",Disk used on its fullest day: 99% (most PCs: 43%),Disk used on its fullest day: 99% (most PCs: 43%),yes
+4.7(a) rows,"1,975 reading line",–,–,yes
+4.7(a) rows,"1,975 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,975 team",Team D,Team D,yes
+4.7(a) rows,"1,975 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,976 PC line","PC 1,976, Mini PC · Model B","PC 1,976, Mini PC · Model B",yes
+4.7(a) rows,"1,976 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,976 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,976 main reason",Last Disk ticket 33 days ago (most PCs: no ticket in the last 216 days),Last Disk ticket 33 days ago (most PCs: no ticket in the last 216 days),yes
+4.7(a) rows,"1,976 reading line","Reading: Disk capacity events per day, on average: 0.16 (most PCs: 0)","Reading: Disk capacity events per day, on average: 0.16 (most PCs: 0)",yes
+4.7(a) rows,"1,976 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,976 team",Team D,Team D,yes
+4.7(a) rows,"1,976 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,977 PC line","PC 1,977, Mini PC · Model B","PC 1,977, Mini PC · Model B",yes
+4.7(a) rows,"1,977 issue",Disk space,Disk space,yes
+4.7(a) rows,"1,977 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,977 main reason",Disk used on its fullest day: 96% (most PCs: 43%),Disk used on its fullest day: 96% (most PCs: 43%),yes
+4.7(a) rows,"1,977 reading line",–,–,yes
+4.7(a) rows,"1,977 fix shown",Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.7(a) rows,"1,977 team",Team D,Team D,yes
+4.7(a) rows,"1,977 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,978 PC line","PC 1,978, Notebook · Model C","PC 1,978, Notebook · Model C",yes
+4.7(a) rows,"1,978 issue",Slow,Slow,yes
+4.7(a) rows,"1,978 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,978 main reason",Last Slow ticket 4 days ago (most PCs: no ticket in the last 216 days),Last Slow ticket 4 days ago (most PCs: no ticket in the last 216 days),yes
+4.7(a) rows,"1,978 reading line",–,–,yes
+4.7(a) rows,"1,978 fix shown",Remove unneeded files and programs to speed up the PC (ranker's #4),Remove unneeded files and programs to speed up the PC (ranker's #4),yes
+4.7(a) rows,"1,978 team",Team F,Team F,yes
+4.7(a) rows,"1,978 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,979 PC line","PC 1,979, Desktop · Hardware model X","PC 1,979, Desktop · Hardware model X",yes
+4.7(a) rows,"1,979 issue",Slow,Slow,yes
+4.7(a) rows,"1,979 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,979 main reason",Installed driver: Driver 15 present (on 44% of PCs),Installed driver: Driver 15 present (on 44% of PCs),yes
+4.7(a) rows,"1,979 reading line",Reading: Program CPU use on its highest day: 13% (most PCs: 8%),Reading: Program CPU use on its highest day: 13% (most PCs: 8%),yes
+4.7(a) rows,"1,979 fix shown",Remove unneeded files and programs to speed up the PC (ranker's #5),Remove unneeded files and programs to speed up the PC (ranker's #5),yes
+4.7(a) rows,"1,979 team",Team E,Team E,yes
+4.7(a) rows,"1,979 what happened",No ticket,No ticket,yes
+4.7(a) rows,"1,980 PC line","PC 1,980, Notebook · Model E","PC 1,980, Notebook · Model E",yes
+4.7(a) rows,"1,980 issue",Slow,Slow,yes
+4.7(a) rows,"1,980 chance",1.1%,1.1%,yes
+4.7(a) rows,"1,980 main reason",Last Slow ticket 16 days ago (most PCs: no ticket in the last 216 days),Last Slow ticket 16 days ago (most PCs: no ticket in the last 216 days),yes
+4.7(a) rows,"1,980 reading line",–,–,yes
+4.7(a) rows,"1,980 fix shown",Remove unneeded files and programs to speed up the PC (ranker's #5),Remove unneeded files and programs to speed up the PC (ranker's #5),yes
+4.7(a) rows,"1,980 team",Team F,Team F,yes
+4.7(a) rows,"1,980 what happened",No ticket,No ticket,yes
+4.8(a) header,line,Mini PC · Model B · reporting on 38 of the last 43 days · 2 past tickets in 90 days,Mini PC · Model B · reporting on 38 of the last 43 days · 2 past tickets in 90 days,yes
+4.8(a) header,Likely issue,Disk space,Disk space,yes
+4.8(a) header,Chance (ranking score),3.6%,3.6%,yes
+4.8(a) header,What happened,Ticket followed,Ticket followed,yes
+4.8(a) chart,peak,16,16,yes
+4.8(a) chart,days with no reading,5,5,yes
+4.8(a) why,input 1,Disk used on its fullest day | 100% · most PCs: 43%,Disk used on its fullest day | 100% · most PCs: 43%,yes
+4.8(a) why,input 2,Last Disk ticket | 21 days ago · most PCs: no ticket in the last 216 days,Last Disk ticket | 21 days ago · most PCs: no ticket in the last 216 days,yes
+4.8(a) why,input 3,"Disk capacity events per day, on average | 1.6 · most PCs: 0","Disk capacity events per day, on average | 1.6 · most PCs: 0",yes
+4.8(a) chance by issue,Disk space,3.6%,3.6%,yes
+4.8(a) chance by issue,Slow,0.01%,0.01%,yes
+4.8(a) chance by issue,Driver reinstall,<0.01%,<0.01%,yes
+4.8(a) chance by issue,Crash,<0.01%,<0.01%,yes
+4.8(a) chance by issue,Freezing,<0.01%,<0.01%,yes
+4.8(a) chance by issue,Wi-Fi,<0.01%,<0.01%,yes
+4.8(a) chance by issue,Battery,<0.01%,<0.01%,yes
+4.8(a) chance by issue,Boot / power,<0.01%,<0.01%,yes
+4.8(b) fixes,fix 1,Free up disk space or increase storage (ranker's #4),Free up disk space or increase storage (ranker's #4),yes
+4.8(b) fixes,fix 2,Correct the office-app licence or storage account (ranker's #9),Correct the office-app licence or storage account (ranker's #9),yes
+4.8(b) teams,team 1,Team D,Team D,yes
+4.8(b) teams,team 2,Team Q,Team Q,yes
+4.8(b) teams,team 3,Team FH,Team FH,yes
+4.8(b) steps,step 1,"Run disk clean-up (temporary files, caches, old update files).","Run disk clean-up (temporary files, caches, old update files).",yes
+4.8(b) steps,step 2,Move large user files to cloud storage.,Move large user files to cloud storage.,yes
+4.8(b) steps,step 3,"If still below 15% free, expand or replace the disk.","If still below 15% free, expand or replace the disk.",yes
+4.9 readings,CPU use,9.7% | 4.9–19% | above 35% | Slow: 16% vs 9.7% | highlighted=True,9.7% | 4.9–19% | above 35% | Slow: 16% vs 9.7% | highlighted=True,yes
+4.9 readings,Memory use,61% | 52–74% | above 85% | Slow: 57% vs 61% | highlighted=False,61% | 52–74% | above 85% | Slow: 57% vs 61% | highlighted=False,yes
+4.9 readings,Free disk share,60% | 40–70% | below 8.6% | Disk space: 11% vs 60% | highlighted=True,60% | 40–70% | below 8.6% | Disk space: 11% vs 60% | highlighted=True,yes
+4.9 readings,Orion performance score,92 | 85–97 | below 72 | Slow: 91 vs 92 | highlighted=False,92 | 85–97 | below 72 | Slow: 91 vs 92 | highlighted=False,yes
+4.9 readings,Uptime,4.9 days | 2.5–9.5 days | above 21 days | Boot: 2.8 days vs 4.9 days | highlighted=True,4.9 days | 2.5–9.5 days | above 21 days | Boot: 2.8 days vs 4.9 days | highlighted=True,yes
+4.9 readings,Application crashes per day,0.29 | 0–1.1 | above 55 | Crash: 0.29 vs 0.29 | highlighted=False,0.29 | 0–1.1 | above 55 | Crash: 0.29 vs 0.29 | highlighted=False,yes
+4.9 readings,Driver error rows per day,0 | 0–1 | above 2 | Driver reinstall: 0.43 vs 0 | highlighted=True,0 | 0–1 | above 2 | Driver reinstall: 0.43 vs 0 | highlighted=True,yes
+4.9 readings,Battery health,82% | 71–98% | below 44% | Battery: 81% vs 82% | highlighted=False,82% | 71–98% | below 44% | Battery: 81% vs 82% | highlighted=False,yes
+4.9 tickets by first issue,Slow,47%,47%,yes
+4.9 tickets by first issue,Driver reinstall,17%,17%,yes
+4.9 tickets by first issue,Disk space,12%,12%,yes
+4.9 tickets by first issue,Freezing,7.4%,7.4%,yes
+4.9 tickets by first issue,Boot,5.6%,5.6%,yes
+4.9 tickets by first issue,Crash,5.6%,5.6%,yes
+4.9 tickets by first issue,Wi-Fi,4%,4%,yes
+4.9 tickets by first issue,Battery,1.6%,1.6%,yes
+4.9 hardware model X,scored PCs,"0.27% (802 of 299,172)","0.27% (802 of 299,172)",yes
+4.9 hardware model X,scorable tickets,"13% (171 of 1,346)","13% (171 of 1,346)",yes
+4.9 hardware model X,Driver reinstall tickets,36% (80 of 225),36% (80 of 225),yes
+4.10 chain,Scorable tickets,"1,346 · 107,866 h | 1,346 · 107,866 h","1,346 · 107,866 h | 1,346 · 107,866 h",yes
+4.10 chain,Predicted with the right issue,"341 · 6,039 h | 561 · 19,404 h","341 · 6,039 h | 561 · 19,404 h",yes
+4.10 chain,Also the right fix,"225 · 2,858 h | 303 · 6,821 h","225 · 2,858 h | 303 · 6,821 h",yes
+4.10 chain,Also the right team,"332 · 5,409 h | 486 · 14,035 h","332 · 5,409 h | 486 · 14,035 h",yes
+4.10 per year,Top 0.1%,"6,050 h","6,050 h",yes
+4.10 per year,Top 0.25%,"14,650 h","14,650 h",yes
+4.10 per year,Top 1%,"64,650 h","64,650 h",yes
+4.10 per year,Top 5%,"207,750 h","207,750 h",yes
+4.10 direct against mixed,Right issue in top 3,"1,143 | 1,131 | not significant","1,143 | 1,131 | not significant",yes
+4.10 direct against mixed,"Tickets, 0.1% list",71 | 65 | not significant,71 | 65 | not significant,yes
+4.10 direct against mixed,"Tickets, 0.25% list",145 | 152 | not significant,145 | 152 | not significant,yes
+4.10 direct against mixed,"Tickets, 1% list",341 | 270 | significant: direct larger,341 | 270 | significant: direct larger,yes
+4.10 direct against mixed,"Tickets, 5% list",561 | 523 | significant: direct larger,561 | 523 | significant: direct larger,yes
+4.10 direct against mixed,"Hours, 0.1% list","566 | 1,102 | significant: mixed larger","566 | 1,102 | significant: mixed larger",yes
+4.10 direct against mixed,"Hours, 0.25% list","1,370 | 2,166 | significant: mixed larger","1,370 | 2,166 | significant: mixed larger",yes
+4.10 direct against mixed,"Hours, 1% list","6,039 | 7,951 | not significant","6,039 | 7,951 | not significant",yes
+4.10 direct against mixed,"Hours, 5% list","19,404 | 16,298 | not significant","19,404 | 16,298 | not significant",yes

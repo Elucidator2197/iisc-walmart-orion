@@ -1,0 +1,10 @@
+rules_that_fired,inputs
+exact copy of another input,74
+over 90% empty (training or validation),41
+constant (or no value at all),39
+source has no value in 6 or more weeks of W16-W36,21
+over 90% empty (training or validation) + constant (or no value at all) + source has no value in 6 or more weeks of W16-W36 + no input value for any row of some Saturday weeks,5
+over 90% empty (training or validation) + no input value for any row of some Saturday weeks,5
+over 90% empty (training or validation) + source has no value in 6 or more weeks of W16-W36 + no input value for any row of some Saturday weeks,3
+constant (or no value at all) + source has no value in 6 or more weeks of W16-W36,1
+over 90% empty (training or validation) + constant (or no value at all),1

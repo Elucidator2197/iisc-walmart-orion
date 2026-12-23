@@ -1,0 +1,7 @@
+validation week,trained on,ROC-AUC,PR-AUC (AP),Recall@50,precision@25,hits in top 25 (precision x 25),validation examples (sample),device-health cases
+2026-W36,W35,0.738,0.0567,not found,0.12,3,7814,156
+2026-W37,W35-W36,0.7357,0.0733,not found,0.12,3,7983,163
+2026-W38,W35-W37,0.7772,0.0769,not found,0.16,4,7269,144
+2026-W39,W35-W38,0.8043,0.1043,not found,0.28,7,6380,127
+mean of 4,,0.7638,0.0778,not found,0.17,,,
+std of the 4 fold AUCs,,0.0286,,,,,,

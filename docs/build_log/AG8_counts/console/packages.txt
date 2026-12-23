@@ -1,0 +1,11 @@
+hnswlib NO
+faiss NO
+qdrant_client yes
+lightgbm yes
+xgboost yes
+torch yes
+matplotlib yes
+seaborn NO
+tabulate NO
+scipy yes
+statsmodels yes

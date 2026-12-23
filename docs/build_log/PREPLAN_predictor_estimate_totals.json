@@ -1,0 +1,16 @@
+{
+ "seeds_lo": 3.4094494638888886,
+ "seeds_hi": 21.886906111111113,
+ "settings_t1": 130.0,
+ "settings_t2": 2280.0,
+ "dev_s_per_setting_t1_lo": 1216.5629010002303,
+ "dev_s_per_setting_t1_hi": 1828.7919440557857,
+ "t1_dev_4folds_h_lo": 6.450288426945211,
+ "t1_dev_4folds_h_hi": 14.335492112130398,
+ "t1_finalists_full_4folds_h_lo": 6.169303685445571,
+ "t1_finalists_full_4folds_h_hi": 49.57276195912306,
+ "t2_full_4folds_h_lo": 384.0428136000696,
+ "t2_full_4folds_h_hi": 1715.0841050544677,
+ "mean_full_s_t1_lo": 2778.921698450507,
+ "mean_full_s_t1_hi": 11847.002310028583
+}

@@ -111,6 +111,10 @@ Many further studies (daily scoring, event-sequence models, link variants, knowl
 | `configs/` | every setting, as YAML (contests, rounds, frame, privacy, improvements, ...) |
 | `tests/` | unit, gate, smoke and toy-data tests, with synthetic fixtures |
 | `docs/` | plan, decisions, parameters, studies, results, and the data schema and definitions |
+| `docs/build_log/`, `docs/eda/` | the step-by-step build record with its scripts, and the exploratory data analysis |
+| `docs/parameters/`, `docs/mentor/`, `docs/dashboard_design/` | parameter tables, mentor summaries, dashboard design mockups |
+| `reports/` | aggregate tables and notes of the study runs (no row-level data) |
+| `dashboard_site/` | the static dashboard website (code only; its data files are not published) |
 | `Makefile` | one command per step |
 
 ## Setup
@@ -216,4 +220,13 @@ A test never starts `plan`, `smoke`, `run`, `freeze`, `score-locked`, `report`, 
 
 This is a research and thesis project. It was built in numbered steps, each a self-contained package under `src/ew/` with its own contest file in `configs/`; earlier steps are kept rather than edited, so the code shows how the design changed. The plan was written first and then revised: [docs/PLAN.md](docs/PLAN.md) describes the original design (a Monday top-50 list for a 14-day horizon), and the current system (a weekly Saturday list for a 7-day horizon, one model per issue) is the one in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DECISIONS.md](docs/DECISIONS.md). Where documents disagree, `DECISIONS.md` and `ARCHITECTURE.md` win.
 
-Some documents link to build-log files that are not published (only the data description from `docs/build_log/` is). The reproducible results need the private data store.
+`docs/build_log/` holds the step-by-step record of that work (one note and its scripts per step), `docs/eda/` the exploratory analysis, and `reports/` the aggregate tables of the study runs. Only files that passed the project's privacy scan and a manual filter are published; see [What is not published](#what-is-not-published). Reproducing the results needs the private data store.
+
+### What is not published
+
+- **All data and data derivatives:** `data/`, `results/`, `models/` and every parquet, npy, npz, joblib, pickle and jsonl file.
+- **Row-level tables:** any CSV with identifier-style columns or thousands of rows, the per-week alert lists behind the dashboard site (`dashboard_site/data/`), and the dashboard-site and report HTML/JS that embed rows.
+- **Images and PDFs** (figures, the thesis PDF): they cannot be scanned for identifiers. Markdown that links to them shows a broken image.
+- **Files the privacy scan flagged** (device names, ticket numbers, the login name, absolute paths), run logs, `.secrets/`, `_archive/` and `_snapshots/`.
+
+Because of this, some build-log notes mention files or figures that are not in the repository.

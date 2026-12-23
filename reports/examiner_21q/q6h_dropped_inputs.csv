@@ -1,0 +1,10 @@
+reason,columns_with_this_reason
+exact copy of an earlier column,74
+over 90% empty,55
+constant (or no value at all),46
+source has no value in some weeks (W16-W36),30
+no input value for any row of some Saturday weeks,13
+SUM of the counts above,218
+dropped columns (each once),190
+columns with more than one reason (overlap),15
+extra counts from the overlap (sum minus columns),28

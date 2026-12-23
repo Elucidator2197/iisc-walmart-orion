@@ -1,0 +1,625 @@
+input,mean_abs_shap_sum_over_8_issues,run,group,source_table,source_column,summary,block,family
+core__event_total_mean,0.32745463913306594,m_logs_only,CORE,fleet telemetry (13 readings),event_total,mean,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_min,0.10242543942877091,m_logs_only,CORE,fleet telemetry (13 readings),event_total,min,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_max,0.10661423322744668,m_logs_only,CORE,fleet telemetry (13 readings),event_total,max,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_std,0.10163033031858504,m_logs_only,CORE,fleet telemetry (13 readings),event_total,std,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_first,0.1974465437233448,m_logs_only,CORE,fleet telemetry (13 readings),event_total,first,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_last,0.09448384982533753,m_logs_only,CORE,fleet telemetry (13 readings),event_total,last,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_delta,0.13344643381424248,m_logs_only,CORE,fleet telemetry (13 readings),event_total,delta,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_slope,0.09642068383982405,m_logs_only,CORE,fleet telemetry (13 readings),event_total,slope,LOGS,fleet telemetry (13 readings) | event_total
+core__event_total_cusum,0.09392297075828537,m_logs_only,CORE,fleet telemetry (13 readings),event_total,cusum,LOGS,fleet telemetry (13 readings) | event_total
+core__event_netlat_mean,0.34054344589821994,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,mean,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_min,0.05068853497505188,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,min,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_max,0.025017606792971492,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,max,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_std,0.06995214545167983,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,std,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_first,0.08180820569396019,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,first,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_last,0.01696187473135069,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,last,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_delta,0.05864276795182377,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,delta,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_slope,0.13611146085895598,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,slope,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_netlat_cusum,0.22878906794358045,m_logs_only,CORE,fleet telemetry (13 readings),event_netlat,cusum,LOGS,fleet telemetry (13 readings) | event_netlat
+core__event_appcrash_mean,0.19148398924153298,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,mean,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_min,0.002884379937313497,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,min,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_max,0.0010850181570276618,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,max,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_std,0.027452368478407152,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,std,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_first,0.013341131154447794,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,first,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_last,0.012311026453971863,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,last,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_delta,0.010801301890751347,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,delta,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_slope,0.07381579629145563,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,slope,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_appcrash_cusum,0.06363790930481628,m_logs_only,CORE,fleet telemetry (13 readings),event_appcrash,cusum,LOGS,fleet telemetry (13 readings) | event_appcrash
+core__event_mem_mean,0.06491792015731335,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,mean,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_min,0.002771372615825385,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,min,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_max,0.004585466347634792,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,max,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_std,0.0700910217128694,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,std,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_first,0.03483490739017725,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,first,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_last,0.0,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,last,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_delta,0.05476306355558336,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,delta,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_slope,0.13635371276177466,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,slope,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_mem_cusum,0.06439712119754404,m_logs_only,CORE,fleet telemetry (13 readings),event_mem,cusum,LOGS,fleet telemetry (13 readings) | event_mem
+core__event_netoutage_mean,0.1137401363812387,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,mean,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_min,0.00047433876898139715,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,min,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_max,0.014092481229454279,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,max,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_std,0.18083266378380358,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,std,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_first,0.00013025695807300508,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,first,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_last,0.07418545443215407,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,last,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_delta,0.03695538963074796,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,delta,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_slope,0.09714989177882671,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,slope,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__event_netoutage_cusum,0.13725713035091758,m_logs_only,CORE,fleet telemetry (13 readings),event_netoutage,cusum,LOGS,fleet telemetry (13 readings) | event_netoutage
+core__crash_count_mean,0.0636103815631941,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,mean,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_min,0.008739457407500595,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,min,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_max,0.06335767975542694,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,max,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_std,0.10844646103214473,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,std,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_first,0.0735024717869237,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,first,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_last,0.013778987631667405,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,last,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_delta,0.03274941549170762,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,delta,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_slope,0.04230616695713252,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,slope,LOGS,fleet telemetry (13 readings) | crash_count
+core__crash_count_cusum,0.0970827592536807,m_logs_only,CORE,fleet telemetry (13 readings),crash_count,cusum,LOGS,fleet telemetry (13 readings) | crash_count
+ev__ev_process_network_latency_mean,0.21632375847548246,m_logs_only,EVENTS,D3 events,ev_process_network_latency,mean,LOGS,D3 events | ev_process_network_latency
+ev__ev_process_network_latency_max,0.12800738401710987,m_logs_only,EVENTS,D3 events,ev_process_network_latency,max,LOGS,D3 events | ev_process_network_latency
+ev__ev_process_network_latency_last,0.29017438972368836,m_logs_only,EVENTS,D3 events,ev_process_network_latency,last,LOGS,D3 events | ev_process_network_latency
+ev__ev_app_crash_mean,0.16515366942621768,m_logs_only,EVENTS,D3 events,ev_app_crash,mean,LOGS,D3 events | ev_app_crash
+ev__ev_app_crash_max,0.044126750668510795,m_logs_only,EVENTS,D3 events,ev_app_crash,max,LOGS,D3 events | ev_app_crash
+ev__ev_app_crash_last,0.02840853703673929,m_logs_only,EVENTS,D3 events,ev_app_crash,last,LOGS,D3 events | ev_app_crash
+ev__ev_memory_mean,0.041728425305336714,m_logs_only,EVENTS,D3 events,ev_memory,mean,LOGS,D3 events | ev_memory
+ev__ev_memory_max,0.08161432493943721,m_logs_only,EVENTS,D3 events,ev_memory,max,LOGS,D3 events | ev_memory
+ev__ev_memory_last,0.009823665037401952,m_logs_only,EVENTS,D3 events,ev_memory,last,LOGS,D3 events | ev_memory
+ev__ev_wifi_signal_mean,0.08586578577524051,m_logs_only,EVENTS,D3 events,ev_wifi_signal,mean,LOGS,D3 events | ev_wifi_signal
+ev__ev_wifi_signal_max,0.008011047611944377,m_logs_only,EVENTS,D3 events,ev_wifi_signal,max,LOGS,D3 events | ev_wifi_signal
+ev__ev_wifi_signal_last,0.0030911947251297534,m_logs_only,EVENTS,D3 events,ev_wifi_signal,last,LOGS,D3 events | ev_wifi_signal
+ev__ev_network_outage_mean,0.189899159129709,m_logs_only,EVENTS,D3 events,ev_network_outage,mean,LOGS,D3 events | ev_network_outage
+ev__ev_network_outage_max,0.1871409431041684,m_logs_only,EVENTS,D3 events,ev_network_outage,max,LOGS,D3 events | ev_network_outage
+ev__ev_network_outage_last,0.020308954641222954,m_logs_only,EVENTS,D3 events,ev_network_outage,last,LOGS,D3 events | ev_network_outage
+ev__ev_cpu_mean,0.07595926529029384,m_logs_only,EVENTS,D3 events,ev_cpu,mean,LOGS,D3 events | ev_cpu
+ev__ev_cpu_max,0.004724808444734663,m_logs_only,EVENTS,D3 events,ev_cpu,max,LOGS,D3 events | ev_cpu
+ev__ev_cpu_last,0.003737942737643607,m_logs_only,EVENTS,D3 events,ev_cpu,last,LOGS,D3 events | ev_cpu
+ev__ev_disk_capacity_mean,0.5339432710316032,m_logs_only,EVENTS,D3 events,ev_disk_capacity,mean,LOGS,D3 events | ev_disk_capacity
+ev__ev_disk_capacity_max,0.027888063370482996,m_logs_only,EVENTS,D3 events,ev_disk_capacity,max,LOGS,D3 events | ev_disk_capacity
+ev__ev_disk_capacity_last,0.010026664269389585,m_logs_only,EVENTS,D3 events,ev_disk_capacity,last,LOGS,D3 events | ev_disk_capacity
+ev__ev_disk_latency_mean,0.0016779343714006245,m_logs_only,EVENTS,D3 events,ev_disk_latency,mean,LOGS,D3 events | ev_disk_latency
+ev__ev_disk_latency_max,0.00010537425259826705,m_logs_only,EVENTS,D3 events,ev_disk_latency,max,LOGS,D3 events | ev_disk_latency
+ev__ev_disk_latency_last,0.0,m_logs_only,EVENTS,D3 events,ev_disk_latency,last,LOGS,D3 events | ev_disk_latency
+ev__ev_boot_time_mean,0.1719720100518316,m_logs_only,EVENTS,D3 events,ev_boot_time,mean,LOGS,D3 events | ev_boot_time
+ev__ev_boot_time_max,0.0025717521348269656,m_logs_only,EVENTS,D3 events,ev_boot_time,max,LOGS,D3 events | ev_boot_time
+ev__ev_boot_time_last,0.004762889904668555,m_logs_only,EVENTS,D3 events,ev_boot_time,last,LOGS,D3 events | ev_boot_time
+ev__ev_logon_time_mean,0.3119741741102189,m_logs_only,EVENTS,D3 events,ev_logon_time,mean,LOGS,D3 events | ev_logon_time
+ev__ev_logon_time_max,0.015167346311500296,m_logs_only,EVENTS,D3 events,ev_logon_time,max,LOGS,D3 events | ev_logon_time
+ev__ev_logon_time_last,0.002565147093264386,m_logs_only,EVENTS,D3 events,ev_logon_time,last,LOGS,D3 events | ev_logon_time
+ev__ev_system_crash_mean,0.030952060275012627,m_logs_only,EVENTS,D3 events,ev_system_crash,mean,LOGS,D3 events | ev_system_crash
+ev__ev_system_crash_max,0.0008621520828455687,m_logs_only,EVENTS,D3 events,ev_system_crash,max,LOGS,D3 events | ev_system_crash
+ev__ev_system_crash_last,0.0036499733687378466,m_logs_only,EVENTS,D3 events,ev_system_crash,last,LOGS,D3 events | ev_system_crash
+ev__ev_no_results_mean,0.6034238182473928,m_logs_only,EVENTS,D3 events,ev_no_results,mean,LOGS,D3 events | ev_no_results
+ev__ev_no_results_max,0.11284228973090649,m_logs_only,EVENTS,D3 events,ev_no_results,max,LOGS,D3 events | ev_no_results
+ev__ev_no_results_last,0.2970180526317563,m_logs_only,EVENTS,D3 events,ev_no_results,last,LOGS,D3 events | ev_no_results
+ev__ev_other_text_mean,0.18114746385253966,m_logs_only,EVENTS,D3 events,ev_other_text,mean,LOGS,D3 events | ev_other_text
+ev__ev_other_text_max,0.0298630254692398,m_logs_only,EVENTS,D3 events,ev_other_text,max,LOGS,D3 events | ev_other_text
+ev__ev_other_text_last,0.03221004095394164,m_logs_only,EVENTS,D3 events,ev_other_text,last,LOGS,D3 events | ev_other_text
+ev__ev_rows_mean,0.2998314225114882,m_logs_only,EVENTS,D3 events,ev_rows,mean,LOGS,D3 events | ev_rows
+ev__ev_rows_max,0.1330896911676973,m_logs_only,EVENTS,D3 events,ev_rows,max,LOGS,D3 events | ev_rows
+ev__ev_rows_last,0.2562238909304142,m_logs_only,EVENTS,D3 events,ev_rows,last,LOGS,D3 events | ev_rows
+se__all_critical_mean,0.053594062104821205,m_logs_only,EVENTS,D3 system events,all_critical,mean,LOGS,D3 system events | all_critical
+se__all_critical_max,0.003013887951965444,m_logs_only,EVENTS,D3 system events,all_critical,max,LOGS,D3 system events | all_critical
+se__all_critical_last,0.047190319397486746,m_logs_only,EVENTS,D3 system events,all_critical,last,LOGS,D3 system events | all_critical
+se__all_error_mean,0.20613061636686325,m_logs_only,EVENTS,D3 system events,all_error,mean,LOGS,D3 system events | all_error
+se__all_error_max,0.03630843025166541,m_logs_only,EVENTS,D3 system events,all_error,max,LOGS,D3 system events | all_error
+se__all_error_last,0.06811977922916412,m_logs_only,EVENTS,D3 system events,all_error,last,LOGS,D3 system events | all_error
+se__all_warning_mean,0.16683289827778935,m_logs_only,EVENTS,D3 system events,all_warning,mean,LOGS,D3 system events | all_warning
+se__all_warning_max,0.2655568653717637,m_logs_only,EVENTS,D3 system events,all_warning,max,LOGS,D3 system events | all_warning
+se__all_warning_last,0.03585228776501026,m_logs_only,EVENTS,D3 system events,all_warning,last,LOGS,D3 system events | all_warning
+se__all_information_mean,0.3113227114081383,m_logs_only,EVENTS,D3 system events,all_information,mean,LOGS,D3 system events | all_information
+se__all_information_max,0.5109205823391676,m_logs_only,EVENTS,D3 system events,all_information,max,LOGS,D3 system events | all_information
+se__all_information_last,0.17075350123923272,m_logs_only,EVENTS,D3 system events,all_information,last,LOGS,D3 system events | all_information
+se__all_other_level_mean,0.0856304916087538,m_logs_only,EVENTS,D3 system events,all_other_level,mean,LOGS,D3 system events | all_other_level
+se__all_other_level_max,0.02583964730729349,m_logs_only,EVENTS,D3 system events,all_other_level,max,LOGS,D3 system events | all_other_level
+se__all_other_level_last,0.043853465918800794,m_logs_only,EVENTS,D3 system events,all_other_level,last,LOGS,D3 system events | all_other_level
+se__system_error_mean,0.13981731212697923,m_logs_only,EVENTS,D3 system events,system_error,mean,LOGS,D3 system events | system_error
+se__system_error_max,0.09180224360898137,m_logs_only,EVENTS,D3 system events,system_error,max,LOGS,D3 system events | system_error
+se__system_error_last,0.022950822953134775,m_logs_only,EVENTS,D3 system events,system_error,last,LOGS,D3 system events | system_error
+se__system_information_mean,0.16224074875935912,m_logs_only,EVENTS,D3 system events,system_information,mean,LOGS,D3 system events | system_information
+se__system_information_max,0.050937801017425954,m_logs_only,EVENTS,D3 system events,system_information,max,LOGS,D3 system events | system_information
+se__system_information_last,0.07001690485049039,m_logs_only,EVENTS,D3 system events,system_information,last,LOGS,D3 system events | system_information
+se__sys_rows_mean,0.33322901744395494,m_logs_only,EVENTS,D3 system events,sys_rows,mean,LOGS,D3 system events | sys_rows
+se__sys_rows_max,0.35974401351995766,m_logs_only,EVENTS,D3 system events,sys_rows,max,LOGS,D3 system events | sys_rows
+se__sys_rows_last,0.06221696629654616,m_logs_only,EVENTS,D3 system events,sys_rows,last,LOGS,D3 system events | sys_rows
+se__logs_mean,0.29581849044188857,m_logs_only,EVENTS,D3 system events,logs,mean,LOGS,D3 system events | logs
+se__logs_max,0.02776841726154089,m_logs_only,EVENTS,D3 system events,logs,max,LOGS,D3 system events | logs
+se__logs_last,0.0020822237711399794,m_logs_only,EVENTS,D3 system events,logs,last,LOGS,D3 system events | logs
+se__evid_507_mean,0.020425680791959167,m_logs_only,EVENTS,D3 system events,evid_507,mean,LOGS,D3 system events | evid_507
+se__evid_507_max,0.013477466069161892,m_logs_only,EVENTS,D3 system events,evid_507,max,LOGS,D3 system events | evid_507
+se__evid_507_last,0.0,m_logs_only,EVENTS,D3 system events,evid_507,last,LOGS,D3 system events | evid_507
+se__evid_1010_mean,1.478344637900591,m_logs_only,EVENTS,D3 system events,evid_1010,mean,LOGS,D3 system events | evid_1010
+se__evid_1010_max,0.391006488353014,m_logs_only,EVENTS,D3 system events,evid_1010,max,LOGS,D3 system events | evid_1010
+se__evid_1010_last,0.25388328079134226,m_logs_only,EVENTS,D3 system events,evid_1010,last,LOGS,D3 system events | evid_1010
+se__evid_19_mean,0.14214287558570504,m_logs_only,EVENTS,D3 system events,evid_19,mean,LOGS,D3 system events | evid_19
+se__evid_19_max,0.19254510151222348,m_logs_only,EVENTS,D3 system events,evid_19,max,LOGS,D3 system events | evid_19
+se__evid_19_last,0.0666965011623688,m_logs_only,EVENTS,D3 system events,evid_19,last,LOGS,D3 system events | evid_19
+se__evid_17_mean,0.12441979849245399,m_logs_only,EVENTS,D3 system events,evid_17,mean,LOGS,D3 system events | evid_17
+se__evid_17_max,0.02089599653845653,m_logs_only,EVENTS,D3 system events,evid_17,max,LOGS,D3 system events | evid_17
+se__evid_17_last,0.00456284882966429,m_logs_only,EVENTS,D3 system events,evid_17,last,LOGS,D3 system events | evid_17
+se__evid_20_mean,0.24756648717448115,m_logs_only,EVENTS,D3 system events,evid_20,mean,LOGS,D3 system events | evid_20
+se__evid_20_max,0.026069029117934406,m_logs_only,EVENTS,D3 system events,evid_20,max,LOGS,D3 system events | evid_20
+se__evid_20_last,0.01608419296098873,m_logs_only,EVENTS,D3 system events,evid_20,last,LOGS,D3 system events | evid_20
+se__evid_219_mean,2.1604112293571234,m_logs_only,EVENTS,D3 system events,evid_219,mean,LOGS,D3 system events | evid_219
+se__evid_219_max,1.069386979099363,m_logs_only,EVENTS,D3 system events,evid_219,max,LOGS,D3 system events | evid_219
+se__evid_219_last,0.03346518747275695,m_logs_only,EVENTS,D3 system events,evid_219,last,LOGS,D3 system events | evid_219
+se__evid_37_mean,0.09853087179362774,m_logs_only,EVENTS,D3 system events,evid_37,mean,LOGS,D3 system events | evid_37
+se__evid_37_max,0.0038225897296797484,m_logs_only,EVENTS,D3 system events,evid_37,max,LOGS,D3 system events | evid_37
+se__evid_37_last,0.04893727309536189,m_logs_only,EVENTS,D3 system events,evid_37,last,LOGS,D3 system events | evid_37
+se__evid_500_mean,0.015005439039669,m_logs_only,EVENTS,D3 system events,evid_500,mean,LOGS,D3 system events | evid_500
+se__evid_500_max,0.003043544216779992,m_logs_only,EVENTS,D3 system events,evid_500,max,LOGS,D3 system events | evid_500
+se__evid_500_last,0.002788776037050411,m_logs_only,EVENTS,D3 system events,evid_500,last,LOGS,D3 system events | evid_500
+se__evid_505_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_505,mean,LOGS,D3 system events | evid_505
+se__evid_505_max,0.0,m_logs_only,EVENTS,D3 system events,evid_505,max,LOGS,D3 system events | evid_505
+se__evid_505_last,0.0,m_logs_only,EVENTS,D3 system events,evid_505,last,LOGS,D3 system events | evid_505
+se__evid_502_mean,0.0018622124989633448,m_logs_only,EVENTS,D3 system events,evid_502,mean,LOGS,D3 system events | evid_502
+se__evid_502_max,0.0,m_logs_only,EVENTS,D3 system events,evid_502,max,LOGS,D3 system events | evid_502
+se__evid_502_last,0.0009143371717073023,m_logs_only,EVENTS,D3 system events,evid_502,last,LOGS,D3 system events | evid_502
+se__evid_7026_mean,1.5732947662472725,m_logs_only,EVENTS,D3 system events,evid_7026,mean,LOGS,D3 system events | evid_7026
+se__evid_7026_max,0.27619723277166486,m_logs_only,EVENTS,D3 system events,evid_7026,max,LOGS,D3 system events | evid_7026
+se__evid_7026_last,0.011868600173329469,m_logs_only,EVENTS,D3 system events,evid_7026,last,LOGS,D3 system events | evid_7026
+se__evid_20003_mean,0.13165919869788922,m_logs_only,EVENTS,D3 system events,evid_20003,mean,LOGS,D3 system events | evid_20003
+se__evid_20003_max,0.06393293431028724,m_logs_only,EVENTS,D3 system events,evid_20003,max,LOGS,D3 system events | evid_20003
+se__evid_20003_last,0.008901595501811244,m_logs_only,EVENTS,D3 system events,evid_20003,last,LOGS,D3 system events | evid_20003
+se__evid_0_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_0,mean,LOGS,D3 system events | evid_0
+se__evid_0_max,0.0,m_logs_only,EVENTS,D3 system events,evid_0,max,LOGS,D3 system events | evid_0
+se__evid_0_last,0.0,m_logs_only,EVENTS,D3 system events,evid_0,last,LOGS,D3 system events | evid_0
+se__evid_41_mean,0.03206860972568393,m_logs_only,EVENTS,D3 system events,evid_41,mean,LOGS,D3 system events | evid_41
+se__evid_41_max,0.005328941042535007,m_logs_only,EVENTS,D3 system events,evid_41,max,LOGS,D3 system events | evid_41
+se__evid_41_last,0.02098041691351682,m_logs_only,EVENTS,D3 system events,evid_41,last,LOGS,D3 system events | evid_41
+se__evid_504_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_504,mean,LOGS,D3 system events | evid_504
+se__evid_504_max,0.0,m_logs_only,EVENTS,D3 system events,evid_504,max,LOGS,D3 system events | evid_504
+se__evid_504_last,0.0,m_logs_only,EVENTS,D3 system events,evid_504,last,LOGS,D3 system events | evid_504
+se__evid_503_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_503,mean,LOGS,D3 system events | evid_503
+se__evid_503_max,0.0,m_logs_only,EVENTS,D3 system events,evid_503,max,LOGS,D3 system events | evid_503
+se__evid_503_last,0.0,m_logs_only,EVENTS,D3 system events,evid_503,last,LOGS,D3 system events | evid_503
+se__evid_13_mean,0.047113585780607536,m_logs_only,EVENTS,D3 system events,evid_13,mean,LOGS,D3 system events | evid_13
+se__evid_13_max,0.00035636877873912454,m_logs_only,EVENTS,D3 system events,evid_13,max,LOGS,D3 system events | evid_13
+se__evid_13_last,0.001002002041786909,m_logs_only,EVENTS,D3 system events,evid_13,last,LOGS,D3 system events | evid_13
+se__evid_506_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_506,mean,LOGS,D3 system events | evid_506
+se__evid_506_max,0.0,m_logs_only,EVENTS,D3 system events,evid_506,max,LOGS,D3 system events | evid_506
+se__evid_506_last,0.0,m_logs_only,EVENTS,D3 system events,evid_506,last,LOGS,D3 system events | evid_506
+se__evid_10111_mean,0.043537577614188194,m_logs_only,EVENTS,D3 system events,evid_10111,mean,LOGS,D3 system events | evid_10111
+se__evid_10111_max,0.0,m_logs_only,EVENTS,D3 system events,evid_10111,max,LOGS,D3 system events | evid_10111
+se__evid_10111_last,0.0,m_logs_only,EVENTS,D3 system events,evid_10111,last,LOGS,D3 system events | evid_10111
+se__evid_501_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_501,mean,LOGS,D3 system events | evid_501
+se__evid_501_max,0.0,m_logs_only,EVENTS,D3 system events,evid_501,max,LOGS,D3 system events | evid_501
+se__evid_501_last,0.0,m_logs_only,EVENTS,D3 system events,evid_501,last,LOGS,D3 system events | evid_501
+se__evid_4101_mean,0.000723880308214575,m_logs_only,EVENTS,D3 system events,evid_4101,mean,LOGS,D3 system events | evid_4101
+se__evid_4101_max,0.0,m_logs_only,EVENTS,D3 system events,evid_4101,max,LOGS,D3 system events | evid_4101
+se__evid_4101_last,0.0,m_logs_only,EVENTS,D3 system events,evid_4101,last,LOGS,D3 system events | evid_4101
+se__evid_510_mean,0.0012101878819521517,m_logs_only,EVENTS,D3 system events,evid_510,mean,LOGS,D3 system events | evid_510
+se__evid_510_max,0.0012904558097943664,m_logs_only,EVENTS,D3 system events,evid_510,max,LOGS,D3 system events | evid_510
+se__evid_510_last,0.0,m_logs_only,EVENTS,D3 system events,evid_510,last,LOGS,D3 system events | evid_510
+se__evid_10110_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_10110,mean,LOGS,D3 system events | evid_10110
+se__evid_10110_max,0.0,m_logs_only,EVENTS,D3 system events,evid_10110,max,LOGS,D3 system events | evid_10110
+se__evid_10110_last,0.0,m_logs_only,EVENTS,D3 system events,evid_10110,last,LOGS,D3 system events | evid_10110
+se__evid_86_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_86,mean,LOGS,D3 system events | evid_86
+se__evid_86_max,0.0,m_logs_only,EVENTS,D3 system events,evid_86,max,LOGS,D3 system events | evid_86
+se__evid_none_mean,0.04192900483030826,m_logs_only,EVENTS,D3 system events,evid_none,mean,LOGS,D3 system events | evid_none
+se__evid_none_max,0.19046817580237985,m_logs_only,EVENTS,D3 system events,evid_none,max,LOGS,D3 system events | evid_none
+se__evid_none_last,0.008236882044002414,m_logs_only,EVENTS,D3 system events,evid_none,last,LOGS,D3 system events | evid_none
+se__evid_no_results_mean,0.0,m_logs_only,EVENTS,D3 system events,evid_no_results,mean,LOGS,D3 system events | evid_no_results
+se__evid_no_results_max,0.0,m_logs_only,EVENTS,D3 system events,evid_no_results,max,LOGS,D3 system events | evid_no_results
+se__evid_no_results_last,0.0,m_logs_only,EVENTS,D3 system events,evid_no_results,last,LOGS,D3 system events | evid_no_results
+nw_crash__cr_rows_mean,0.10315215599257499,m_logs_only,NEW,application crashes,cr_rows,mean,LOGS,application crashes | cr_rows
+nw_crash__cr_rows_max,0.024076211731880903,m_logs_only,NEW,application crashes,cr_rows,max,LOGS,application crashes | cr_rows
+nw_crash__cr_rows_last,0.0,m_logs_only,NEW,application crashes,cr_rows,last,LOGS,application crashes | cr_rows
+nw_crash__cr_rows_trend,0.062151382910087705,m_logs_only,NEW,application crashes,cr_rows,trend,LOGS,application crashes | cr_rows
+nw_crash__cr_rows_ndays,0.10691055067582056,m_logs_only,NEW,application crashes,cr_rows,ndays,LOGS,application crashes | cr_rows
+nw_crash__cr_total_mean,0.04230060987174511,m_logs_only,NEW,application crashes,cr_total,mean,LOGS,application crashes | cr_total
+nw_crash__cr_total_max,0.023845136223826557,m_logs_only,NEW,application crashes,cr_total,max,LOGS,application crashes | cr_total
+nw_crash__cr_total_last,0.09520812518894672,m_logs_only,NEW,application crashes,cr_total,last,LOGS,application crashes | cr_total
+nw_crash__cr_total_trend,0.04491777974180877,m_logs_only,NEW,application crashes,cr_total,trend,LOGS,application crashes | cr_total
+nw_crash__cr_max_mean,0.15975196420913562,m_logs_only,NEW,application crashes,cr_max,mean,LOGS,application crashes | cr_max
+nw_crash__cr_max_max,0.030772040598094463,m_logs_only,NEW,application crashes,cr_max,max,LOGS,application crashes | cr_max
+nw_crash__cr_max_last,0.08528876822674647,m_logs_only,NEW,application crashes,cr_max,last,LOGS,application crashes | cr_max
+nw_crash__cr_max_trend,0.18674272706266493,m_logs_only,NEW,application crashes,cr_max,trend,LOGS,application crashes | cr_max
+nw_crash__cr_max_ndays,0.21216885466128588,m_logs_only,NEW,application crashes,cr_max,ndays,LOGS,application crashes | cr_max
+nw_crash__cr_processes_mean,0.07401966000907123,m_logs_only,NEW,application crashes,cr_processes,mean,LOGS,application crashes | cr_processes
+nw_crash__cr_processes_max,0.005471441196277738,m_logs_only,NEW,application crashes,cr_processes,max,LOGS,application crashes | cr_processes
+nw_crash__cr_processes_last,8.953680662671104e-05,m_logs_only,NEW,application crashes,cr_processes,last,LOGS,application crashes | cr_processes
+nw_crash__cr_processes_trend,0.09048064379021525,m_logs_only,NEW,application crashes,cr_processes,trend,LOGS,application crashes | cr_processes
+nw_drverr__de_rows_mean,0.21191001229453832,m_logs_only,NEW,driver errors,de_rows,mean,LOGS,driver errors | de_rows
+nw_drverr__de_rows_max,0.016897651948966086,m_logs_only,NEW,driver errors,de_rows,max,LOGS,driver errors | de_rows
+nw_drverr__de_rows_last,0.018086849129758775,m_logs_only,NEW,driver errors,de_rows,last,LOGS,driver errors | de_rows
+nw_drverr__de_rows_trend,0.033015807217452675,m_logs_only,NEW,driver errors,de_rows,trend,LOGS,driver errors | de_rows
+nw_drverr__de_rows_ndays,0.028907759115099907,m_logs_only,NEW,driver errors,de_rows,ndays,LOGS,driver errors | de_rows
+nw_drverr__de_error_rows_mean,0.33155927318148315,m_logs_only,NEW,driver errors,de_error_rows,mean,LOGS,driver errors | de_error_rows
+nw_drverr__de_error_rows_max,0.04114788048900664,m_logs_only,NEW,driver errors,de_error_rows,max,LOGS,driver errors | de_error_rows
+nw_drverr__de_error_rows_last,0.00774023961275816,m_logs_only,NEW,driver errors,de_error_rows,last,LOGS,driver errors | de_error_rows
+nw_drverr__de_error_rows_trend,0.07310748053714633,m_logs_only,NEW,driver errors,de_error_rows,trend,LOGS,driver errors | de_error_rows
+nw_drverr__de_drivers_mean,0.015313767711631954,m_logs_only,NEW,driver errors,de_drivers,mean,LOGS,driver errors | de_drivers
+nw_drverr__de_drivers_max,0.0005031994078308344,m_logs_only,NEW,driver errors,de_drivers,max,LOGS,driver errors | de_drivers
+nw_drverr__de_drivers_last,0.0,m_logs_only,NEW,driver errors,de_drivers,last,LOGS,driver errors | de_drivers
+nw_drverr__de_drivers_trend,0.026669349026633427,m_logs_only,NEW,driver errors,de_drivers,trend,LOGS,driver errors | de_drivers
+nw_drverr__de_code_10_mean,0.12582603946793824,m_logs_only,NEW,driver errors,de_code_10,mean,LOGS,driver errors | de_code_10
+nw_drverr__de_code_10_max,0.0003329755272716284,m_logs_only,NEW,driver errors,de_code_10,max,LOGS,driver errors | de_code_10
+nw_drverr__de_code_10_last,0.10694032022729516,m_logs_only,NEW,driver errors,de_code_10,last,LOGS,driver errors | de_code_10
+nw_drverr__de_code_10_trend,0.23761280172038823,m_logs_only,NEW,driver errors,de_code_10,trend,LOGS,driver errors | de_code_10
+nw_drverr__de_code_14_mean,0.043197297025471926,m_logs_only,NEW,driver errors,de_code_14,mean,LOGS,driver errors | de_code_14
+nw_drverr__de_code_14_max,0.00034207242424599826,m_logs_only,NEW,driver errors,de_code_14,max,LOGS,driver errors | de_code_14
+nw_drverr__de_code_14_last,0.0011096769012510777,m_logs_only,NEW,driver errors,de_code_14,last,LOGS,driver errors | de_code_14
+nw_drverr__de_code_14_trend,0.06386557698715478,m_logs_only,NEW,driver errors,de_code_14,trend,LOGS,driver errors | de_code_14
+nw_drverr__de_code_22_mean,0.994480803841725,m_logs_only,NEW,driver errors,de_code_22,mean,LOGS,driver errors | de_code_22
+nw_drverr__de_code_22_max,0.004101424943655729,m_logs_only,NEW,driver errors,de_code_22,max,LOGS,driver errors | de_code_22
+nw_drverr__de_code_22_last,0.018884968012571335,m_logs_only,NEW,driver errors,de_code_22,last,LOGS,driver errors | de_code_22
+nw_drverr__de_code_22_trend,0.1927721481770277,m_logs_only,NEW,driver errors,de_code_22,trend,LOGS,driver errors | de_code_22
+nw_drverr__de_code_24_mean,0.05931011657230556,m_logs_only,NEW,driver errors,de_code_24,mean,LOGS,driver errors | de_code_24
+nw_drverr__de_code_24_max,0.0,m_logs_only,NEW,driver errors,de_code_24,max,LOGS,driver errors | de_code_24
+nw_drverr__de_code_24_last,0.0,m_logs_only,NEW,driver errors,de_code_24,last,LOGS,driver errors | de_code_24
+nw_drverr__de_code_24_trend,0.009043711848789826,m_logs_only,NEW,driver errors,de_code_24,trend,LOGS,driver errors | de_code_24
+nw_drverr__de_code_28_mean,0.0036681451892945915,m_logs_only,NEW,driver errors,de_code_28,mean,LOGS,driver errors | de_code_28
+nw_drverr__de_code_28_max,0.0011718828463926911,m_logs_only,NEW,driver errors,de_code_28,max,LOGS,driver errors | de_code_28
+nw_drverr__de_code_28_last,0.0,m_logs_only,NEW,driver errors,de_code_28,last,LOGS,driver errors | de_code_28
+nw_drverr__de_code_28_trend,0.004017212864710018,m_logs_only,NEW,driver errors,de_code_28,trend,LOGS,driver errors | de_code_28
+nw_drverr__de_code_43_mean,0.017675078619504347,m_logs_only,NEW,driver errors,de_code_43,mean,LOGS,driver errors | de_code_43
+nw_drverr__de_code_43_max,0.0002618143626023084,m_logs_only,NEW,driver errors,de_code_43,max,LOGS,driver errors | de_code_43
+nw_drverr__de_code_43_last,8.154144597938284e-05,m_logs_only,NEW,driver errors,de_code_43,last,LOGS,driver errors | de_code_43
+nw_drverr__de_code_43_trend,0.01663988223299384,m_logs_only,NEW,driver errors,de_code_43,trend,LOGS,driver errors | de_code_43
+nw_drverr__de_code_other_mean,0.03746959485579282,m_logs_only,NEW,driver errors,de_code_other,mean,LOGS,driver errors | de_code_other
+nw_drverr__de_code_other_max,0.005221458894084208,m_logs_only,NEW,driver errors,de_code_other,max,LOGS,driver errors | de_code_other
+nw_drverr__de_code_other_last,0.024998119100928307,m_logs_only,NEW,driver errors,de_code_other,last,LOGS,driver errors | de_code_other
+nw_drverr__de_code_other_trend,0.05611528892768547,m_logs_only,NEW,driver errors,de_code_other,trend,LOGS,driver errors | de_code_other
+nw_perfevent__pe_rows_mean,0.2077470188960433,m_logs_only,NEW,performance events,pe_rows,mean,LOGS,performance events | pe_rows
+nw_perfevent__pe_rows_max,0.04436599655309692,m_logs_only,NEW,performance events,pe_rows,max,LOGS,performance events | pe_rows
+nw_perfevent__pe_rows_last,0.10388108156621456,m_logs_only,NEW,performance events,pe_rows,last,LOGS,performance events | pe_rows
+nw_perfevent__pe_rows_trend,0.14299564459361136,m_logs_only,NEW,performance events,pe_rows,trend,LOGS,performance events | pe_rows
+nw_perfevent__pe_rows_ndays,0.4684658935293555,m_logs_only,NEW,performance events,pe_rows,ndays,LOGS,performance events | pe_rows
+nw_perfevent__pe_netlat_mean,0.3326591611839831,m_logs_only,NEW,performance events,pe_netlat,mean,LOGS,performance events | pe_netlat
+nw_perfevent__pe_netlat_max,0.167551189661026,m_logs_only,NEW,performance events,pe_netlat,max,LOGS,performance events | pe_netlat
+nw_perfevent__pe_netlat_last,0.05047609005123377,m_logs_only,NEW,performance events,pe_netlat,last,LOGS,performance events | pe_netlat
+nw_perfevent__pe_netlat_trend,0.13379978627199307,m_logs_only,NEW,performance events,pe_netlat,trend,LOGS,performance events | pe_netlat
+nw_perfevent__pe_netlat_ndays,0.25280730123631656,m_logs_only,NEW,performance events,pe_netlat,ndays,LOGS,performance events | pe_netlat
+nw_perfevent__pe_appcrash_mean,0.07568583270767704,m_logs_only,NEW,performance events,pe_appcrash,mean,LOGS,performance events | pe_appcrash
+nw_perfevent__pe_appcrash_max,0.0,m_logs_only,NEW,performance events,pe_appcrash,max,LOGS,performance events | pe_appcrash
+nw_perfevent__pe_appcrash_last,0.015626700303982943,m_logs_only,NEW,performance events,pe_appcrash,last,LOGS,performance events | pe_appcrash
+nw_perfevent__pe_appcrash_trend,0.09051619371166453,m_logs_only,NEW,performance events,pe_appcrash,trend,LOGS,performance events | pe_appcrash
+nw_perfevent__pe_appcrash_ndays,0.1455776602961123,m_logs_only,NEW,performance events,pe_appcrash,ndays,LOGS,performance events | pe_appcrash
+nw_perfevent__pe_netoutage_mean,0.08793628652347252,m_logs_only,NEW,performance events,pe_netoutage,mean,LOGS,performance events | pe_netoutage
+nw_perfevent__pe_netoutage_max,0.003331725252792239,m_logs_only,NEW,performance events,pe_netoutage,max,LOGS,performance events | pe_netoutage
+nw_perfevent__pe_netoutage_last,0.0002470309555064887,m_logs_only,NEW,performance events,pe_netoutage,last,LOGS,performance events | pe_netoutage
+nw_perfevent__pe_netoutage_trend,0.10795681513263844,m_logs_only,NEW,performance events,pe_netoutage,trend,LOGS,performance events | pe_netoutage
+nw_perfevent__pe_netoutage_ndays,0.07435153424739838,m_logs_only,NEW,performance events,pe_netoutage,ndays,LOGS,performance events | pe_netoutage
+nw_perfevent__pe_wifisignal_mean,0.015080556506291032,m_logs_only,NEW,performance events,pe_wifisignal,mean,LOGS,performance events | pe_wifisignal
+nw_perfevent__pe_wifisignal_max,0.009399508126080036,m_logs_only,NEW,performance events,pe_wifisignal,max,LOGS,performance events | pe_wifisignal
+nw_perfevent__pe_wifisignal_last,0.0030703351367264986,m_logs_only,NEW,performance events,pe_wifisignal,last,LOGS,performance events | pe_wifisignal
+nw_perfevent__pe_wifisignal_trend,0.036976123694330454,m_logs_only,NEW,performance events,pe_wifisignal,trend,LOGS,performance events | pe_wifisignal
+nw_perfevent__pe_wifisignal_ndays,0.06174196244683117,m_logs_only,NEW,performance events,pe_wifisignal,ndays,LOGS,performance events | pe_wifisignal
+nw_perfevent__pe_mem_mean,0.0935482723871246,m_logs_only,NEW,performance events,pe_mem,mean,LOGS,performance events | pe_mem
+nw_perfevent__pe_mem_max,0.0009207878028973937,m_logs_only,NEW,performance events,pe_mem,max,LOGS,performance events | pe_mem
+nw_perfevent__pe_mem_last,0.017541056498885155,m_logs_only,NEW,performance events,pe_mem,last,LOGS,performance events | pe_mem
+nw_perfevent__pe_mem_trend,0.07134015287738293,m_logs_only,NEW,performance events,pe_mem,trend,LOGS,performance events | pe_mem
+nw_perfevent__pe_mem_ndays,0.03586975723737851,m_logs_only,NEW,performance events,pe_mem,ndays,LOGS,performance events | pe_mem
+nw_perfevent__pe_cpu_mean,0.010746572370408103,m_logs_only,NEW,performance events,pe_cpu,mean,LOGS,performance events | pe_cpu
+nw_perfevent__pe_cpu_max,0.0,m_logs_only,NEW,performance events,pe_cpu,max,LOGS,performance events | pe_cpu
+nw_perfevent__pe_cpu_last,0.0,m_logs_only,NEW,performance events,pe_cpu,last,LOGS,performance events | pe_cpu
+nw_perfevent__pe_cpu_trend,0.001619995862711221,m_logs_only,NEW,performance events,pe_cpu,trend,LOGS,performance events | pe_cpu
+nw_perfevent__pe_cpu_ndays,0.19354148651473224,m_logs_only,NEW,performance events,pe_cpu,ndays,LOGS,performance events | pe_cpu
+nw_perfevent__pe_boottime_mean,0.00017444515833631158,m_logs_only,NEW,performance events,pe_boottime,mean,LOGS,performance events | pe_boottime
+nw_perfevent__pe_boottime_max,0.0,m_logs_only,NEW,performance events,pe_boottime,max,LOGS,performance events | pe_boottime
+nw_perfevent__pe_boottime_last,0.0,m_logs_only,NEW,performance events,pe_boottime,last,LOGS,performance events | pe_boottime
+nw_perfevent__pe_boottime_trend,0.0003887581842718646,m_logs_only,NEW,performance events,pe_boottime,trend,LOGS,performance events | pe_boottime
+nw_perfevent__pe_boottime_ndays,0.12008204104495235,m_logs_only,NEW,performance events,pe_boottime,ndays,LOGS,performance events | pe_boottime
+nw_perfevent__pe_diskcap_ndays,0.2368502306053415,m_logs_only,NEW,performance events,pe_diskcap,ndays,LOGS,performance events | pe_diskcap
+nw_perfevent__pe_logontime_mean,0.0,m_logs_only,NEW,performance events,pe_logontime,mean,LOGS,performance events | pe_logontime
+nw_perfevent__pe_logontime_max,0.0,m_logs_only,NEW,performance events,pe_logontime,max,LOGS,performance events | pe_logontime
+nw_perfevent__pe_logontime_last,0.0,m_logs_only,NEW,performance events,pe_logontime,last,LOGS,performance events | pe_logontime
+nw_perfevent__pe_logontime_trend,0.00015515979612246156,m_logs_only,NEW,performance events,pe_logontime,trend,LOGS,performance events | pe_logontime
+nw_perfevent__pe_logontime_ndays,0.17246818589046597,m_logs_only,NEW,performance events,pe_logontime,ndays,LOGS,performance events | pe_logontime
+nw_perfevent__pe_disklat_ndays,0.0010297668486600742,m_logs_only,NEW,performance events,pe_disklat,ndays,LOGS,performance events | pe_disklat
+nw_perfevent__pe_syscrash_ndays,0.015201181231532246,m_logs_only,NEW,performance events,pe_syscrash,ndays,LOGS,performance events | pe_syscrash
+hc_apps_days,0.22462300304323435,m_logs_only,NEW,driver and application change counts,hc_apps_days,,LOGS,driver and application change counts | hc_apps_days
+hc_apps_names,0.9524305062368512,m_logs_only,NEW,driver and application change counts,hc_apps_names,,LOGS,driver and application change counts | hc_apps_names
+hc_apps_maxday,0.1206801172811538,m_logs_only,NEW,driver and application change counts,hc_apps_maxday,,LOGS,driver and application change counts | hc_apps_maxday
+hc_drivers_days,0.3045564431231469,m_logs_only,NEW,driver and application change counts,hc_drivers_days,,LOGS,driver and application change counts | hc_drivers_days
+hc_drivers_names,0.2995883596595377,m_logs_only,NEW,driver and application change counts,hc_drivers_names,,LOGS,driver and application change counts | hc_drivers_names
+hc_drivers_maxday,0.14513437764253467,m_logs_only,NEW,driver and application change counts,hc_drivers_maxday,,LOGS,driver and application change counts | hc_drivers_maxday
+core__perf_score_mean,0.6468613729812205,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,mean,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_min,0.2097842046059668,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,min,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_max,0.2854585610330105,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,max,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_std,0.15702611859887838,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,std,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_first,0.03789450926706195,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,first,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_last,0.38791652978397906,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,last,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_delta,0.039704778348095715,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,delta,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_slope,0.048719941536546685,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,slope,METRICS,fleet telemetry (13 readings) | perf_score
+core__perf_score_cusum,0.1446711728349328,m_metrics_only,CORE,fleet telemetry (13 readings),perf_score,cusum,METRICS,fleet telemetry (13 readings) | perf_score
+core__cpu_util_mean,0.16627175186295062,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,mean,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_min,0.22766263224184513,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,min,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_max,0.02730603129020892,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,max,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_std,0.10337786423042417,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,std,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_first,0.1269971609581262,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,first,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_last,0.05335463024675846,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,last,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_delta,0.04429225719650276,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,delta,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_slope,0.0691108861938119,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,slope,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_util_cusum,0.06680897809565067,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_util,cusum,METRICS,fleet telemetry (13 readings) | cpu_util
+core__cpu_kernel_mean,0.25520666857482865,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,mean,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_min,0.05640544346533716,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,min,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_max,0.07193373912014067,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,max,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_std,0.12741478299722075,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,std,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_first,0.054423929017502815,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,first,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_last,0.01339330495102331,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,last,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_delta,0.019609708455391228,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,delta,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_slope,0.0774848444852978,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,slope,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__cpu_kernel_cusum,0.03886967257130891,m_metrics_only,CORE,fleet telemetry (13 readings),cpu_kernel,cusum,METRICS,fleet telemetry (13 readings) | cpu_kernel
+core__mem_util_mean,0.25694767152890563,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,mean,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_min,0.5196915955748409,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,min,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_max,0.16170110157690942,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,max,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_std,0.22284880303777754,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,std,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_first,0.16093343496322632,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,first,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_last,0.11214947991538793,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,last,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_delta,0.04066263377899304,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,delta,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_slope,0.09919457626529038,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,slope,METRICS,fleet telemetry (13 readings) | mem_util
+core__mem_util_cusum,0.06950612412765622,m_metrics_only,CORE,fleet telemetry (13 readings),mem_util,cusum,METRICS,fleet telemetry (13 readings) | mem_util
+core__disk_pct_mean,0.05328653333708644,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,mean,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_min,0.03932715579867363,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,min,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_max,0.858780350186862,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,max,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_std,0.257571704685688,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,std,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_first,0.06019533658400178,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,first,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_last,0.05825559985532891,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,last,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_delta,0.05520832515321672,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,delta,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_slope,0.07304048212245107,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,slope,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_pct_cusum,0.07231817970750853,m_metrics_only,CORE,fleet telemetry (13 readings),disk_pct,cusum,METRICS,fleet telemetry (13 readings) | disk_pct
+core__disk_free_mean,0.05376623338088393,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,mean,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_min,0.17568735708482563,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,min,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_max,0.426256779814139,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,max,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_std,0.3883787072263658,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,std,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_first,0.3989389039343223,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,first,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_last,0.15898641652893275,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,last,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_delta,0.08393232454545796,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,delta,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_slope,0.08806731438744464,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,slope,METRICS,fleet telemetry (13 readings) | disk_free
+core__disk_free_cusum,0.06909223043476231,m_metrics_only,CORE,fleet telemetry (13 readings),disk_free,cusum,METRICS,fleet telemetry (13 readings) | disk_free
+core__uptime_mean,0.5735880150459707,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,mean,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_min,0.196279324562056,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,min,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_max,0.12291549984365702,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,max,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_std,0.178951526992023,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,std,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_first,0.08748994744382799,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,first,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_last,0.09365919686388224,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,last,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_delta,0.09607263677753508,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,delta,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_slope,0.08869936945848167,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,slope,METRICS,fleet telemetry (13 readings) | uptime
+core__uptime_cusum,0.13767451338935643,m_metrics_only,CORE,fleet telemetry (13 readings),uptime,cusum,METRICS,fleet telemetry (13 readings) | uptime
+nw_battery__bat_health_pct_mean,0.11818376171868294,m_metrics_only,NEW,battery health,bat_health_pct,mean,METRICS,battery health | bat_health_pct
+nw_battery__bat_health_pct_max,0.09295423422008753,m_metrics_only,NEW,battery health,bat_health_pct,max,METRICS,battery health | bat_health_pct
+nw_battery__bat_health_pct_last,0.19571720901876688,m_metrics_only,NEW,battery health,bat_health_pct,last,METRICS,battery health | bat_health_pct
+nw_battery__bat_health_pct_trend,0.04401972546475008,m_metrics_only,NEW,battery health,bat_health_pct,trend,METRICS,battery health | bat_health_pct
+nw_battery__bat_health_pct_ndays,0.012530540465377271,m_metrics_only,NEW,battery health,bat_health_pct,ndays,METRICS,battery health | bat_health_pct
+nw_battery__bat_cycles_mean,0.10377115700975992,m_metrics_only,NEW,battery health,bat_cycles,mean,METRICS,battery health | bat_cycles
+nw_battery__bat_cycles_max,0.11955081825726666,m_metrics_only,NEW,battery health,bat_cycles,max,METRICS,battery health | bat_cycles
+nw_battery__bat_cycles_last,0.07767948461696506,m_metrics_only,NEW,battery health,bat_cycles,last,METRICS,battery health | bat_cycles
+nw_battery__bat_cycles_trend,0.1885145397973247,m_metrics_only,NEW,battery health,bat_cycles,trend,METRICS,battery health | bat_cycles
+nw_battery__bat_cycles_ndays,0.0,m_metrics_only,NEW,battery health,bat_cycles,ndays,METRICS,battery health | bat_cycles
+nw_hygiene__hyg_disk_errors_mean,1.890214217826724,m_metrics_only,NEW,disk health / hygiene checks,hyg_disk_errors,mean,METRICS,disk health / hygiene checks | hyg_disk_errors
+nw_hygiene__hyg_disk_errors_max,0.011417918329243548,m_metrics_only,NEW,disk health / hygiene checks,hyg_disk_errors,max,METRICS,disk health / hygiene checks | hyg_disk_errors
+nw_hygiene__hyg_disk_errors_last,2.331113144115079,m_metrics_only,NEW,disk health / hygiene checks,hyg_disk_errors,last,METRICS,disk health / hygiene checks | hyg_disk_errors
+nw_hygiene__hyg_disk_errors_trend,0.06102867252775468,m_metrics_only,NEW,disk health / hygiene checks,hyg_disk_errors,trend,METRICS,disk health / hygiene checks | hyg_disk_errors
+nw_hygiene__hyg_disk_errors_ndays,0.05943866234156303,m_metrics_only,NEW,disk health / hygiene checks,hyg_disk_errors,ndays,METRICS,disk health / hygiene checks | hyg_disk_errors
+nw_hygiene__hyg_smart_errors_mean,0.006552152277436107,m_metrics_only,NEW,disk health / hygiene checks,hyg_smart_errors,mean,METRICS,disk health / hygiene checks | hyg_smart_errors
+nw_hygiene__hyg_smart_errors_max,0.0,m_metrics_only,NEW,disk health / hygiene checks,hyg_smart_errors,max,METRICS,disk health / hygiene checks | hyg_smart_errors
+nw_hygiene__hyg_smart_errors_last,0.0,m_metrics_only,NEW,disk health / hygiene checks,hyg_smart_errors,last,METRICS,disk health / hygiene checks | hyg_smart_errors
+nw_hygiene__hyg_smart_errors_trend,0.0020805977401323617,m_metrics_only,NEW,disk health / hygiene checks,hyg_smart_errors,trend,METRICS,disk health / hygiene checks | hyg_smart_errors
+nw_hygiene__hyg_smart_errors_ndays,0.03808090463280678,m_metrics_only,NEW,disk health / hygiene checks,hyg_smart_errors,ndays,METRICS,disk health / hygiene checks | hyg_smart_errors
+nw_hygiene__hyg_bad_block_pct_mean,0.03018710028845817,m_metrics_only,NEW,disk health / hygiene checks,hyg_bad_block_pct,mean,METRICS,disk health / hygiene checks | hyg_bad_block_pct
+nw_hygiene__hyg_bad_block_pct_max,0.03275940450839698,m_metrics_only,NEW,disk health / hygiene checks,hyg_bad_block_pct,max,METRICS,disk health / hygiene checks | hyg_bad_block_pct
+nw_hygiene__hyg_bad_block_pct_last,0.009954198001651093,m_metrics_only,NEW,disk health / hygiene checks,hyg_bad_block_pct,last,METRICS,disk health / hygiene checks | hyg_bad_block_pct
+nw_hygiene__hyg_bad_block_pct_trend,0.002142904559150338,m_metrics_only,NEW,disk health / hygiene checks,hyg_bad_block_pct,trend,METRICS,disk health / hygiene checks | hyg_bad_block_pct
+nw_hygiene__hyg_bad_block_pct_ndays,0.011519320192746818,m_metrics_only,NEW,disk health / hygiene checks,hyg_bad_block_pct,ndays,METRICS,disk health / hygiene checks | hyg_bad_block_pct
+nw_hygiene__hyg_noncompliant_mean,0.005942759104073048,m_metrics_only,NEW,disk health / hygiene checks,hyg_noncompliant,mean,METRICS,disk health / hygiene checks | hyg_noncompliant
+nw_hygiene__hyg_noncompliant_max,0.0,m_metrics_only,NEW,disk health / hygiene checks,hyg_noncompliant,max,METRICS,disk health / hygiene checks | hyg_noncompliant
+nw_hygiene__hyg_noncompliant_last,0.0,m_metrics_only,NEW,disk health / hygiene checks,hyg_noncompliant,last,METRICS,disk health / hygiene checks | hyg_noncompliant
+nw_hygiene__hyg_noncompliant_trend,0.0011105106968898326,m_metrics_only,NEW,disk health / hygiene checks,hyg_noncompliant,trend,METRICS,disk health / hygiene checks | hyg_noncompliant
+nw_hygiene__hyg_noncompliant_ndays,0.06499343679752201,m_metrics_only,NEW,disk health / hygiene checks,hyg_noncompliant,ndays,METRICS,disk health / hygiene checks | hyg_noncompliant
+nw_netadapter__adapters_mean,0.6429189515765756,m_metrics_only,NEW,network adapter (D3 aggregate),adapters,mean,METRICS,network adapter (D3 aggregate) | adapters
+nw_netadapter__adapters_max,0.10404103415203281,m_metrics_only,NEW,network adapter (D3 aggregate),adapters,max,METRICS,network adapter (D3 aggregate) | adapters
+nw_netadapter__adapters_last,0.14809257024899125,m_metrics_only,NEW,network adapter (D3 aggregate),adapters,last,METRICS,network adapter (D3 aggregate) | adapters
+nw_netadapter__adapters_trend,0.08097354019992054,m_metrics_only,NEW,network adapter (D3 aggregate),adapters,trend,METRICS,network adapter (D3 aggregate) | adapters
+nw_netadapter__adapters_ndays,0.003407786600291729,m_metrics_only,NEW,network adapter (D3 aggregate),adapters,ndays,METRICS,network adapter (D3 aggregate) | adapters
+nw_netadapter__man_microsoft_mean,0.2577784792520106,m_metrics_only,NEW,network adapter (D3 aggregate),man_microsoft,mean,METRICS,network adapter (D3 aggregate) | man_microsoft
+nw_netadapter__man_microsoft_max,0.014976128393755062,m_metrics_only,NEW,network adapter (D3 aggregate),man_microsoft,max,METRICS,network adapter (D3 aggregate) | man_microsoft
+nw_netadapter__man_microsoft_last,0.03475848212838173,m_metrics_only,NEW,network adapter (D3 aggregate),man_microsoft,last,METRICS,network adapter (D3 aggregate) | man_microsoft
+nw_netadapter__man_microsoft_trend,0.12575550167821348,m_metrics_only,NEW,network adapter (D3 aggregate),man_microsoft,trend,METRICS,network adapter (D3 aggregate) | man_microsoft
+nw_netadapter__man_intel_mean,0.5079873367212713,m_metrics_only,NEW,network adapter (D3 aggregate),man_intel,mean,METRICS,network adapter (D3 aggregate) | man_intel
+nw_netadapter__man_intel_max,0.026299193501472473,m_metrics_only,NEW,network adapter (D3 aggregate),man_intel,max,METRICS,network adapter (D3 aggregate) | man_intel
+nw_netadapter__man_intel_last,0.0047012874856591225,m_metrics_only,NEW,network adapter (D3 aggregate),man_intel,last,METRICS,network adapter (D3 aggregate) | man_intel
+nw_netadapter__man_intel_trend,0.01055790251120925,m_metrics_only,NEW,network adapter (D3 aggregate),man_intel,trend,METRICS,network adapter (D3 aggregate) | man_intel
+nw_netadapter__man_realtek_mean,0.22428845800459385,m_metrics_only,NEW,network adapter (D3 aggregate),man_realtek,mean,METRICS,network adapter (D3 aggregate) | man_realtek
+nw_netadapter__man_realtek_max,0.0001774918200680986,m_metrics_only,NEW,network adapter (D3 aggregate),man_realtek,max,METRICS,network adapter (D3 aggregate) | man_realtek
+nw_netadapter__man_realtek_last,0.03546364919748157,m_metrics_only,NEW,network adapter (D3 aggregate),man_realtek,last,METRICS,network adapter (D3 aggregate) | man_realtek
+nw_netadapter__man_realtek_trend,0.1068181934824679,m_metrics_only,NEW,network adapter (D3 aggregate),man_realtek,trend,METRICS,network adapter (D3 aggregate) | man_realtek
+nw_netadapter__man_cisco_mean,0.6761160101741552,m_metrics_only,NEW,network adapter (D3 aggregate),man_cisco,mean,METRICS,network adapter (D3 aggregate) | man_cisco
+nw_netadapter__man_cisco_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_cisco,max,METRICS,network adapter (D3 aggregate) | man_cisco
+nw_netadapter__man_cisco_last,0.003569429914932698,m_metrics_only,NEW,network adapter (D3 aggregate),man_cisco,last,METRICS,network adapter (D3 aggregate) | man_cisco
+nw_netadapter__man_cisco_trend,0.07814480923116207,m_metrics_only,NEW,network adapter (D3 aggregate),man_cisco,trend,METRICS,network adapter (D3 aggregate) | man_cisco
+nw_netadapter__man_broadcom_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_broadcom,mean,METRICS,network adapter (D3 aggregate) | man_broadcom
+nw_netadapter__man_broadcom_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_broadcom,max,METRICS,network adapter (D3 aggregate) | man_broadcom
+nw_netadapter__man_broadcom_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_broadcom,last,METRICS,network adapter (D3 aggregate) | man_broadcom
+nw_netadapter__man_broadcom_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_broadcom,trend,METRICS,network adapter (D3 aggregate) | man_broadcom
+nw_netadapter__man_vmware_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_vmware,mean,METRICS,network adapter (D3 aggregate) | man_vmware
+nw_netadapter__man_asix_mean,0.0017479072557762265,m_metrics_only,NEW,network adapter (D3 aggregate),man_asix,mean,METRICS,network adapter (D3 aggregate) | man_asix
+nw_netadapter__man_asix_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_asix,max,METRICS,network adapter (D3 aggregate) | man_asix
+nw_netadapter__man_asix_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_asix,last,METRICS,network adapter (D3 aggregate) | man_asix
+nw_netadapter__man_asix_trend,0.0005555999232456088,m_metrics_only,NEW,network adapter (D3 aggregate),man_asix,trend,METRICS,network adapter (D3 aggregate) | man_asix
+nw_netadapter__man_fortinet_mean,0.0017963053251150995,m_metrics_only,NEW,network adapter (D3 aggregate),man_fortinet,mean,METRICS,network adapter (D3 aggregate) | man_fortinet
+nw_netadapter__man_fortinet_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_fortinet,max,METRICS,network adapter (D3 aggregate) | man_fortinet
+nw_netadapter__man_fortinet_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_fortinet,last,METRICS,network adapter (D3 aggregate) | man_fortinet
+nw_netadapter__man_fortinet_trend,0.0014007354620844126,m_metrics_only,NEW,network adapter (D3 aggregate),man_fortinet,trend,METRICS,network adapter (D3 aggregate) | man_fortinet
+nw_netadapter__man_displaylink_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_displaylink,mean,METRICS,network adapter (D3 aggregate) | man_displaylink
+nw_netadapter__man_displaylink_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_displaylink,max,METRICS,network adapter (D3 aggregate) | man_displaylink
+nw_netadapter__man_displaylink_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_displaylink,last,METRICS,network adapter (D3 aggregate) | man_displaylink
+nw_netadapter__man_displaylink_trend,0.00014241313328966498,m_metrics_only,NEW,network adapter (D3 aggregate),man_displaylink,trend,METRICS,network adapter (D3 aggregate) | man_displaylink
+nw_netadapter__man_mediatek_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_mediatek,mean,METRICS,network adapter (D3 aggregate) | man_mediatek
+nw_netadapter__man_mediatek_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_mediatek,max,METRICS,network adapter (D3 aggregate) | man_mediatek
+nw_netadapter__man_mediatek_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_mediatek,last,METRICS,network adapter (D3 aggregate) | man_mediatek
+nw_netadapter__man_mediatek_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_mediatek,trend,METRICS,network adapter (D3 aggregate) | man_mediatek
+nw_netadapter__man_qualcomm_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_qualcomm,mean,METRICS,network adapter (D3 aggregate) | man_qualcomm
+nw_netadapter__man_qualcomm_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_qualcomm,max,METRICS,network adapter (D3 aggregate) | man_qualcomm
+nw_netadapter__man_qualcomm_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_qualcomm,last,METRICS,network adapter (D3 aggregate) | man_qualcomm
+nw_netadapter__man_qualcomm_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_qualcomm,trend,METRICS,network adapter (D3 aggregate) | man_qualcomm
+nw_netadapter__man_wwan_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_wwan,mean,METRICS,network adapter (D3 aggregate) | man_wwan
+nw_netadapter__man_wwan_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_wwan,max,METRICS,network adapter (D3 aggregate) | man_wwan
+nw_netadapter__man_wwan_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_wwan,last,METRICS,network adapter (D3 aggregate) | man_wwan
+nw_netadapter__man_wwan_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_wwan,trend,METRICS,network adapter (D3 aggregate) | man_wwan
+nw_netadapter__man_dell_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_dell,mean,METRICS,network adapter (D3 aggregate) | man_dell
+nw_netadapter__man_dell_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_dell,max,METRICS,network adapter (D3 aggregate) | man_dell
+nw_netadapter__man_dell_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_dell,trend,METRICS,network adapter (D3 aggregate) | man_dell
+nw_netadapter__man_marvell_mean,0.0004961570957675576,m_metrics_only,NEW,network adapter (D3 aggregate),man_marvell,mean,METRICS,network adapter (D3 aggregate) | man_marvell
+nw_netadapter__man_marvell_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_marvell,max,METRICS,network adapter (D3 aggregate) | man_marvell
+nw_netadapter__man_marvell_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_marvell,last,METRICS,network adapter (D3 aggregate) | man_marvell
+nw_netadapter__man_marvell_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_marvell,trend,METRICS,network adapter (D3 aggregate) | man_marvell
+nw_netadapter__man_other_mean,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_other,mean,METRICS,network adapter (D3 aggregate) | man_other
+nw_netadapter__man_other_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_other,max,METRICS,network adapter (D3 aggregate) | man_other
+nw_netadapter__man_other_last,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_other,last,METRICS,network adapter (D3 aggregate) | man_other
+nw_netadapter__man_other_trend,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_other,trend,METRICS,network adapter (D3 aggregate) | man_other
+nw_netadapter__man_missing_mean,0.07214944016595837,m_metrics_only,NEW,network adapter (D3 aggregate),man_missing,mean,METRICS,network adapter (D3 aggregate) | man_missing
+nw_netadapter__man_missing_max,0.0,m_metrics_only,NEW,network adapter (D3 aggregate),man_missing,max,METRICS,network adapter (D3 aggregate) | man_missing
+nw_netadapter__man_missing_last,0.006220245559234172,m_metrics_only,NEW,network adapter (D3 aggregate),man_missing,last,METRICS,network adapter (D3 aggregate) | man_missing
+nw_netadapter__man_missing_trend,0.04029130103299394,m_metrics_only,NEW,network adapter (D3 aggregate),man_missing,trend,METRICS,network adapter (D3 aggregate) | man_missing
+nw_dhcp__dh_interfaces_mean,0.2518709382857196,m_metrics_only,NEW,DHCP,dh_interfaces,mean,METRICS,DHCP | dh_interfaces
+nw_dhcp__dh_interfaces_max,0.0,m_metrics_only,NEW,DHCP,dh_interfaces,max,METRICS,DHCP | dh_interfaces
+nw_dhcp__dh_interfaces_last,0.033125270158052444,m_metrics_only,NEW,DHCP,dh_interfaces,last,METRICS,DHCP | dh_interfaces
+nw_dhcp__dh_interfaces_trend,0.06075545627390966,m_metrics_only,NEW,DHCP,dh_interfaces,trend,METRICS,DHCP | dh_interfaces
+nw_dhcp__dh_interfaces_ndays,0.0035627868492156267,m_metrics_only,NEW,DHCP,dh_interfaces,ndays,METRICS,DHCP | dh_interfaces
+nw_dhcp__dh_wifi_mean,2.2110596644633915,m_metrics_only,NEW,DHCP,dh_wifi,mean,METRICS,DHCP | dh_wifi
+nw_dhcp__dh_wifi_max,0.02891276217997074,m_metrics_only,NEW,DHCP,dh_wifi,max,METRICS,DHCP | dh_wifi
+nw_dhcp__dh_wifi_last,0.0015211206482490525,m_metrics_only,NEW,DHCP,dh_wifi,last,METRICS,DHCP | dh_wifi
+nw_dhcp__dh_wifi_trend,0.06629080086713657,m_metrics_only,NEW,DHCP,dh_wifi,trend,METRICS,DHCP | dh_wifi
+nw_dhcp__dh_ethernet_mean,0.1217403367118095,m_metrics_only,NEW,DHCP,dh_ethernet,mean,METRICS,DHCP | dh_ethernet
+nw_dhcp__dh_ethernet_max,0.0,m_metrics_only,NEW,DHCP,dh_ethernet,max,METRICS,DHCP | dh_ethernet
+nw_dhcp__dh_ethernet_last,0.0,m_metrics_only,NEW,DHCP,dh_ethernet,last,METRICS,DHCP | dh_ethernet
+nw_dhcp__dh_ethernet_trend,0.017877221864182502,m_metrics_only,NEW,DHCP,dh_ethernet,trend,METRICS,DHCP | dh_ethernet
+nw_topproc__n_rows_mean,0.008903811452910304,m_metrics_only,NEW,top processes,n_rows,mean,METRICS,top processes | n_rows
+nw_topproc__n_rows_max,0.0,m_metrics_only,NEW,top processes,n_rows,max,METRICS,top processes | n_rows
+nw_topproc__n_rows_last,0.0,m_metrics_only,NEW,top processes,n_rows,last,METRICS,top processes | n_rows
+nw_topproc__n_rows_trend,0.0051325295062270015,m_metrics_only,NEW,top processes,n_rows,trend,METRICS,top processes | n_rows
+nw_topproc__n_rows_ndays,0.0,m_metrics_only,NEW,top processes,n_rows,ndays,METRICS,top processes | n_rows
+nw_topproc__n_processes_mean,0.0014536059461534023,m_metrics_only,NEW,top processes,n_processes,mean,METRICS,top processes | n_processes
+nw_topproc__n_processes_max,0.0,m_metrics_only,NEW,top processes,n_processes,max,METRICS,top processes | n_processes
+nw_topproc__n_processes_last,0.0,m_metrics_only,NEW,top processes,n_processes,last,METRICS,top processes | n_processes
+nw_topproc__n_processes_trend,0.006681142782326788,m_metrics_only,NEW,top processes,n_processes,trend,METRICS,top processes | n_processes
+nw_topproc__metric_max_mean,0.122811688343063,m_metrics_only,NEW,top processes,metric_max,mean,METRICS,top processes | metric_max
+nw_topproc__metric_max_max,0.11380819091573358,m_metrics_only,NEW,top processes,metric_max,max,METRICS,top processes | metric_max
+nw_topproc__metric_max_last,0.10923585796263069,m_metrics_only,NEW,top processes,metric_max,last,METRICS,top processes | metric_max
+nw_topproc__metric_max_trend,0.11880294297588989,m_metrics_only,NEW,top processes,metric_max,trend,METRICS,top processes | metric_max
+nw_topproc__metric_max_ndays,0.010024391619481321,m_metrics_only,NEW,top processes,metric_max,ndays,METRICS,top processes | metric_max
+nw_topproc__metric_mean_mean,0.112380261416547,m_metrics_only,NEW,top processes,metric_mean,mean,METRICS,top processes | metric_mean
+nw_topproc__metric_mean_max,0.08822576591046527,m_metrics_only,NEW,top processes,metric_mean,max,METRICS,top processes | metric_mean
+nw_topproc__metric_mean_last,0.16201844392344356,m_metrics_only,NEW,top processes,metric_mean,last,METRICS,top processes | metric_mean
+nw_topproc__metric_mean_trend,0.05022536625619978,m_metrics_only,NEW,top processes,metric_mean,trend,METRICS,top processes | metric_mean
+nw_topproc__metric_sum_mean,0.1968419780023396,m_metrics_only,NEW,top processes,metric_sum,mean,METRICS,top processes | metric_sum
+nw_topproc__metric_sum_max,0.06814029777888209,m_metrics_only,NEW,top processes,metric_sum,max,METRICS,top processes | metric_sum
+nw_topproc__metric_sum_last,0.14312553755007684,m_metrics_only,NEW,top processes,metric_sum,last,METRICS,top processes | metric_sum
+nw_topproc__metric_sum_trend,0.030237668426707387,m_metrics_only,NEW,top processes,metric_sum,trend,METRICS,top processes | metric_sum
+nw_topproc__metric_top1_mean,0.000479110109154135,m_metrics_only,NEW,top processes,metric_top1,mean,METRICS,top processes | metric_top1
+nw_topproc__metric_top1_max,0.001435102109098807,m_metrics_only,NEW,top processes,metric_top1,max,METRICS,top processes | metric_top1
+nw_topproc__metric_top1_last,0.0,m_metrics_only,NEW,top processes,metric_top1,last,METRICS,top processes | metric_top1
+nw_topproc__metric_top1_trend,0.0018464157546986826,m_metrics_only,NEW,top processes,metric_top1,trend,METRICS,top processes | metric_top1
+nw_topproc__metric_top3_mean,0.0,m_metrics_only,NEW,top processes,metric_top3,mean,METRICS,top processes | metric_top3
+nw_topproc__metric_top3_max,0.0,m_metrics_only,NEW,top processes,metric_top3,max,METRICS,top processes | metric_top3
+nw_topproc__metric_top3_last,0.0,m_metrics_only,NEW,top processes,metric_top3,last,METRICS,top processes | metric_top3
+nw_topproc__metric_top3_trend,0.0,m_metrics_only,NEW,top processes,metric_top3,trend,METRICS,top processes | metric_top3
+nw_topproc__metric_top4_mean,0.025128820911049843,m_metrics_only,NEW,top processes,metric_top4,mean,METRICS,top processes | metric_top4
+nw_topproc__metric_top4_max,0.04703822350711562,m_metrics_only,NEW,top processes,metric_top4,max,METRICS,top processes | metric_top4
+nw_topproc__metric_top4_last,0.00047382069169543684,m_metrics_only,NEW,top processes,metric_top4,last,METRICS,top processes | metric_top4
+nw_topproc__metric_top4_trend,0.012664811685681343,m_metrics_only,NEW,top processes,metric_top4,trend,METRICS,top processes | metric_top4
+nw_topproc__metric_top5_mean,0.0,m_metrics_only,NEW,top processes,metric_top5,mean,METRICS,top processes | metric_top5
+nw_topproc__metric_top5_max,0.0,m_metrics_only,NEW,top processes,metric_top5,max,METRICS,top processes | metric_top5
+nw_topproc__metric_top5_last,0.0,m_metrics_only,NEW,top processes,metric_top5,last,METRICS,top processes | metric_top5
+nw_topproc__metric_top5_trend,0.0,m_metrics_only,NEW,top processes,metric_top5,trend,METRICS,top processes | metric_top5
+nw_topproc__metric_top6_mean,0.029334894148632884,m_metrics_only,NEW,top processes,metric_top6,mean,METRICS,top processes | metric_top6
+nw_topproc__metric_top6_max,0.0318638077005744,m_metrics_only,NEW,top processes,metric_top6,max,METRICS,top processes | metric_top6
+nw_topproc__metric_top6_last,0.001407043935614638,m_metrics_only,NEW,top processes,metric_top6,last,METRICS,top processes | metric_top6
+nw_topproc__metric_top6_trend,0.024529139569494873,m_metrics_only,NEW,top processes,metric_top6,trend,METRICS,top processes | metric_top6
+nw_topproc__metric_top7_mean,0.013563395943492651,m_metrics_only,NEW,top processes,metric_top7,mean,METRICS,top processes | metric_top7
+nw_topproc__metric_top7_max,0.006905750371515751,m_metrics_only,NEW,top processes,metric_top7,max,METRICS,top processes | metric_top7
+nw_topproc__metric_top7_last,0.0,m_metrics_only,NEW,top processes,metric_top7,last,METRICS,top processes | metric_top7
+nw_topproc__metric_top7_trend,0.013023584950133227,m_metrics_only,NEW,top processes,metric_top7,trend,METRICS,top processes | metric_top7
+nw_appperf__app_crashes_rows_mean,0.356486263073748,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_rows,mean,METRICS,application performance (D3 aggregate) | app_crashes_rows
+nw_appperf__app_crashes_rows_max,0.0,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_rows,max,METRICS,application performance (D3 aggregate) | app_crashes_rows
+nw_appperf__app_crashes_rows_last,0.0012970920361112803,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_rows,last,METRICS,application performance (D3 aggregate) | app_crashes_rows
+nw_appperf__app_crashes_rows_trend,0.2718801465816796,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_rows,trend,METRICS,application performance (D3 aggregate) | app_crashes_rows
+nw_appperf__app_crashes_rows_ndays,0.005910921958275139,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_rows,ndays,METRICS,application performance (D3 aggregate) | app_crashes_rows
+nw_appperf__app_crashes_max_mean,0.09614851279184222,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_max,mean,METRICS,application performance (D3 aggregate) | app_crashes_max
+nw_appperf__app_crashes_max_max,0.0,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_max,max,METRICS,application performance (D3 aggregate) | app_crashes_max
+nw_appperf__app_crashes_max_last,0.0005546401953324676,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_max,last,METRICS,application performance (D3 aggregate) | app_crashes_max
+nw_appperf__app_crashes_max_trend,0.028557313256897032,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_max,trend,METRICS,application performance (D3 aggregate) | app_crashes_max
+nw_appperf__app_crashes_max_ndays,0.0012805922888219357,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_max,ndays,METRICS,application performance (D3 aggregate) | app_crashes_max
+nw_appperf__app_crashes_mean_mean,0.020365973701700568,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_mean,mean,METRICS,application performance (D3 aggregate) | app_crashes_mean
+nw_appperf__app_crashes_mean_max,0.0013703395379707217,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_mean,max,METRICS,application performance (D3 aggregate) | app_crashes_mean
+nw_appperf__app_crashes_mean_last,0.0,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_mean,last,METRICS,application performance (D3 aggregate) | app_crashes_mean
+nw_appperf__app_crashes_mean_trend,0.01409733627224341,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_mean,trend,METRICS,application performance (D3 aggregate) | app_crashes_mean
+nw_appperf__app_cpu_rows_mean,0.32510395254939795,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_rows,mean,METRICS,application performance (D3 aggregate) | app_cpu_rows
+nw_appperf__app_cpu_rows_max,0.8503164979956637,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_rows,max,METRICS,application performance (D3 aggregate) | app_cpu_rows
+nw_appperf__app_cpu_rows_last,0.029660073509148788,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_rows,last,METRICS,application performance (D3 aggregate) | app_cpu_rows
+nw_appperf__app_cpu_rows_trend,0.06629072153009474,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_rows,trend,METRICS,application performance (D3 aggregate) | app_cpu_rows
+nw_appperf__app_cpu_max_mean,0.060347948456183076,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_max,mean,METRICS,application performance (D3 aggregate) | app_cpu_max
+nw_appperf__app_cpu_max_max,0.10525845736265182,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_max,max,METRICS,application performance (D3 aggregate) | app_cpu_max
+nw_appperf__app_cpu_max_last,0.008937364851590246,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_max,last,METRICS,application performance (D3 aggregate) | app_cpu_max
+nw_appperf__app_cpu_max_trend,0.20423619798384607,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_max,trend,METRICS,application performance (D3 aggregate) | app_cpu_max
+nw_appperf__app_cpu_max_ndays,0.02481070556677878,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_max,ndays,METRICS,application performance (D3 aggregate) | app_cpu_max
+nw_appperf__app_cpu_mean_mean,0.21070678159594536,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_mean,mean,METRICS,application performance (D3 aggregate) | app_cpu_mean
+nw_appperf__app_cpu_mean_max,0.17009628051891923,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_mean,max,METRICS,application performance (D3 aggregate) | app_cpu_mean
+nw_appperf__app_cpu_mean_last,0.16743738728109747,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_mean,last,METRICS,application performance (D3 aggregate) | app_cpu_mean
+nw_appperf__app_cpu_mean_trend,0.04907982828444801,m_metrics_only,NEW,application performance (D3 aggregate),app_cpu_mean,trend,METRICS,application performance (D3 aggregate) | app_cpu_mean
+nw_appperf__app_mem_rows_mean,0.19406882137991488,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_rows,mean,METRICS,application performance (D3 aggregate) | app_mem_rows
+nw_appperf__app_mem_rows_max,0.20805169641971588,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_rows,max,METRICS,application performance (D3 aggregate) | app_mem_rows
+nw_appperf__app_mem_rows_last,0.029803326819092035,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_rows,last,METRICS,application performance (D3 aggregate) | app_mem_rows
+nw_appperf__app_mem_rows_trend,0.15452561783604324,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_rows,trend,METRICS,application performance (D3 aggregate) | app_mem_rows
+nw_appperf__app_mem_max_mean,0.1372112852986902,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_max,mean,METRICS,application performance (D3 aggregate) | app_mem_max
+nw_appperf__app_mem_max_max,0.39382440131157637,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_max,max,METRICS,application performance (D3 aggregate) | app_mem_max
+nw_appperf__app_mem_max_last,0.11963739292696118,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_max,last,METRICS,application performance (D3 aggregate) | app_mem_max
+nw_appperf__app_mem_max_trend,0.14473241503583267,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_max,trend,METRICS,application performance (D3 aggregate) | app_mem_max
+nw_appperf__app_mem_max_ndays,0.025888739386573434,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_max,ndays,METRICS,application performance (D3 aggregate) | app_mem_max
+nw_appperf__app_mem_mean_mean,0.3013901747763157,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_mean,mean,METRICS,application performance (D3 aggregate) | app_mem_mean
+nw_appperf__app_mem_mean_max,0.20801219926215708,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_mean,max,METRICS,application performance (D3 aggregate) | app_mem_mean
+nw_appperf__app_mem_mean_last,0.17180050839670002,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_mean,last,METRICS,application performance (D3 aggregate) | app_mem_mean
+nw_appperf__app_mem_mean_trend,0.0931848018663004,m_metrics_only,NEW,application performance (D3 aggregate),app_mem_mean,trend,METRICS,application performance (D3 aggregate) | app_mem_mean
+nw_appperf__app_crashes_sum_mean,0.004162353929132223,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_sum,mean,METRICS,application performance (D3 aggregate) | app_crashes_sum
+nw_appperf__app_crashes_sum_max,0.0,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_sum,max,METRICS,application performance (D3 aggregate) | app_crashes_sum
+nw_appperf__app_crashes_sum_last,0.0,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_sum,last,METRICS,application performance (D3 aggregate) | app_crashes_sum
+nw_appperf__app_crashes_sum_trend,0.04925367305986583,m_metrics_only,NEW,application performance (D3 aggregate),app_crashes_sum,trend,METRICS,application performance (D3 aggregate) | app_crashes_sum
+nw_gpu__gpu_rows_mean,0.0022669653699267656,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_rows"
+nw_gpu__gpu_rows_max,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_rows"
+nw_gpu__gpu_rows_last,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_rows"
+nw_gpu__gpu_rows_trend,0.005783653235994279,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_rows"
+nw_gpu__gpu_rows_ndays,0.00942986668087542,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,ndays,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_rows"
+nw_gpu__gpus_mean,0.025454745045863092,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpus"
+nw_gpu__gpus_max,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpus"
+nw_gpu__gpus_last,0.009741646237671375,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpus"
+nw_gpu__gpus_trend,0.0031994133605621755,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpus"
+nw_gpu__gpu_names_mean,0.006580296671018004,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_names"
+nw_gpu__gpu_names_max,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_names"
+nw_gpu__gpu_names_last,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_names"
+nw_gpu__gpu_names_trend,0.0037752335920231417,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | gpu_names"
+nw_gpu__avg_utilization_max_mean,0.25366540427785367,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_max"
+nw_gpu__avg_utilization_max_max,0.06432826118543744,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_max"
+nw_gpu__avg_utilization_max_last,0.056691920617595315,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_max"
+nw_gpu__avg_utilization_max_trend,0.08403720729984343,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_max"
+nw_gpu__avg_utilization_max_ndays,0.08795295841991901,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,ndays,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_max"
+nw_gpu__avg_utilization_mean_mean,0.18752527004107833,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_mean"
+nw_gpu__avg_utilization_mean_max,0.333914153277874,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_mean"
+nw_gpu__avg_utilization_mean_last,0.12624178925761953,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_mean"
+nw_gpu__avg_utilization_mean_trend,0.03981820843182504,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | avg_utilization_mean"
+nw_gpu__min_utilization_max_mean,0.10942724073538557,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_max"
+nw_gpu__min_utilization_max_max,0.05819952022284269,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_max"
+nw_gpu__min_utilization_max_last,0.04404150164918974,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_max"
+nw_gpu__min_utilization_max_trend,0.09868165806983598,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_max"
+nw_gpu__min_utilization_mean_mean,0.04823502048384398,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_mean"
+nw_gpu__min_utilization_mean_max,0.04030460002832115,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_mean"
+nw_gpu__min_utilization_mean_last,0.07736469595693052,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_mean"
+nw_gpu__min_utilization_mean_trend,0.04730523745456594,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | min_utilization_mean"
+nw_gpu__max_utilization_max_mean,0.15181184653192759,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_max"
+nw_gpu__max_utilization_max_max,0.30319387512281537,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_max"
+nw_gpu__max_utilization_max_last,0.08238521963357925,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_max"
+nw_gpu__max_utilization_max_trend,0.05743995134253055,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_max"
+nw_gpu__max_utilization_mean_mean,0.17434311681427062,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_mean"
+nw_gpu__max_utilization_mean_max,0.13568192638922483,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_mean"
+nw_gpu__max_utilization_mean_last,0.11350208276417106,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_mean"
+nw_gpu__max_utilization_mean_trend,0.08240928349550813,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | max_utilization_mean"
+nw_gpu__sample_count_sum_mean,0.1481505469419062,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_sum"
+nw_gpu__sample_count_sum_max,0.048888635414186865,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_sum"
+nw_gpu__sample_count_sum_last,0.4482397360916366,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_sum"
+nw_gpu__sample_count_sum_trend,0.2018255409784615,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_sum"
+nw_gpu__sample_count_max_mean,1.0658448189496994,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_max"
+nw_gpu__sample_count_max_max,0.04237275698687881,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_max"
+nw_gpu__sample_count_max_last,0.31430325435940176,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_max"
+nw_gpu__sample_count_max_trend,0.128865065285936,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | sample_count_max"
+nw_gpu__periods_mean,0.016820920922327787,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,mean,METRICS,"GPU (D3 aggregate, from 16 Apr) | periods"
+nw_gpu__periods_max,0.0021047070622444153,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,max,METRICS,"GPU (D3 aggregate, from 16 Apr) | periods"
+nw_gpu__periods_last,0.0,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,last,METRICS,"GPU (D3 aggregate, from 16 Apr) | periods"
+nw_gpu__periods_trend,0.004899125546216965,m_metrics_only,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,trend,METRICS,"GPU (D3 aggregate, from 16 Apr) | periods"

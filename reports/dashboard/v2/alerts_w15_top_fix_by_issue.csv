@@ -1,0 +1,20 @@
+issue,alerts_on_list,alerts_scored,rank,top_fix_type,alerts,share_of_scored_alerts
+Slow,1748,1152,1,Display or cable reconnected,155,0.135
+Slow,1748,1152,2,Live-caption or language feature reinstalled,152,0.132
+Slow,1748,1152,3,Unneeded files cleaned up,134,0.116
+Slow,1748,1152,4,Account lock or password reset,131,0.114
+Slow,1748,1152,5,Camera driver fixed for meetings,81,0.07
+Freezing,10,10,1,Storage increased or disk space freed,4,0.4
+Freezing,10,10,2,Temporary fix by the team,2,0.2
+Freezing,10,10,3,Mail or meeting app licence fixed,1,0.1
+Freezing,10,10,4,Office app licence or storage fixed,1,0.1
+Freezing,10,10,5,Unneeded files cleaned up,1,0.1
+Disk space,894,305,1,Notes in Spanish (local fixes),284,0.931
+Disk space,894,305,2,Storage increased or disk space freed,16,0.052
+Disk space,894,305,3,Notes in Spanish (short notes),4,0.013
+Disk space,894,305,4,Service clean-up with user guidance,1,0.003
+Driver reinstall,238,172,1,Live-caption or language feature reinstalled,88,0.512
+Driver reinstall,238,172,2,Problem resolved (general note),33,0.192
+Driver reinstall,238,172,3,Language pack reinstalled,15,0.087
+Driver reinstall,238,172,4,Headset or microphone fixed,10,0.058
+Driver reinstall,238,172,5,"Keyboard, battery or boot checked",6,0.035

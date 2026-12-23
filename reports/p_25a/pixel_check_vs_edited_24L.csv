@@ -1,0 +1,4 @@
+region,reference,target_px,new_px,same_size,diff_any_pct,diff_gt16_pct,diff_gt64_pct,n_boxes_gt64,boxes_gt64_top,max_abs_diff_level,n_boxes_any,boxes_any_top
+4.7b,24-L page with the brief's edits,"[2880, 1011]","[2880, 1011]",True,0.0,0.0,0.0,0,[],0,0,[]
+4.9,24-L page with the brief's edits,"[2925, 1451]","[2925, 1451]",True,0.0004,0.0,0.0,0,[],2,2,"[{""x"": [24, 58], ""y"": [1378, 1418], ""differing_px"": 9}, {""x"": [2869, 2901], ""y"": [1381, 1418], ""differing_px"": 6}]"
+4.10,24-L page with the brief's edits,"[2925, 1409]","[2925, 1409]",True,0.0014,0.0001,0.0,0,[],28,8,"[{""x"": [2850, 2893], ""y"": [1003, 1035], ""differing_px"": 19}, {""x"": [1505, 1542], ""y"": [1004, 1035], ""differing_px"": 13}, {""x"": [423, 450], ""y"": [369, 397], ""differing_px"": 5}, {""x"": [983, 1010], ""y"": [369, 397], ""differing_px"": 5}, {""x"": [382, 409], ""y"": [369, 397], ""differing_px"": 4}]"

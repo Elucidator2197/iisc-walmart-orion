@@ -1,0 +1,93 @@
+group,size_bytes,copies_in_group,path,source_id,keep_first_listed
+1,29690215,2,data/incoming/snow_refresh_2026-10-24/snow_incidents_week_2026-W43.jsonl.gz,data__incoming__snow_refresh_D__snow_incidents_week_W.jsonl_gz,keep
+1,29690215,2,data/raw/snow/incidents/2026-W43/snow_refresh_2026-10-24.jsonl.gz,data__raw__snow__incidents.jsonl_gz,extra copy
+2,24646794,2,_archive/data_old/fleet/telemetry/2026-W34.parquet,archive__data_old__fleet__telemetry.parquet,keep
+2,24646794,2,data/store/fleet/telemetry/2026-W34.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+3,24542980,2,_archive/data_old/fleet/telemetry/2026-W39.parquet,archive__data_old__fleet__telemetry.parquet,keep
+3,24542980,2,data/store/fleet/telemetry/2026-W39.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+4,24319430,2,_archive/data_old/fleet/telemetry/2026-W41.parquet,archive__data_old__fleet__telemetry.parquet,keep
+4,24319430,2,data/store/fleet/telemetry/2026-W41.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+5,24254094,2,_archive/data_old/fleet/telemetry/2026-W40.parquet,archive__data_old__fleet__telemetry.parquet,keep
+5,24254094,2,data/store/fleet/telemetry/2026-W40.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+6,24247812,2,_archive/data_old/fleet/telemetry/2026-W38.parquet,archive__data_old__fleet__telemetry.parquet,keep
+6,24247812,2,data/store/fleet/telemetry/2026-W38.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+7,24213594,2,_archive/data_old/fleet/telemetry/2026-W36.parquet,archive__data_old__fleet__telemetry.parquet,keep
+7,24213594,2,data/store/fleet/telemetry/2026-W36.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+8,24210409,2,_archive/data_old/fleet/telemetry/2026-W42.parquet,archive__data_old__fleet__telemetry.parquet,keep
+8,24210409,2,data/store/fleet/telemetry/2026-W42.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+9,24210175,2,_archive/data_old/fleet/telemetry/2026-W35.parquet,archive__data_old__fleet__telemetry.parquet,keep
+9,24210175,2,data/store/fleet/telemetry/2026-W35.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+10,24023648,2,_archive/data_old/fleet/telemetry/2026-W33.parquet,archive__data_old__fleet__telemetry.parquet,keep
+10,24023648,2,data/store/fleet/telemetry/2026-W33.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+11,23870538,2,_archive/data_old/fleet/telemetry/2026-W37.parquet,archive__data_old__fleet__telemetry.parquet,keep
+11,23870538,2,data/store/fleet/telemetry/2026-W37.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+12,23778586,2,_archive/data_old/fleet/telemetry/2026-W32.parquet,archive__data_old__fleet__telemetry.parquet,keep
+12,23778586,2,data/store/fleet/telemetry/2026-W32.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+13,23648920,2,_archive/data_old/fleet/telemetry/2026-W31.parquet,archive__data_old__fleet__telemetry.parquet,keep
+13,23648920,2,data/store/fleet/telemetry/2026-W31.parquet,data__store__fleet__telemetry__W.parquet,extra copy
+14,17588262,2,data/incoming/snow_incidents_week_2026-W43_ext.jsonl.gz,data__incoming__snow_incidents_week_W_ext.jsonl_gz,keep
+14,17588262,2,data/raw/snow/incidents/2026-W43/snow_ext_2026-10-24.jsonl.gz,data__raw__snow__incidents.jsonl_gz,extra copy
+15,10595576,2,data/incoming/snow_completeness/snow_completeness_2026-08-26.jsonl.gz,data__incoming__snow_completeness__snow_completeness_D.jsonl_gz,keep
+15,10595576,2,data/raw/snow/incidents/2026-W35/snow_completeness_2026-08-26.jsonl.gz,data__raw__snow__incidents.jsonl_gz,extra copy
+16,3446917,2,data/incoming/retired_pcs/readings/core_readings_2026-W07.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+16,3446917,2,data/raw/orion/core_readings_daily/2026-W07/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+17,3265160,2,data/incoming/retired_pcs/readings/core_readings_2026-W08.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+17,3265160,2,data/raw/orion/core_readings_daily/2026-W08/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+18,3226524,2,data/incoming/retired_pcs/readings/core_readings_2026-W06.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+18,3226524,2,data/raw/orion/core_readings_daily/2026-W06/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+19,3160745,2,data/incoming/retired_pcs/readings/core_readings_2026-W09.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+19,3160745,2,data/raw/orion/core_readings_daily/2026-W09/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+20,3030107,2,data/incoming/retired_pcs/readings/core_readings_2026-W10.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+20,3030107,2,data/raw/orion/core_readings_daily/2026-W10/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+21,2899155,2,data/incoming/retired_pcs/readings/core_readings_2026-W11.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+21,2899155,2,data/raw/orion/core_readings_daily/2026-W11/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+22,2701258,2,data/incoming/retired_pcs/readings/core_readings_2026-W12.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+22,2701258,2,data/raw/orion/core_readings_daily/2026-W12/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+23,2626285,2,data/incoming/retired_pcs/readings/core_readings_2026-W13.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+23,2626285,2,data/raw/orion/core_readings_daily/2026-W13/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+24,2557609,2,data/incoming/fleet_details/fleet_details.csv.gz,data__incoming__fleet_details__fleet_details.csv_gz,keep
+24,2557609,2,data/raw/orion/_pulls/2026-10-24/fleet_details/fleet_details.csv.gz,data__raw__orion___pulls__D__fleet_details__fleet_details.csv_gz,extra copy
+25,2512582,2,data/incoming/retired_pcs/readings/core_readings_2026-W14.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+25,2512582,2,data/raw/orion/core_readings_daily/2026-W14/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+26,2403540,2,data/incoming/retired_pcs/readings/core_readings_2026-W15.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+26,2403540,2,data/raw/orion/core_readings_daily/2026-W15/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+27,2267032,2,data/incoming/retired_pcs/readings/core_readings_2026-W16.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+27,2267032,2,data/raw/orion/core_readings_daily/2026-W16/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+28,2128524,2,data/incoming/retired_pcs/readings/core_readings_2026-W17.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+28,2128524,2,data/raw/orion/core_readings_daily/2026-W17/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+29,1982570,2,data/incoming/retired_pcs/readings/core_readings_2026-W18.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+29,1982570,2,data/raw/orion/core_readings_daily/2026-W18/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+30,1861934,2,data/incoming/retired_pcs/readings/core_readings_2026-W19.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+30,1861934,2,data/raw/orion/core_readings_daily/2026-W19/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+31,1741595,2,data/incoming/retired_pcs/readings/core_readings_2026-W20.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+31,1741595,2,data/raw/orion/core_readings_daily/2026-W20/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+32,1594939,2,data/incoming/retired_pcs/readings/core_readings_2026-W21.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+32,1594939,2,data/raw/orion/core_readings_daily/2026-W21/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+33,1435198,2,data/incoming/retired_pcs/readings/core_readings_2026-W22.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+33,1435198,2,data/raw/orion/core_readings_daily/2026-W22/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+34,1284186,2,data/incoming/retired_pcs/readings/core_readings_2026-W23.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+34,1284186,2,data/raw/orion/core_readings_daily/2026-W23/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+35,1126213,2,data/incoming/retired_pcs/readings/core_readings_2026-W24.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+35,1126213,2,data/raw/orion/core_readings_daily/2026-W24/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+36,961779,2,data/incoming/retired_pcs/readings/core_readings_2026-W25.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+36,961779,2,data/raw/orion/core_readings_daily/2026-W25/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+37,758579,2,data/incoming/retired_pcs/readings/core_readings_2026-W26.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+37,758579,2,data/raw/orion/core_readings_daily/2026-W26/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+38,748579,2,_archive/data_old/tickets/labels/2026-W36.parquet,archive__data_old__tickets__labels.parquet,keep
+38,748579,2,data/store/tickets/labels/2026-W36.parquet,data__store__tickets__labels__W.parquet,extra copy
+39,734753,2,_archive/data_old/tickets/labels/2026-W39.parquet,archive__data_old__tickets__labels.parquet,keep
+39,734753,2,data/store/tickets/labels/2026-W39.parquet,data__store__tickets__labels__W.parquet,extra copy
+40,728383,2,_archive/data_old/tickets/labels/2026-W38.parquet,archive__data_old__tickets__labels.parquet,keep
+40,728383,2,data/store/tickets/labels/2026-W38.parquet,data__store__tickets__labels__W.parquet,extra copy
+41,706588,2,_archive/data_old/tickets/labels/2026-W40.parquet,archive__data_old__tickets__labels.parquet,keep
+41,706588,2,data/store/tickets/labels/2026-W40.parquet,data__store__tickets__labels__W.parquet,extra copy
+42,595979,2,data/incoming/retired_pcs/readings/core_readings_2026-W27.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+42,595979,2,data/raw/orion/core_readings_daily/2026-W27/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+43,575231,2,data/incoming/retired_pcs/readings/core_readings_2026-W05.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+43,575231,2,data/raw/orion/core_readings_daily/2026-W05/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+44,457819,2,data/incoming/retired_pcs/readings/core_readings_2026-W28.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+44,457819,2,data/raw/orion/core_readings_daily/2026-W28/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+45,306267,2,data/incoming/retired_pcs/readings/core_readings_2026-W29.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+45,306267,2,data/raw/orion/core_readings_daily/2026-W29/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy
+46,127605,2,data/incoming/retired_pcs/readings/core_readings_2026-W30.jsonl.gz,data__incoming__retired_pcs__readings.jsonl_gz,keep
+46,127605,2,data/raw/orion/core_readings_daily/2026-W30/retired_pcs.jsonl.gz,data__raw__orion__core_readings_daily.jsonl_gz,extra copy

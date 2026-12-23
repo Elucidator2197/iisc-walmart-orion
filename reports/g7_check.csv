@@ -1,0 +1,6 @@
+kind,id,status,numeric_cells,sidecar_entries,cited_keys,rederived,failures,row,column,reason
+table,status_counts,ok,28,28,86,28,0,,,
+table,vector_database,ok,0,0,0,0,0,,,
+table,data_problems,ok,22,22,4,22,0,,,
+table,search_space,ok,8,8,18,4,0,,,
+table,runtime_cost,ok,8,8,18,8,0,,,

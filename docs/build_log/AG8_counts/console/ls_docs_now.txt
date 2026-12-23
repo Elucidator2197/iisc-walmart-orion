@@ -1,0 +1,6 @@
+docs/: DECISIONS.md, OPEN_QUESTIONS.md, PLAN.md, build_log/, reference/
+docs/reference/: ASSUMPTIONS.md, DATA_CATALOG.md, LABELS.md, PARAMETERS.md, SPLITS.md, hand_check/
+pyarrow 20.0.0
+lines: DECISIONS.md 213, OPEN_QUESTIONS.md 202, README.md 30
+docs/DATA_CATALOG.md and docs/STUDIES.md do not exist yet
+(first written with the owner column of `ls -l`; overwritten at once with this text, see AG8.md)

@@ -1,0 +1,12 @@
+exclusion,pcs
+in,313613
+retired,45120
+Mac,41062
+virtual machine,29747
+Mac (retired),6530
+chassis type not among store PCs,1067
+other (retired),1046
+no profile (seen only before 1 Feb or only in history pulls),881
+not Windows,146
+ambiguous name (case variants with disjoint serials),9
+virtual machine (retired),2

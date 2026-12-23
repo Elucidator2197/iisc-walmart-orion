@@ -1,0 +1,19 @@
+setting varied,value,scored on,rows,cases,W36,W37,W38,W39,mean ROC-AUC,gain vs current,better folds,95% interval of gain,decision in the file
+label horizon (days),7,ref,263221,5254,0.769,0.7633,0.7914,0.7885,0.7781,-0.0051,0/4,"[-0.0128, +0.0026]",keep the current setting
+label horizon (days),14,ref,485056,9636,0.7736,0.767,0.7961,0.796,0.7832,reference,,,current setting
+label horizon (days),30,ref,939366,18617,0.7588,0.774,0.793,0.7973,0.7808,-0.0024,2/4,"[-0.0096, +0.0042]",keep the current setting
+warning gap (days),1,own,487255,9672,0.79,0.7788,0.8002,0.7992,0.7921,0.0102,4/4,"[+0.0011, +0.0195]",switch
+warning gap (days),2,own,486602,9656,0.7759,0.7816,0.7942,0.7953,0.7867,0.0037,2/4,"[-0.0029, +0.0115]",keep the current setting
+warning gap (days),3,own,485056,9636,0.7736,0.767,0.7961,0.796,0.7832,reference,,,current setting
+warning gap (days),4,own,484457,9630,0.7841,0.7716,0.7844,0.7992,0.7848,0.0025,3/4,"[-0.0050, +0.0102]",keep the current setting
+warning gap (days),5,own,483992,9619,0.78,0.7564,0.7868,0.8003,0.7809,-0.0019,2/4,"[-0.0097, +0.0065]",keep the current setting
+warning gap (days),6,own,482949,9594,0.7785,0.7533,0.7961,0.776,0.776,-0.0069,1/4,"[-0.0154, +0.0011]",keep the current setting
+warning gap (days),7,own,483355,9595,0.7708,0.7628,0.7939,0.7734,0.7752,-0.0063,0/4,"[-0.0153, +0.0023]",keep the current setting
+warning gap (days),10,own,481877,9559,0.7563,0.7499,0.7906,0.7758,0.7681,-0.0146,0/4,"[-0.0242, -0.0058]",keep the current setting
+warning gap (days),14,own,479533,9520,0.7708,0.7439,0.7765,0.7827,0.7685,-0.0145,0/4,"[-0.0251, -0.0049]",keep the current setting
+healthy PCs per case,20,ref,199136,9636,0.7806,0.7744,0.7919,0.7974,0.7861,0.0029,3/4,"[-0.0029, +0.0087]",keep the current setting
+healthy PCs per case,50,ref,485056,9636,0.7736,0.767,0.7961,0.796,0.7832,reference,,,current setting
+healthy PCs per case,100,ref,961271,9636,0.7591,0.768,0.7745,0.7971,0.7747,-0.0085,2/4,"[-0.0171, -0.0004]",keep the current setting
+reference weekday (Saturday design),Saturday,ref,485056,9636,0.7736,0.767,0.7961,0.796,0.7832,reference,,,current setting
+reference weekday (Saturday design),Wednesday,ref,481414,9565,0.7731,0.7736,0.7879,0.7947,0.7823,-0.0008,1/4,"[-0.0075, +0.0063]",keep the current setting
+reference weekday (Saturday design),Monday,ref,478787,9503,0.7788,0.7696,0.7908,0.7887,0.782,-0.0012,2/4,"[-0.0085, +0.0066]",keep the current setting

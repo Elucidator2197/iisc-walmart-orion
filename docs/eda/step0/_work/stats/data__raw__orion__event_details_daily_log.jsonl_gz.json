@@ -1,0 +1,211 @@
+{
+ "id": "data__raw__orion__event_details_daily_log.jsonl_gz",
+ "rows": 395744992,
+ "profiled_rows": 19970070,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 9,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "start_time_utc",
+  "end_time_utc"
+ ],
+ "date_summary": {
+  "load_date": {
+   "error": "OutOfMemoryException: Out of Memory Error: could not allocate block of size 256.0 KiB (5.5 GiB/5.5 GiB used)\n\nPossible solutions:\n* Reducing the number of threads (SET threads=X)\n* Disabling insertion-order preservation (SET preserve_insertion_order=false)\n* Increasing the memory limit (SET memory_limit='...GB')\n\nSee also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads"
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 13:04:12.639607",
+   "last": "2026-09-13 13:29:57.743950",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 9169503,
+   "rows_nonnull": 9169503,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 625435,
+   "median_rows_week": 1414039,
+   "max_rows_week": 1674077,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:05:20",
+   "last": "2026-09-13 11:12:16",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 9169503,
+   "rows_nonnull": 9169503,
+   "unparsed": null,
+   "blank_strings": 0,
+   "min_rows_week": 625435,
+   "median_rows_week": 1414039,
+   "max_rows_week": 1674077,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: start_time_utc + dataproc_processed_ts (day) + event_category -> 306,659 rows, 206,868 distinct, 99,791 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 19970070,
+   "distinct": 4613,
+   "surplus": 19965457,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 19970070,
+   "distinct": 310474,
+   "surplus": 19659596,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + dataproc_processed_ts (day)",
+   "rows_tested": 306659,
+   "distinct": 5165,
+   "surplus": 301494,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 306659,
+   "distinct": 142,
+   "surplus": 306517,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + load_date (day)",
+   "rows_tested": 306659,
+   "distinct": 5163,
+   "surplus": 301496,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + dataproc_processed_ts (day)",
+   "rows_tested": 306659,
+   "distinct": 5163,
+   "surplus": 301496,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "start_time_utc",
+   "rows_tested": 19969653,
+   "distinct": 5273579,
+   "surplus": 14696074,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "start_time_utc + load_date (day)",
+   "rows_tested": 19969653,
+   "distinct": 7481286,
+   "surplus": 12488367,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "start_time_utc + dataproc_processed_ts (day)",
+   "rows_tested": 306659,
+   "distinct": 198094,
+   "surplus": 108565,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "end_time_utc",
+   "rows_tested": 18544758,
+   "distinct": 5068084,
+   "surplus": 13476674,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "end_time_utc + load_date (day)",
+   "rows_tested": 18544758,
+   "distinct": 6948801,
+   "surplus": 11595957,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "end_time_utc + dataproc_processed_ts (day)",
+   "rows_tested": 306659,
+   "distinct": 190855,
+   "surplus": 115804,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "start_time_utc + dataproc_processed_ts (day) + computer_id",
+   "rows_tested": 306659,
+   "distinct": 206455,
+   "surplus": 100204,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "start_time_utc + dataproc_processed_ts (day) + event_category",
+   "rows_tested": 306659,
+   "distinct": 206868,
+   "surplus": 99791,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "start_time_utc + dataproc_processed_ts (day) + computer_name",
+   "rows_tested": 306659,
+   "distinct": 206469,
+   "surplus": 100190,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 4019800,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "start_time_utc + dataproc_processed_ts (day)",
+  "groups_with_dups": 33416,
+  "surplus_rows": 108565,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 28635,
+  "groups_identical_copies": 4781
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`event_category`: 0.0% blank strings (not null)",
+  "`event_evidence`: 2.2% blank strings (not null)",
+  "`start_time_utc`: 1.0% blank strings (not null)",
+  "`end_time_utc`: 0.9% blank strings (not null)",
+  "date column `load_date`: could not be summarised: OutOfMemoryException: Out of Memory Error: could not allocate block of size 256.0 KiB (5.5 GiB/5.5 GiB used)\n\nPossible solutions:\n* Reducing the number of threads (SET threads=X)\n* Disabling insertion-order preservation (SET preserve_insertion_order=false)\n* Increasing the memory limit (SET memory_limit='...GB')\n\nSee also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads"
+ ],
+ "notes": [
+  "no full-data side table (disk limit): row count and weekly counts come from direct scans of the files; no per-file-name breakdown",
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "event_category",
+  "start_time_utc",
+  "end_time_utc",
+  "computer_id"
+ ],
+ "seconds": 752.8
+}

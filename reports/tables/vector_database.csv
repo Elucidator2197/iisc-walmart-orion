@@ -1,0 +1,3 @@
+part,method,setting,status
+index library,hnswlib,,installed: true; used: true; first library of the list that is installed and has a study branch
+index library,faiss-cpu,,installed: false; used: false; not installed

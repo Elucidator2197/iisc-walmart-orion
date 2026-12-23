@@ -1,0 +1,13 @@
+basis,block,tickets,with_hours,no_hours,hours_uncapped
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)","validation W32-W36 (check: must be 1,798 and 131,373.7)",1798,1741,57,131373.68666666668
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",test W37-W41 (the 5 Saturdays of the test block),1709,1622,87,81717.32805555555
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)","test Saturdays 12, 19, 26 Sep (W37-W39) = weeks 16-18",1001,963,38,52888.50138888889
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",  Saturday 2026-09-12,343,331,12,18984.075833333336
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",  Saturday 2026-09-19,329,321,8,20864.331666666665
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",  Saturday 2026-09-26,329,311,18,13040.093888888889
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",  Saturday 2026-10-03,357,329,28,15245.361666666668
+"Saturday window S..S+7 (frame_v3b tickets, each ticket once)",  Saturday 2026-10-10,351,330,21,13583.465000000002
+opened day 1-7 after the Saturday (24-E/24-F),"test weeks 16-18, all tickets",1001,965,36,52755.56083333333
+opened day 1-7 after the Saturday (24-E/24-F),  of them scorable by the direct model,747,722,25,43061.90305555555
+opened day 1-7 after the Saturday (24-E/24-F),"validation weeks 11-15, all tickets",1784,1728,56,131058.61166666666
+opened day 1-7 after the Saturday (24-E/24-F),  of them scorable,1346,1308,38,107866.30972222221

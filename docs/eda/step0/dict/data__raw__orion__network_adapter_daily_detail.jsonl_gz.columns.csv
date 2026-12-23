@@ -1,0 +1,12 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,19725,exact,,,5,15,26,True,False,,hidden_id,"<id: 19,725 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-09-27 00:00:00 ; 2026-10-19 00:00:00 ; 2026-10-12 00:00:00 ; 2026-09-22 00:00:00 ; 2026-10-03 00:00:00
+adapter_name,VARCHAR,0.000044,0.000000,0.000044,280,exact,,,5,30,120,False,False,,hidden_id,<id: 280 distinct>
+adapter_type,VARCHAR,0.000044,0.018100,0.018143,13,exact,,,0,14,25,False,False,,top_values,"Ethernet 802.3 (5,573,992) ; Ethernet (186,258) ; AirPort (183,384) ; 以太网 802.3 (130,166) ;  (112,076)"
+adapter_speed,VARCHAR,0.000044,0.013119,0.013162,742,exact,,,0,9,16,False,False,,hidden_hicard,<string: 742 distinct>
+network_connection_id,VARCHAR,0.014869,0.580498,0.595367,265,exact,,,0,0,31,False,False,,hidden_hicard,<string: 265 distinct>
+mac_address,VARCHAR,0.982431,0.000201,0.982632,10374,exact,,,0,17,17,True,False,,hidden_id,"<id: 10,374 distinct>"
+computer_id,VARCHAR,0.997256,0.000000,0.997256,142,exact,,,10,10,10,True,False,,hidden_id,<id: 142 distinct>
+adapter_manufacturer,VARCHAR,0.997256,0.000058,0.997315,11,exact,,,0,9,26,False,False,,top_values,"Microsoft (9,174) ; unavailable (2,583) ; Intel Corporation (1,507) ; Realtek (1,421) ; Intel (1,327)"
+dataproc_processed_ts,VARCHAR,0.997256,0.000000,0.997256,98,exact,,,32,32,32,False,False,str,sample,2026-08-01 16:30:40.389170+00:00 ; 2026-08-06 12:52:35.854295+00:00 ; 2026-08-18 12:55:17.129408+00:00 ; 2026-08-22 12:56:45.832903+00:00 ; 2026-08-29 12:55:07.671156+00:00
+tanium_collected_ts,VARCHAR,0.997256,0.000000,0.997256,98,exact,,,25,25,25,False,False,str,sample,2026-08-01 11:16:00+00:00 ; 2026-08-06 11:15:58+00:00 ; 2026-08-18 12:02:00+00:00 ; 2026-08-22 12:02:29+00:00 ; 2026-08-29 12:11:52+00:00

@@ -1,0 +1,121 @@
+a,b,group,measure,a_minus_b,lo,hi
+Logistic regression (saga),Random forest,top3,tickets,10.0,-10.0,30.0
+Logistic regression (saga),Random forest,top3,hours,-780.734722222222,-5312.829201388888,3422.6005277777795
+Logistic regression (saga),Random forest,top1,tickets,-36.0,-67.025,-4.0
+Logistic regression (saga),Random forest,top1,hours,-1176.2722222222203,-6016.545000000003,4060.866326388889
+Logistic regression (saga),Random forest,alerts 1%,tickets,-2.0,-31.0,27.0
+Logistic regression (saga),Random forest,alerts 1%,hours,1987.653888888889,-144.18749305555502,4486.330812499998
+Logistic regression (saga),Random forest,alerts 5%,tickets,25.0,-9.0,57.0
+Logistic regression (saga),Random forest,alerts 5%,hours,3767.113888888889,571.2915902777779,7174.645861111109
+Logistic regression (saga),XGBoost (early stopping),top3,tickets,29.0,9.0,51.0
+Logistic regression (saga),XGBoost (early stopping),top3,hours,3354.8633333333332,-1753.1317152777776,8375.750923611111
+Logistic regression (saga),XGBoost (early stopping),top1,tickets,-15.0,-46.025,16.0
+Logistic regression (saga),XGBoost (early stopping),top1,hours,3087.346666666665,-3008.6186527777777,9197.50152777778
+Logistic regression (saga),XGBoost (early stopping),alerts 1%,tickets,-28.0,-54.0,-2.9750000000000227
+Logistic regression (saga),XGBoost (early stopping),alerts 1%,hours,217.57666666666648,-2110.7601805555546,2789.67902777778
+Logistic regression (saga),XGBoost (early stopping),alerts 5%,tickets,-5.0,-35.0,24.024999999999977
+Logistic regression (saga),XGBoost (early stopping),alerts 5%,hours,1060.1527777777774,-2426.7588888888904,4062.4563749999998
+Logistic regression (saga),LightGBM,top3,tickets,38.0,14.0,62.0
+Logistic regression (saga),LightGBM,top3,hours,3298.6888888888893,-3238.6466666666674,9968.638680555552
+Logistic regression (saga),LightGBM,top1,tickets,46.0,3.9750000000000014,88.02499999999998
+Logistic regression (saga),LightGBM,top1,hours,10095.885277777774,2433.615458333329,17927.85029861111
+Logistic regression (saga),LightGBM,alerts 1%,tickets,188.0,152.0,224.02499999999998
+Logistic regression (saga),LightGBM,alerts 1%,hours,4075.638888888889,1031.2734305555562,7369.316875000006
+Logistic regression (saga),LightGBM,alerts 5%,tickets,101.0,64.0,140.0
+Logistic regression (saga),LightGBM,alerts 5%,hours,2517.7624999999994,-2044.8825902777774,6860.6811875
+Logistic regression (saga),Multilayer perceptron,top3,tickets,92.0,62.975,121.0
+Logistic regression (saga),Multilayer perceptron,top3,hours,10977.880277777791,3037.0956250000004,18915.06578472222
+Logistic regression (saga),Multilayer perceptron,top1,tickets,81.0,40.0,120.02499999999998
+Logistic regression (saga),Multilayer perceptron,top1,hours,9294.200555555562,2905.227437500002,16286.091534722216
+Logistic regression (saga),Multilayer perceptron,alerts 1%,tickets,21.0,-6.0,46.0
+Logistic regression (saga),Multilayer perceptron,alerts 1%,hours,740.6541666666667,-2432.864701388887,3773.1310069444444
+Logistic regression (saga),Multilayer perceptron,alerts 5%,tickets,29.0,-5.024999999999999,61.0
+Logistic regression (saga),Multilayer perceptron,alerts 5%,hours,-286.2697222222223,-4081.079194444446,3068.0391875
+Logistic regression (saga),Event-sequence network stacked into A4,top3,tickets,9.0,-11.0,30.024999999999977
+Logistic regression (saga),Event-sequence network stacked into A4,top3,hours,626.4316666666665,-4127.402131944444,5235.867333333333
+Logistic regression (saga),Event-sequence network stacked into A4,top1,tickets,-41.0,-74.0,-9.975000000000023
+Logistic regression (saga),Event-sequence network stacked into A4,top1,hours,-1775.0413888888895,-6571.608076388887,2747.843951388888
+Logistic regression (saga),Event-sequence network stacked into A4,alerts 1%,tickets,-35.0,-62.0,-8.0
+Logistic regression (saga),Event-sequence network stacked into A4,alerts 1%,hours,842.7683333333334,-1548.0917916666665,3494.3455694444438
+Logistic regression (saga),Event-sequence network stacked into A4,alerts 5%,tickets,-33.0,-63.025,-2.0
+Logistic regression (saga),Event-sequence network stacked into A4,alerts 5%,hours,-1652.5155555555557,-5885.474534722221,2146.503895833332
+Random forest,XGBoost (early stopping),top3,tickets,19.0,0.9750000000000014,38.0
+Random forest,XGBoost (early stopping),top3,hours,4135.598055555554,-407.91840972222263,8819.477451388888
+Random forest,XGBoost (early stopping),top1,tickets,21.0,-10.024999999999999,52.0
+Random forest,XGBoost (early stopping),top1,hours,4263.61888888889,-178.53920833333382,9287.11932638889
+Random forest,XGBoost (early stopping),alerts 1%,tickets,-26.0,-49.0,-3.9750000000000227
+Random forest,XGBoost (early stopping),alerts 1%,hours,-1770.0772222222222,-3476.298055555555,-337.2076875000001
+Random forest,XGBoost (early stopping),alerts 5%,tickets,-30.0,-60.025,1.0
+Random forest,XGBoost (early stopping),alerts 5%,hours,-2706.961111111111,-6923.1997430555575,1133.1394305555548
+Random forest,LightGBM,top3,tickets,28.0,5.0,51.0
+Random forest,LightGBM,top3,hours,4079.423611111111,-1859.7162291666664,10460.698562499998
+Random forest,LightGBM,top1,tickets,82.0,40.0,121.0
+Random forest,LightGBM,top1,hours,11272.1575,3320.585145833333,19158.22370833333
+Random forest,LightGBM,alerts 1%,tickets,190.0,153.975,228.0
+Random forest,LightGBM,alerts 1%,hours,2087.985,-430.1785486111125,4411.329131944443
+Random forest,LightGBM,alerts 5%,tickets,76.0,39.975,115.0
+Random forest,LightGBM,alerts 5%,hours,-1249.3513888888892,-5826.864618055558,3182.6891180555544
+Random forest,Multilayer perceptron,top3,tickets,82.0,50.0,113.0
+Random forest,Multilayer perceptron,top3,hours,11758.615000000013,3964.314555555555,20262.64852777778
+Random forest,Multilayer perceptron,top1,tickets,117.0,73.0,155.0
+Random forest,Multilayer perceptron,top1,hours,10470.472777777777,3264.220402777777,17537.86409027778
+Random forest,Multilayer perceptron,alerts 1%,tickets,23.0,-5.0,51.0
+Random forest,Multilayer perceptron,alerts 1%,hours,-1246.9997222222223,-3833.291062500001,788.6484166666668
+Random forest,Multilayer perceptron,alerts 5%,tickets,4.0,-35.025,42.0
+Random forest,Multilayer perceptron,alerts 5%,hours,-4053.383611111111,-8515.64145138889,-9.185243055557116
+Random forest,Event-sequence network stacked into A4,top3,tickets,-1.0,-19.0,17.0
+Random forest,Event-sequence network stacked into A4,top3,hours,1407.166388888889,-2490.3849861111103,5505.526965277777
+Random forest,Event-sequence network stacked into A4,top1,tickets,-5.0,-32.025,24.0
+Random forest,Event-sequence network stacked into A4,top1,hours,-598.7691666666672,-5688.853090277777,4688.793791666666
+Random forest,Event-sequence network stacked into A4,alerts 1%,tickets,-33.0,-57.0,-10.0
+Random forest,Event-sequence network stacked into A4,alerts 1%,hours,-1144.8855555555556,-2838.259972222221,365.1295277777768
+Random forest,Event-sequence network stacked into A4,alerts 5%,tickets,-58.0,-88.0,-28.0
+Random forest,Event-sequence network stacked into A4,alerts 5%,hours,-5419.629444444445,-9987.388555555559,-1369.201965277779
+XGBoost (early stopping),LightGBM,top3,tickets,9.0,-14.0,33.0
+XGBoost (early stopping),LightGBM,top3,hours,-56.17444444444561,-6903.180930555556,6582.286805555555
+XGBoost (early stopping),LightGBM,top1,tickets,61.0,23.0,96.02499999999998
+XGBoost (early stopping),LightGBM,top1,hours,7008.538611111109,89.9393680555553,14144.58084722222
+XGBoost (early stopping),LightGBM,alerts 1%,tickets,216.0,177.0,257.0
+XGBoost (early stopping),LightGBM,alerts 1%,hours,3858.062222222222,904.5960763888886,6754.763187500003
+XGBoost (early stopping),LightGBM,alerts 5%,tickets,106.0,69.0,142.0
+XGBoost (early stopping),LightGBM,alerts 5%,hours,1457.6097222222222,-1798.0321388888897,4932.631666666669
+XGBoost (early stopping),Multilayer perceptron,top3,tickets,63.0,32.0,95.0
+XGBoost (early stopping),Multilayer perceptron,top3,hours,7623.0169444444455,-733.209493055556,16134.034097222218
+XGBoost (early stopping),Multilayer perceptron,top1,tickets,96.0,53.0,134.04999999999995
+XGBoost (early stopping),Multilayer perceptron,top1,hours,6206.853888888886,-282.64628472222216,12558.063499999991
+XGBoost (early stopping),Multilayer perceptron,alerts 1%,tickets,49.0,21.0,80.02499999999998
+XGBoost (early stopping),Multilayer perceptron,alerts 1%,hours,523.0775,-2540.265979166667,3042.888881944444
+XGBoost (early stopping),Multilayer perceptron,alerts 5%,tickets,34.0,-5.0,69.04999999999995
+XGBoost (early stopping),Multilayer perceptron,alerts 5%,hours,-1346.4225000000004,-5113.994666666663,2021.0869999999995
+XGBoost (early stopping),Event-sequence network stacked into A4,top3,tickets,-20.0,-37.0,-2.0
+XGBoost (early stopping),Event-sequence network stacked into A4,top3,hours,-2728.4316666666673,-7551.248618055556,2252.6144583333335
+XGBoost (early stopping),Event-sequence network stacked into A4,top1,tickets,-26.0,-51.025,1.0
+XGBoost (early stopping),Event-sequence network stacked into A4,top1,hours,-4862.388055555557,-11003.607645833334,675.7077638888879
+XGBoost (early stopping),Event-sequence network stacked into A4,alerts 1%,tickets,-7.0,-27.0,14.0
+XGBoost (early stopping),Event-sequence network stacked into A4,alerts 1%,hours,625.1916666666667,-269.0212430555555,1574.0878541666666
+XGBoost (early stopping),Event-sequence network stacked into A4,alerts 5%,tickets,-28.0,-56.0,0.024999999999977263
+XGBoost (early stopping),Event-sequence network stacked into A4,alerts 5%,hours,-2712.668333333333,-5324.359055555559,-413.52689583333284
+LightGBM,Multilayer perceptron,top3,tickets,54.0,24.0,83.0
+LightGBM,Multilayer perceptron,top3,hours,7679.1913888888885,346.90718750000053,15287.147333333329
+LightGBM,Multilayer perceptron,top1,tickets,35.0,4.0,67.02499999999998
+LightGBM,Multilayer perceptron,top1,hours,-801.6847222222224,-6473.593715277778,4554.7934305555555
+LightGBM,Multilayer perceptron,alerts 1%,tickets,-167.0,-198.0,-135.97500000000002
+LightGBM,Multilayer perceptron,alerts 1%,hours,-3334.9847222222224,-6468.446597222224,-319.38144444444504
+LightGBM,Multilayer perceptron,alerts 5%,tickets,-72.0,-104.0,-44.0
+LightGBM,Multilayer perceptron,alerts 5%,hours,-2804.0322222222217,-7390.189243055554,1579.4444166666653
+LightGBM,Event-sequence network stacked into A4,top3,tickets,-29.0,-52.025,-6.0
+LightGBM,Event-sequence network stacked into A4,top3,hours,-2672.257222222221,-9282.195701388891,3719.214722222223
+LightGBM,Event-sequence network stacked into A4,top1,tickets,-87.0,-123.025,-46.97500000000002
+LightGBM,Event-sequence network stacked into A4,top1,hours,-11870.926666666666,-19153.150750000004,-4642.3726944444425
+LightGBM,Event-sequence network stacked into A4,alerts 1%,tickets,-223.0,-262.025,-186.0
+LightGBM,Event-sequence network stacked into A4,alerts 1%,hours,-3232.8705555555553,-6043.207312499998,-327.4247083333328
+LightGBM,Event-sequence network stacked into A4,alerts 5%,tickets,-134.0,-171.0,-99.0
+LightGBM,Event-sequence network stacked into A4,alerts 5%,hours,-4170.2780555555555,-8235.27207638889,-211.41328472222332
+Multilayer perceptron,Event-sequence network stacked into A4,top3,tickets,-83.0,-115.0,-51.0
+Multilayer perceptron,Event-sequence network stacked into A4,top3,hours,-10351.44861111112,-18857.246375000002,-1910.326277777778
+Multilayer perceptron,Event-sequence network stacked into A4,top1,tickets,-122.0,-161.0,-79.0
+Multilayer perceptron,Event-sequence network stacked into A4,top1,hours,-11069.241944444451,-17778.498993055557,-4464.499708333335
+Multilayer perceptron,Event-sequence network stacked into A4,alerts 1%,tickets,-56.0,-84.025,-28.0
+Multilayer perceptron,Event-sequence network stacked into A4,alerts 1%,hours,102.11416666666673,-2392.561638888889,3066.416048611112
+Multilayer perceptron,Event-sequence network stacked into A4,alerts 5%,tickets,-62.0,-96.0,-28.0
+Multilayer perceptron,Event-sequence network stacked into A4,alerts 5%,hours,-1366.2458333333334,-4334.049673611112,1609.8877638888885

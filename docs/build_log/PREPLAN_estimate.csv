@@ -1,0 +1,29 @@
+contest,scale,probe_jobs_planned,jobs_ok,jobs_failed_or_skipped,jobs_not_run,seconds_total,seconds_mean_per_job,seconds_median,seconds_max,slowest_candidate,status,note
+gap,dev,1,1,0,0,43.1,43.1,43.1,43.1,gap_forest,timed,
+gap,full,1,1,0,0,101.3,101.3,101.3,101.3,gap_forest,timed,
+window,dev,1,1,0,0,38.5,38.5,38.5,38.5,window_forest,timed,
+window,full,1,1,0,0,93.8,93.8,93.8,93.8,window_forest,timed,
+metric_detectors,full,14,14,0,0,1168.4,83.5,81.2,165.0,deep_svdd,timed,
+log_detectors,full,11,11,0,0,141.9,12.9,12.3,18.9,count_tfidf_lof,timed,
+seq_detectors,full,2,2,0,0,25.3,12.6,12.6,15.2,lstm,timed,
+fusion,dev,9,0,18,-9,,,,,,not timed,18 job(s) stored as failed/skipped: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detec
+fusion,full,9,0,18,-9,,,,,,not timed,18 job(s) stored as failed/skipped: FileNotFoundError: <root>/data/features/detector_scores/ranking.json is missing: the detec
+predictor,dev,34,34,0,0,1794.7,52.8,15.0,298.4,logistic_regression,timed,
+predictor,full,34,9,0,25,2523.7,280.4,19.6,2141.1,logistic_regression,partly timed,
+addons,dev,1,0,1,0,,,,,,not timed,1 job(s) stored as failed/skipped: not judged: group category_scores: 103777 training rows and 0 validation rows with data; c
+addons,full,1,0,1,0,,,,,,not timed,1 job(s) stored as failed/skipped: See also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads
+learning_curve,full,1,1,0,0,13.9,13.9,13.9,13.9,curve_forest,timed,
+a_plus_b,dev,26,23,3,0,3843.2,167.1,7.4,3590.5,rbf_svm,partly timed,"3 jobs failed at once (0.04-0.17 s): stacking_ensemble and voting_ensemble (KeyError 'members') and mlp (KeyError 'hidden'): the YAML placeholders carry no hyperparameters; 23 ok; slowest rbf_svm 3590 s (plain SVC, no train_sample cap)"
+a_plus_b,full,26,12,0,14,315.7,26.3,17.6,60.8,linear_svm,partly timed,
+calibration,full,9,0,0,9,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+lists,full,18,0,0,18,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+macs,full,3,0,0,3,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+extras,full,1,0,0,1,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+label_classifier,full,10,0,0,10,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+fix_classifier,full,9,0,0,9,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+issue_type,full,2,0,0,2,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+vectordb,full,2,0,0,2,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+retrieval,full,3,0,0,3,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+duplicates,full,1,0,0,1,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+kg,full,6,0,0,6,,,,,,not timed,"no probe job was run (plan stopped before this contest, or the contest reuses another contest's scores)"
+a_plus_b,full,26,12,0,14,,,,,rbf_svm,STOPPED (job 13 of 26 was running),"running when stopped: candidate rbf_svm, setting {score_set: none, part: test} (YAML placeholder: no hyperparameters, plain sklearn SVC on all ~440,000 full-scale training rows, no train_sample cap); started 2026-10-26T20:38:27, stopped about 21:27 = about 49 minutes with no result; the same job at dev scale took 3590 s; stopped by SIGTERM after SIGINT had no effect for 90 s (the SVM fit does not check signals)"

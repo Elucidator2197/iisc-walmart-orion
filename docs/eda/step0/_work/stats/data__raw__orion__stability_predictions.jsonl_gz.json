@@ -1,0 +1,213 @@
+{
+ "id": "data__raw__orion__stability_predictions.jsonl_gz",
+ "rows": 1194036,
+ "ncols": 65,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-09-09 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 1194036,
+   "rows_nonnull": 1194036,
+   "unparsed": 0,
+   "min_rows_week": 131786,
+   "median_rows_week": 173000,
+   "max_rows_week": 204362,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + day (day) + computer_id -> 1,177,977 rows, 1,177,977 distinct, 0 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 1177977,
+   "distinct": 83534,
+   "surplus": 1094443,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 1177977,
+   "distinct": 1177455,
+   "surplus": 522,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 1177977,
+   "distinct": 83534,
+   "surplus": 1094443,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 1177977,
+   "distinct": 1177455,
+   "surplus": 522,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + reason_n_codes",
+   "rows_tested": 1177977,
+   "distinct": 1177602,
+   "surplus": 375,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + computer_id",
+   "rows_tested": 1177977,
+   "distinct": 1177977,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + is_newly_flagged",
+   "rows_tested": 1177977,
+   "distinct": 1177566,
+   "surplus": 411,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + reason_shutdown",
+   "rows_tested": 1177977,
+   "distinct": 1177585,
+   "surplus": 392,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + reason_crash",
+   "rows_tested": 1177977,
+   "distinct": 1177475,
+   "surplus": 502,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + days_in_current_state",
+   "rows_tested": 1177977,
+   "distinct": 1177857,
+   "surplus": 120,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + total_scored",
+   "rows_tested": 1177977,
+   "distinct": 1177455,
+   "surplus": 522,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + days_since_first_flagged",
+   "rows_tested": 1177977,
+   "distinct": 1177857,
+   "surplus": 120,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + day (day)",
+  "groups_with_dups": 508,
+  "surplus_rows": 522,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 508,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_predictions",
+   "rows": 1194036,
+   "files": 7,
+   "first": "2026-09-09 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 83534
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 1194036
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "load_lag_days",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "data_is_stale",
+   "rows_differ": 0
+  },
+  {
+   "a": "ctx_raw_service_crash_count_7d",
+   "b": "ctx_raw_whea_error_count_7d",
+   "rows_differ": 15
+  },
+  {
+   "a": "ctx_raw_service_crash_count_ewma",
+   "b": "ctx_raw_whea_error_count_ewma",
+   "rows_differ": 29
+  }
+ ],
+ "odd": [
+  "`serial`: 0.0% blank strings (not null)",
+  "`model`: constant column (one distinct value, 0.0% null)",
+  "`risk_level`: constant column (one distinct value, 0.0% null)",
+  "`source_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`load_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`data_is_stale`: constant column (one distinct value, 0.0% null)",
+  "`reason_score`: constant column (one distinct value, 0.0% null)",
+  "`ctx_raw_avg_cpu_pct_7d_avg`: max 112 is above 100 in a percentage-named column",
+  "`ctx_raw_avg_cpu_pct_ewma`: max 112 is above 100 in a percentage-named column",
+  "`ctx_raw_avg_cpu_pct_zscore`: 530,952 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_avg_kernel_pct_zscore`: 519,349 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_avg_memory_pct_zscore`: 425,220 negative values (min -3.474) in a column whose name suggests it cannot be negative",
+  "`ctx_raw_battery_health_pct`: max 981.4 is above 100 in a percentage-named column",
+  "`ctx_raw_service_crash_count_7d`: constant column (one distinct value, 1.4% null)",
+  "`ctx_raw_service_crash_count_ewma`: constant column (one distinct value, 0.4% null)",
+  "`computer_name` and `host` are identical in every row",
+  "`source_lag_days` and `load_lag_days` are identical in every row",
+  "`source_lag_days` and `data_is_stale` are identical in every row",
+  "`ctx_raw_service_crash_count_7d` and `ctx_raw_whea_error_count_7d` are identical in the sample but differ in 15 rows",
+  "`ctx_raw_service_crash_count_ewma` and `ctx_raw_whea_error_count_ewma` are identical in the sample but differ in 29 rows"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "serial",
+  "computer_id"
+ ],
+ "seconds": 191.8
+}

@@ -1,0 +1,9 @@
+{
+ "alerts": 2890,
+ "same_three_reasons_in_order": 2890,
+ "alerts_with_any_difference_beyond_float32": 0,
+ "columns_compared": 40,
+ "columns_all_exactly_equal": 40,
+ "largest_abs_diff_any_column": 0.0,
+ "passed": true
+}

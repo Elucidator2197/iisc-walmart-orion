@@ -1,0 +1,49 @@
+old_file,old_rule,new_rule,tickets
+data_old/fleet (earlier full-fleet build),ambiguous machine,ambiguous machine,1
+data_old/fleet (earlier full-fleet build),caller,full name,140
+data_old/fleet (earlier full-fleet build),caller,none,272580
+data_old/fleet (earlier full-fleet build),caller,serial,112
+data_old/fleet (earlier full-fleet build),caller,serial matches several machines,118
+data_old/fleet (earlier full-fleet build),caller,text name,87
+data_old/fleet (earlier full-fleet build),full name,full name,30501
+data_old/fleet (earlier full-fleet build),full name,text name,1
+data_old/fleet (earlier full-fleet build),none,full name,294
+data_old/fleet (earlier full-fleet build),none,none,1755391
+data_old/fleet (earlier full-fleet build),none,serial,172
+data_old/fleet (earlier full-fleet build),none,serial matches several machines,1
+data_old/fleet (earlier full-fleet build),none,short name,303
+data_old/fleet (earlier full-fleet build),none,text name,470
+data_old/fleet (earlier full-fleet build),serial,full name,71
+data_old/fleet (earlier full-fleet build),serial,serial,23715
+data_old/fleet (earlier full-fleet build),serial,serial matches several machines,262
+data_old/fleet (earlier full-fleet build),serial matches several machines,full name,20
+data_old/fleet (earlier full-fleet build),serial matches several machines,serial matches several machines,681
+data_old/fleet (earlier full-fleet build),short name,short name,3024
+data_old/fleet (earlier full-fleet build),text name,full name,9
+data_old/fleet (earlier full-fleet build),text name,none,42
+data_old/fleet (earlier full-fleet build),text name,serial,30
+data_old/fleet (earlier full-fleet build),text name,text name,21231
+runs/2026-10-24_11f/replaced (before W34 fix),ambiguous machine,ambiguous machine,1
+runs/2026-10-24_11f/replaced (before W34 fix),caller,full name,140
+runs/2026-10-24_11f/replaced (before W34 fix),caller,none,272581
+runs/2026-10-24_11f/replaced (before W34 fix),caller,serial,112
+runs/2026-10-24_11f/replaced (before W34 fix),caller,serial matches several machines,118
+runs/2026-10-24_11f/replaced (before W34 fix),caller,text name,87
+runs/2026-10-24_11f/replaced (before W34 fix),full name,full name,29127
+runs/2026-10-24_11f/replaced (before W34 fix),full name,text name,1
+runs/2026-10-24_11f/replaced (before W34 fix),none,full name,289
+runs/2026-10-24_11f/replaced (before W34 fix),none,none,1658558
+runs/2026-10-24_11f/replaced (before W34 fix),none,serial,172
+runs/2026-10-24_11f/replaced (before W34 fix),none,serial matches several machines,1
+runs/2026-10-24_11f/replaced (before W34 fix),none,short name,286
+runs/2026-10-24_11f/replaced (before W34 fix),none,text name,467
+runs/2026-10-24_11f/replaced (before W34 fix),serial,full name,69
+runs/2026-10-24_11f/replaced (before W34 fix),serial,serial,22558
+runs/2026-10-24_11f/replaced (before W34 fix),serial,serial matches several machines,246
+runs/2026-10-24_11f/replaced (before W34 fix),serial matches several machines,full name,16
+runs/2026-10-24_11f/replaced (before W34 fix),serial matches several machines,serial matches several machines,638
+runs/2026-10-24_11f/replaced (before W34 fix),short name,short name,2918
+runs/2026-10-24_11f/replaced (before W34 fix),text name,full name,9
+runs/2026-10-24_11f/replaced (before W34 fix),text name,none,42
+runs/2026-10-24_11f/replaced (before W34 fix),text name,serial,30
+runs/2026-10-24_11f/replaced (before W34 fix),text name,text name,20185

@@ -1,0 +1,10 @@
+src/ew/cases/reproduce.py:71:                   "confusion_matrix": [[tn, fp], [fn, tp]]}
+src/ew/evaluation/metrics.py:165:        "f1_best": best["f1"], **f1_scores(y, pred_best), "confusion_matrix": confusion(y, pred_best),
+src/ew/evaluation/metrics.py:166:        "top_fraction_threshold": float(s[order[k5 - 1]]), "confusion_matrix_top_fraction": confusion(y, top5),
+src/ew/evaluation/metrics.py:215:    from sklearn.metrics import confusion_matrix
+src/ew/evaluation/metrics.py:219:            "confusion_matrix": confusion_matrix(y, pred, labels=classes).tolist()}
+src/ew/detectors/scores.py:157:                    if isinstance(v, (int, float)) and not isinstance(v, bool) and k not in ("confusion_matrix",):
+src/ew/contest/candidate.py:75:            Computed metrics for this fold (e.g. roc_auc, confusion_matrix, thresholds).
+src/ew/predictor/post.py:48:        m["confusion_matrix"] = M.confusion(y, p >= 0.5)
+src/ew/predictor/post.py:66:        m["confusion_matrix"] = M.confusion(valid["label"].to_numpy(int), np.zeros(len(valid), int))
+src/ew/classifiers/label_text.py:102:                             "confusion_matrix": M.confusion(y_va, pred), "threshold": thr,

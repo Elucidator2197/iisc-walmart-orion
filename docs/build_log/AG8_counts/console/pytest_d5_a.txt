@@ -1,0 +1,16 @@
+...................s..............                                       [100%]
+=============================== warnings summary ===============================
+tests/unit/test_ticket_side.py: 38 warnings
+  <root>/tests/unit/test_ticket_side.py:93: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+    t[c] = rng.randn(len(t))
+
+tests/unit/test_ticket_side.py::test_embeddings_are_adopted_only_if_they_beat_tfidf_on_both_mrr_and_precision_at_3
+  <root>/src/ew/explain/retrieval.py:151: RuntimeWarning: Mean of empty slice
+    mean = {c: {k: float(np.nanmean(v)) for k, v in d.items()} for c, d in agg.items()}
+
+tests/gates/test_g6_ticket_side.py::test_every_study_runs_on_the_smoke_slice_through_the_engine[fix_classifier]
+  <root>/.venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+    return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+33 passed, 1 skipped, 40 warnings in 226.86s (0:03:46)

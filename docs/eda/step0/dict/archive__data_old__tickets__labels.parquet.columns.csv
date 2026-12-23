@@ -1,0 +1,8 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+number,VARCHAR,0.000000,0.000000,0.000000,2109256,exact,,,11,11,32,True,False,,hidden_id,"<id: 2,109,256 distinct>"
+label_version,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,2,2,2,False,False,,top_values,"v4 (2,109,256) ; v5 (2,109,256)"
+issue_type,VARCHAR,0.000000,0.000000,0.000000,12,exact,,,5,22,25,False,False,,top_values,"Software / Application (1,690,487) ; Other (550,578) ; Peripheral / Accessory (429,714) ; Access / Account (426,810) ; Hardware Fault (425,024)"
+is_device_health,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=676,804 ; false=3,541,708"
+label_rule,VARCHAR,0.000000,0.952615,0.952615,3,exact,,,0,0,24,False,False,,top_values," (4,018,618) ; not the PC: store device (192,620) ; physical damage (7,274)"
+physical_damage,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=7,274 ; false=4,211,238"
+ticket_side_hardware,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=876,698 ; false=3,341,814"

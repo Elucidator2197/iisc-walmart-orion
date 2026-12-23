@@ -1,0 +1,116 @@
+{
+ "id": "data__raw__orion__device_user_weekly.jsonl_gz",
+ "rows": 8913857,
+ "ncols": 6,
+ "primary_date": "wk",
+ "pc_cols": [
+  "computer_name"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "wk": {
+   "first": "2026-W18",
+   "last": "2026-W43",
+   "weeks_total": 26,
+   "weeks_with_rows": 26,
+   "missing_weeks": [],
+   "rows_parsed": 8913857,
+   "rows_nonnull": 8913857,
+   "unparsed": 0,
+   "min_rows_week": 307743,
+   "median_rows_week": 336266,
+   "max_rows_week": 664611,
+   "kind": "weekstr",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + wk (day) + user_days -> 8,913,857 rows, 8,912,493 distinct, 1,364 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 8913857,
+   "distinct": 386581,
+   "surplus": 8527276,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + wk (day)",
+   "rows_tested": 8913857,
+   "distinct": 8583793,
+   "surplus": 330064,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + top_user_days",
+   "rows_tested": 8913857,
+   "distinct": 8881936,
+   "surplus": 31921,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + distinct_users",
+   "rows_tested": 8913857,
+   "distinct": 8630007,
+   "surplus": 283850,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + user_days",
+   "rows_tested": 8913857,
+   "distinct": 8912493,
+   "surplus": 1364,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + wk (day) + top_user",
+   "rows_tested": 8913857,
+   "distinct": 8629005,
+   "surplus": 284852,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 1100,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + wk (day)",
+  "groups_with_dups": 330064,
+  "surplus_rows": 330064,
+  "groups_over_multiple_pulls": 330064,
+  "groups_with_conflicting_values": 328964,
+  "groups_identical_copies": 1100
+ },
+ "pulls": [
+  {
+   "pull": "fleet_users",
+   "rows": 8582101,
+   "files": 26,
+   "distinct_pc": 385599
+  },
+  {
+   "pull": "newest_users",
+   "rows": 331756,
+   "files": 1,
+   "distinct_pc": 331756
+  }
+ ],
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "top_user",
+  "top_user_days",
+  "user_days"
+ ],
+ "seconds": 43.5
+}

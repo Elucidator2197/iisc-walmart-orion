@@ -1,0 +1,13 @@
+15:RESULTS_ROOT_ENV = "EW_RESULTS_ROOT"
+16:ROOT_ENV = "EW_ROOT"       # AG8: one variable that moves data/, results/, models/, reports/ and the generated docs under a temporary root (tests only)
+19:def _temp_root() -> Optional[Path]:
+20:    override = os.environ.get(ROOT_ENV)
+26:    override = os.environ.get(RESULTS_ROOT_ENV)
+128:DATA_ROOT_ENV = "EW_DATA_ROOT"
+132:    override = os.environ.get(DATA_ROOT_ENV)
+212:    override = os.environ.get(DATA_ROOT_ENV)
+251:def get_docs_dir() -> Path:
+367:FOLDERS_GUARDED = ("results", "data", "models", "reports", "docs")
+370:def get_models_dir(scale: str = "full") -> Path:
+402:def get_locked_dir(scale: str = "full") -> Path:
+ok

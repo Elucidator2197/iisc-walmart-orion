@@ -1,0 +1,107 @@
+{
+ "id": "archive__artifacts.parquet_v6",
+ "rows": 6174676,
+ "ncols": 5,
+ "primary_date": "first_day",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 6174676,
+   "rows_nonnull": 6174676,
+   "unparsed": 0,
+   "min_rows_week": 230020,
+   "median_rows_week": 282262,
+   "max_rows_week": 3187617,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "weeks_total": 11,
+   "weeks_with_rows": 11,
+   "missing_weeks": [],
+   "rows_parsed": 6174676,
+   "rows_nonnull": 6174676,
+   "unparsed": 0,
+   "min_rows_week": 194022,
+   "median_rows_week": 249137,
+   "max_rows_week": 3661157,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: host + first_day (day) + last_day -> 6,174,676 rows, 1,747,878 distinct, 4,426,798 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 6174676,
+   "distinct": 16192,
+   "surplus": 6158484,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + first_day (day)",
+   "rows_tested": 6174676,
+   "distinct": 652578,
+   "surplus": 5522098,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + last_day (day)",
+   "rows_tested": 6174676,
+   "distinct": 643686,
+   "surplus": 5530990,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + first_day (day) + kind",
+   "rows_tested": 6174676,
+   "distinct": 743106,
+   "surplus": 5431570,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + first_day (day) + last_day",
+   "rows_tested": 6174676,
+   "distinct": 1747878,
+   "surplus": 4426798,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "host + first_day (day)",
+  "groups_with_dups": 498799,
+  "surplus_rows": 5522098,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 498799,
+  "groups_identical_copies": 0
+ },
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 1.8
+}

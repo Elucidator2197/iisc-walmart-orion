@@ -1,0 +1,14 @@
+{
+ "tickets": 1000,
+ "seconds": 6.421083875000477,
+ "tickets_per_second": 155.73694713650283,
+ "dimension": 384,
+ "dtype": "float16",
+ "batch_size": 256,
+ "device": "cpu",
+ "torch_threads": 6,
+ "saved_found": 1000,
+ "cosine_with_saved_min": 0.9998807907104492,
+ "cosine_with_saved_mean": 0.9999991655349731,
+ "week": "2026-W36"
+}

@@ -1,0 +1,22 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000001,0.000001,395429,exact,,,0,15,52,True,False,,hidden_id,"<id: 395,429 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-08-29 00:00:00 ; 2026-09-17 00:00:00 ; 2026-08-26 00:00:00 ; 2026-09-21 00:00:00 ; 2026-10-01 00:00:00
+performance_overall_score,VARCHAR,0.000000,0.000222,0.000222,,not computed (light profile),,,0,2,352,False,True,,length_only,<text/list: length min 0 / median 2 / max 352>
+avg_cpu_utilization,VARCHAR,0.000000,0.000257,0.000257,,not computed (light profile),,,0,2,352,False,True,,length_only,<text/list: length min 0 / median 2 / max 352>
+avg_cpu_kernel_utilization,VARCHAR,0.000000,0.000212,0.000212,,not computed (light profile),,,0,1,352,False,True,,length_only,<text/list: length min 0 / median 1 / max 352>
+avg_cpu_queue_length,VARCHAR,0.188242,0.000537,0.188779,,not computed (light profile),,,0,1,326,False,True,,length_only,<text/list: length min 0 / median 1 / max 326>
+avg_memory_utilization,VARCHAR,0.000000,0.000250,0.000250,,not computed (light profile),,,0,2,301,False,True,,length_only,<text/list: length min 0 / median 2 / max 301>
+memory_pressure_avg,VARCHAR,0.000062,0.000000,0.000062,,not computed (light profile),,,1,23,81,False,False,,hidden_hicard,<string: None distinct>
+computer_id,VARCHAR,0.982201,0.000000,0.982201,14250,exact,,,10,10,10,True,False,,hidden_id,"<id: 14,250 distinct>"
+dataproc_processed_ts,VARCHAR,0.982201,0.000000,0.982201,98,exact,,,32,32,32,False,False,str,sample,2026-08-14 13:06:40.913924+00:00 ; 2026-09-01 13:02:51.657683+00:00 ; 2026-08-31 13:15:33.763779+00:00 ; 2026-08-01 16:35:02.073277+00:00 ; 2026-08-21 13:05:37.741522+00:00
+tanium_collected_ts,VARCHAR,0.982201,0.000000,0.982201,98,exact,,,25,25,25,False,False,str,sample,2026-08-14 11:15:54+00:00 ; 2026-09-01 11:15:59+00:00 ; 2026-08-31 12:20:48+00:00 ; 2026-08-01 11:16:00+00:00 ; 2026-08-21 11:15:59+00:00
+memory_pressure_sample_count,VARCHAR,0.982204,0.000090,0.982295,,not computed (light profile),,,0,23,23,False,False,,hidden_hicard,<string: None distinct>
+memory_pressure_min,VARCHAR,0.982204,0.000090,0.982295,,not computed (light profile),,,0,23,23,False,False,,hidden_hicard,<string: None distinct>
+memory_pressure_max,VARCHAR,0.982204,0.000090,0.982295,,not computed (light profile),,,0,23,23,False,False,,hidden_hicard,<string: None distinct>
+memory_pressure_lookback_hours,VARCHAR,0.982204,0.000090,0.982295,,not computed (light profile),,,0,23,23,False,False,,hidden_hicard,<string: None distinct>
+max_cpu_queue_length,VARCHAR,0.987755,0.000019,0.987773,,not computed (light profile),,,0,2,110,False,False,,hidden_hicard,<string: None distinct>
+max_cpu_kernel_utilization,VARCHAR,0.987755,0.000018,0.987773,,not computed (light profile),,,0,2,128,False,False,,hidden_hicard,<string: None distinct>
+avg_cpu_interrupt,VARCHAR,0.987755,0.000119,0.987874,,not computed (light profile),,,0,1,248,False,False,,hidden_hicard,<string: None distinct>
+max_cpu_interrupt,VARCHAR,0.987755,0.000121,0.987875,,not computed (light profile),,,0,1,251,False,False,,hidden_hicard,<string: None distinct>
+avg_cpu_dpc,VARCHAR,0.987755,0.000021,0.987776,,not computed (light profile),,,0,1,138,False,False,,hidden_hicard,<string: None distinct>
+max_cpu_utilization,VARCHAR,0.987755,0.000020,0.987775,,not computed (light profile),,,0,2,169,False,False,,hidden_hicard,<string: None distinct>

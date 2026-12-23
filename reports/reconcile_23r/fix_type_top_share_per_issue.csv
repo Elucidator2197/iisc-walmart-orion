@@ -1,0 +1,22 @@
+population,issue,tickets_with_type,top_type,top_count,top_share,second,second_share,share_FT02_FT33_FT39
+"(a) validation, the 970 tickets with a known 41-type label, first issue",Disk,121,FT02,83,0.6859504132231405,FT33,0.09090909090909091,0.7851239669421488
+"(a) validation, the 970 tickets with a known 41-type label, first issue",Driver,135,FT25,82,0.6074074074074074,FT06,0.1037037037037037,0.0
+"(a) validation, the 970 tickets with a known 41-type label, first issue",Battery,24,FT31,19,0.7916666666666666,FT12,0.08333333333333333,0.0
+"(b1) training-week notes W22-W31, 50 types, first issue",Disk,422,FT02,220,0.5213270142180095,FT10,0.1066350710900474,0.6492890995260664
+"(b1) training-week notes W22-W31, 50 types, first issue",Driver,900,FT06,152,0.1688888888888889,FT01,0.1411111111111111,0.0011111111111111111
+"(b1) training-week notes W22-W31, 50 types, first issue",Battery,83,FT31,47,0.5662650602409639,FT07,0.08433734939759036,0.012048192771084338
+"(b2) training-week notes W22-W31, 41 kept types (generic dropped), first issue",Disk,385,FT02,220,0.5714285714285714,FT10,0.11688311688311688,0.7116883116883117
+"(b2) training-week notes W22-W31, 41 kept types (generic dropped), first issue",Driver,700,FT06,152,0.21714285714285714,FT09,0.11285714285714285,0.0014285714285714286
+"(b2) training-week notes W22-W31, 41 kept types (generic dropped), first issue",Battery,69,FT31,47,0.6811594202898551,FT21,0.08695652173913043,0.014492753623188406
+"(c) training + validation W22-W36, 41 kept types, first issue",Disk,506,FT02,303,0.5988142292490118,FT10,0.10869565217391304,0.7292490118577075
+"(c) training + validation W22-W36, 41 kept types, first issue",Driver,835,FT06,166,0.19880239520958085,FT25,0.18922155688622755,0.0011976047904191617
+"(c) training + validation W22-W36, 41 kept types, first issue",Battery,93,FT31,66,0.7096774193548387,FT21,0.06451612903225806,0.010752688172043012
+"(d) validation tickets with any type (50 types), first issue",Disk,145,FT02,83,0.5724137931034483,FT01,0.0896551724137931,0.6551724137931034
+"(d) validation tickets with any type (50 types), first issue",Driver,193,FT25,82,0.42487046632124353,FT01,0.27461139896373055,0.0
+"(d) validation tickets with any type (50 types), first issue",Battery,28,FT31,19,0.6785714285714286,FT12,0.07142857142857142,0.0
+"(b3) training-week notes W22-W31, 41 kept types, tickets CARRYING the issue",Disk,467,FT02,220,0.47109207708779444,FT10,0.20556745182012848,0.5867237687366167
+"(b3) training-week notes W22-W31, 41 kept types, tickets CARRYING the issue",Driver,753,FT06,152,0.20185922974767595,FT09,0.11155378486055777,0.0013280212483399733
+"(b3) training-week notes W22-W31, 41 kept types, tickets CARRYING the issue",Battery,73,FT31,48,0.6575342465753424,FT21,0.0821917808219178,0.0136986301369863
+"(b4) training-week notes W22-W31, 50 types, tickets CARRYING the issue",Disk,510,FT02,220,0.43137254901960786,FT10,0.18823529411764706,0.5372549019607843
+"(b4) training-week notes W22-W31, 50 types, tickets CARRYING the issue",Driver,959,FT06,152,0.15849843587069865,FT01,0.13660062565172054,0.0010427528675703858
+"(b4) training-week notes W22-W31, 50 types, tickets CARRYING the issue",Battery,92,FT31,48,0.5217391304347826,FT07,0.13043478260869565,0.010869565217391304

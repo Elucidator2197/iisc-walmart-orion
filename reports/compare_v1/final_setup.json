@@ -1,0 +1,49 @@
+{
+ "knowledge graph": {
+  "fixtype": {
+   "best": "LTR",
+   "right_label_top3_tickets": 407.0,
+   "hours": 13576.79611111111,
+   "PR_minus_B3": [
+    -2.0,
+    -20.0,
+    16.0
+   ],
+   "LTR_minus_B3": [
+    20.0,
+    3.0,
+    38.0
+   ],
+   "LTR_minus_PR": [
+    22.0,
+    7.0,
+    38.0
+   ],
+   "graph_beats_B3": false
+  },
+  "team": {
+   "best": "LTR",
+   "right_label_top3_tickets": 679.0,
+   "hours": 22309.994722222225,
+   "PR_minus_B3": [
+    -4.0,
+    -22.0,
+    13.025
+   ],
+   "LTR_minus_B3": [
+    23.0,
+    7.0,
+    40.0
+   ],
+   "LTR_minus_PR": [
+    27.0,
+    16.0,
+    40.0
+   ],
+   "graph_beats_B3": false
+  }
+ },
+ "detectors": "Robust z-score",
+ "classifiers, direct": "Logistic regression (saga)",
+ "classifiers, mixed fusion": "Logistic regression (saga)"
+}

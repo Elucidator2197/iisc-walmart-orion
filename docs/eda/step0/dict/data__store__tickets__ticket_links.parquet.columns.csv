@@ -1,0 +1,4 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+number,VARCHAR,0.000000,0.000000,0.000000,3954917,exact,,,11,11,32,True,False,,hidden_id,"<id: 3,954,917 distinct>"
+pc_key_fleet,VARCHAR,0.964604,0.000000,0.964604,78093,exact,,,15,15,15,True,False,,hidden_id,"<id: 78,093 distinct>"
+link_fleet,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,4,4,31,False,False,,top_values,"none (3,813,403) ; full name (57,925) ; text name (40,418) ; serial (35,986) ; short name (5,658)"

@@ -1,0 +1,97 @@
+src/ew/contest:
+__init__.py
+__pycache__
+candidate.py
+current.py
+grid.py
+provider.py
+report.py
+results.py
+runner.py
+selector.py
+store.py
+variants.py
+
+src/ew/detectors:
+__init__.py
+__pycache__
+base.py
+candidates.py
+labels_alt.py
+log
+metric
+run.py
+scores.py
+
+src/ew/explain:
+__init__.py
+__pycache__
+duplicates.py
+embed.py
+helper.py
+hnsw_index.py
+index_library.py
+k0.py
+kg
+reasons.py
+retrieval.py
+shapley.py
+vector.py
+
+src/ew/predictor:
+__init__.py
+__pycache__
+a_plus_b.py
+addon_contest.py
+calibration.py
+contests.py
+extras.py
+families.py
+issue_type.py
+lists.py
+macs.py
+post.py
+profile.py
+reproduce.py
+saved.py
+studies.py
+variant_candidates.py
+
+---LC
+# configs/contests/learning_curve.yaml — contest "learning_curve": train on the last 5, 9, 13, 17, 25 weeks and on all weeks (PLAN 4.4).
+# Reported as a curve; no setting changes. Random forest reference setting, seed 0. train_weeks: null = all training weeks.
+contest: learning_curve
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+study:
+  models:
+    reference: {family: random_forest, params: {n_estimators: 400, max_depth: null, min_samples_leaf: 5, max_features: sqrt, class_weight: balanced, profile_codes: false}}
+  frame_variant: []
+
+candidates:
+  - name: curve_forest
+    family: forest
+    simplicity_rank: 1
+    settings:
+      - {params: {train_weeks: 5, model: reference}, tier: 1}
+      - {params: {train_weeks: 9, model: reference}, tier: 1}
+      - {params: {train_weeks: 13, model: reference}, tier: 1}
+      - {params: {train_weeks: 17, model: reference}, tier: 1}
+      - {params: {train_weeks: 25, model: reference}, tier: 1}
+      - {params: {train_weeks: null, model: reference}, tier: 1, reference: true}

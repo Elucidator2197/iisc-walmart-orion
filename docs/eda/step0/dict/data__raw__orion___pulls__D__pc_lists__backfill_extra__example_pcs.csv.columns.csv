@@ -1,0 +1,3 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,31243,exact,,,15,15,15,True,False,,hidden_id,"<id: 31,243 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,31243,exact,,,3,15,28,True,False,,hidden_id,"<id: 31,243 distinct>"

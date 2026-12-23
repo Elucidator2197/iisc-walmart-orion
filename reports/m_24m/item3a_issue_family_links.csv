@@ -1,0 +1,13 @@
+issue_number,issue,reading_family,family_key
+0,Slow / unresponsive,CPU and kernel,cpu_kernel
+0,Slow / unresponsive,Memory,memory
+1,Freezing / hanging,CPU and kernel,cpu_kernel
+1,Freezing / hanging,Memory,memory
+2,Crash / blue screen / restart,Orion events and Windows system log,orion_winlog
+2,Crash / blue screen / restart,Restarts and uptime,restarts_uptime
+3,Boot / power,Orion events and Windows system log,orion_winlog
+3,Boot / power,Restarts and uptime,restarts_uptime
+4,Disk space / storage,Disk space,disk_space
+5,Driver reinstall,Driver errors and driver changes,drivers
+6,Wi-Fi,"Network (adapters, DHCP, Wi-Fi)",network
+7,Battery / charger,Battery,battery

@@ -1,0 +1,190 @@
+{
+ "id": "archive__data_old__daily__extra__top_process_metric_daily_detail.parquet",
+ "rows": 10558813,
+ "ncols": 10,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 10558813,
+   "rows_nonnull": 10558813,
+   "unparsed": 0,
+   "min_rows_week": 5575,
+   "median_rows_week": 854454,
+   "max_rows_week": 1146582,
+   "kind": "str",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 10558813,
+   "rows_nonnull": 10558813,
+   "unparsed": 0,
+   "min_rows_week": 5575,
+   "median_rows_week": 854454,
+   "max_rows_week": 1146582,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + load_date (day) + metric -> 10,558,813 rows, 10,124,655 distinct, 434,158 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 10558813,
+   "distinct": 39425,
+   "surplus": 10519388,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 10558813,
+   "distinct": 2162351,
+   "surplus": 8396462,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 10558813,
+   "distinct": 2162351,
+   "surplus": 8396462,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 10558813,
+   "distinct": 37014,
+   "surplus": 10521799,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 10558813,
+   "distinct": 2159670,
+   "surplus": 8399143,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 10558813,
+   "distinct": 2159670,
+   "surplus": 8399143,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pc_key",
+   "rows_tested": 10558813,
+   "distinct": 2162351,
+   "surplus": 8396462,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pulls",
+   "rows_tested": 10558813,
+   "distinct": 2188477,
+   "surplus": 8370336,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + n_raw",
+   "rows_tested": 10558813,
+   "distinct": 2253535,
+   "surplus": 8305278,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + day",
+   "rows_tested": 10558813,
+   "distinct": 2162351,
+   "surplus": 8396462,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + metric",
+   "rows_tested": 10558813,
+   "distinct": 10124655,
+   "surplus": 434158,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + host",
+   "rows_tested": 10558813,
+   "distinct": 2162351,
+   "surplus": 8396462,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + load_date (day)",
+  "groups_with_dups": 2077768,
+  "surplus_rows": 8396462,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 2077768,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 10558813,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 39425
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 10558813
+ },
+ "copies": [
+  {
+   "a": "day",
+   "b": "load_date",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`metric_category`: constant column (one distinct value, 0.0% null)",
+  "`metric`: stored as text but 99.7% of sampled values are numbers",
+  "`metric`: 0.6% blank strings (not null)",
+  "`day` and `load_date` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "computer_name",
+  "pc_key"
+ ],
+ "seconds": 4.1
+}

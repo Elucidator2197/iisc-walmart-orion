@@ -1,0 +1,51 @@
+fixtype,name,words,training_tickets,all_tickets_with_a_note,known_class_share,top_class,top_class_share_of_known,second_class,second_class_share_of_known,median_cosine_to_centre
+0,FT01,resolved,429,711,0.0,,,,,0.9944055925651274
+1,FT02,para local,206,536,0.0018656716417910447,Software fix / reinstall,1.0,,,0.9253812156506439
+2,FT03,slack browser license search access,138,401,0.6733167082294265,Access / account fix,0.34444444444444444,Software fix / reinstall,0.25555555555555554,0.5161920873973138
+3,FT04,chrome browser task ended cache,153,486,0.5740740740740741,User guidance / no fault,0.3333333333333333,Software fix / reinstall,0.26881720430107525,0.6259734478200414
+4,FT05,module training additional service cleanup,110,365,0.4054794520547945,Hardware replaced / repaired,0.40540540540540543,Disk cleanup,0.20945945945945946,0.48547184797998977
+5,FT06,problem related resolved,193,620,0.9290322580645162,Known problem / workaround,0.9635416666666666,User guidance / no fault,0.019097222222222224,0.9644160791750878
+6,FT07,serial battery positive opinion negative,155,474,0.8227848101265823,Hardware replaced / repaired,0.9256410256410257,Driver / patch update,0.023076923076923078,0.6168065878095003
+7,FT08,keyboard battery boot booted class,142,454,0.8149779735682819,Driver / patch update,0.372972972972973,Restart / power cycle,0.26756756756756755,0.5990940416436888
+8,FT09,class registry control value remains,139,272,0.9632352941176471,Restart / power cycle,0.29770992366412213,Network fix,0.2633587786259542,0.6397193923921269
+9,FT10,increase storage disk virtual free,142,404,0.6163366336633663,Disk cleanup,0.6706827309236948,Auto-cleared / monitoring,0.10040160642570281,0.6652886045377443
+10,FT11,mouse group stable sent additional,108,380,0.49473684210526314,User guidance / no fault,0.2712765957446808,Restart / power cycle,0.21808510638297873,0.5490989344684701
+11,FT12,duplicate recovery said chat confirmation,159,434,0.45622119815668205,User guidance / no fault,0.5252525252525253,Access / account fix,0.13636363636363635,0.7000614693087917
+12,FT13,booting charger button press charging,124,340,0.8,Restart / power cycle,0.2757352941176471,Hardware replaced / repaired,0.2536764705882353,0.6754832407130914
+13,FT14,outlined password connect step login,137,313,0.9297124600638977,Access / account fix,0.42955326460481097,User guidance / no fault,0.23367697594501718,0.6529961746340742
+14,FT15,live caption language pack ready,118,139,0.9928057553956835,Network fix,0.8478260869565217,Driver / patch update,0.14492753623188406,0.962502081617177
+15,FT16,unnecessary cleanup disk performance clean,121,387,0.834625322997416,Driver / patch update,0.23839009287925697,Restart / power cycle,0.22910216718266255,0.6346776888583058
+16,FT17,caller closed,109,307,0.9771986970684039,User guidance / no fault,1.0,,,0.9875379506656323
+17,FT18,double gone setting web open,117,255,0.6431372549019608,Hardware replaced / repaired,0.40853658536585363,Restart / power cycle,0.15853658536585366,0.7991033162556442
+18,FT19,camera zoom connexus driver meeting,77,283,0.8904593639575972,Driver / patch update,0.5238095238095238,Restart / power cycle,0.24206349206349206,0.5622972863933644
+19,FT20,launch client performance type version,79,262,0.7748091603053435,User guidance / no fault,0.28078817733990147,Restart / power cycle,0.23645320197044334,0.6814855188131332
+20,FT21,gladly haven charger proceed follow,90,287,0.42857142857142855,Software fix / reinstall,0.21138211382113822,Access / account fix,0.2032520325203252,0.669665756645103
+21,FT22,excel license storage account correct,69,205,0.6780487804878049,Software fix / reinstall,0.4172661870503597,Restart / power cycle,0.17985611510791366,0.5359525751776811
+22,FT23,headset microphone audio sound voice,73,240,0.8875,Driver / patch update,0.29107981220657275,Restart / power cycle,0.2676056338028169,0.6796314593404531
+23,FT24,preferred caller lock category password,81,211,0.8957345971563981,Access / account fix,0.6455026455026455,User guidance / no fault,0.12698412698412698,0.7124567994432992
+24,FT25,live caption learn language voice,66,193,0.9896373056994818,User guidance / no fault,0.5602094240837696,Software fix / reinstall,0.3193717277486911,0.9400067473013785
+25,FT26,mouse display monitor cable plugged,65,178,0.8314606741573034,Restart / power cycle,0.32432432432432434,Hardware replaced / repaired,0.24324324324324326,0.6107687378365002
+26,FT27,recovery key booted given login,63,115,0.6695652173913044,User guidance / no fault,0.4155844155844156,Access / account fix,0.36363636363636365,0.7356701858665632
+27,FT28,outlook meeting add license office,55,164,0.6463414634146342,Restart / power cycle,0.27358490566037735,Software fix / reinstall,0.2641509433962264,0.6384443090092845
+28,FT29,printer connexus print non correct,60,296,0.7263513513513513,Network fix,0.3953488372093023,Driver / patch update,0.21395348837209302,0.6204408970032189
+29,FT30,proxy profile policy login force,67,190,0.9526315789473684,Restart / power cycle,0.39779005524861877,Access / account fix,0.19889502762430938,0.6514789186025921
+30,FT31,charger faulty charging collected cable,64,169,0.7218934911242604,Hardware replaced / repaired,0.7868852459016393,User guidance / no fault,0.10655737704918032,0.7125078322443031
+31,FT32,outlined worked resolved perform device,51,59,0.2033898305084746,User guidance / no fault,0.5,Driver / patch update,0.16666666666666666,0.8119121138322152
+32,FT33,para hoy favor monitor drive,47,204,0.11274509803921569,Software fix / reinstall,0.30434782608695654,Access / account fix,0.21739130434782608,0.5898759521397889
+33,FT34,disconnected task response voice closed,45,131,0.25190839694656486,Auto-cleared / monitoring,0.6060606060606061,User guidance / no fault,0.15151515151515152,0.6450680340746887
+34,FT35,module language course reflect progress,45,157,0.21656050955414013,Restart / power cycle,0.7352941176470589,Hardware replaced / repaired,0.08823529411764706,0.7343631616443586
+35,FT36,optimization checker cleanup disk clean,40,72,0.9305555555555556,Disk cleanup,0.4626865671641791,Driver / patch update,0.3582089552238806,0.8241144948535495
+36,FT37,connexus freezing slow stated login,40,130,0.9615384615384616,Software fix / reinstall,0.712,Restart / power cycle,0.128,0.7190804208700473
+37,FT38,missing temporary fix team working,36,126,0.4365079365079365,Software fix / reinstall,0.32727272727272727,Auto-cleared / monitoring,0.2909090909090909,0.6727079320994634
+38,FT39,favor hoy para,35,103,0.0,,,,,0.9562506978083583
+39,FT40,configuration change restart memory software,36,103,0.5631067961165048,Restart / power cycle,0.9482758620689655,User guidance / no fault,0.034482758620689655,0.6992597766582248
+40,FT41,chrome browser prompt additionally proxy,33,112,0.8392857142857143,Software fix / reinstall,0.8617021276595744,Restart / power cycle,0.06382978723404255,0.6995896697044373
+41,FT42,parent closed resolved,32,304,0.5164473684210527,Known problem / workaround,0.9745222929936306,User guidance / no fault,0.01910828025477707,0.7998322702356075
+42,FT43,remains path stable registry temporary,29,29,1.0,Restart / power cycle,0.9310344827586207,Hardware replaced / repaired,0.034482758620689655,0.9560684726156038
+43,FT44,provided resolved,31,84,0.32142857142857145,Known problem / workaround,0.7777777777777778,User guidance / no fault,0.07407407407407407,0.8423590159841946
+44,FT45,number serial replacement computer,30,68,0.1323529411764706,Hardware replaced / repaired,0.6666666666666666,Known problem / workaround,0.3333333333333333,0.8385745466632002
+45,FT46,making export class registry backup,30,32,1.0,Restart / power cycle,0.90625,Driver / patch update,0.03125,0.883817121386528
+46,FT47,customer non,24,59,0.5254237288135594,User guidance / no fault,0.9354838709677419,Restart / power cycle,0.03225806451612903,0.8454058054140059
+47,FT48,resolved,30,91,0.10989010989010989,Auto-cleared / monitoring,0.5,Network fix,0.2,0.7589366530979073
+48,FT49,positive negative opinion technician important,19,70,0.0,,,,,0.8121017656155995
+49,FT50,survey greatly delete appreciate feedback,17,20,0.85,Access / account fix,1.0,,,0.9076781958341599

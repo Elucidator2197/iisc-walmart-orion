@@ -1,0 +1,15 @@
+set,tickets
+"training tickets of the 8 issues, windows W22-W31",4686
+"scorable (registry PC, 7 or more days of readings): the 3,550",3550
+"not a registry PC (other device types, retired, no profile)",923
+registry PC with under 7 days of readings,213
+"ranker, fix target: tickets with a known fix type of the 41 kept types (the 3,606)",3606
+   of them scorable,2766
+   of them not scorable (the ranker needs no readings: any PC with a ticket record),840
+scorable tickets without a fix label,784
+"   resolved before 7 Sep, fix type is one of the 9 dropped generic types",637
+"   resolved before 7 Sep, no close note of 3 or more characters",97
+   not resolved before 7 Sep,50
+"ranker, team target: tickets resolved before 7 Sep (the 4,617)",4617
+   of them scorable,3500
+   of them not scorable,1117

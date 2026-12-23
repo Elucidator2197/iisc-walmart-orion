@@ -1,0 +1,177 @@
+{
+ "id": "data__raw__orion__driver_class_daily.jsonl_gz",
+ "rows": 16411709,
+ "ncols": 12,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 16411709,
+   "rows_nonnull": 16411709,
+   "unparsed": 0,
+   "min_rows_week": 118729,
+   "median_rows_week": 293263,
+   "max_rows_week": 4869934,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + day (day) + driver_age_days_max -> 16,411,709 rows, 15,171,535 distinct, 1,240,174 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 16411709,
+   "distinct": 401487,
+   "surplus": 16010222,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 16411709,
+   "distinct": 5491962,
+   "surplus": 10919747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 16411709,
+   "distinct": 401487,
+   "surplus": 16010222,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 16411709,
+   "distinct": 5491962,
+   "surplus": 10919747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + n_drivers",
+   "rows_tested": 16411709,
+   "distinct": 7837237,
+   "surplus": 8574472,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + driver_provider",
+   "rows_tested": 16411709,
+   "distinct": 11454519,
+   "surplus": 4957190,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + driver_age_days_min",
+   "rows_tested": 16411709,
+   "distinct": 14723381,
+   "surplus": 1688328,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + driver_age_days_max",
+   "rows_tested": 16411709,
+   "distinct": 15171535,
+   "surplus": 1240174,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + computer_id",
+   "rows_tested": 16411709,
+   "distinct": 5491962,
+   "surplus": 10919747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + kind",
+   "rows_tested": 16411709,
+   "distinct": 5491962,
+   "surplus": 10919747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + n_versions",
+   "rows_tested": 16411709,
+   "distinct": 7840988,
+   "surplus": 8570721,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + serial",
+   "rows_tested": 16411709,
+   "distinct": 5491962,
+   "surplus": 10919747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + day (day)",
+  "groups_with_dups": 2028305,
+  "surplus_rows": 10919747,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 2028305,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_drivers",
+   "rows": 16411709,
+   "files": 39,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 401487
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 16411709
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`driver_class`: 2.4% blank strings (not null)",
+  "`driver_provider`: 5.0% blank strings (not null)",
+  "`computer_name` and `host` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial",
+  "driver_provider"
+ ],
+ "seconds": 408.9
+}

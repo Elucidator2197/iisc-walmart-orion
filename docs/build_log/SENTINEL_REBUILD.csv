@@ -1,0 +1,5 @@
+table,state,rows,pcs,nn_bat_health_pct,m_bat_health_pct,nn_bat_cycles,m_bat_cycles,files,nn_performance_overall_score,m_performance_overall_score,nn_avg_cpu_utilization,m_avg_cpu_utilization,nn_avg_cpu_kernel_utilization,m_avg_cpu_kernel_utilization,nn_avg_cpu_queue_length,m_avg_cpu_queue_length,nn_avg_memory_utilization,m_avg_memory_utilization,nn_memory_pressure_avg,m_memory_pressure_avg
+backfill_vpn1__battery_daily,before,35316753,385181,35316753.0,0.0,35316753.0,20759177.0,16,,,,,,,,,,,,
+backfill_vpn1__battery_daily,after,35316753,385181,14557848.0,0.0,14557898.0,0.0,16,,,,,,,,,,,,
+device_performance_daily,before,35319833,385179,,,,,16,35319833.0,1424018.0,35319833.0,1376663.0,35319833.0,1374021.0,35319833.0,35319833.0,35319833.0,1478397.0,35319833.0,31728554.0
+device_performance_daily,after,35319833,385179,,,,,16,33912415.0,0.0,33955791.0,0.0,33958472.0,0.0,0.0,0.0,33854680.0,0.0,3593059.0,0.0

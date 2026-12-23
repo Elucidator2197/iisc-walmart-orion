@@ -1,0 +1,8 @@
+source_table,kind,source_columns,built,kept
+D3 events,Orion event category (14),14,42,42
+D3 system events,"event-number columns without a number (none, no results)",2,6,6
+D3 system events,level count (5 levels),5,15,15
+D3 system events,level count of the System log (2),2,6,6
+D3 system events,numbered event (24),24,72,71
+D3 system events,"totals (rows, logs)",2,6,6
+TOTAL,,49,147,146

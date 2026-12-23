@@ -1,0 +1,9 @@
+{
+ "first_reading_day": "2025-09-08",
+ "earliest_reference_day": "2026-01-31",
+ "gap_days": 3,
+ "window_end_day": "2026-01-28",
+ "longest_window_days": 142,
+ "min_days": 7,
+ "default_window_days": 45
+}

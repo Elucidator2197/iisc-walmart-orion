@@ -1,0 +1,25 @@
+contrast,flag_share_pct,measure,difference,lo,hi,algorithm
+Logistic regression (saga) minus built choice: direct_v1_A4,1.0,tickets,-9.0,-34.025,17.0,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,1.0,hours,1490.0191666666665,-1076.1952361111105,4290.125333333334,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,5.0,tickets,-24.0,-55.0,6.0,Logistic regression (saga)
+Logistic regression (saga) minus built choice: direct_v1_A4,5.0,hours,-478.81888888888886,-4122.29279861111,2620.9225277777778,Logistic regression (saga)
+Random forest minus built choice: direct_v1_A4,1.0,tickets,-7.0,-31.025,16.0,Random forest
+Random forest minus built choice: direct_v1_A4,1.0,hours,-497.6347222222223,-2280.1395416666674,1342.472013888888,Random forest
+Random forest minus built choice: direct_v1_A4,5.0,tickets,-49.0,-79.025,-21.0,Random forest
+Random forest minus built choice: direct_v1_A4,5.0,hours,-4245.932777777778,-8764.681277777776,-293.3064513888891,Random forest
+XGBoost (early stopping) minus built choice: direct_v1_A4,1.0,tickets,19.0,-1.0,39.0,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,1.0,hours,1272.4425,79.75915277777794,2856.3813263888883,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,5.0,tickets,-19.0,-45.0,4.024999999999977,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: direct_v1_A4,5.0,hours,-1538.9716666666668,-2533.3406597222224,-646.7641597222224,XGBoost (early stopping)
+LightGBM minus built choice: direct_v1_A4,1.0,tickets,-197.0,-235.0,-160.97500000000002,LightGBM
+LightGBM minus built choice: direct_v1_A4,1.0,hours,-2585.619722222222,-5093.853916666665,66.54247222222135,LightGBM
+LightGBM minus built choice: direct_v1_A4,5.0,tickets,-125.0,-161.0,-89.0,LightGBM
+LightGBM minus built choice: direct_v1_A4,5.0,hours,-2996.581388888889,-6623.386277777777,388.90619444444536,LightGBM
+Multilayer perceptron minus built choice: direct_v1_A4,1.0,tickets,-30.0,-58.0,-2.0,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,1.0,hours,749.3650000000001,-1938.1213055555556,3756.5351458333316,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,5.0,tickets,-53.0,-85.025,-19.975000000000023,Multilayer perceptron
+Multilayer perceptron minus built choice: direct_v1_A4,5.0,hours,-192.5491666666669,-3669.9708124999997,3520.117333333335,Multilayer perceptron
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,1.0,tickets,26.0,8.0,43.02499999999998,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,1.0,hours,647.2508333333335,-479.95666666666665,2117.723090277777,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,5.0,tickets,9.0,-14.0,32.0,Event-sequence network stacked into A4
+Event-sequence network stacked into A4 minus built choice: direct_v1_A4,5.0,hours,1173.6966666666665,-994.0971527777778,3711.7244166666674,Event-sequence network stacked into A4

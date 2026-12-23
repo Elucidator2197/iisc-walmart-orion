@@ -1,0 +1,73 @@
+method,issue,scope,tickets_with_known_fix,hit_at_1,hit_at_3,share_hit_at_1,share_hit_at_3,mrr
+PageRank + vector edges,TOTAL,all validation tickets,801,219,497,0.27340823970037453,0.6204744069912609,0.4941993954166239
+PageRank + vector edges,TOTAL,scorable tickets (frame row),628,153,372,0.24363057324840764,0.5923566878980892,0.46931823926250676
+PageRank + vector edges,Slow / unresponsive,all validation tickets,374,99,212,0.2647058823529412,0.5668449197860963,0.47421599493792005
+PageRank + vector edges,Slow / unresponsive,scorable tickets (frame row),326,82,183,0.25153374233128833,0.5613496932515337,0.46542761090307105
+PageRank + vector edges,Freezing / hanging,all validation tickets,47,6,29,0.1276595744680851,0.6170212765957447,0.41193009118541024
+PageRank + vector edges,Freezing / hanging,scorable tickets (frame row),35,6,20,0.17142857142857143,0.5714285714285714,0.43054421768707485
+PageRank + vector edges,Crash / blue screen / restart,all validation tickets,54,16,28,0.2962962962962963,0.5185185185185185,0.48500146972369196
+PageRank + vector edges,Crash / blue screen / restart,scorable tickets (frame row),38,9,16,0.23684210526315788,0.42105263157894735,0.4247076023391813
+PageRank + vector edges,Boot / power,all validation tickets,87,37,67,0.42528735632183906,0.7701149425287356,0.632052047569289
+PageRank + vector edges,Boot / power,scorable tickets (frame row),40,16,29,0.4,0.725,0.6011607142857143
+PageRank + vector edges,Disk space / storage,all validation tickets,34,12,24,0.35294117647058826,0.7058823529411765,0.5341736694677871
+PageRank + vector edges,Disk space / storage,scorable tickets (frame row),25,11,18,0.44,0.72,0.5894285714285714
+PageRank + vector edges,Driver reinstall,all validation tickets,138,16,97,0.11594202898550725,0.7028985507246377,0.4208194784281741
+PageRank + vector edges,Driver reinstall,scorable tickets (frame row),123,9,83,0.07317073170731707,0.6747967479674797,0.3911768673963796
+PageRank + vector edges,Wi-Fi,all validation tickets,46,15,19,0.32608695652173914,0.41304347826086957,0.48310041407867493
+PageRank + vector edges,Wi-Fi,scorable tickets (frame row),28,9,10,0.32142857142857145,0.35714285714285715,0.4606292517006802
+PageRank + vector edges,Battery / charger,all validation tickets,21,18,21,0.8571428571428571,1.0,0.9285714285714286
+PageRank + vector edges,Battery / charger,scorable tickets (frame row),13,11,13,0.8461538461538461,1.0,0.9230769230769231
+"PageRank, no vector edges",TOTAL,all validation tickets,801,213,499,0.26591760299625467,0.6229712858926342,0.48982386735195727
+"PageRank, no vector edges",TOTAL,scorable tickets (frame row),628,150,371,0.23885350318471338,0.5907643312101911,0.4664545247745885
+"PageRank, no vector edges",Slow / unresponsive,all validation tickets,374,91,213,0.24331550802139038,0.56951871657754,0.46338711793257253
+"PageRank, no vector edges",Slow / unresponsive,scorable tickets (frame row),326,79,182,0.24233128834355827,0.558282208588957,0.46046851069857203
+"PageRank, no vector edges",Freezing / hanging,all validation tickets,47,6,31,0.1276595744680851,0.6595744680851063,0.41585612968591684
+"PageRank, no vector edges",Freezing / hanging,scorable tickets (frame row),35,6,20,0.17142857142857143,0.5714285714285714,0.43054421768707485
+"PageRank, no vector edges",Crash / blue screen / restart,all validation tickets,54,16,28,0.2962962962962963,0.5185185185185185,0.48458994708994707
+"PageRank, no vector edges",Crash / blue screen / restart,scorable tickets (frame row),38,9,16,0.23684210526315788,0.42105263157894735,0.42412280701754385
+"PageRank, no vector edges",Boot / power,all validation tickets,87,38,67,0.4367816091954023,0.7701149425287356,0.6384373289545703
+"PageRank, no vector edges",Boot / power,scorable tickets (frame row),40,16,29,0.4,0.725,0.6023214285714286
+"PageRank, no vector edges",Disk space / storage,all validation tickets,34,12,24,0.35294117647058826,0.7058823529411765,0.5320728291316527
+"PageRank, no vector edges",Disk space / storage,scorable tickets (frame row),25,11,18,0.44,0.72,0.5885714285714286
+"PageRank, no vector edges",Driver reinstall,all validation tickets,138,16,96,0.11594202898550725,0.6956521739130435,0.4188784846393542
+"PageRank, no vector edges",Driver reinstall,scorable tickets (frame row),123,9,83,0.07317073170731707,0.6747967479674797,0.39103168737315075
+"PageRank, no vector edges",Wi-Fi,all validation tickets,46,16,19,0.34782608695652173,0.41304347826086957,0.486723602484472
+"PageRank, no vector edges",Wi-Fi,scorable tickets (frame row),28,9,10,0.32142857142857145,0.35714285714285715,0.45467687074829927
+"PageRank, no vector edges",Battery / charger,all validation tickets,21,18,21,0.8571428571428571,1.0,0.9285714285714286
+"PageRank, no vector edges",Battery / charger,scorable tickets (frame row),13,11,13,0.8461538461538461,1.0,0.9230769230769231
+issue popularity,TOTAL,all validation tickets,801,178,466,0.2222222222222222,0.581772784019975,0.44784360458517763
+issue popularity,TOTAL,scorable tickets (frame row),628,125,349,0.19904458598726116,0.5557324840764332,0.4275833287377873
+issue popularity,Slow / unresponsive,all validation tickets,374,60,210,0.16042780748663102,0.5614973262032086,0.40416251900209116
+issue popularity,Slow / unresponsive,scorable tickets (frame row),326,54,182,0.1656441717791411,0.558282208588957,0.40770777450225304
+issue popularity,Freezing / hanging,all validation tickets,47,6,31,0.1276595744680851,0.6595744680851063,0.41442080378250584
+issue popularity,Freezing / hanging,scorable tickets (frame row),35,6,20,0.17142857142857143,0.5714285714285714,0.4247619047619048
+issue popularity,Crash / blue screen / restart,all validation tickets,54,16,28,0.2962962962962963,0.5185185185185185,0.47635949441505
+issue popularity,Crash / blue screen / restart,scorable tickets (frame row),38,9,16,0.23684210526315788,0.42105263157894735,0.41330409356725145
+issue popularity,Boot / power,all validation tickets,87,34,60,0.39080459770114945,0.6896551724137931,0.586672140120416
+issue popularity,Boot / power,scorable tickets (frame row),40,16,29,0.4,0.725,0.6032738095238095
+issue popularity,Disk space / storage,all validation tickets,34,13,24,0.38235294117647056,0.7058823529411765,0.5489495798319328
+issue popularity,Disk space / storage,scorable tickets (frame row),25,11,18,0.44,0.72,0.5945238095238095
+issue popularity,Driver reinstall,all validation tickets,138,16,73,0.11594202898550725,0.5289855072463768,0.36911140389401265
+issue popularity,Driver reinstall,scorable tickets (frame row),123,9,61,0.07317073170731707,0.4959349593495935,0.33451794366428517
+issue popularity,Wi-Fi,all validation tickets,46,15,19,0.32608695652173914,0.41304347826086957,0.48310041407867493
+issue popularity,Wi-Fi,scorable tickets (frame row),28,9,10,0.32142857142857145,0.35714285714285715,0.4606292517006802
+issue popularity,Battery / charger,all validation tickets,21,18,21,0.8571428571428571,1.0,0.9285714285714286
+issue popularity,Battery / charger,scorable tickets (frame row),13,11,13,0.8461538461538461,1.0,0.9230769230769231
+5 nearest tickets (vote),TOTAL,all validation tickets,801,217,468,0.27091136079900124,0.5842696629213483,0.48440554105348116
+5 nearest tickets (vote),TOTAL,scorable tickets (frame row),628,162,345,0.25796178343949044,0.5493630573248408,0.46823960717272817
+5 nearest tickets (vote),Slow / unresponsive,all validation tickets,374,67,192,0.17914438502673796,0.5133689839572193,0.4167166315562037
+5 nearest tickets (vote),Slow / unresponsive,scorable tickets (frame row),326,61,165,0.18711656441717792,0.5061349693251533,0.42031367575846107
+5 nearest tickets (vote),Freezing / hanging,all validation tickets,47,12,31,0.2553191489361702,0.6595744680851063,0.493498817966903
+5 nearest tickets (vote),Freezing / hanging,scorable tickets (frame row),35,8,21,0.22857142857142856,0.6,0.46809523809523806
+5 nearest tickets (vote),Crash / blue screen / restart,all validation tickets,54,18,31,0.3333333333333333,0.5740740740740741,0.5083700764256319
+5 nearest tickets (vote),Crash / blue screen / restart,scorable tickets (frame row),38,11,18,0.2894736842105263,0.47368421052631576,0.4493943191311612
+5 nearest tickets (vote),Boot / power,all validation tickets,87,31,69,0.3563218390804598,0.7931034482758621,0.5924375114030287
+5 nearest tickets (vote),Boot / power,scorable tickets (frame row),40,11,31,0.275,0.775,0.5276190476190477
+5 nearest tickets (vote),Disk space / storage,all validation tickets,34,13,23,0.38235294117647056,0.6764705882352942,0.5498949579831932
+5 nearest tickets (vote),Disk space / storage,scorable tickets (frame row),25,11,17,0.44,0.68,0.5904761904761905
+5 nearest tickets (vote),Driver reinstall,all validation tickets,138,50,75,0.36231884057971014,0.5434782608695652,0.5286697199740679
+5 nearest tickets (vote),Driver reinstall,scorable tickets (frame row),123,42,64,0.34146341463414637,0.5203252032520326,0.5132635882635883
+5 nearest tickets (vote),Wi-Fi,all validation tickets,46,8,26,0.17391304347826086,0.5652173913043478,0.41265527950310554
+5 nearest tickets (vote),Wi-Fi,scorable tickets (frame row),28,7,16,0.25,0.5714285714285714,0.455017006802721
+5 nearest tickets (vote),Battery / charger,all validation tickets,21,18,21,0.8571428571428571,1.0,0.9206349206349206
+5 nearest tickets (vote),Battery / charger,scorable tickets (frame row),13,11,13,0.8461538461538461,1.0,0.9102564102564104

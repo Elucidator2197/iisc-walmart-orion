@@ -1,0 +1,12 @@
+key_path,occurrences,types,array_length_min_max,id_like_name
+<root>,7,object:7,,False
+done,4,bool:4,,False
+fetched,7,int:7,,False
+offset,7,int:7,,False
+total,7,int:7,,False
+week_counts,3,object:3,,False
+week_counts.2026-W35,1,int:1,,False
+week_counts.2026-W36,1,int:1,,False
+week_counts.2026-W37,1,int:1,,False
+week_counts.2026-W40,1,int:1,,False
+week_counts.2026-W41,1,int:1,,False

@@ -1,0 +1,22 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+number,VARCHAR,0.000000,0.000000,0.000000,669597,exact,,,11,11,11,True,False,,hidden_id,"<id: 669,597 distinct>"
+opened_at,TIMESTAMP_NS,0.000000,0.000000,0.000000,564365,exact,2026-08-26 00:00:10,2026-10-10 04:29:35,,,,False,False,date,sample,2026-09-06 15:32:09 ; 2026-09-01 16:09:35 ; 2026-09-12 14:01:02 ; 2026-09-10 21:45:13 ; 2026-10-02 20:59:02
+resolved_at,TIMESTAMP_NS,0.208304,0.000000,0.208304,468294,exact,2026-08-26 00:01:12,2026-10-10 05:40:01,,,,False,False,date,sample,2026-09-06 18:58:16 ; 2026-09-01 18:18:04 ; 2026-09-12 21:15:13 ; 2026-09-10 22:13:53 ; 2026-10-02 21:32:15
+closed_at,TIMESTAMP_NS,0.352823,0.000000,0.352823,398906,exact,2026-08-26 00:01:22,2026-10-10 05:30:26,,,,False,False,date,sample,2026-09-02 20:59:33 ; 2026-09-10 22:13:55 ; 2026-10-09 22:37:48 ; 2026-09-28 18:34:11 ; 2026-08-28 02:24:00
+state,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,3,6,16,False,False,,top_values,"Closed (412,227) ; Resolved (119,818) ; Assigned (84,126) ; Canceled (21,058) ; Work in Progress (18,985)"
+priority,VARCHAR,0.000000,0.000000,0.000000,5,exact,,,7,10,12,False,False,,top_values,"5 - Very Low (224,391) ; 3 - Medium (194,737) ; 4 - Low (181,047) ; 2 - High (43,918) ; 1 - Critical (25,504)"
+category,VARCHAR,0.004933,0.000000,0.004933,25,exact,,,3,10,18,False,False,,top_values,"Application (300,207) ; Hardware (146,742) ; Monitoring (126,426) ; Access (30,178) ; Network (11,724)"
+subcategory,VARCHAR,0.446019,0.000000,0.446019,127,exact,,,2,5,28,False,False,,sample,Print queue ; Alert ; Error ; Maintenance ; Peripherals / Cables
+short_description,VARCHAR,0.000000,0.000033,0.000033,257050,exact (64-bit hash),,,0,62,160,False,True,,length_only,<text/list: length min 0 / median 62 / max 160>
+description,VARCHAR,0.000000,0.053280,0.053280,599807,exact (64-bit hash),,,0,250,1500,False,True,,length_only,<text/list: length min 0 / median 250 / max 1500>
+close_notes,VARCHAR,0.000000,0.211536,0.211536,339707,exact (64-bit hash),,,0,52,1500,False,True,,length_only,<text/list: length min 0 / median 52 / max 1500>
+close_code,VARCHAR,0.098323,0.000000,0.098323,14,exact,,,6,11,31,False,False,,top_values,"Integration (223,434) ; Solved (198,746) ; Solved Remotely (Permanently) (97,031) ; Solved Remotely (42,076) ; Closed/Resolved by Caller (22,050)"
+assignment_group,VARCHAR,0.000000,0.000001,0.000001,2874,exact,,,0,21,68,True,False,,hidden_id,"<id: 2,874 distinct>"
+u_ci_class_name,VARCHAR,0.000672,0.000000,0.000672,229,exact,,,3,20,48,True,False,,hidden_id,<id: 229 distinct>
+u_serial_number,VARCHAR,0.000000,0.773780,0.773780,79134,exact,,,0,0,100,True,False,,hidden_id,"<id: 79,134 distinct>"
+host,VARCHAR,0.000000,0.568874,0.568874,49942,exact,,,0,0,183,True,False,,hidden_id,"<id: 49,942 distinct>"
+ci_host,VARCHAR,0.000000,0.578936,0.578936,44080,exact,,,0,0,183,True,False,,hidden_id,"<id: 44,080 distinct>"
+match,VARCHAR,0.000000,0.000000,0.000000,3,exact,,,4,4,8,False,False,,top_values,"none (652,444) ; hostname (9,251) ; serial (7,902)"
+issue_type,VARCHAR,0.000000,0.000000,0.000000,10,exact,,,5,22,22,False,False,,top_values,"Software / Application (277,795) ; Other (85,814) ; Hardware Fault (85,106) ; Access / Account (74,762) ; Peripheral / Accessory (69,961)"
+resolution,VARCHAR,0.000000,0.000000,0.000000,12,exact,,,11,18,28,False,True,,length_only,<text/list: length min 11 / median 18 / max 28>
+is_hardware,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=128,164 ; false=541,433"

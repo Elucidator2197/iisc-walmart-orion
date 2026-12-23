@@ -1,0 +1,41 @@
+........................................................................ [ 60%]
+................F..............................                          [100%]
+=================================== FAILURES ===================================
+_____________________ test_no_versioned_names_in_new_tree ______________________
+
+    def test_no_versioned_names_in_new_tree() -> None:
+        """No file or folder under src/, tests/, configs/, results/, models/, reports/,
+        docs/ (excluding _archive) has v4, v5 or v6 in its name."""
+        banned = {"v4", "v5", "v6"}
+        scan_roots = ["src", "tests", "configs", "results", "models", "reports", "docs"]
+        violations: list[str] = []
+        for root_name in scan_roots:
+            root = ROOT / root_name
+            if not root.exists():
+                continue
+            for path in root.rglob("*"):
+                # Skip the archive subtree inside docs if it exists
+                if "_archive" in path.parts:
+                    continue
+                name = path.name.lower()
+                for bw in banned:
+                    # match 'v4', 'v5', 'v6' as a word boundary token
+                    if (
+                        name == bw
+                        or name.startswith(bw + "_")
+                        or name.startswith(bw + ".")
+                        or f"_{bw}_" in name
+                        or f"_{bw}." in name
+                        or name.endswith(f"_{bw}")
+                    ):
+                        violations.append(str(path.relative_to(ROOT)))
+>       assert not violations, "Versioned names found:\n" + "\n".join(violations)
+E       AssertionError: Versioned names found:
+E         docs/build_log/AG8_counts/console/v5_defs.txt
+E       assert not ['docs/build_log/AG8_counts/console/v5_defs.txt']
+
+tests/unit/test_layout.py:109: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/test_layout.py::test_no_versioned_names_in_new_tree - Asser...
+1 failed, 118 passed in 30.41s
+exit 1

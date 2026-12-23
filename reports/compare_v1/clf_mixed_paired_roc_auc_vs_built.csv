@@ -1,0 +1,41 @@
+contrast,issue,roc_auc_diff,lo,hi,algorithm
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow,-0.005227875159957263,-0.010422097663096163,-0.00017067560251258788,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing,0.006680447192323524,-0.018126787769815696,0.032815395131511646,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash,0.015175045354145156,-0.0068919153645684095,0.036813683724798076,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot,0.0016060064135386964,-0.03671109101412741,0.035079138401970134,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk,-0.009768715458934873,-0.028395655756552098,0.00798613863337049,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver,-0.009563100105734912,-0.017132069968735227,-0.002225038141087841,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,0.012588354724894502,-0.004485971832651548,0.030427953907560312,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery,0.022639156796529503,0.0030823399218798423,0.0425629726431945,Logistic regression (saga)
+Random forest minus built choice: mixed_v2_F3,Slow,0.004811808173231125,0.00028365034477824684,0.00983670713221783,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing,-0.005409575161084423,-0.027216155477346834,0.015132957125838323,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash,-0.004651378220604241,-0.027428485646910784,0.019616156509863127,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot,0.005260186803856981,-0.008021508099686128,0.019465190656741783,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk,0.00455671142914249,-0.009541791217758907,0.018391495368585687,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver,-0.029641062030332677,-0.038283672741488604,-0.02164961186242436,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,-0.011860102612826329,-0.02554465038005996,0.003085288875465254,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery,-0.019594756149739045,-0.03717417342124998,-0.0033743521093471405,Random forest
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow,-0.0008267619314471508,-0.006528349950690937,0.004446715279145218,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing,-0.02272455162749487,-0.058203350037739535,0.013449354541747354,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash,-0.02708904319873784,-0.04728893679748023,-0.004980958615644927,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot,-0.012723505282308367,-0.0336241904347839,0.007978536815722638,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk,-0.004941193516808995,-0.01647352550378506,0.007549976436205574,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver,-0.0031219108080401403,-0.008892119369081002,0.0021720182396221684,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,-0.008671450856015284,-0.021780404811523664,0.0060099106569080655,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery,0.0025314632101384182,-0.03099635749861438,0.03307014841509436,XGBoost (early stopping)
+LightGBM minus built choice: mixed_v2_F3,Slow,-0.051494191403441136,-0.06035043988349053,-0.042866782956287534,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing,-0.2658381610322333,-0.3191377129079923,-0.2073927428842383,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash,-0.012182490732342122,-0.03731903911093121,0.014846251331312442,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot,-0.057275678670575814,-0.08995392894262547,-0.023733643983386975,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk,-0.05342036548156237,-0.09407386395384504,-0.018028028061351665,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver,-0.007994363219119838,-0.01784517817484778,0.0014311788891249065,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,-0.018146846661691418,-0.046641658702041115,0.0091023443423437,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery,-0.122269118632932,-0.15456365932496258,-0.09257257900322217,LightGBM
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow,-0.02331470606445818,-0.03593068370601729,-0.011925522111131431,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing,-0.08826023173072006,-0.1346728268633161,-0.03558629743497288,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash,-0.014202398757145351,-0.05315834945394584,0.021848627636121495,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot,-0.030435061772684624,-0.08036916835145497,0.015306062480445791,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk,-0.0042994390419001105,-0.032066666145014314,0.021862754296217497,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver,-0.018725041486431615,-0.032848029588527256,-0.004123139134247635,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,-0.009585675340241573,-0.03632952308179001,0.016313996032318534,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery,-0.1032067547160348,-0.238159593116959,0.0048440568858369865,Multilayer perceptron

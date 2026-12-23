@@ -1,0 +1,12 @@
+rule,inputs_hit
+exact copy of another input,74
+over 90% empty (training or validation),55
+constant (or no value at all),46
+source has no value in 6 or more weeks of W16-W36,30
+no input value for any row of some Saturday weeks,13
+SUM of the four rules (74+55+46+30),205
+SUM of all five rules,218
+inputs dropped (union of the rules),190
+inputs hit by 2 or more of the four rules,10
+overlap = sum of the four minus union (extra hits),15
+inputs dropped by the fifth rule only,0

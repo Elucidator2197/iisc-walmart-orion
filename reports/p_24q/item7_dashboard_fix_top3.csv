@@ -1,0 +1,15 @@
+item,measure,value,of,share
+7,alerts on the week-15 1% list,2890,,
+7,alerts with shown fix at place 4-10,1913,,
+7,alerts with no typical fix in the top 10,69,,
+7,alerts in the two groups,1982,,
+7,top-three places in the two groups,5946,,
+7,(i) note-only types,2100,5946.0,0.35317860746720486
+7,real types typical of the alert's own issue,0,5946.0,0.0
+7,(iii) real types typical of another issue (not the alert's),2591,5946.0,0.4357551294988227
+7,(ii) real types typical of no issue,1255,5946.0,0.2110662630339724
+7,(ii)+(iii): real types not typical of the alert's issue,3846,5946.0,0.6468213925327951
+7,alerts with at least one note-only type in the top three,800,1982.0,0.4036326942482341
+7,"context: all 2,890 alerts with a note-only type in the top three",1156,2890.0,0.4
+7,group 4-10: alerts 1913; places 5739; note-only / typical-other / typical-none / own,2081 / 2437 / 1221 / 0; alerts with note-only 782,,
+7,group none: alerts 69; places 207; note-only / typical-other / typical-none / own,19 / 154 / 34 / 0; alerts with note-only 18,,

@@ -1,0 +1,21 @@
+contrast,flag_share_pct,measure,difference,lo,hi,algorithm
+Logistic regression (saga) minus built choice: mixed_v2_F3,1.0,tickets,-33.0,-52.025,-14.0,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,1.0,hours,-1381.6141666666667,-3072.6470138888885,21.76428472222172,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,5.0,tickets,-21.0,-50.0,5.0,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,5.0,hours,-1611.819722222222,-4375.389243055557,577.7536041666665,Logistic regression (saga)
+Random forest minus built choice: mixed_v2_F3,1.0,tickets,11.0,-12.0,34.0,Random forest
+Random forest minus built choice: mixed_v2_F3,1.0,hours,-1295.775277777778,-3416.030791666666,652.9341458333324,Random forest
+Random forest minus built choice: mixed_v2_F3,5.0,tickets,4.0,-22.0,31.0,Random forest
+Random forest minus built choice: mixed_v2_F3,5.0,hours,1832.336111111111,-1118.1757361111106,5461.607708333333,Random forest
+XGBoost (early stopping) minus built choice: mixed_v2_F3,1.0,tickets,0.0,-24.0,23.0,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,1.0,hours,-2213.831388888889,-3631.1567291666656,-997.3429513888889,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,5.0,tickets,-22.0,-48.0,3.0249999999999773,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,5.0,hours,-393.6841666666668,-2959.9521180555557,2273.980874999999,XGBoost (early stopping)
+LightGBM minus built choice: mixed_v2_F3,1.0,tickets,-51.0,-77.0,-24.0,LightGBM
+LightGBM minus built choice: mixed_v2_F3,1.0,hours,-2364.382777777778,-4698.0403124999975,-85.39654861111161,LightGBM
+LightGBM minus built choice: mixed_v2_F3,5.0,tickets,-97.0,-130.0,-64.0,LightGBM
+LightGBM minus built choice: mixed_v2_F3,5.0,hours,-2488.0738888888886,-5522.74884027778,323.7711805555557,LightGBM
+Multilayer perceptron minus built choice: mixed_v2_F3,1.0,tickets,-17.0,-40.025,5.0,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,1.0,hours,-3215.8630555555555,-5896.003000000003,-866.0882986111118,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,5.0,tickets,-32.0,-64.0,-2.0,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,5.0,hours,-502.38500000000033,-3089.5041111111123,2161.419791666667,Multilayer perceptron

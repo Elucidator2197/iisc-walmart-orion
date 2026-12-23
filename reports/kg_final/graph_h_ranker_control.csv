@@ -1,0 +1,3 @@
+control,target,training_tickets,inputs,setting,largest_abs_difference,identical,share_of_validation_queries_with_identical_top3_in_order
+ranker refitted on the GraphC PageRank inputs vs the saved ranker (n_jobs 1),fixtype,3606,9,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_data_in_leaf': 20}",0.0,True,1.0
+ranker refitted on the GraphC PageRank inputs vs the saved ranker (n_jobs 1),team,4617,9,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 50}",0.0,True,1.0

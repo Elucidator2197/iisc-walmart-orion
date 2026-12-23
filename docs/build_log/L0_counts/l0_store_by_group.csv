@@ -1,0 +1,11 @@
+table,device_group,rows,pcs
+system_events,Mac,540,7
+system_events,not in registry,504657,8502
+system_events,Other,85421,1040
+system_events,Windows,59585419,348657
+system_events,VM,3983542,29748
+events,Mac,9405282,47523
+events,Windows,72236381,359280
+events,Other,129723,1197
+events,not in registry,847468,10616
+events,VM,4702650,29749

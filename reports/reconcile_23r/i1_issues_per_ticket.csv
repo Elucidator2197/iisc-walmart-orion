@@ -1,0 +1,6 @@
+population,definition,tickets,links,one,two,three_plus,two_or_more
+"validation, all tickets of the 8 issues, any PC (old window Sat..Fri)","1,798",1798,1960,1641,152,5,157
+"validation, scorable, old window (Sat..Fri, as the frame rows)","1,359",1359,1492,1231,123,5,128
+"validation, 21-R window Sun..Sat, any PC","1,784",1784,1944,1629,150,5,155
+"validation, scorable, 21-R window (base)","1,346",1346,1477,1220,121,5,126
+"training, all tickets of the 8 issues, W22-W31 windows (any PC)","4,686",4686,5586,3814,845,27,872

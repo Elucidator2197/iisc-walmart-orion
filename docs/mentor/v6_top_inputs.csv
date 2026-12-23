@@ -1,0 +1,26 @@
+rank,input,reading,summary,impurity importance (share of 1)
+1,disk_free_std,disk_free,std,0.02712
+2,perf_score_mean,perf_score,mean,0.02618
+3,uptime_mean,uptime,mean,0.02122
+4,cpu_util_std,cpu_util,std,0.02018
+5,event_total_mean,event_total,mean,0.01754
+6,event_netoutage_mean,event_netoutage,mean,0.01617
+7,cpu_kernel_std,cpu_kernel,std,0.01612
+8,event_netoutage_std,event_netoutage,std,0.01562
+9,perf_score_min,perf_score,min,0.01556
+10,event_netlat_mean,event_netlat,mean,0.01545
+11,disk_free_max,disk_free,max,0.01446
+12,disk_free_min,disk_free,min,0.01411
+13,disk_pct_max,disk_pct,max,0.01364
+14,event_netlat_std,event_netlat,std,0.01301
+15,cpu_util_cusum,cpu_util,cusum,0.01255
+16,mem_util_std,mem_util,std,0.01222
+17,uptime_std,uptime,std,0.01219
+18,disk_pct_mean,disk_pct,mean,0.01216
+19,disk_free_cusum,disk_free,cusum,0.0117
+20,disk_pct_last,disk_pct,last,0.0115
+21,disk_free_slope,disk_free,slope,0.01107
+22,perf_score_std,perf_score,std,0.01103
+23,disk_free_mean,disk_free,mean,0.01091
+24,disk_free_last,disk_free,last,0.0109
+25,event_netlat_cusum,event_netlat,cusum,0.01084

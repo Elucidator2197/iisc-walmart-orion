@@ -1,0 +1,7 @@
+set,tickets,first_Slow,first_Freezing,first_Crash,first_Boot,first_Disk,first_Driver,first_Wi-Fi,first_Battery,any_Slow,any_Freezing,any_Crash,any_Boot,any_Disk,any_Driver,any_Wi-Fi,any_Battery,carrying_any,first_issue_in_set,carry_but_first_elsewhere,outside_slow_tickets,outside_slow_carrying,outside_slow_first_in_set
+train block (all tickets of the 8 issues),4686,2129.0,260.0,263.0,311.0,451.0,910.0,278.0,84.0,2129.0,419.0,387.0,359.0,540.0,969.0,690.0,93.0,,,,,,
+validation block (all tickets of the 8 issues),1798,799.0,154.0,108.0,158.0,198.0,251.0,95.0,35.0,799.0,222.0,143.0,178.0,207.0,260.0,112.0,39.0,,,,,,
+test block (all tickets of the 8 issues),1709,935.0,122.0,71.0,130.0,205.0,140.0,77.0,29.0,935.0,244.0,127.0,148.0,213.0,150.0,88.0,32.0,,,,,,
+validation scorable,1346,633.0,99.0,75.0,76.0,163.0,225.0,54.0,21.0,633.0,151.0,105.0,93.0,170.0,234.0,67.0,24.0,,,,,,
+"validation scorable: Slow, Driver, Disk",1346,,,,,,,,,,,,,,,,,1021.0,1021.0,0.0,713.0,388.0,388.0
+"validation scorable: Boot, Disk, Driver",1346,,,,,,,,,,,,,,,,,496.0,464.0,32.0,713.0,465.0,464.0

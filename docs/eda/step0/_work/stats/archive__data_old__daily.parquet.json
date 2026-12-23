@@ -1,0 +1,84 @@
+{
+ "id": "archive__data_old__daily.parquet",
+ "rows": 37228,
+ "ncols": 14,
+ "primary_date": "first_day",
+ "pc_cols": [
+  "pc_key",
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 37228,
+   "rows_nonnull": 37228,
+   "unparsed": 0,
+   "min_rows_week": 20,
+   "median_rows_week": 528,
+   "max_rows_week": 29894,
+   "kind": "str",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 37228,
+   "rows_nonnull": 37228,
+   "unparsed": 0,
+   "min_rows_week": 104,
+   "median_rows_week": 383,
+   "max_rows_week": 33002,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `pc_key` (distinct = rows = 37,228, no nulls)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 37228,
+   "distinct": 37228,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "host",
+   "rows_tested": 37228,
+   "distinct": 37228,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`is_virtual`: 0.0% blank strings (not null)",
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)",
+  "`names_for_short_host`: constant column (one distinct value, 0.0% null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "host"
+ ],
+ "seconds": 0.6
+}

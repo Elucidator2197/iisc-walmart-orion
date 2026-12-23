@@ -1,0 +1,21 @@
+section,name,count
+identifiers,hostnames loaded,816202
+identifiers,serial numbers loaded,963920
+identifiers,ticket numbers loaded,0
+identifiers,personal values loaded,1716337
+identifiers,login names,1
+identifiers,store files read,83
+identifiers,locked-week files not read,63
+scanned,files scanned,2672
+scanned,files skipped: not a text file,721
+findings,hostnames,48
+findings,serial numbers,0
+findings,ticket numbers,356
+findings,personal column values,34
+findings,e-mail addresses,0
+findings,IP / MAC addresses,7
+findings,tokens,0
+findings,cloud project / dataset names,0
+findings,login name,734
+findings,absolute paths,630
+findings,total findings,1809

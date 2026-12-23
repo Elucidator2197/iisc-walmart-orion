@@ -1,0 +1,33 @@
+issue,block,tickets_opened_in_block_weeks_T3a,ticket_saturday_pairs_in_P,unique_pc_saturdays_in_P,positive_rows,positive_rows_after_purge,distinct_pcs,distinct_pcs_after_purge,lost_to_eligibility,lost_pc_not_in_registry_population,lost_fewer_than_7_days_with_readings,flag_under_30_positives,frame_vs_T3a_ratio,frame_vs_pairs_pct_diff
+Slow / unresponsive,train,2096,4260,4074,3067.0,2510.0,1550.0,1309.0,1007.0,839.0,168.0,False,1.463,-28.0
+Slow / unresponsive,validation,836,1588,1510,1192.0,1192.0,712.0,712.0,318.0,264.0,54.0,False,1.426,-24.9
+Slow / unresponsive,test,918,1804,1753,1335.0,1335.0,764.0,764.0,418.0,344.0,74.0,False,1.454,-26.0
+Slow / unresponsive,live,300,147,142,,,,,,,,,,
+Freezing / hanging,train,417,856,838,533.0,417.0,288.0,227.0,305.0,290.0,15.0,False,1.278,-37.7
+Freezing / hanging,validation,247,445,426,302.0,302.0,179.0,179.0,124.0,117.0,7.0,False,1.223,-32.1
+Freezing / hanging,test,221,488,469,364.0,364.0,208.0,208.0,105.0,88.0,17.0,False,1.647,-25.4
+Freezing / hanging,live,92,39,38,,,,,,,,,,
+Crash / blue screen / restart,train,385,782,765,549.0,445.0,289.0,238.0,216.0,164.0,52.0,False,1.426,-29.8
+Crash / blue screen / restart,validation,150,275,274,199.0,199.0,119.0,119.0,75.0,60.0,15.0,False,1.327,-27.6
+Crash / blue screen / restart,test,132,243,243,180.0,180.0,103.0,103.0,63.0,57.0,6.0,False,1.364,-25.9
+Crash / blue screen / restart,live,41,21,21,,,,,,,,,,
+Boot / power,train,348,704,677,427.0,355.0,232.0,197.0,250.0,221.0,29.0,False,1.227,-39.3
+Boot / power,validation,187,360,324,188.0,188.0,111.0,111.0,136.0,124.0,12.0,False,1.005,-47.8
+Boot / power,test,146,298,253,162.0,162.0,96.0,96.0,91.0,80.0,11.0,False,1.11,-45.6
+Boot / power,live,57,30,28,,,,,,,,,,
+Disk space / storage,train,540,1043,1014,737.0,594.0,366.0,317.0,277.0,260.0,17.0,False,1.365,-29.3
+Disk space / storage,validation,216,394,380,314.0,314.0,181.0,181.0,66.0,59.0,7.0,False,1.454,-20.3
+Disk space / storage,test,193,425,409,353.0,353.0,191.0,191.0,56.0,43.0,13.0,False,1.829,-16.9
+Disk space / storage,live,85,40,39,,,,,,,,,,
+Driver reinstall,train,946,1943,1816,1605.0,1372.0,811.0,740.0,211.0,24.0,187.0,False,1.697,-17.4
+Driver reinstall,validation,268,513,470,422.0,422.0,235.0,235.0,48.0,11.0,37.0,False,1.575,-17.7
+Driver reinstall,test,150,298,290,272.0,272.0,160.0,160.0,18.0,4.0,14.0,False,1.813,-8.7
+Driver reinstall,live,68,30,29,,,,,,,,,,
+Wi-Fi,train,700,1381,1295,1091.0,1033.0,542.0,520.0,204.0,144.0,60.0,False,1.559,-21.0
+Wi-Fi,validation,111,224,215,135.0,135.0,82.0,82.0,80.0,66.0,14.0,False,1.216,-39.7
+Wi-Fi,test,92,165,163,83.0,83.0,51.0,51.0,80.0,71.0,9.0,False,0.902,-49.7
+Wi-Fi,live,25,12,12,,,,,,,,,,
+Battery / charger,train,97,191,182,107.0,91.0,59.0,50.0,75.0,73.0,2.0,False,1.103,-44.0
+Battery / charger,validation,43,74,74,43.0,43.0,26.0,26.0,31.0,26.0,5.0,False,1.0,-41.9
+Battery / charger,test,29,65,60,39.0,39.0,23.0,23.0,21.0,19.0,2.0,False,1.345,-40.0
+Battery / charger,live,16,10,10,,,,,,,,,,

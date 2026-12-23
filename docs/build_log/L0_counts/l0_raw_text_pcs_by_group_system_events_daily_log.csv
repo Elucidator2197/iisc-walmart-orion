@@ -1,0 +1,4 @@
+table,group,pcs,text_rows,first_day,last_day
+system_events_daily_log,Other,21,662305,2026-07-25,2026-10-21
+system_events_daily_log,VM,1436,968065,2026-07-25,2026-10-21
+system_events_daily_log,Windows,26969,288086347,2026-07-25,2026-10-21

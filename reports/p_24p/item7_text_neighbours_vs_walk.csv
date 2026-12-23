@@ -1,0 +1,4 @@
+target,base,text_neighbours_right_in_top3,walk_right_in_top3,diff_text_minus_walk,lo,hi,text_share,walk_share
+"right fix, all known types",1000,428,518,-90.0,-127.025,-57.0,0.428,0.518
+"right fix, real fixes",713,247,320,-73.0,-105.025,-42.0,0.34642356241234223,0.4488078541374474
+"right team, known team",1308,816,962,-146.0,-181.0,-113.0,0.6238532110091743,0.735474006116208

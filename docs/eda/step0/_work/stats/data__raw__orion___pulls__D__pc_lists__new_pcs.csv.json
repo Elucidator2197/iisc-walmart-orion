@@ -1,0 +1,106 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__new_pcs.csv",
+ "rows": 3221,
+ "ncols": 7,
+ "primary_date": "end_day",
+ "pc_cols": [
+  "pc_key",
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "end_day": {
+   "first": "2026-10-21 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 3221,
+   "rows_nonnull": 3221,
+   "unparsed": 0,
+   "min_rows_week": 3221,
+   "median_rows_week": 3221,
+   "max_rows_week": 3221,
+   "kind": "date",
+   "is_primary": true
+  },
+  "first_ticket_day": {
+   "first": "2026-08-24 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 9,
+   "weeks_with_rows": 6,
+   "missing_weeks": [
+    "2026-W38",
+    "2026-W39",
+    "2026-W40"
+   ],
+   "rows_parsed": 3221,
+   "rows_nonnull": 3221,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 777,
+   "max_rows_week": 1450,
+   "kind": "date",
+   "is_primary": false
+  },
+  "start_day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-09-21 00:00:00",
+   "weeks_total": 10,
+   "weeks_with_rows": 7,
+   "missing_weeks": [
+    "2026-W31",
+    "2026-W34",
+    "2026-W35"
+   ],
+   "rows_parsed": 3221,
+   "rows_nonnull": 3221,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 236,
+   "max_rows_week": 1369,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `pc_key` (distinct = rows = 3,221, no nulls)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 3221,
+   "distinct": 3221,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "host",
+   "rows_tested": 3221,
+   "distinct": 3221,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`end_day`: constant column (one distinct value, 0.0% null)",
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "date column `first_ticket_day`: 3 ISO weeks between first and last have no rows",
+  "date column `start_day`: 3 ISO weeks between first and last have no rows"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key",
+  "host"
+ ],
+ "seconds": 0.6
+}

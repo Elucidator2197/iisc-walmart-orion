@@ -1,0 +1,8 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000003,0.000000,0.000003,385651,exact,,,1,15,52,True,False,,hidden_id,"<id: 385,651 distinct>"
+chassis_type,VARCHAR,0.000057,0.000000,0.000057,110,exact,,,5,7,138,False,False,,sample,"Mac16,7 ; Notebook ; Mac16,12 ; Mac15,13 ; Desktop"
+role,VARCHAR,0.000018,0.000000,0.000018,11,exact,,,5,8,25,False,False,,top_values,"Standard (231,567) ; Kiosk (94,513) ; Not Available in Tanium (41,064) ; Empty string found (14,619) ; Vendor (2,077)"
+is_virtual,VARCHAR,0.000052,0.000000,0.000052,28,exact,,,2,2,147,False,False,,top_values,"No (353,214) ; Yes (29,752) ; TSE-Error: Sensor evaluation timed out (1,353) ; TSE-Error: Failed to send to sensor c... (524) ; [no results] (340)"
+dd_days,DOUBLE,0.000018,0.000000,0.000018,87,exact,1,87,,,,False,False,,sample,87 ; 13 ; 2 ; 85 ; 70
+pf_days,DOUBLE,0.000003,0.000000,0.000003,87,exact,1,87,,,,False,False,,sample,87 ; 13 ; 2 ; 85 ; 70
+bucket,BIGINT,0.000000,0.000000,0.000000,1000,exact,0,999,,,,False,False,,sample,490 ; 662 ; 271 ; 242 ; 649

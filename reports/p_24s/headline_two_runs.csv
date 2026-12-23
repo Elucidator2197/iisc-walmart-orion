@@ -1,0 +1,9 @@
+measure,mixed_v2_build_F3,compare_v1_RZ_cap5_own28_top1_own_and_peer
+scorable tickets,1359.0,1359.0
+named right top 3,1139.0,1129.0
+named right top 1,766.0,766.0
+caught at 1% (frame-sample fleet list),232.0,228.0
+caught at 5%,382.0,383.0
+mean ROC-AUC,0.8347104488613465,0.8355910400968378
+mean average precision,0.0076879690174685,0.007151762450132836
+mean Brier (calibrated),0.0001458214307226,0.00015130738317617278

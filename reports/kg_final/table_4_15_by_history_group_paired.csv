@@ -1,0 +1,33 @@
+target,group,comparison,a,b,tickets,difference_tickets,difference_points,lo_points,hi_points,small_group_under_30
+right fix type,"A. past ticket, same issue","ranker, new graph minus old graph",LTRH,LTR,218,3,1.3761467889908259,-1.0639720104676298,4.286796536796536,False
+right fix type,"A. past ticket, same issue","PageRank alone, new minus old",PRH,PR,218,0,0.0,0.0,0.0,False
+right fix type,"A. past ticket, same issue",credit of GraphC: ranker with minus without,LTR,LTRNOPR,218,-2,-0.9174311926605505,-4.186357180898278,2.193406513521372,False
+right fix type,"A. past ticket, same issue",credit of GraphH: ranker with minus without,LTRH,LTRNOPR,218,1,0.45871559633027525,-3.192783208740655,3.750392259414225,False
+right fix type,"B. past tickets, none about this issue","ranker, new graph minus old graph",LTRH,LTR,51,0,0.0,-7.319331526648599,7.326454033771097,False
+right fix type,"B. past tickets, none about this issue","PageRank alone, new minus old",PRH,PR,51,0,0.0,0.0,0.0,False
+right fix type,"B. past tickets, none about this issue",credit of GraphC: ranker with minus without,LTR,LTRNOPR,51,5,9.803921568627452,0.0,20.836693548387096,False
+right fix type,"B. past tickets, none about this issue",credit of GraphH: ranker with minus without,LTRH,LTRNOPR,51,5,9.803921568627452,-2.4405487804878048,21.27659574468085,False
+right fix type,C. no past ticket,"ranker, new graph minus old graph",LTRH,LTR,701,7,0.9985734664764622,-0.6906316147421349,2.5427233337581243,False
+right fix type,C. no past ticket,"PageRank alone, new minus old",PRH,PR,701,0,0.0,0.0,0.0,False
+right fix type,C. no past ticket,credit of GraphC: ranker with minus without,LTR,LTRNOPR,701,28,3.9942938659058487,1.4607493309545048,6.428696303696303,False
+right fix type,C. no past ticket,credit of GraphH: ranker with minus without,LTRH,LTRNOPR,701,35,4.9928673323823105,2.321539752578436,7.402295817390157,False
+right fix type,All validation tickets,"ranker, new graph minus old graph",LTRH,LTR,970,10,1.0309278350515463,-0.4256463051933196,2.5357103162474246,False
+right fix type,All validation tickets,"PageRank alone, new minus old",PRH,PR,970,0,0.0,0.0,0.0,False
+right fix type,All validation tickets,credit of GraphC: ranker with minus without,LTR,LTRNOPR,970,31,3.1958762886597936,1.0653255461821327,5.220359482308293,False
+right fix type,All validation tickets,credit of GraphH: ranker with minus without,LTRH,LTRNOPR,970,41,4.22680412371134,1.9585617815787801,6.307436954543021,False
+right team,"A. past ticket, same issue","ranker, new graph minus old graph",LTRH,LTR,241,0,0.0,0.0,0.0,False
+right team,"A. past ticket, same issue","PageRank alone, new minus old",PRH,PR,241,0,0.0,0.0,0.0,False
+right team,"A. past ticket, same issue",credit of GraphC: ranker with minus without,LTR,LTRNOPR,241,2,0.8298755186721992,0.0,2.2643653516295026,False
+right team,"A. past ticket, same issue",credit of GraphH: ranker with minus without,LTRH,LTRNOPR,241,2,0.8298755186721992,0.0,2.2643653516295026,False
+right team,"B. past tickets, none about this issue","ranker, new graph minus old graph",LTRH,LTR,71,0,0.0,0.0,0.0,False
+right team,"B. past tickets, none about this issue","PageRank alone, new minus old",PRH,PR,71,0,0.0,0.0,0.0,False
+right team,"B. past tickets, none about this issue",credit of GraphC: ranker with minus without,LTR,LTRNOPR,71,18,25.352112676056336,15.213668850506254,36.734693877551024,False
+right team,"B. past tickets, none about this issue",credit of GraphH: ranker with minus without,LTRH,LTRNOPR,71,18,25.352112676056336,15.213668850506254,36.734693877551024,False
+right team,C. no past ticket,"ranker, new graph minus old graph",LTRH,LTR,993,-5,-0.5035246727089627,-1.461988304093567,0.5038231538293828,False
+right team,C. no past ticket,"PageRank alone, new minus old",PRH,PR,993,0,0.0,0.0,0.0,False
+right team,C. no past ticket,credit of GraphC: ranker with minus without,LTR,LTRNOPR,993,35,3.5246727089627394,1.61444948138483,5.309557510644466,False
+right team,C. no past ticket,credit of GraphH: ranker with minus without,LTRH,LTRNOPR,993,30,3.0211480362537766,1.1722392582403018,4.776134901814913,False
+right team,All validation tickets,"ranker, new graph minus old graph",LTRH,LTR,1305,-5,-0.38314176245210724,-1.107157732944579,0.3882594138198757,False
+right team,All validation tickets,"PageRank alone, new minus old",PRH,PR,1305,0,0.0,0.0,0.0,False
+right team,All validation tickets,credit of GraphC: ranker with minus without,LTR,LTRNOPR,1305,55,4.21455938697318,2.5794769230405312,5.71236163038364,False
+right team,All validation tickets,credit of GraphH: ranker with minus without,LTRH,LTRNOPR,1305,50,3.8314176245210727,2.274097266582244,5.295409309938727,False

@@ -1,0 +1,925 @@
+input,group,source_table,source_column,summary,block,placed_by_judgement
+core__perf_score_mean,CORE,fleet telemetry (13 readings),perf_score,mean,METRICS,False
+core__perf_score_min,CORE,fleet telemetry (13 readings),perf_score,min,METRICS,False
+core__perf_score_max,CORE,fleet telemetry (13 readings),perf_score,max,METRICS,False
+core__perf_score_std,CORE,fleet telemetry (13 readings),perf_score,std,METRICS,False
+core__perf_score_first,CORE,fleet telemetry (13 readings),perf_score,first,METRICS,False
+core__perf_score_last,CORE,fleet telemetry (13 readings),perf_score,last,METRICS,False
+core__perf_score_delta,CORE,fleet telemetry (13 readings),perf_score,delta,METRICS,False
+core__perf_score_slope,CORE,fleet telemetry (13 readings),perf_score,slope,METRICS,False
+core__perf_score_cusum,CORE,fleet telemetry (13 readings),perf_score,cusum,METRICS,False
+core__cpu_util_mean,CORE,fleet telemetry (13 readings),cpu_util,mean,METRICS,False
+core__cpu_util_min,CORE,fleet telemetry (13 readings),cpu_util,min,METRICS,False
+core__cpu_util_max,CORE,fleet telemetry (13 readings),cpu_util,max,METRICS,False
+core__cpu_util_std,CORE,fleet telemetry (13 readings),cpu_util,std,METRICS,False
+core__cpu_util_first,CORE,fleet telemetry (13 readings),cpu_util,first,METRICS,False
+core__cpu_util_last,CORE,fleet telemetry (13 readings),cpu_util,last,METRICS,False
+core__cpu_util_delta,CORE,fleet telemetry (13 readings),cpu_util,delta,METRICS,False
+core__cpu_util_slope,CORE,fleet telemetry (13 readings),cpu_util,slope,METRICS,False
+core__cpu_util_cusum,CORE,fleet telemetry (13 readings),cpu_util,cusum,METRICS,False
+core__cpu_kernel_mean,CORE,fleet telemetry (13 readings),cpu_kernel,mean,METRICS,False
+core__cpu_kernel_min,CORE,fleet telemetry (13 readings),cpu_kernel,min,METRICS,False
+core__cpu_kernel_max,CORE,fleet telemetry (13 readings),cpu_kernel,max,METRICS,False
+core__cpu_kernel_std,CORE,fleet telemetry (13 readings),cpu_kernel,std,METRICS,False
+core__cpu_kernel_first,CORE,fleet telemetry (13 readings),cpu_kernel,first,METRICS,False
+core__cpu_kernel_last,CORE,fleet telemetry (13 readings),cpu_kernel,last,METRICS,False
+core__cpu_kernel_delta,CORE,fleet telemetry (13 readings),cpu_kernel,delta,METRICS,False
+core__cpu_kernel_slope,CORE,fleet telemetry (13 readings),cpu_kernel,slope,METRICS,False
+core__cpu_kernel_cusum,CORE,fleet telemetry (13 readings),cpu_kernel,cusum,METRICS,False
+core__mem_util_mean,CORE,fleet telemetry (13 readings),mem_util,mean,METRICS,False
+core__mem_util_min,CORE,fleet telemetry (13 readings),mem_util,min,METRICS,False
+core__mem_util_max,CORE,fleet telemetry (13 readings),mem_util,max,METRICS,False
+core__mem_util_std,CORE,fleet telemetry (13 readings),mem_util,std,METRICS,False
+core__mem_util_first,CORE,fleet telemetry (13 readings),mem_util,first,METRICS,False
+core__mem_util_last,CORE,fleet telemetry (13 readings),mem_util,last,METRICS,False
+core__mem_util_delta,CORE,fleet telemetry (13 readings),mem_util,delta,METRICS,False
+core__mem_util_slope,CORE,fleet telemetry (13 readings),mem_util,slope,METRICS,False
+core__mem_util_cusum,CORE,fleet telemetry (13 readings),mem_util,cusum,METRICS,False
+core__disk_pct_mean,CORE,fleet telemetry (13 readings),disk_pct,mean,METRICS,False
+core__disk_pct_min,CORE,fleet telemetry (13 readings),disk_pct,min,METRICS,False
+core__disk_pct_max,CORE,fleet telemetry (13 readings),disk_pct,max,METRICS,False
+core__disk_pct_std,CORE,fleet telemetry (13 readings),disk_pct,std,METRICS,False
+core__disk_pct_first,CORE,fleet telemetry (13 readings),disk_pct,first,METRICS,False
+core__disk_pct_last,CORE,fleet telemetry (13 readings),disk_pct,last,METRICS,False
+core__disk_pct_delta,CORE,fleet telemetry (13 readings),disk_pct,delta,METRICS,False
+core__disk_pct_slope,CORE,fleet telemetry (13 readings),disk_pct,slope,METRICS,False
+core__disk_pct_cusum,CORE,fleet telemetry (13 readings),disk_pct,cusum,METRICS,False
+core__disk_free_mean,CORE,fleet telemetry (13 readings),disk_free,mean,METRICS,False
+core__disk_free_min,CORE,fleet telemetry (13 readings),disk_free,min,METRICS,False
+core__disk_free_max,CORE,fleet telemetry (13 readings),disk_free,max,METRICS,False
+core__disk_free_std,CORE,fleet telemetry (13 readings),disk_free,std,METRICS,False
+core__disk_free_first,CORE,fleet telemetry (13 readings),disk_free,first,METRICS,False
+core__disk_free_last,CORE,fleet telemetry (13 readings),disk_free,last,METRICS,False
+core__disk_free_delta,CORE,fleet telemetry (13 readings),disk_free,delta,METRICS,False
+core__disk_free_slope,CORE,fleet telemetry (13 readings),disk_free,slope,METRICS,False
+core__disk_free_cusum,CORE,fleet telemetry (13 readings),disk_free,cusum,METRICS,False
+core__uptime_mean,CORE,fleet telemetry (13 readings),uptime,mean,METRICS,False
+core__uptime_min,CORE,fleet telemetry (13 readings),uptime,min,METRICS,False
+core__uptime_max,CORE,fleet telemetry (13 readings),uptime,max,METRICS,False
+core__uptime_std,CORE,fleet telemetry (13 readings),uptime,std,METRICS,False
+core__uptime_first,CORE,fleet telemetry (13 readings),uptime,first,METRICS,False
+core__uptime_last,CORE,fleet telemetry (13 readings),uptime,last,METRICS,False
+core__uptime_delta,CORE,fleet telemetry (13 readings),uptime,delta,METRICS,False
+core__uptime_slope,CORE,fleet telemetry (13 readings),uptime,slope,METRICS,False
+core__uptime_cusum,CORE,fleet telemetry (13 readings),uptime,cusum,METRICS,False
+core__event_total_mean,CORE,fleet telemetry (13 readings),event_total,mean,LOGS,False
+core__event_total_min,CORE,fleet telemetry (13 readings),event_total,min,LOGS,False
+core__event_total_max,CORE,fleet telemetry (13 readings),event_total,max,LOGS,False
+core__event_total_std,CORE,fleet telemetry (13 readings),event_total,std,LOGS,False
+core__event_total_first,CORE,fleet telemetry (13 readings),event_total,first,LOGS,False
+core__event_total_last,CORE,fleet telemetry (13 readings),event_total,last,LOGS,False
+core__event_total_delta,CORE,fleet telemetry (13 readings),event_total,delta,LOGS,False
+core__event_total_slope,CORE,fleet telemetry (13 readings),event_total,slope,LOGS,False
+core__event_total_cusum,CORE,fleet telemetry (13 readings),event_total,cusum,LOGS,False
+core__event_netlat_mean,CORE,fleet telemetry (13 readings),event_netlat,mean,LOGS,False
+core__event_netlat_min,CORE,fleet telemetry (13 readings),event_netlat,min,LOGS,False
+core__event_netlat_max,CORE,fleet telemetry (13 readings),event_netlat,max,LOGS,False
+core__event_netlat_std,CORE,fleet telemetry (13 readings),event_netlat,std,LOGS,False
+core__event_netlat_first,CORE,fleet telemetry (13 readings),event_netlat,first,LOGS,False
+core__event_netlat_last,CORE,fleet telemetry (13 readings),event_netlat,last,LOGS,False
+core__event_netlat_delta,CORE,fleet telemetry (13 readings),event_netlat,delta,LOGS,False
+core__event_netlat_slope,CORE,fleet telemetry (13 readings),event_netlat,slope,LOGS,False
+core__event_netlat_cusum,CORE,fleet telemetry (13 readings),event_netlat,cusum,LOGS,False
+core__event_appcrash_mean,CORE,fleet telemetry (13 readings),event_appcrash,mean,LOGS,False
+core__event_appcrash_min,CORE,fleet telemetry (13 readings),event_appcrash,min,LOGS,False
+core__event_appcrash_max,CORE,fleet telemetry (13 readings),event_appcrash,max,LOGS,False
+core__event_appcrash_std,CORE,fleet telemetry (13 readings),event_appcrash,std,LOGS,False
+core__event_appcrash_first,CORE,fleet telemetry (13 readings),event_appcrash,first,LOGS,False
+core__event_appcrash_last,CORE,fleet telemetry (13 readings),event_appcrash,last,LOGS,False
+core__event_appcrash_delta,CORE,fleet telemetry (13 readings),event_appcrash,delta,LOGS,False
+core__event_appcrash_slope,CORE,fleet telemetry (13 readings),event_appcrash,slope,LOGS,False
+core__event_appcrash_cusum,CORE,fleet telemetry (13 readings),event_appcrash,cusum,LOGS,False
+core__event_mem_mean,CORE,fleet telemetry (13 readings),event_mem,mean,LOGS,False
+core__event_mem_min,CORE,fleet telemetry (13 readings),event_mem,min,LOGS,False
+core__event_mem_max,CORE,fleet telemetry (13 readings),event_mem,max,LOGS,False
+core__event_mem_std,CORE,fleet telemetry (13 readings),event_mem,std,LOGS,False
+core__event_mem_first,CORE,fleet telemetry (13 readings),event_mem,first,LOGS,False
+core__event_mem_last,CORE,fleet telemetry (13 readings),event_mem,last,LOGS,False
+core__event_mem_delta,CORE,fleet telemetry (13 readings),event_mem,delta,LOGS,False
+core__event_mem_slope,CORE,fleet telemetry (13 readings),event_mem,slope,LOGS,False
+core__event_mem_cusum,CORE,fleet telemetry (13 readings),event_mem,cusum,LOGS,False
+core__event_netoutage_mean,CORE,fleet telemetry (13 readings),event_netoutage,mean,LOGS,False
+core__event_netoutage_min,CORE,fleet telemetry (13 readings),event_netoutage,min,LOGS,False
+core__event_netoutage_max,CORE,fleet telemetry (13 readings),event_netoutage,max,LOGS,False
+core__event_netoutage_std,CORE,fleet telemetry (13 readings),event_netoutage,std,LOGS,False
+core__event_netoutage_first,CORE,fleet telemetry (13 readings),event_netoutage,first,LOGS,False
+core__event_netoutage_last,CORE,fleet telemetry (13 readings),event_netoutage,last,LOGS,False
+core__event_netoutage_delta,CORE,fleet telemetry (13 readings),event_netoutage,delta,LOGS,False
+core__event_netoutage_slope,CORE,fleet telemetry (13 readings),event_netoutage,slope,LOGS,False
+core__event_netoutage_cusum,CORE,fleet telemetry (13 readings),event_netoutage,cusum,LOGS,False
+core__crash_count_mean,CORE,fleet telemetry (13 readings),crash_count,mean,LOGS,False
+core__crash_count_min,CORE,fleet telemetry (13 readings),crash_count,min,LOGS,False
+core__crash_count_max,CORE,fleet telemetry (13 readings),crash_count,max,LOGS,False
+core__crash_count_std,CORE,fleet telemetry (13 readings),crash_count,std,LOGS,False
+core__crash_count_first,CORE,fleet telemetry (13 readings),crash_count,first,LOGS,False
+core__crash_count_last,CORE,fleet telemetry (13 readings),crash_count,last,LOGS,False
+core__crash_count_delta,CORE,fleet telemetry (13 readings),crash_count,delta,LOGS,False
+core__crash_count_slope,CORE,fleet telemetry (13 readings),crash_count,slope,LOGS,False
+core__crash_count_cusum,CORE,fleet telemetry (13 readings),crash_count,cusum,LOGS,False
+ev__ev_process_network_latency_mean,EVENTS,D3 events,ev_process_network_latency,mean,LOGS,False
+ev__ev_process_network_latency_max,EVENTS,D3 events,ev_process_network_latency,max,LOGS,False
+ev__ev_process_network_latency_last,EVENTS,D3 events,ev_process_network_latency,last,LOGS,False
+ev__ev_app_crash_mean,EVENTS,D3 events,ev_app_crash,mean,LOGS,False
+ev__ev_app_crash_max,EVENTS,D3 events,ev_app_crash,max,LOGS,False
+ev__ev_app_crash_last,EVENTS,D3 events,ev_app_crash,last,LOGS,False
+ev__ev_memory_mean,EVENTS,D3 events,ev_memory,mean,LOGS,False
+ev__ev_memory_max,EVENTS,D3 events,ev_memory,max,LOGS,False
+ev__ev_memory_last,EVENTS,D3 events,ev_memory,last,LOGS,False
+ev__ev_wifi_signal_mean,EVENTS,D3 events,ev_wifi_signal,mean,LOGS,False
+ev__ev_wifi_signal_max,EVENTS,D3 events,ev_wifi_signal,max,LOGS,False
+ev__ev_wifi_signal_last,EVENTS,D3 events,ev_wifi_signal,last,LOGS,False
+ev__ev_network_outage_mean,EVENTS,D3 events,ev_network_outage,mean,LOGS,False
+ev__ev_network_outage_max,EVENTS,D3 events,ev_network_outage,max,LOGS,False
+ev__ev_network_outage_last,EVENTS,D3 events,ev_network_outage,last,LOGS,False
+ev__ev_cpu_mean,EVENTS,D3 events,ev_cpu,mean,LOGS,False
+ev__ev_cpu_max,EVENTS,D3 events,ev_cpu,max,LOGS,False
+ev__ev_cpu_last,EVENTS,D3 events,ev_cpu,last,LOGS,False
+ev__ev_disk_capacity_mean,EVENTS,D3 events,ev_disk_capacity,mean,LOGS,False
+ev__ev_disk_capacity_max,EVENTS,D3 events,ev_disk_capacity,max,LOGS,False
+ev__ev_disk_capacity_last,EVENTS,D3 events,ev_disk_capacity,last,LOGS,False
+ev__ev_disk_latency_mean,EVENTS,D3 events,ev_disk_latency,mean,LOGS,False
+ev__ev_disk_latency_max,EVENTS,D3 events,ev_disk_latency,max,LOGS,False
+ev__ev_disk_latency_last,EVENTS,D3 events,ev_disk_latency,last,LOGS,False
+ev__ev_boot_time_mean,EVENTS,D3 events,ev_boot_time,mean,LOGS,False
+ev__ev_boot_time_max,EVENTS,D3 events,ev_boot_time,max,LOGS,False
+ev__ev_boot_time_last,EVENTS,D3 events,ev_boot_time,last,LOGS,False
+ev__ev_logon_time_mean,EVENTS,D3 events,ev_logon_time,mean,LOGS,False
+ev__ev_logon_time_max,EVENTS,D3 events,ev_logon_time,max,LOGS,False
+ev__ev_logon_time_last,EVENTS,D3 events,ev_logon_time,last,LOGS,False
+ev__ev_system_crash_mean,EVENTS,D3 events,ev_system_crash,mean,LOGS,False
+ev__ev_system_crash_max,EVENTS,D3 events,ev_system_crash,max,LOGS,False
+ev__ev_system_crash_last,EVENTS,D3 events,ev_system_crash,last,LOGS,False
+ev__ev_no_results_mean,EVENTS,D3 events,ev_no_results,mean,LOGS,False
+ev__ev_no_results_max,EVENTS,D3 events,ev_no_results,max,LOGS,False
+ev__ev_no_results_last,EVENTS,D3 events,ev_no_results,last,LOGS,False
+ev__ev_other_text_mean,EVENTS,D3 events,ev_other_text,mean,LOGS,False
+ev__ev_other_text_max,EVENTS,D3 events,ev_other_text,max,LOGS,False
+ev__ev_other_text_last,EVENTS,D3 events,ev_other_text,last,LOGS,False
+ev__ev_rows_mean,EVENTS,D3 events,ev_rows,mean,LOGS,False
+ev__ev_rows_max,EVENTS,D3 events,ev_rows,max,LOGS,False
+ev__ev_rows_last,EVENTS,D3 events,ev_rows,last,LOGS,False
+se__all_critical_mean,EVENTS,D3 system events,all_critical,mean,LOGS,False
+se__all_critical_max,EVENTS,D3 system events,all_critical,max,LOGS,False
+se__all_critical_last,EVENTS,D3 system events,all_critical,last,LOGS,False
+se__all_error_mean,EVENTS,D3 system events,all_error,mean,LOGS,False
+se__all_error_max,EVENTS,D3 system events,all_error,max,LOGS,False
+se__all_error_last,EVENTS,D3 system events,all_error,last,LOGS,False
+se__all_warning_mean,EVENTS,D3 system events,all_warning,mean,LOGS,False
+se__all_warning_max,EVENTS,D3 system events,all_warning,max,LOGS,False
+se__all_warning_last,EVENTS,D3 system events,all_warning,last,LOGS,False
+se__all_information_mean,EVENTS,D3 system events,all_information,mean,LOGS,False
+se__all_information_max,EVENTS,D3 system events,all_information,max,LOGS,False
+se__all_information_last,EVENTS,D3 system events,all_information,last,LOGS,False
+se__all_other_level_mean,EVENTS,D3 system events,all_other_level,mean,LOGS,False
+se__all_other_level_max,EVENTS,D3 system events,all_other_level,max,LOGS,False
+se__all_other_level_last,EVENTS,D3 system events,all_other_level,last,LOGS,False
+se__system_error_mean,EVENTS,D3 system events,system_error,mean,LOGS,False
+se__system_error_max,EVENTS,D3 system events,system_error,max,LOGS,False
+se__system_error_last,EVENTS,D3 system events,system_error,last,LOGS,False
+se__system_information_mean,EVENTS,D3 system events,system_information,mean,LOGS,False
+se__system_information_max,EVENTS,D3 system events,system_information,max,LOGS,False
+se__system_information_last,EVENTS,D3 system events,system_information,last,LOGS,False
+se__sys_rows_mean,EVENTS,D3 system events,sys_rows,mean,LOGS,False
+se__sys_rows_max,EVENTS,D3 system events,sys_rows,max,LOGS,False
+se__sys_rows_last,EVENTS,D3 system events,sys_rows,last,LOGS,False
+se__logs_mean,EVENTS,D3 system events,logs,mean,LOGS,False
+se__logs_max,EVENTS,D3 system events,logs,max,LOGS,False
+se__logs_last,EVENTS,D3 system events,logs,last,LOGS,False
+se__evid_507_mean,EVENTS,D3 system events,evid_507,mean,LOGS,False
+se__evid_507_max,EVENTS,D3 system events,evid_507,max,LOGS,False
+se__evid_507_last,EVENTS,D3 system events,evid_507,last,LOGS,False
+se__evid_1010_mean,EVENTS,D3 system events,evid_1010,mean,LOGS,False
+se__evid_1010_max,EVENTS,D3 system events,evid_1010,max,LOGS,False
+se__evid_1010_last,EVENTS,D3 system events,evid_1010,last,LOGS,False
+se__evid_19_mean,EVENTS,D3 system events,evid_19,mean,LOGS,False
+se__evid_19_max,EVENTS,D3 system events,evid_19,max,LOGS,False
+se__evid_19_last,EVENTS,D3 system events,evid_19,last,LOGS,False
+se__evid_17_mean,EVENTS,D3 system events,evid_17,mean,LOGS,False
+se__evid_17_max,EVENTS,D3 system events,evid_17,max,LOGS,False
+se__evid_17_last,EVENTS,D3 system events,evid_17,last,LOGS,False
+se__evid_20_mean,EVENTS,D3 system events,evid_20,mean,LOGS,False
+se__evid_20_max,EVENTS,D3 system events,evid_20,max,LOGS,False
+se__evid_20_last,EVENTS,D3 system events,evid_20,last,LOGS,False
+se__evid_219_mean,EVENTS,D3 system events,evid_219,mean,LOGS,False
+se__evid_219_max,EVENTS,D3 system events,evid_219,max,LOGS,False
+se__evid_219_last,EVENTS,D3 system events,evid_219,last,LOGS,False
+se__evid_37_mean,EVENTS,D3 system events,evid_37,mean,LOGS,False
+se__evid_37_max,EVENTS,D3 system events,evid_37,max,LOGS,False
+se__evid_37_last,EVENTS,D3 system events,evid_37,last,LOGS,False
+se__evid_500_mean,EVENTS,D3 system events,evid_500,mean,LOGS,False
+se__evid_500_max,EVENTS,D3 system events,evid_500,max,LOGS,False
+se__evid_500_last,EVENTS,D3 system events,evid_500,last,LOGS,False
+se__evid_505_mean,EVENTS,D3 system events,evid_505,mean,LOGS,False
+se__evid_505_max,EVENTS,D3 system events,evid_505,max,LOGS,False
+se__evid_505_last,EVENTS,D3 system events,evid_505,last,LOGS,False
+se__evid_502_mean,EVENTS,D3 system events,evid_502,mean,LOGS,False
+se__evid_502_max,EVENTS,D3 system events,evid_502,max,LOGS,False
+se__evid_502_last,EVENTS,D3 system events,evid_502,last,LOGS,False
+se__evid_7026_mean,EVENTS,D3 system events,evid_7026,mean,LOGS,False
+se__evid_7026_max,EVENTS,D3 system events,evid_7026,max,LOGS,False
+se__evid_7026_last,EVENTS,D3 system events,evid_7026,last,LOGS,False
+se__evid_20003_mean,EVENTS,D3 system events,evid_20003,mean,LOGS,False
+se__evid_20003_max,EVENTS,D3 system events,evid_20003,max,LOGS,False
+se__evid_20003_last,EVENTS,D3 system events,evid_20003,last,LOGS,False
+se__evid_0_mean,EVENTS,D3 system events,evid_0,mean,LOGS,False
+se__evid_0_max,EVENTS,D3 system events,evid_0,max,LOGS,False
+se__evid_0_last,EVENTS,D3 system events,evid_0,last,LOGS,False
+se__evid_41_mean,EVENTS,D3 system events,evid_41,mean,LOGS,False
+se__evid_41_max,EVENTS,D3 system events,evid_41,max,LOGS,False
+se__evid_41_last,EVENTS,D3 system events,evid_41,last,LOGS,False
+se__evid_504_mean,EVENTS,D3 system events,evid_504,mean,LOGS,False
+se__evid_504_max,EVENTS,D3 system events,evid_504,max,LOGS,False
+se__evid_504_last,EVENTS,D3 system events,evid_504,last,LOGS,False
+se__evid_503_mean,EVENTS,D3 system events,evid_503,mean,LOGS,False
+se__evid_503_max,EVENTS,D3 system events,evid_503,max,LOGS,False
+se__evid_503_last,EVENTS,D3 system events,evid_503,last,LOGS,False
+se__evid_13_mean,EVENTS,D3 system events,evid_13,mean,LOGS,False
+se__evid_13_max,EVENTS,D3 system events,evid_13,max,LOGS,False
+se__evid_13_last,EVENTS,D3 system events,evid_13,last,LOGS,False
+se__evid_506_mean,EVENTS,D3 system events,evid_506,mean,LOGS,False
+se__evid_506_max,EVENTS,D3 system events,evid_506,max,LOGS,False
+se__evid_506_last,EVENTS,D3 system events,evid_506,last,LOGS,False
+se__evid_10111_mean,EVENTS,D3 system events,evid_10111,mean,LOGS,False
+se__evid_10111_max,EVENTS,D3 system events,evid_10111,max,LOGS,False
+se__evid_10111_last,EVENTS,D3 system events,evid_10111,last,LOGS,False
+se__evid_501_mean,EVENTS,D3 system events,evid_501,mean,LOGS,False
+se__evid_501_max,EVENTS,D3 system events,evid_501,max,LOGS,False
+se__evid_501_last,EVENTS,D3 system events,evid_501,last,LOGS,False
+se__evid_4101_mean,EVENTS,D3 system events,evid_4101,mean,LOGS,False
+se__evid_4101_max,EVENTS,D3 system events,evid_4101,max,LOGS,False
+se__evid_4101_last,EVENTS,D3 system events,evid_4101,last,LOGS,False
+se__evid_510_mean,EVENTS,D3 system events,evid_510,mean,LOGS,False
+se__evid_510_max,EVENTS,D3 system events,evid_510,max,LOGS,False
+se__evid_510_last,EVENTS,D3 system events,evid_510,last,LOGS,False
+se__evid_10110_mean,EVENTS,D3 system events,evid_10110,mean,LOGS,False
+se__evid_10110_max,EVENTS,D3 system events,evid_10110,max,LOGS,False
+se__evid_10110_last,EVENTS,D3 system events,evid_10110,last,LOGS,False
+se__evid_86_mean,EVENTS,D3 system events,evid_86,mean,LOGS,False
+se__evid_86_max,EVENTS,D3 system events,evid_86,max,LOGS,False
+se__evid_none_mean,EVENTS,D3 system events,evid_none,mean,LOGS,False
+se__evid_none_max,EVENTS,D3 system events,evid_none,max,LOGS,False
+se__evid_none_last,EVENTS,D3 system events,evid_none,last,LOGS,False
+se__evid_no_results_mean,EVENTS,D3 system events,evid_no_results,mean,LOGS,False
+se__evid_no_results_max,EVENTS,D3 system events,evid_no_results,max,LOGS,False
+se__evid_no_results_last,EVENTS,D3 system events,evid_no_results,last,LOGS,False
+nw_battery__bat_health_pct_mean,NEW,battery health,bat_health_pct,mean,METRICS,False
+nw_battery__bat_health_pct_max,NEW,battery health,bat_health_pct,max,METRICS,False
+nw_battery__bat_health_pct_last,NEW,battery health,bat_health_pct,last,METRICS,False
+nw_battery__bat_health_pct_trend,NEW,battery health,bat_health_pct,trend,METRICS,False
+nw_battery__bat_health_pct_ndays,NEW,battery health,bat_health_pct,ndays,METRICS,False
+nw_battery__bat_cycles_mean,NEW,battery health,bat_cycles,mean,METRICS,False
+nw_battery__bat_cycles_max,NEW,battery health,bat_cycles,max,METRICS,False
+nw_battery__bat_cycles_last,NEW,battery health,bat_cycles,last,METRICS,False
+nw_battery__bat_cycles_trend,NEW,battery health,bat_cycles,trend,METRICS,False
+nw_battery__bat_cycles_ndays,NEW,battery health,bat_cycles,ndays,METRICS,False
+nw_hygiene__hyg_disk_errors_mean,NEW,disk health / hygiene checks,hyg_disk_errors,mean,METRICS,False
+nw_hygiene__hyg_disk_errors_max,NEW,disk health / hygiene checks,hyg_disk_errors,max,METRICS,False
+nw_hygiene__hyg_disk_errors_last,NEW,disk health / hygiene checks,hyg_disk_errors,last,METRICS,False
+nw_hygiene__hyg_disk_errors_trend,NEW,disk health / hygiene checks,hyg_disk_errors,trend,METRICS,False
+nw_hygiene__hyg_disk_errors_ndays,NEW,disk health / hygiene checks,hyg_disk_errors,ndays,METRICS,False
+nw_hygiene__hyg_smart_errors_mean,NEW,disk health / hygiene checks,hyg_smart_errors,mean,METRICS,False
+nw_hygiene__hyg_smart_errors_max,NEW,disk health / hygiene checks,hyg_smart_errors,max,METRICS,False
+nw_hygiene__hyg_smart_errors_last,NEW,disk health / hygiene checks,hyg_smart_errors,last,METRICS,False
+nw_hygiene__hyg_smart_errors_trend,NEW,disk health / hygiene checks,hyg_smart_errors,trend,METRICS,False
+nw_hygiene__hyg_smart_errors_ndays,NEW,disk health / hygiene checks,hyg_smart_errors,ndays,METRICS,False
+nw_hygiene__hyg_bad_block_pct_mean,NEW,disk health / hygiene checks,hyg_bad_block_pct,mean,METRICS,False
+nw_hygiene__hyg_bad_block_pct_max,NEW,disk health / hygiene checks,hyg_bad_block_pct,max,METRICS,False
+nw_hygiene__hyg_bad_block_pct_last,NEW,disk health / hygiene checks,hyg_bad_block_pct,last,METRICS,False
+nw_hygiene__hyg_bad_block_pct_trend,NEW,disk health / hygiene checks,hyg_bad_block_pct,trend,METRICS,False
+nw_hygiene__hyg_bad_block_pct_ndays,NEW,disk health / hygiene checks,hyg_bad_block_pct,ndays,METRICS,False
+nw_hygiene__hyg_noncompliant_mean,NEW,disk health / hygiene checks,hyg_noncompliant,mean,METRICS,False
+nw_hygiene__hyg_noncompliant_max,NEW,disk health / hygiene checks,hyg_noncompliant,max,METRICS,False
+nw_hygiene__hyg_noncompliant_last,NEW,disk health / hygiene checks,hyg_noncompliant,last,METRICS,False
+nw_hygiene__hyg_noncompliant_trend,NEW,disk health / hygiene checks,hyg_noncompliant,trend,METRICS,False
+nw_hygiene__hyg_noncompliant_ndays,NEW,disk health / hygiene checks,hyg_noncompliant,ndays,METRICS,False
+nw_netadapter__adapters_mean,NEW,network adapter (D3 aggregate),adapters,mean,METRICS,False
+nw_netadapter__adapters_max,NEW,network adapter (D3 aggregate),adapters,max,METRICS,False
+nw_netadapter__adapters_last,NEW,network adapter (D3 aggregate),adapters,last,METRICS,False
+nw_netadapter__adapters_trend,NEW,network adapter (D3 aggregate),adapters,trend,METRICS,False
+nw_netadapter__adapters_ndays,NEW,network adapter (D3 aggregate),adapters,ndays,METRICS,False
+nw_netadapter__man_microsoft_mean,NEW,network adapter (D3 aggregate),man_microsoft,mean,METRICS,False
+nw_netadapter__man_microsoft_max,NEW,network adapter (D3 aggregate),man_microsoft,max,METRICS,False
+nw_netadapter__man_microsoft_last,NEW,network adapter (D3 aggregate),man_microsoft,last,METRICS,False
+nw_netadapter__man_microsoft_trend,NEW,network adapter (D3 aggregate),man_microsoft,trend,METRICS,False
+nw_netadapter__man_intel_mean,NEW,network adapter (D3 aggregate),man_intel,mean,METRICS,False
+nw_netadapter__man_intel_max,NEW,network adapter (D3 aggregate),man_intel,max,METRICS,False
+nw_netadapter__man_intel_last,NEW,network adapter (D3 aggregate),man_intel,last,METRICS,False
+nw_netadapter__man_intel_trend,NEW,network adapter (D3 aggregate),man_intel,trend,METRICS,False
+nw_netadapter__man_realtek_mean,NEW,network adapter (D3 aggregate),man_realtek,mean,METRICS,False
+nw_netadapter__man_realtek_max,NEW,network adapter (D3 aggregate),man_realtek,max,METRICS,False
+nw_netadapter__man_realtek_last,NEW,network adapter (D3 aggregate),man_realtek,last,METRICS,False
+nw_netadapter__man_realtek_trend,NEW,network adapter (D3 aggregate),man_realtek,trend,METRICS,False
+nw_netadapter__man_cisco_mean,NEW,network adapter (D3 aggregate),man_cisco,mean,METRICS,False
+nw_netadapter__man_cisco_max,NEW,network adapter (D3 aggregate),man_cisco,max,METRICS,False
+nw_netadapter__man_cisco_last,NEW,network adapter (D3 aggregate),man_cisco,last,METRICS,False
+nw_netadapter__man_cisco_trend,NEW,network adapter (D3 aggregate),man_cisco,trend,METRICS,False
+nw_netadapter__man_broadcom_mean,NEW,network adapter (D3 aggregate),man_broadcom,mean,METRICS,False
+nw_netadapter__man_broadcom_max,NEW,network adapter (D3 aggregate),man_broadcom,max,METRICS,False
+nw_netadapter__man_broadcom_last,NEW,network adapter (D3 aggregate),man_broadcom,last,METRICS,False
+nw_netadapter__man_broadcom_trend,NEW,network adapter (D3 aggregate),man_broadcom,trend,METRICS,False
+nw_netadapter__man_vmware_mean,NEW,network adapter (D3 aggregate),man_vmware,mean,METRICS,False
+nw_netadapter__man_asix_mean,NEW,network adapter (D3 aggregate),man_asix,mean,METRICS,False
+nw_netadapter__man_asix_max,NEW,network adapter (D3 aggregate),man_asix,max,METRICS,False
+nw_netadapter__man_asix_last,NEW,network adapter (D3 aggregate),man_asix,last,METRICS,False
+nw_netadapter__man_asix_trend,NEW,network adapter (D3 aggregate),man_asix,trend,METRICS,False
+nw_netadapter__man_fortinet_mean,NEW,network adapter (D3 aggregate),man_fortinet,mean,METRICS,False
+nw_netadapter__man_fortinet_max,NEW,network adapter (D3 aggregate),man_fortinet,max,METRICS,False
+nw_netadapter__man_fortinet_last,NEW,network adapter (D3 aggregate),man_fortinet,last,METRICS,False
+nw_netadapter__man_fortinet_trend,NEW,network adapter (D3 aggregate),man_fortinet,trend,METRICS,False
+nw_netadapter__man_displaylink_mean,NEW,network adapter (D3 aggregate),man_displaylink,mean,METRICS,False
+nw_netadapter__man_displaylink_max,NEW,network adapter (D3 aggregate),man_displaylink,max,METRICS,False
+nw_netadapter__man_displaylink_last,NEW,network adapter (D3 aggregate),man_displaylink,last,METRICS,False
+nw_netadapter__man_displaylink_trend,NEW,network adapter (D3 aggregate),man_displaylink,trend,METRICS,False
+nw_netadapter__man_mediatek_mean,NEW,network adapter (D3 aggregate),man_mediatek,mean,METRICS,False
+nw_netadapter__man_mediatek_max,NEW,network adapter (D3 aggregate),man_mediatek,max,METRICS,False
+nw_netadapter__man_mediatek_last,NEW,network adapter (D3 aggregate),man_mediatek,last,METRICS,False
+nw_netadapter__man_mediatek_trend,NEW,network adapter (D3 aggregate),man_mediatek,trend,METRICS,False
+nw_netadapter__man_qualcomm_mean,NEW,network adapter (D3 aggregate),man_qualcomm,mean,METRICS,False
+nw_netadapter__man_qualcomm_max,NEW,network adapter (D3 aggregate),man_qualcomm,max,METRICS,False
+nw_netadapter__man_qualcomm_last,NEW,network adapter (D3 aggregate),man_qualcomm,last,METRICS,False
+nw_netadapter__man_qualcomm_trend,NEW,network adapter (D3 aggregate),man_qualcomm,trend,METRICS,False
+nw_netadapter__man_wwan_mean,NEW,network adapter (D3 aggregate),man_wwan,mean,METRICS,False
+nw_netadapter__man_wwan_max,NEW,network adapter (D3 aggregate),man_wwan,max,METRICS,False
+nw_netadapter__man_wwan_last,NEW,network adapter (D3 aggregate),man_wwan,last,METRICS,False
+nw_netadapter__man_wwan_trend,NEW,network adapter (D3 aggregate),man_wwan,trend,METRICS,False
+nw_netadapter__man_dell_mean,NEW,network adapter (D3 aggregate),man_dell,mean,METRICS,False
+nw_netadapter__man_dell_max,NEW,network adapter (D3 aggregate),man_dell,max,METRICS,False
+nw_netadapter__man_dell_trend,NEW,network adapter (D3 aggregate),man_dell,trend,METRICS,False
+nw_netadapter__man_marvell_mean,NEW,network adapter (D3 aggregate),man_marvell,mean,METRICS,False
+nw_netadapter__man_marvell_max,NEW,network adapter (D3 aggregate),man_marvell,max,METRICS,False
+nw_netadapter__man_marvell_last,NEW,network adapter (D3 aggregate),man_marvell,last,METRICS,False
+nw_netadapter__man_marvell_trend,NEW,network adapter (D3 aggregate),man_marvell,trend,METRICS,False
+nw_netadapter__man_other_mean,NEW,network adapter (D3 aggregate),man_other,mean,METRICS,False
+nw_netadapter__man_other_max,NEW,network adapter (D3 aggregate),man_other,max,METRICS,False
+nw_netadapter__man_other_last,NEW,network adapter (D3 aggregate),man_other,last,METRICS,False
+nw_netadapter__man_other_trend,NEW,network adapter (D3 aggregate),man_other,trend,METRICS,False
+nw_netadapter__man_missing_mean,NEW,network adapter (D3 aggregate),man_missing,mean,METRICS,False
+nw_netadapter__man_missing_max,NEW,network adapter (D3 aggregate),man_missing,max,METRICS,False
+nw_netadapter__man_missing_last,NEW,network adapter (D3 aggregate),man_missing,last,METRICS,False
+nw_netadapter__man_missing_trend,NEW,network adapter (D3 aggregate),man_missing,trend,METRICS,False
+nw_dhcp__dh_interfaces_mean,NEW,DHCP,dh_interfaces,mean,METRICS,False
+nw_dhcp__dh_interfaces_max,NEW,DHCP,dh_interfaces,max,METRICS,False
+nw_dhcp__dh_interfaces_last,NEW,DHCP,dh_interfaces,last,METRICS,False
+nw_dhcp__dh_interfaces_trend,NEW,DHCP,dh_interfaces,trend,METRICS,False
+nw_dhcp__dh_interfaces_ndays,NEW,DHCP,dh_interfaces,ndays,METRICS,False
+nw_dhcp__dh_wifi_mean,NEW,DHCP,dh_wifi,mean,METRICS,False
+nw_dhcp__dh_wifi_max,NEW,DHCP,dh_wifi,max,METRICS,False
+nw_dhcp__dh_wifi_last,NEW,DHCP,dh_wifi,last,METRICS,False
+nw_dhcp__dh_wifi_trend,NEW,DHCP,dh_wifi,trend,METRICS,False
+nw_dhcp__dh_ethernet_mean,NEW,DHCP,dh_ethernet,mean,METRICS,False
+nw_dhcp__dh_ethernet_max,NEW,DHCP,dh_ethernet,max,METRICS,False
+nw_dhcp__dh_ethernet_last,NEW,DHCP,dh_ethernet,last,METRICS,False
+nw_dhcp__dh_ethernet_trend,NEW,DHCP,dh_ethernet,trend,METRICS,False
+nw_crash__cr_rows_mean,NEW,application crashes,cr_rows,mean,LOGS,False
+nw_crash__cr_rows_max,NEW,application crashes,cr_rows,max,LOGS,False
+nw_crash__cr_rows_last,NEW,application crashes,cr_rows,last,LOGS,False
+nw_crash__cr_rows_trend,NEW,application crashes,cr_rows,trend,LOGS,False
+nw_crash__cr_rows_ndays,NEW,application crashes,cr_rows,ndays,LOGS,False
+nw_crash__cr_total_mean,NEW,application crashes,cr_total,mean,LOGS,False
+nw_crash__cr_total_max,NEW,application crashes,cr_total,max,LOGS,False
+nw_crash__cr_total_last,NEW,application crashes,cr_total,last,LOGS,False
+nw_crash__cr_total_trend,NEW,application crashes,cr_total,trend,LOGS,False
+nw_crash__cr_max_mean,NEW,application crashes,cr_max,mean,LOGS,False
+nw_crash__cr_max_max,NEW,application crashes,cr_max,max,LOGS,False
+nw_crash__cr_max_last,NEW,application crashes,cr_max,last,LOGS,False
+nw_crash__cr_max_trend,NEW,application crashes,cr_max,trend,LOGS,False
+nw_crash__cr_max_ndays,NEW,application crashes,cr_max,ndays,LOGS,False
+nw_crash__cr_processes_mean,NEW,application crashes,cr_processes,mean,LOGS,False
+nw_crash__cr_processes_max,NEW,application crashes,cr_processes,max,LOGS,False
+nw_crash__cr_processes_last,NEW,application crashes,cr_processes,last,LOGS,False
+nw_crash__cr_processes_trend,NEW,application crashes,cr_processes,trend,LOGS,False
+nw_topproc__n_rows_mean,NEW,top processes,n_rows,mean,METRICS,False
+nw_topproc__n_rows_max,NEW,top processes,n_rows,max,METRICS,False
+nw_topproc__n_rows_last,NEW,top processes,n_rows,last,METRICS,False
+nw_topproc__n_rows_trend,NEW,top processes,n_rows,trend,METRICS,False
+nw_topproc__n_rows_ndays,NEW,top processes,n_rows,ndays,METRICS,False
+nw_topproc__n_processes_mean,NEW,top processes,n_processes,mean,METRICS,False
+nw_topproc__n_processes_max,NEW,top processes,n_processes,max,METRICS,False
+nw_topproc__n_processes_last,NEW,top processes,n_processes,last,METRICS,False
+nw_topproc__n_processes_trend,NEW,top processes,n_processes,trend,METRICS,False
+nw_topproc__metric_max_mean,NEW,top processes,metric_max,mean,METRICS,False
+nw_topproc__metric_max_max,NEW,top processes,metric_max,max,METRICS,False
+nw_topproc__metric_max_last,NEW,top processes,metric_max,last,METRICS,False
+nw_topproc__metric_max_trend,NEW,top processes,metric_max,trend,METRICS,False
+nw_topproc__metric_max_ndays,NEW,top processes,metric_max,ndays,METRICS,False
+nw_topproc__metric_mean_mean,NEW,top processes,metric_mean,mean,METRICS,False
+nw_topproc__metric_mean_max,NEW,top processes,metric_mean,max,METRICS,False
+nw_topproc__metric_mean_last,NEW,top processes,metric_mean,last,METRICS,False
+nw_topproc__metric_mean_trend,NEW,top processes,metric_mean,trend,METRICS,False
+nw_topproc__metric_sum_mean,NEW,top processes,metric_sum,mean,METRICS,False
+nw_topproc__metric_sum_max,NEW,top processes,metric_sum,max,METRICS,False
+nw_topproc__metric_sum_last,NEW,top processes,metric_sum,last,METRICS,False
+nw_topproc__metric_sum_trend,NEW,top processes,metric_sum,trend,METRICS,False
+nw_topproc__metric_top1_mean,NEW,top processes,metric_top1,mean,METRICS,False
+nw_topproc__metric_top1_max,NEW,top processes,metric_top1,max,METRICS,False
+nw_topproc__metric_top1_last,NEW,top processes,metric_top1,last,METRICS,False
+nw_topproc__metric_top1_trend,NEW,top processes,metric_top1,trend,METRICS,False
+nw_topproc__metric_top3_mean,NEW,top processes,metric_top3,mean,METRICS,False
+nw_topproc__metric_top3_max,NEW,top processes,metric_top3,max,METRICS,False
+nw_topproc__metric_top3_last,NEW,top processes,metric_top3,last,METRICS,False
+nw_topproc__metric_top3_trend,NEW,top processes,metric_top3,trend,METRICS,False
+nw_topproc__metric_top4_mean,NEW,top processes,metric_top4,mean,METRICS,False
+nw_topproc__metric_top4_max,NEW,top processes,metric_top4,max,METRICS,False
+nw_topproc__metric_top4_last,NEW,top processes,metric_top4,last,METRICS,False
+nw_topproc__metric_top4_trend,NEW,top processes,metric_top4,trend,METRICS,False
+nw_topproc__metric_top5_mean,NEW,top processes,metric_top5,mean,METRICS,False
+nw_topproc__metric_top5_max,NEW,top processes,metric_top5,max,METRICS,False
+nw_topproc__metric_top5_last,NEW,top processes,metric_top5,last,METRICS,False
+nw_topproc__metric_top5_trend,NEW,top processes,metric_top5,trend,METRICS,False
+nw_topproc__metric_top6_mean,NEW,top processes,metric_top6,mean,METRICS,False
+nw_topproc__metric_top6_max,NEW,top processes,metric_top6,max,METRICS,False
+nw_topproc__metric_top6_last,NEW,top processes,metric_top6,last,METRICS,False
+nw_topproc__metric_top6_trend,NEW,top processes,metric_top6,trend,METRICS,False
+nw_topproc__metric_top7_mean,NEW,top processes,metric_top7,mean,METRICS,False
+nw_topproc__metric_top7_max,NEW,top processes,metric_top7,max,METRICS,False
+nw_topproc__metric_top7_last,NEW,top processes,metric_top7,last,METRICS,False
+nw_topproc__metric_top7_trend,NEW,top processes,metric_top7,trend,METRICS,False
+nw_appperf__app_crashes_rows_mean,NEW,application performance (D3 aggregate),app_crashes_rows,mean,METRICS,False
+nw_appperf__app_crashes_rows_max,NEW,application performance (D3 aggregate),app_crashes_rows,max,METRICS,False
+nw_appperf__app_crashes_rows_last,NEW,application performance (D3 aggregate),app_crashes_rows,last,METRICS,False
+nw_appperf__app_crashes_rows_trend,NEW,application performance (D3 aggregate),app_crashes_rows,trend,METRICS,False
+nw_appperf__app_crashes_rows_ndays,NEW,application performance (D3 aggregate),app_crashes_rows,ndays,METRICS,False
+nw_appperf__app_crashes_max_mean,NEW,application performance (D3 aggregate),app_crashes_max,mean,METRICS,False
+nw_appperf__app_crashes_max_max,NEW,application performance (D3 aggregate),app_crashes_max,max,METRICS,False
+nw_appperf__app_crashes_max_last,NEW,application performance (D3 aggregate),app_crashes_max,last,METRICS,False
+nw_appperf__app_crashes_max_trend,NEW,application performance (D3 aggregate),app_crashes_max,trend,METRICS,False
+nw_appperf__app_crashes_max_ndays,NEW,application performance (D3 aggregate),app_crashes_max,ndays,METRICS,False
+nw_appperf__app_crashes_mean_mean,NEW,application performance (D3 aggregate),app_crashes_mean,mean,METRICS,False
+nw_appperf__app_crashes_mean_max,NEW,application performance (D3 aggregate),app_crashes_mean,max,METRICS,False
+nw_appperf__app_crashes_mean_last,NEW,application performance (D3 aggregate),app_crashes_mean,last,METRICS,False
+nw_appperf__app_crashes_mean_trend,NEW,application performance (D3 aggregate),app_crashes_mean,trend,METRICS,False
+nw_appperf__app_cpu_rows_mean,NEW,application performance (D3 aggregate),app_cpu_rows,mean,METRICS,False
+nw_appperf__app_cpu_rows_max,NEW,application performance (D3 aggregate),app_cpu_rows,max,METRICS,False
+nw_appperf__app_cpu_rows_last,NEW,application performance (D3 aggregate),app_cpu_rows,last,METRICS,False
+nw_appperf__app_cpu_rows_trend,NEW,application performance (D3 aggregate),app_cpu_rows,trend,METRICS,False
+nw_appperf__app_cpu_max_mean,NEW,application performance (D3 aggregate),app_cpu_max,mean,METRICS,False
+nw_appperf__app_cpu_max_max,NEW,application performance (D3 aggregate),app_cpu_max,max,METRICS,False
+nw_appperf__app_cpu_max_last,NEW,application performance (D3 aggregate),app_cpu_max,last,METRICS,False
+nw_appperf__app_cpu_max_trend,NEW,application performance (D3 aggregate),app_cpu_max,trend,METRICS,False
+nw_appperf__app_cpu_max_ndays,NEW,application performance (D3 aggregate),app_cpu_max,ndays,METRICS,False
+nw_appperf__app_cpu_mean_mean,NEW,application performance (D3 aggregate),app_cpu_mean,mean,METRICS,False
+nw_appperf__app_cpu_mean_max,NEW,application performance (D3 aggregate),app_cpu_mean,max,METRICS,False
+nw_appperf__app_cpu_mean_last,NEW,application performance (D3 aggregate),app_cpu_mean,last,METRICS,False
+nw_appperf__app_cpu_mean_trend,NEW,application performance (D3 aggregate),app_cpu_mean,trend,METRICS,False
+nw_appperf__app_mem_rows_mean,NEW,application performance (D3 aggregate),app_mem_rows,mean,METRICS,False
+nw_appperf__app_mem_rows_max,NEW,application performance (D3 aggregate),app_mem_rows,max,METRICS,False
+nw_appperf__app_mem_rows_last,NEW,application performance (D3 aggregate),app_mem_rows,last,METRICS,False
+nw_appperf__app_mem_rows_trend,NEW,application performance (D3 aggregate),app_mem_rows,trend,METRICS,False
+nw_appperf__app_mem_max_mean,NEW,application performance (D3 aggregate),app_mem_max,mean,METRICS,False
+nw_appperf__app_mem_max_max,NEW,application performance (D3 aggregate),app_mem_max,max,METRICS,False
+nw_appperf__app_mem_max_last,NEW,application performance (D3 aggregate),app_mem_max,last,METRICS,False
+nw_appperf__app_mem_max_trend,NEW,application performance (D3 aggregate),app_mem_max,trend,METRICS,False
+nw_appperf__app_mem_max_ndays,NEW,application performance (D3 aggregate),app_mem_max,ndays,METRICS,False
+nw_appperf__app_mem_mean_mean,NEW,application performance (D3 aggregate),app_mem_mean,mean,METRICS,False
+nw_appperf__app_mem_mean_max,NEW,application performance (D3 aggregate),app_mem_mean,max,METRICS,False
+nw_appperf__app_mem_mean_last,NEW,application performance (D3 aggregate),app_mem_mean,last,METRICS,False
+nw_appperf__app_mem_mean_trend,NEW,application performance (D3 aggregate),app_mem_mean,trend,METRICS,False
+nw_appperf__app_crashes_sum_mean,NEW,application performance (D3 aggregate),app_crashes_sum,mean,METRICS,False
+nw_appperf__app_crashes_sum_max,NEW,application performance (D3 aggregate),app_crashes_sum,max,METRICS,False
+nw_appperf__app_crashes_sum_last,NEW,application performance (D3 aggregate),app_crashes_sum,last,METRICS,False
+nw_appperf__app_crashes_sum_trend,NEW,application performance (D3 aggregate),app_crashes_sum,trend,METRICS,False
+nw_drverr__de_rows_mean,NEW,driver errors,de_rows,mean,LOGS,False
+nw_drverr__de_rows_max,NEW,driver errors,de_rows,max,LOGS,False
+nw_drverr__de_rows_last,NEW,driver errors,de_rows,last,LOGS,False
+nw_drverr__de_rows_trend,NEW,driver errors,de_rows,trend,LOGS,False
+nw_drverr__de_rows_ndays,NEW,driver errors,de_rows,ndays,LOGS,False
+nw_drverr__de_error_rows_mean,NEW,driver errors,de_error_rows,mean,LOGS,False
+nw_drverr__de_error_rows_max,NEW,driver errors,de_error_rows,max,LOGS,False
+nw_drverr__de_error_rows_last,NEW,driver errors,de_error_rows,last,LOGS,False
+nw_drverr__de_error_rows_trend,NEW,driver errors,de_error_rows,trend,LOGS,False
+nw_drverr__de_drivers_mean,NEW,driver errors,de_drivers,mean,LOGS,False
+nw_drverr__de_drivers_max,NEW,driver errors,de_drivers,max,LOGS,False
+nw_drverr__de_drivers_last,NEW,driver errors,de_drivers,last,LOGS,False
+nw_drverr__de_drivers_trend,NEW,driver errors,de_drivers,trend,LOGS,False
+nw_drverr__de_code_10_mean,NEW,driver errors,de_code_10,mean,LOGS,False
+nw_drverr__de_code_10_max,NEW,driver errors,de_code_10,max,LOGS,False
+nw_drverr__de_code_10_last,NEW,driver errors,de_code_10,last,LOGS,False
+nw_drverr__de_code_10_trend,NEW,driver errors,de_code_10,trend,LOGS,False
+nw_drverr__de_code_14_mean,NEW,driver errors,de_code_14,mean,LOGS,False
+nw_drverr__de_code_14_max,NEW,driver errors,de_code_14,max,LOGS,False
+nw_drverr__de_code_14_last,NEW,driver errors,de_code_14,last,LOGS,False
+nw_drverr__de_code_14_trend,NEW,driver errors,de_code_14,trend,LOGS,False
+nw_drverr__de_code_22_mean,NEW,driver errors,de_code_22,mean,LOGS,False
+nw_drverr__de_code_22_max,NEW,driver errors,de_code_22,max,LOGS,False
+nw_drverr__de_code_22_last,NEW,driver errors,de_code_22,last,LOGS,False
+nw_drverr__de_code_22_trend,NEW,driver errors,de_code_22,trend,LOGS,False
+nw_drverr__de_code_24_mean,NEW,driver errors,de_code_24,mean,LOGS,False
+nw_drverr__de_code_24_max,NEW,driver errors,de_code_24,max,LOGS,False
+nw_drverr__de_code_24_last,NEW,driver errors,de_code_24,last,LOGS,False
+nw_drverr__de_code_24_trend,NEW,driver errors,de_code_24,trend,LOGS,False
+nw_drverr__de_code_28_mean,NEW,driver errors,de_code_28,mean,LOGS,False
+nw_drverr__de_code_28_max,NEW,driver errors,de_code_28,max,LOGS,False
+nw_drverr__de_code_28_last,NEW,driver errors,de_code_28,last,LOGS,False
+nw_drverr__de_code_28_trend,NEW,driver errors,de_code_28,trend,LOGS,False
+nw_drverr__de_code_43_mean,NEW,driver errors,de_code_43,mean,LOGS,False
+nw_drverr__de_code_43_max,NEW,driver errors,de_code_43,max,LOGS,False
+nw_drverr__de_code_43_last,NEW,driver errors,de_code_43,last,LOGS,False
+nw_drverr__de_code_43_trend,NEW,driver errors,de_code_43,trend,LOGS,False
+nw_drverr__de_code_other_mean,NEW,driver errors,de_code_other,mean,LOGS,False
+nw_drverr__de_code_other_max,NEW,driver errors,de_code_other,max,LOGS,False
+nw_drverr__de_code_other_last,NEW,driver errors,de_code_other,last,LOGS,False
+nw_drverr__de_code_other_trend,NEW,driver errors,de_code_other,trend,LOGS,False
+nw_gpu__gpu_rows_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,mean,METRICS,False
+nw_gpu__gpu_rows_max,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,max,METRICS,False
+nw_gpu__gpu_rows_last,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,last,METRICS,False
+nw_gpu__gpu_rows_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,trend,METRICS,False
+nw_gpu__gpu_rows_ndays,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_rows,ndays,METRICS,False
+nw_gpu__gpus_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,mean,METRICS,False
+nw_gpu__gpus_max,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,max,METRICS,False
+nw_gpu__gpus_last,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,last,METRICS,False
+nw_gpu__gpus_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",gpus,trend,METRICS,False
+nw_gpu__gpu_names_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,mean,METRICS,False
+nw_gpu__gpu_names_max,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,max,METRICS,False
+nw_gpu__gpu_names_last,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,last,METRICS,False
+nw_gpu__gpu_names_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",gpu_names,trend,METRICS,False
+nw_gpu__avg_utilization_max_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,mean,METRICS,False
+nw_gpu__avg_utilization_max_max,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,max,METRICS,False
+nw_gpu__avg_utilization_max_last,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,last,METRICS,False
+nw_gpu__avg_utilization_max_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,trend,METRICS,False
+nw_gpu__avg_utilization_max_ndays,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_max,ndays,METRICS,False
+nw_gpu__avg_utilization_mean_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,mean,METRICS,False
+nw_gpu__avg_utilization_mean_max,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,max,METRICS,False
+nw_gpu__avg_utilization_mean_last,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,last,METRICS,False
+nw_gpu__avg_utilization_mean_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",avg_utilization_mean,trend,METRICS,False
+nw_gpu__min_utilization_max_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,mean,METRICS,False
+nw_gpu__min_utilization_max_max,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,max,METRICS,False
+nw_gpu__min_utilization_max_last,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,last,METRICS,False
+nw_gpu__min_utilization_max_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_max,trend,METRICS,False
+nw_gpu__min_utilization_mean_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,mean,METRICS,False
+nw_gpu__min_utilization_mean_max,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,max,METRICS,False
+nw_gpu__min_utilization_mean_last,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,last,METRICS,False
+nw_gpu__min_utilization_mean_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",min_utilization_mean,trend,METRICS,False
+nw_gpu__max_utilization_max_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,mean,METRICS,False
+nw_gpu__max_utilization_max_max,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,max,METRICS,False
+nw_gpu__max_utilization_max_last,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,last,METRICS,False
+nw_gpu__max_utilization_max_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_max,trend,METRICS,False
+nw_gpu__max_utilization_mean_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,mean,METRICS,False
+nw_gpu__max_utilization_mean_max,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,max,METRICS,False
+nw_gpu__max_utilization_mean_last,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,last,METRICS,False
+nw_gpu__max_utilization_mean_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",max_utilization_mean,trend,METRICS,False
+nw_gpu__sample_count_sum_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,mean,METRICS,False
+nw_gpu__sample_count_sum_max,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,max,METRICS,False
+nw_gpu__sample_count_sum_last,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,last,METRICS,False
+nw_gpu__sample_count_sum_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_sum,trend,METRICS,False
+nw_gpu__sample_count_max_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,mean,METRICS,False
+nw_gpu__sample_count_max_max,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,max,METRICS,False
+nw_gpu__sample_count_max_last,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,last,METRICS,False
+nw_gpu__sample_count_max_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",sample_count_max,trend,METRICS,False
+nw_gpu__periods_mean,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,mean,METRICS,False
+nw_gpu__periods_max,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,max,METRICS,False
+nw_gpu__periods_last,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,last,METRICS,False
+nw_gpu__periods_trend,NEW,"GPU (D3 aggregate, from 16 Apr)",periods,trend,METRICS,False
+nw_perfevent__pe_rows_mean,NEW,performance events,pe_rows,mean,LOGS,False
+nw_perfevent__pe_rows_max,NEW,performance events,pe_rows,max,LOGS,False
+nw_perfevent__pe_rows_last,NEW,performance events,pe_rows,last,LOGS,False
+nw_perfevent__pe_rows_trend,NEW,performance events,pe_rows,trend,LOGS,False
+nw_perfevent__pe_rows_ndays,NEW,performance events,pe_rows,ndays,LOGS,False
+nw_perfevent__pe_netlat_mean,NEW,performance events,pe_netlat,mean,LOGS,False
+nw_perfevent__pe_netlat_max,NEW,performance events,pe_netlat,max,LOGS,False
+nw_perfevent__pe_netlat_last,NEW,performance events,pe_netlat,last,LOGS,False
+nw_perfevent__pe_netlat_trend,NEW,performance events,pe_netlat,trend,LOGS,False
+nw_perfevent__pe_netlat_ndays,NEW,performance events,pe_netlat,ndays,LOGS,False
+nw_perfevent__pe_appcrash_mean,NEW,performance events,pe_appcrash,mean,LOGS,False
+nw_perfevent__pe_appcrash_max,NEW,performance events,pe_appcrash,max,LOGS,False
+nw_perfevent__pe_appcrash_last,NEW,performance events,pe_appcrash,last,LOGS,False
+nw_perfevent__pe_appcrash_trend,NEW,performance events,pe_appcrash,trend,LOGS,False
+nw_perfevent__pe_appcrash_ndays,NEW,performance events,pe_appcrash,ndays,LOGS,False
+nw_perfevent__pe_netoutage_mean,NEW,performance events,pe_netoutage,mean,LOGS,False
+nw_perfevent__pe_netoutage_max,NEW,performance events,pe_netoutage,max,LOGS,False
+nw_perfevent__pe_netoutage_last,NEW,performance events,pe_netoutage,last,LOGS,False
+nw_perfevent__pe_netoutage_trend,NEW,performance events,pe_netoutage,trend,LOGS,False
+nw_perfevent__pe_netoutage_ndays,NEW,performance events,pe_netoutage,ndays,LOGS,False
+nw_perfevent__pe_wifisignal_mean,NEW,performance events,pe_wifisignal,mean,LOGS,False
+nw_perfevent__pe_wifisignal_max,NEW,performance events,pe_wifisignal,max,LOGS,False
+nw_perfevent__pe_wifisignal_last,NEW,performance events,pe_wifisignal,last,LOGS,False
+nw_perfevent__pe_wifisignal_trend,NEW,performance events,pe_wifisignal,trend,LOGS,False
+nw_perfevent__pe_wifisignal_ndays,NEW,performance events,pe_wifisignal,ndays,LOGS,False
+nw_perfevent__pe_mem_mean,NEW,performance events,pe_mem,mean,LOGS,False
+nw_perfevent__pe_mem_max,NEW,performance events,pe_mem,max,LOGS,False
+nw_perfevent__pe_mem_last,NEW,performance events,pe_mem,last,LOGS,False
+nw_perfevent__pe_mem_trend,NEW,performance events,pe_mem,trend,LOGS,False
+nw_perfevent__pe_mem_ndays,NEW,performance events,pe_mem,ndays,LOGS,False
+nw_perfevent__pe_cpu_mean,NEW,performance events,pe_cpu,mean,LOGS,False
+nw_perfevent__pe_cpu_max,NEW,performance events,pe_cpu,max,LOGS,False
+nw_perfevent__pe_cpu_last,NEW,performance events,pe_cpu,last,LOGS,False
+nw_perfevent__pe_cpu_trend,NEW,performance events,pe_cpu,trend,LOGS,False
+nw_perfevent__pe_cpu_ndays,NEW,performance events,pe_cpu,ndays,LOGS,False
+nw_perfevent__pe_boottime_mean,NEW,performance events,pe_boottime,mean,LOGS,False
+nw_perfevent__pe_boottime_max,NEW,performance events,pe_boottime,max,LOGS,False
+nw_perfevent__pe_boottime_last,NEW,performance events,pe_boottime,last,LOGS,False
+nw_perfevent__pe_boottime_trend,NEW,performance events,pe_boottime,trend,LOGS,False
+nw_perfevent__pe_boottime_ndays,NEW,performance events,pe_boottime,ndays,LOGS,False
+nw_perfevent__pe_diskcap_ndays,NEW,performance events,pe_diskcap,ndays,LOGS,False
+nw_perfevent__pe_logontime_mean,NEW,performance events,pe_logontime,mean,LOGS,False
+nw_perfevent__pe_logontime_max,NEW,performance events,pe_logontime,max,LOGS,False
+nw_perfevent__pe_logontime_last,NEW,performance events,pe_logontime,last,LOGS,False
+nw_perfevent__pe_logontime_trend,NEW,performance events,pe_logontime,trend,LOGS,False
+nw_perfevent__pe_logontime_ndays,NEW,performance events,pe_logontime,ndays,LOGS,False
+nw_perfevent__pe_disklat_ndays,NEW,performance events,pe_disklat,ndays,LOGS,False
+nw_perfevent__pe_syscrash_ndays,NEW,performance events,pe_syscrash,ndays,LOGS,False
+hc_apps_days,NEW,driver and application change counts,hc_apps_days,,LOGS,True
+hc_apps_names,NEW,driver and application change counts,hc_apps_names,,LOGS,True
+hc_apps_maxday,NEW,driver and application change counts,hc_apps_maxday,,LOGS,True
+hc_drivers_days,NEW,driver and application change counts,hc_drivers_days,,LOGS,True
+hc_drivers_names,NEW,driver and application change counts,hc_drivers_names,,LOGS,True
+hc_drivers_maxday,NEW,driver and application change counts,hc_drivers_maxday,,LOGS,True
+pr_apps__r1,PRESENCE,driver and application presence flags,pr_apps__r1,,OTHER,False
+pr_apps__r3,PRESENCE,driver and application presence flags,pr_apps__r3,,OTHER,False
+pr_apps__r4,PRESENCE,driver and application presence flags,pr_apps__r4,,OTHER,False
+pr_apps__r5,PRESENCE,driver and application presence flags,pr_apps__r5,,OTHER,False
+pr_apps__r6,PRESENCE,driver and application presence flags,pr_apps__r6,,OTHER,False
+pr_apps__r7,PRESENCE,driver and application presence flags,pr_apps__r7,,OTHER,False
+pr_apps__r8,PRESENCE,driver and application presence flags,pr_apps__r8,,OTHER,False
+pr_apps__r9,PRESENCE,driver and application presence flags,pr_apps__r9,,OTHER,False
+pr_apps__r10,PRESENCE,driver and application presence flags,pr_apps__r10,,OTHER,False
+pr_apps__r11,PRESENCE,driver and application presence flags,pr_apps__r11,,OTHER,False
+pr_apps__r12,PRESENCE,driver and application presence flags,pr_apps__r12,,OTHER,False
+pr_apps__r13,PRESENCE,driver and application presence flags,pr_apps__r13,,OTHER,False
+pr_apps__r14,PRESENCE,driver and application presence flags,pr_apps__r14,,OTHER,False
+pr_apps__r15,PRESENCE,driver and application presence flags,pr_apps__r15,,OTHER,False
+pr_apps__r16,PRESENCE,driver and application presence flags,pr_apps__r16,,OTHER,False
+pr_apps__r17,PRESENCE,driver and application presence flags,pr_apps__r17,,OTHER,False
+pr_apps__r18,PRESENCE,driver and application presence flags,pr_apps__r18,,OTHER,False
+pr_apps__r19,PRESENCE,driver and application presence flags,pr_apps__r19,,OTHER,False
+pr_apps__r20,PRESENCE,driver and application presence flags,pr_apps__r20,,OTHER,False
+pr_apps__r21,PRESENCE,driver and application presence flags,pr_apps__r21,,OTHER,False
+pr_apps__r23,PRESENCE,driver and application presence flags,pr_apps__r23,,OTHER,False
+pr_apps__r24,PRESENCE,driver and application presence flags,pr_apps__r24,,OTHER,False
+pr_apps__r25,PRESENCE,driver and application presence flags,pr_apps__r25,,OTHER,False
+pr_apps__r26,PRESENCE,driver and application presence flags,pr_apps__r26,,OTHER,False
+pr_apps__r27,PRESENCE,driver and application presence flags,pr_apps__r27,,OTHER,False
+pr_apps__r28,PRESENCE,driver and application presence flags,pr_apps__r28,,OTHER,False
+pr_apps__r29,PRESENCE,driver and application presence flags,pr_apps__r29,,OTHER,False
+pr_apps__r30,PRESENCE,driver and application presence flags,pr_apps__r30,,OTHER,False
+pr_apps__r31,PRESENCE,driver and application presence flags,pr_apps__r31,,OTHER,False
+pr_apps__r32,PRESENCE,driver and application presence flags,pr_apps__r32,,OTHER,False
+pr_apps__r33,PRESENCE,driver and application presence flags,pr_apps__r33,,OTHER,False
+pr_apps__r34,PRESENCE,driver and application presence flags,pr_apps__r34,,OTHER,False
+pr_apps__r35,PRESENCE,driver and application presence flags,pr_apps__r35,,OTHER,False
+pr_apps__r36,PRESENCE,driver and application presence flags,pr_apps__r36,,OTHER,False
+pr_apps__r37,PRESENCE,driver and application presence flags,pr_apps__r37,,OTHER,False
+pr_apps__r38,PRESENCE,driver and application presence flags,pr_apps__r38,,OTHER,False
+pr_apps__r39,PRESENCE,driver and application presence flags,pr_apps__r39,,OTHER,False
+pr_apps__r40,PRESENCE,driver and application presence flags,pr_apps__r40,,OTHER,False
+pr_apps__r41,PRESENCE,driver and application presence flags,pr_apps__r41,,OTHER,False
+pr_apps__r42,PRESENCE,driver and application presence flags,pr_apps__r42,,OTHER,False
+pr_apps__r43,PRESENCE,driver and application presence flags,pr_apps__r43,,OTHER,False
+pr_apps__r44,PRESENCE,driver and application presence flags,pr_apps__r44,,OTHER,False
+pr_apps__r45,PRESENCE,driver and application presence flags,pr_apps__r45,,OTHER,False
+pr_apps__r46,PRESENCE,driver and application presence flags,pr_apps__r46,,OTHER,False
+pr_apps__r47,PRESENCE,driver and application presence flags,pr_apps__r47,,OTHER,False
+pr_apps__r48,PRESENCE,driver and application presence flags,pr_apps__r48,,OTHER,False
+pr_apps__r49,PRESENCE,driver and application presence flags,pr_apps__r49,,OTHER,False
+pr_apps__r50,PRESENCE,driver and application presence flags,pr_apps__r50,,OTHER,False
+pr_apps__r51,PRESENCE,driver and application presence flags,pr_apps__r51,,OTHER,False
+pr_apps__r52,PRESENCE,driver and application presence flags,pr_apps__r52,,OTHER,False
+pr_apps__r53,PRESENCE,driver and application presence flags,pr_apps__r53,,OTHER,False
+pr_apps__r54,PRESENCE,driver and application presence flags,pr_apps__r54,,OTHER,False
+pr_apps__r55,PRESENCE,driver and application presence flags,pr_apps__r55,,OTHER,False
+pr_apps__r56,PRESENCE,driver and application presence flags,pr_apps__r56,,OTHER,False
+pr_apps__r57,PRESENCE,driver and application presence flags,pr_apps__r57,,OTHER,False
+pr_apps__r58,PRESENCE,driver and application presence flags,pr_apps__r58,,OTHER,False
+pr_apps__r59,PRESENCE,driver and application presence flags,pr_apps__r59,,OTHER,False
+pr_apps__r60,PRESENCE,driver and application presence flags,pr_apps__r60,,OTHER,False
+pr_apps__r61,PRESENCE,driver and application presence flags,pr_apps__r61,,OTHER,False
+pr_apps__r62,PRESENCE,driver and application presence flags,pr_apps__r62,,OTHER,False
+pr_apps__r63,PRESENCE,driver and application presence flags,pr_apps__r63,,OTHER,False
+pr_apps__r64,PRESENCE,driver and application presence flags,pr_apps__r64,,OTHER,False
+pr_apps__r65,PRESENCE,driver and application presence flags,pr_apps__r65,,OTHER,False
+pr_apps__r66,PRESENCE,driver and application presence flags,pr_apps__r66,,OTHER,False
+pr_apps__r67,PRESENCE,driver and application presence flags,pr_apps__r67,,OTHER,False
+pr_apps__r68,PRESENCE,driver and application presence flags,pr_apps__r68,,OTHER,False
+pr_apps__r69,PRESENCE,driver and application presence flags,pr_apps__r69,,OTHER,False
+pr_apps__r70,PRESENCE,driver and application presence flags,pr_apps__r70,,OTHER,False
+pr_apps__r71,PRESENCE,driver and application presence flags,pr_apps__r71,,OTHER,False
+pr_apps__r72,PRESENCE,driver and application presence flags,pr_apps__r72,,OTHER,False
+pr_apps__r73,PRESENCE,driver and application presence flags,pr_apps__r73,,OTHER,False
+pr_apps__r74,PRESENCE,driver and application presence flags,pr_apps__r74,,OTHER,False
+pr_apps__r75,PRESENCE,driver and application presence flags,pr_apps__r75,,OTHER,False
+pr_apps__r76,PRESENCE,driver and application presence flags,pr_apps__r76,,OTHER,False
+pr_apps__r77,PRESENCE,driver and application presence flags,pr_apps__r77,,OTHER,False
+pr_apps__r78,PRESENCE,driver and application presence flags,pr_apps__r78,,OTHER,False
+pr_apps__r79,PRESENCE,driver and application presence flags,pr_apps__r79,,OTHER,False
+pr_apps__r80,PRESENCE,driver and application presence flags,pr_apps__r80,,OTHER,False
+pr_apps__r81,PRESENCE,driver and application presence flags,pr_apps__r81,,OTHER,False
+pr_apps__r82,PRESENCE,driver and application presence flags,pr_apps__r82,,OTHER,False
+pr_apps__r83,PRESENCE,driver and application presence flags,pr_apps__r83,,OTHER,False
+pr_apps__r84,PRESENCE,driver and application presence flags,pr_apps__r84,,OTHER,False
+pr_apps__r85,PRESENCE,driver and application presence flags,pr_apps__r85,,OTHER,False
+pr_apps__r86,PRESENCE,driver and application presence flags,pr_apps__r86,,OTHER,False
+pr_apps__r87,PRESENCE,driver and application presence flags,pr_apps__r87,,OTHER,False
+pr_apps__r88,PRESENCE,driver and application presence flags,pr_apps__r88,,OTHER,False
+pr_apps__r91,PRESENCE,driver and application presence flags,pr_apps__r91,,OTHER,False
+pr_apps__r92,PRESENCE,driver and application presence flags,pr_apps__r92,,OTHER,False
+pr_apps__r93,PRESENCE,driver and application presence flags,pr_apps__r93,,OTHER,False
+pr_apps__r94,PRESENCE,driver and application presence flags,pr_apps__r94,,OTHER,False
+pr_apps__r95,PRESENCE,driver and application presence flags,pr_apps__r95,,OTHER,False
+pr_apps__r96,PRESENCE,driver and application presence flags,pr_apps__r96,,OTHER,False
+pr_apps__r97,PRESENCE,driver and application presence flags,pr_apps__r97,,OTHER,False
+pr_apps__r98,PRESENCE,driver and application presence flags,pr_apps__r98,,OTHER,False
+pr_apps__r99,PRESENCE,driver and application presence flags,pr_apps__r99,,OTHER,False
+pr_apps__r100,PRESENCE,driver and application presence flags,pr_apps__r100,,OTHER,False
+pr_drivers__r1,PRESENCE,driver and application presence flags,pr_drivers__r1,,OTHER,False
+pr_drivers__r2,PRESENCE,driver and application presence flags,pr_drivers__r2,,OTHER,False
+pr_drivers__r4,PRESENCE,driver and application presence flags,pr_drivers__r4,,OTHER,False
+pr_drivers__r5,PRESENCE,driver and application presence flags,pr_drivers__r5,,OTHER,False
+pr_drivers__r6,PRESENCE,driver and application presence flags,pr_drivers__r6,,OTHER,False
+pr_drivers__r7,PRESENCE,driver and application presence flags,pr_drivers__r7,,OTHER,False
+pr_drivers__r8,PRESENCE,driver and application presence flags,pr_drivers__r8,,OTHER,False
+pr_drivers__r9,PRESENCE,driver and application presence flags,pr_drivers__r9,,OTHER,False
+pr_drivers__r10,PRESENCE,driver and application presence flags,pr_drivers__r10,,OTHER,False
+pr_drivers__r11,PRESENCE,driver and application presence flags,pr_drivers__r11,,OTHER,False
+pr_drivers__r12,PRESENCE,driver and application presence flags,pr_drivers__r12,,OTHER,False
+pr_drivers__r13,PRESENCE,driver and application presence flags,pr_drivers__r13,,OTHER,False
+pr_drivers__r14,PRESENCE,driver and application presence flags,pr_drivers__r14,,OTHER,False
+pr_drivers__r15,PRESENCE,driver and application presence flags,pr_drivers__r15,,OTHER,False
+pr_drivers__r16,PRESENCE,driver and application presence flags,pr_drivers__r16,,OTHER,False
+pr_drivers__r17,PRESENCE,driver and application presence flags,pr_drivers__r17,,OTHER,False
+pr_drivers__r18,PRESENCE,driver and application presence flags,pr_drivers__r18,,OTHER,False
+pr_drivers__r19,PRESENCE,driver and application presence flags,pr_drivers__r19,,OTHER,False
+pr_drivers__r20,PRESENCE,driver and application presence flags,pr_drivers__r20,,OTHER,False
+pr_drivers__r21,PRESENCE,driver and application presence flags,pr_drivers__r21,,OTHER,False
+pr_drivers__r22,PRESENCE,driver and application presence flags,pr_drivers__r22,,OTHER,False
+pr_drivers__r23,PRESENCE,driver and application presence flags,pr_drivers__r23,,OTHER,False
+pr_drivers__r24,PRESENCE,driver and application presence flags,pr_drivers__r24,,OTHER,False
+pr_drivers__r25,PRESENCE,driver and application presence flags,pr_drivers__r25,,OTHER,False
+pr_drivers__r26,PRESENCE,driver and application presence flags,pr_drivers__r26,,OTHER,False
+pr_drivers__r27,PRESENCE,driver and application presence flags,pr_drivers__r27,,OTHER,False
+pr_drivers__r28,PRESENCE,driver and application presence flags,pr_drivers__r28,,OTHER,False
+pr_drivers__r29,PRESENCE,driver and application presence flags,pr_drivers__r29,,OTHER,False
+pr_drivers__r30,PRESENCE,driver and application presence flags,pr_drivers__r30,,OTHER,False
+pr_drivers__r31,PRESENCE,driver and application presence flags,pr_drivers__r31,,OTHER,False
+pr_drivers__r32,PRESENCE,driver and application presence flags,pr_drivers__r32,,OTHER,False
+pr_drivers__r33,PRESENCE,driver and application presence flags,pr_drivers__r33,,OTHER,False
+pr_drivers__r34,PRESENCE,driver and application presence flags,pr_drivers__r34,,OTHER,False
+pr_drivers__r35,PRESENCE,driver and application presence flags,pr_drivers__r35,,OTHER,False
+pr_drivers__r36,PRESENCE,driver and application presence flags,pr_drivers__r36,,OTHER,False
+pr_drivers__r37,PRESENCE,driver and application presence flags,pr_drivers__r37,,OTHER,False
+pr_drivers__r38,PRESENCE,driver and application presence flags,pr_drivers__r38,,OTHER,False
+pr_drivers__r39,PRESENCE,driver and application presence flags,pr_drivers__r39,,OTHER,False
+pr_drivers__r40,PRESENCE,driver and application presence flags,pr_drivers__r40,,OTHER,False
+pr_drivers__r41,PRESENCE,driver and application presence flags,pr_drivers__r41,,OTHER,False
+pr_drivers__r42,PRESENCE,driver and application presence flags,pr_drivers__r42,,OTHER,False
+pr_drivers__r43,PRESENCE,driver and application presence flags,pr_drivers__r43,,OTHER,False
+pr_drivers__r44,PRESENCE,driver and application presence flags,pr_drivers__r44,,OTHER,False
+pr_drivers__r45,PRESENCE,driver and application presence flags,pr_drivers__r45,,OTHER,False
+pr_drivers__r46,PRESENCE,driver and application presence flags,pr_drivers__r46,,OTHER,False
+pr_drivers__r47,PRESENCE,driver and application presence flags,pr_drivers__r47,,OTHER,False
+pr_drivers__r48,PRESENCE,driver and application presence flags,pr_drivers__r48,,OTHER,False
+pr_drivers__r49,PRESENCE,driver and application presence flags,pr_drivers__r49,,OTHER,False
+pr_drivers__r51,PRESENCE,driver and application presence flags,pr_drivers__r51,,OTHER,False
+pr_drivers__r52,PRESENCE,driver and application presence flags,pr_drivers__r52,,OTHER,False
+pr_drivers__r53,PRESENCE,driver and application presence flags,pr_drivers__r53,,OTHER,False
+pr_drivers__r54,PRESENCE,driver and application presence flags,pr_drivers__r54,,OTHER,False
+pr_drivers__r55,PRESENCE,driver and application presence flags,pr_drivers__r55,,OTHER,False
+pr_drivers__r56,PRESENCE,driver and application presence flags,pr_drivers__r56,,OTHER,False
+pr_drivers__r57,PRESENCE,driver and application presence flags,pr_drivers__r57,,OTHER,False
+pr_drivers__r58,PRESENCE,driver and application presence flags,pr_drivers__r58,,OTHER,False
+pr_drivers__r59,PRESENCE,driver and application presence flags,pr_drivers__r59,,OTHER,False
+pr_drivers__r60,PRESENCE,driver and application presence flags,pr_drivers__r60,,OTHER,False
+pr_drivers__r61,PRESENCE,driver and application presence flags,pr_drivers__r61,,OTHER,False
+pr_drivers__r62,PRESENCE,driver and application presence flags,pr_drivers__r62,,OTHER,False
+pr_drivers__r63,PRESENCE,driver and application presence flags,pr_drivers__r63,,OTHER,False
+pr_drivers__r64,PRESENCE,driver and application presence flags,pr_drivers__r64,,OTHER,False
+pr_drivers__r65,PRESENCE,driver and application presence flags,pr_drivers__r65,,OTHER,False
+pr_drivers__r66,PRESENCE,driver and application presence flags,pr_drivers__r66,,OTHER,False
+pr_drivers__r67,PRESENCE,driver and application presence flags,pr_drivers__r67,,OTHER,False
+pr_drivers__r68,PRESENCE,driver and application presence flags,pr_drivers__r68,,OTHER,False
+pr_drivers__r69,PRESENCE,driver and application presence flags,pr_drivers__r69,,OTHER,False
+pr_drivers__r70,PRESENCE,driver and application presence flags,pr_drivers__r70,,OTHER,False
+pr_drivers__r71,PRESENCE,driver and application presence flags,pr_drivers__r71,,OTHER,False
+pr_drivers__r72,PRESENCE,driver and application presence flags,pr_drivers__r72,,OTHER,False
+pr_drivers__r73,PRESENCE,driver and application presence flags,pr_drivers__r73,,OTHER,False
+pr_drivers__r74,PRESENCE,driver and application presence flags,pr_drivers__r74,,OTHER,False
+pr_drivers__r75,PRESENCE,driver and application presence flags,pr_drivers__r75,,OTHER,False
+pr_drivers__r76,PRESENCE,driver and application presence flags,pr_drivers__r76,,OTHER,False
+pr_drivers__r77,PRESENCE,driver and application presence flags,pr_drivers__r77,,OTHER,False
+pr_drivers__r78,PRESENCE,driver and application presence flags,pr_drivers__r78,,OTHER,False
+pr_drivers__r79,PRESENCE,driver and application presence flags,pr_drivers__r79,,OTHER,False
+pr_drivers__r80,PRESENCE,driver and application presence flags,pr_drivers__r80,,OTHER,False
+pr_drivers__r81,PRESENCE,driver and application presence flags,pr_drivers__r81,,OTHER,False
+pr_drivers__r82,PRESENCE,driver and application presence flags,pr_drivers__r82,,OTHER,False
+pr_drivers__r83,PRESENCE,driver and application presence flags,pr_drivers__r83,,OTHER,False
+pr_drivers__r84,PRESENCE,driver and application presence flags,pr_drivers__r84,,OTHER,False
+pr_drivers__r86,PRESENCE,driver and application presence flags,pr_drivers__r86,,OTHER,False
+pr_drivers__r88,PRESENCE,driver and application presence flags,pr_drivers__r88,,OTHER,False
+pr_drivers__r89,PRESENCE,driver and application presence flags,pr_drivers__r89,,OTHER,False
+pr_drivers__r90,PRESENCE,driver and application presence flags,pr_drivers__r90,,OTHER,False
+pr_drivers__r91,PRESENCE,driver and application presence flags,pr_drivers__r91,,OTHER,False
+pr_drivers__r94,PRESENCE,driver and application presence flags,pr_drivers__r94,,OTHER,False
+pr_drivers__r95,PRESENCE,driver and application presence flags,pr_drivers__r95,,OTHER,False
+pr_drivers__r96,PRESENCE,driver and application presence flags,pr_drivers__r96,,OTHER,False
+pr_drivers__r97,PRESENCE,driver and application presence flags,pr_drivers__r97,,OTHER,False
+pr_drivers__r100,PRESENCE,driver and application presence flags,pr_drivers__r100,,OTHER,False
+pf_model__Dell Pro 14 Plus PB14250,PROFILE,registry and D3 device table,pf_model__Dell Pro 14 Plus PB14250,,OTHER,False
+pf_model__Dell Pro Micro Plus QBM1250,PROFILE,registry and D3 device table,pf_model__Dell Pro Micro Plus QBM1250,,OTHER,False
+pf_model__Dell Pro Micro QCM1250,PROFILE,registry and D3 device table,pf_model__Dell Pro Micro QCM1250,,OTHER,False
+pf_model__Dell Pro Slim Plus QBS1250,PROFILE,registry and D3 device table,pf_model__Dell Pro Slim Plus QBS1250,,OTHER,False
+pf_model__HP EliteBook 840 14 inch G10 Notebook PC,PROFILE,registry and D3 device table,pf_model__HP EliteBook 840 14 inch G10 Notebook PC,,OTHER,False
+pf_model__HP EliteBook 840 14 inch G11 Notebook PC,PROFILE,registry and D3 device table,pf_model__HP EliteBook 840 14 inch G11 Notebook PC,,OTHER,False
+pf_model__HP EliteBook 840 G8 Notebook PC,PROFILE,registry and D3 device table,pf_model__HP EliteBook 840 G8 Notebook PC,,OTHER,False
+pf_model__HP EliteDesk 800 G6 Desktop Mini PC,PROFILE,registry and D3 device table,pf_model__HP EliteDesk 800 G6 Desktop Mini PC,,OTHER,False
+pf_model__HP EliteDesk 800 G6 Small Form Factor PC,PROFILE,registry and D3 device table,pf_model__HP EliteDesk 800 G6 Small Form Factor PC,,OTHER,False
+pf_model__HP Pro SFF 400 G9 Desktop PC,PROFILE,registry and D3 device table,pf_model__HP Pro SFF 400 G9 Desktop PC,,OTHER,False
+pf_model__HP ProDesk 400 G5 SFF,PROFILE,registry and D3 device table,pf_model__HP ProDesk 400 G5 SFF,,OTHER,False
+pf_model__Latitude 7420,PROFILE,registry and D3 device table,pf_model__Latitude 7420,,OTHER,False
+pf_model__Latitude 7430,PROFILE,registry and D3 device table,pf_model__Latitude 7430,,OTHER,False
+pf_model__Latitude 7440,PROFILE,registry and D3 device table,pf_model__Latitude 7440,,OTHER,False
+pf_model__Latitude 7450,PROFILE,registry and D3 device table,pf_model__Latitude 7450,,OTHER,False
+pf_model__None,PROFILE,registry and D3 device table,pf_model__None,,OTHER,False
+pf_model__OptiPlex 3000,PROFILE,registry and D3 device table,pf_model__OptiPlex 3000,,OTHER,False
+pf_model__OptiPlex 3050,PROFILE,registry and D3 device table,pf_model__OptiPlex 3050,,OTHER,False
+pf_model__OptiPlex 3060,PROFILE,registry and D3 device table,pf_model__OptiPlex 3060,,OTHER,False
+pf_model__OptiPlex 3070,PROFILE,registry and D3 device table,pf_model__OptiPlex 3070,,OTHER,False
+pf_model__OptiPlex 3080,PROFILE,registry and D3 device table,pf_model__OptiPlex 3080,,OTHER,False
+pf_model__OptiPlex 3090,PROFILE,registry and D3 device table,pf_model__OptiPlex 3090,,OTHER,False
+pf_model__OptiPlex Micro 7010,PROFILE,registry and D3 device table,pf_model__OptiPlex Micro 7010,,OTHER,False
+pf_model__OptiPlex Micro 7020,PROFILE,registry and D3 device table,pf_model__OptiPlex Micro 7020,,OTHER,False
+pf_model__OptiPlex SFF 7010,PROFILE,registry and D3 device table,pf_model__OptiPlex SFF 7010,,OTHER,False
+pf_model__OptiPlex SFF 7020,PROFILE,registry and D3 device table,pf_model__OptiPlex SFF 7020,,OTHER,False
+pf_model__Precision 5820 Tower,PROFILE,registry and D3 device table,pf_model__Precision 5820 Tower,,OTHER,False
+pf_model__ThinkPad P1 Gen 7,PROFILE,registry and D3 device table,pf_model__ThinkPad P1 Gen 7,,OTHER,False
+pf_model__ThinkPad P1 Gen 8,PROFILE,registry and D3 device table,pf_model__ThinkPad P1 Gen 8,,OTHER,False
+pf_model__ThinkPad T14s Gen 6,PROFILE,registry and D3 device table,pf_model__ThinkPad T14s Gen 6,,OTHER,False
+pf_model__other_model,PROFILE,registry and D3 device table,pf_model__other_model,,OTHER,False
+pf_mfr__,PROFILE,registry and D3 device table,pf_mfr__,,OTHER,False
+pf_mfr__Dell Inc.,PROFILE,registry and D3 device table,pf_mfr__Dell Inc.,,OTHER,False
+pf_mfr__HP,PROFILE,registry and D3 device table,pf_mfr__HP,,OTHER,False
+pf_mfr__LENOVO,PROFILE,registry and D3 device table,pf_mfr__LENOVO,,OTHER,False
+pf_mfr__Microsoft Corporation,PROFILE,registry and D3 device table,pf_mfr__Microsoft Corporation,,OTHER,False
+pf_mfr__other,PROFILE,registry and D3 device table,pf_mfr__other,,OTHER,False
+pf_chassis__All-in-One,PROFILE,registry and D3 device table,pf_chassis__All-in-One,,OTHER,False
+pf_chassis__Convertible,PROFILE,registry and D3 device table,pf_chassis__Convertible,,OTHER,False
+pf_chassis__Desktop,PROFILE,registry and D3 device table,pf_chassis__Desktop,,OTHER,False
+pf_chassis__Laptop,PROFILE,registry and D3 device table,pf_chassis__Laptop,,OTHER,False
+pf_chassis__Lunch Box,PROFILE,registry and D3 device table,pf_chassis__Lunch Box,,OTHER,False
+pf_chassis__Mini PC,PROFILE,registry and D3 device table,pf_chassis__Mini PC,,OTHER,False
+pf_chassis__Mini Tower,PROFILE,registry and D3 device table,pf_chassis__Mini Tower,,OTHER,False
+pf_chassis__Notebook,PROFILE,registry and D3 device table,pf_chassis__Notebook,,OTHER,False
+pf_chassis__Space Saving,PROFILE,registry and D3 device table,pf_chassis__Space Saving,,OTHER,False
+pf_role__Empty string found,PROFILE,registry and D3 device table,pf_role__Empty string found,,OTHER,False
+pf_role__Kiosk,PROFILE,registry and D3 device table,pf_role__Kiosk,,OTHER,False
+pf_role__Kiosk1809,PROFILE,registry and D3 device table,pf_role__Kiosk1809,,OTHER,False
+pf_role__Not Provided,PROFILE,registry and D3 device table,pf_role__Not Provided,,OTHER,False
+pf_role__Standard,PROFILE,registry and D3 device table,pf_role__Standard,,OTHER,False
+pf_role__other,PROFILE,registry and D3 device table,pf_role__other,,OTHER,False
+pf_os__other,PROFILE,registry and D3 device table,pf_os__other,,OTHER,False
+pf_os__win10_ent,PROFILE,registry and D3 device table,pf_os__win10_ent,,OTHER,False
+pf_os__win10_other,PROFILE,registry and D3 device table,pf_os__win10_other,,OTHER,False
+pf_os__win10_pro,PROFILE,registry and D3 device table,pf_os__win10_pro,,OTHER,False
+pf_os__win11_ent,PROFILE,registry and D3 device table,pf_os__win11_ent,,OTHER,False
+pf_os__win11_other,PROFILE,registry and D3 device table,pf_os__win11_other,,OTHER,False
+pf_os__win11_pro,PROFILE,registry and D3 device table,pf_os__win11_pro,,OTHER,False
+pf_first_seen_days,PROFILE,registry and D3 device table,pf_first_seen_days,,OTHER,False
+pf_ram_gb,PROFILE,registry and D3 device table,pf_ram_gb,,OTHER,False
+pf_store_pc,PROFILE,registry and D3 device table,pf_store_pc,,OTHER,False
+pf_has_battery_reading,PROFILE,registry and D3 device table,pf_has_battery_reading,,OTHER,False
+hx_n7d__0,HISTORY,population P tickets,hx_n7d__0,,OTHER,False
+hx_n7d__1,HISTORY,population P tickets,hx_n7d__1,,OTHER,False
+hx_n7d__2,HISTORY,population P tickets,hx_n7d__2,,OTHER,False
+hx_n7d__3,HISTORY,population P tickets,hx_n7d__3,,OTHER,False
+hx_n7d__4,HISTORY,population P tickets,hx_n7d__4,,OTHER,False
+hx_n7d__5,HISTORY,population P tickets,hx_n7d__5,,OTHER,False
+hx_n7d__6,HISTORY,population P tickets,hx_n7d__6,,OTHER,False
+hx_n7d__7,HISTORY,population P tickets,hx_n7d__7,,OTHER,False
+hx_n28d__0,HISTORY,population P tickets,hx_n28d__0,,OTHER,False
+hx_n28d__1,HISTORY,population P tickets,hx_n28d__1,,OTHER,False
+hx_n28d__2,HISTORY,population P tickets,hx_n28d__2,,OTHER,False
+hx_n28d__3,HISTORY,population P tickets,hx_n28d__3,,OTHER,False
+hx_n28d__4,HISTORY,population P tickets,hx_n28d__4,,OTHER,False
+hx_n28d__5,HISTORY,population P tickets,hx_n28d__5,,OTHER,False
+hx_n28d__6,HISTORY,population P tickets,hx_n28d__6,,OTHER,False
+hx_n28d__7,HISTORY,population P tickets,hx_n28d__7,,OTHER,False
+hx_n90d__0,HISTORY,population P tickets,hx_n90d__0,,OTHER,False
+hx_n90d__1,HISTORY,population P tickets,hx_n90d__1,,OTHER,False
+hx_n90d__2,HISTORY,population P tickets,hx_n90d__2,,OTHER,False
+hx_n90d__3,HISTORY,population P tickets,hx_n90d__3,,OTHER,False
+hx_n90d__4,HISTORY,population P tickets,hx_n90d__4,,OTHER,False
+hx_n90d__5,HISTORY,population P tickets,hx_n90d__5,,OTHER,False
+hx_n90d__6,HISTORY,population P tickets,hx_n90d__6,,OTHER,False
+hx_n90d__7,HISTORY,population P tickets,hx_n90d__7,,OTHER,False
+hx_days_since__0,HISTORY,population P tickets,hx_days_since__0,,OTHER,False
+hx_days_since__1,HISTORY,population P tickets,hx_days_since__1,,OTHER,False
+hx_days_since__2,HISTORY,population P tickets,hx_days_since__2,,OTHER,False
+hx_days_since__3,HISTORY,population P tickets,hx_days_since__3,,OTHER,False
+hx_days_since__4,HISTORY,population P tickets,hx_days_since__4,,OTHER,False
+hx_days_since__5,HISTORY,population P tickets,hx_days_since__5,,OTHER,False
+hx_days_since__6,HISTORY,population P tickets,hx_days_since__6,,OTHER,False
+hx_days_since__7,HISTORY,population P tickets,hx_days_since__7,,OTHER,False
+hx_days_since__any,HISTORY,population P tickets,hx_days_since__any,,OTHER,False
+hx_open__0,HISTORY,population P tickets,hx_open__0,,OTHER,False
+hx_open__1,HISTORY,population P tickets,hx_open__1,,OTHER,False
+hx_open__2,HISTORY,population P tickets,hx_open__2,,OTHER,False
+hx_open__3,HISTORY,population P tickets,hx_open__3,,OTHER,False
+hx_open__4,HISTORY,population P tickets,hx_open__4,,OTHER,False
+hx_open__5,HISTORY,population P tickets,hx_open__5,,OTHER,False
+hx_open__6,HISTORY,population P tickets,hx_open__6,,OTHER,False
+hx_open__7,HISTORY,population P tickets,hx_open__7,,OTHER,False
+hx_last_issue__0,HISTORY,population P tickets,hx_last_issue__0,,OTHER,False
+hx_last_issue__1,HISTORY,population P tickets,hx_last_issue__1,,OTHER,False
+hx_last_issue__2,HISTORY,population P tickets,hx_last_issue__2,,OTHER,False
+hx_last_issue__3,HISTORY,population P tickets,hx_last_issue__3,,OTHER,False
+hx_last_issue__4,HISTORY,population P tickets,hx_last_issue__4,,OTHER,False
+hx_last_issue__5,HISTORY,population P tickets,hx_last_issue__5,,OTHER,False
+hx_last_issue__6,HISTORY,population P tickets,hx_last_issue__6,,OTHER,False
+hx_last_issue__7,HISTORY,population P tickets,hx_last_issue__7,,OTHER,False

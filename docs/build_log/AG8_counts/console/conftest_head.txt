@@ -1,0 +1,102 @@
+tests/conftest.py:98:def fixture_store(tmp_path_factory):
+tests/conftest.py:101:    root = tmp_path_factory.mktemp("data")
+---
+Makefile
+README.md
+__pycache__
+_archive
+_snapshots
+app
+configs
+data
+docs
+logs
+models
+reports
+requirements.lock.txt
+requirements.txt
+results
+src
+tests
+thesis
+---
+"""Test fixtures: every test writes results into its own temporary folder (EW_RESULTS_ROOT), never into the real results/. A test that runs `plan`, `smoke`,
+`run`, `freeze`, `score-locked` or `report` uses the `temp_root` fixture: one temporary root, selected by EW_ROOT, that holds data/, results/, models/, reports/ and
+docs/ (the commands refuse to start on the real folders when called from a test: ew.orchestrate.guard). The session fails if any file of the real results/, models/ or
+reports/ folders, the freeze marker or a generated document was written, changed or removed while the tests ran (AG2 decision 7, AG8 decision 3)."""
+
+from __future__ import annotations
+
+import pytest
+
+from ew.core import paths, privacy
+
+
+@pytest.fixture(autouse=True)
+def results_root(tmp_path, monkeypatch):
+    root = tmp_path / "results"
+    monkeypatch.setenv(paths.RESULTS_ROOT_ENV, str(root))
+    privacy.get_salt.cache_clear()
+    return root
+
+
+@pytest.fixture()
+def temp_root(tmp_path, monkeypatch):
+    """A temporary project root selected by the environment variable EW_ROOT: data/, results/, models/, reports/ and docs/ are folders under it (all empty).
+
+    Every test that runs plan, smoke, run, freeze, score-locked or report (Python or CLI) uses this fixture; without it the commands are refused. EW_RESULTS_ROOT
+    and EW_DATA_ROOT are pointed at the same folders so that no other setting can send the test to the real data or results."""
+    root = tmp_path / "root"
+    for name in paths.FOLDERS_GUARDED:
+        (root / name).mkdir(parents=True)
+    monkeypatch.setenv(paths.ROOT_ENV, str(root))
+    monkeypatch.setenv(paths.RESULTS_ROOT_ENV, str(root / "results"))
+    monkeypatch.setenv(paths.DATA_ROOT_ENV, str(root / "data"))
+    privacy.get_salt.cache_clear()
+    return root
+
+
+ALLOWED_RESULTS_FILES = {"nab_constants.json", "log_availability_by_label.csv", "log_counts_matched.csv", "log_text_restricted_checks.csv", "log_text_matched.csv", "log_counts_sensitivity.csv", "log_counts_sensitivity_smoke.csv"}      # written once on purpose (AG4 decision 1, AG6 decision 2); not test outputs
+WATCHED_FOLDERS = ("results", "models", "reports")
+WATCHED_FILES = ("data/cases/freeze.marker", "docs/RESULTS.md", "docs/STUDIES.md", "docs/DATA_CATALOG.md")      # the freeze marker and the documents `make report` generates
+
+
+def _real_files():
+    """{path: (mtime_ns, size)} of every file of the real results/, models/ and reports/ folders (except the results files written on purpose), the freeze marker and
+    the generated documents."""
+    root = paths.get_root()
+    out = {}
+    for sub in WATCHED_FOLDERS:
+        base = root / sub
+        if base.is_dir():
+            for p in base.rglob("*"):
+                if p.is_file() and not (sub == "results" and p.name in ALLOWED_RESULTS_FILES):
+                    st = p.stat()
+                    out[str(p)] = (st.st_mtime_ns, st.st_size)
+    for rel in WATCHED_FILES:
+        f = root / rel
+        if f.is_file():
+            st = f.stat()
+            out[str(f)] = (st.st_mtime_ns, st.st_size)
+    return out
+
+
+_real_results_files = _real_files          # the name the AG2 guard test (tests/unit/test_results_guard.py) imports
+
+
+def _changes(before, now):
+    """New, changed and removed files between two `_real_files()` readings, as ['new <path>', 'changed <path>', 'removed <path>']."""
+    return ([f"new {p}" for p in now if p not in before] + [f"changed {p}" for p in now if p in before and now[p] != before[p]]
+            + [f"removed {p}" for p in before if p not in now])
+
+
+_RESULTS_AT_START = {}
+
+
+def pytest_sessionstart(session):
+    """The real results/ may hold the output of `make smoke` or `make run` (AG7): only files that are new, changed or removed during the session count."""
+    _RESULTS_AT_START.clear()
+    _RESULTS_AT_START.update(_real_files())
+
+
+def pytest_sessionfinish(session, exitstatus):

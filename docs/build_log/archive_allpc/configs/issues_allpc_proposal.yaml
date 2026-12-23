@@ -1,0 +1,244 @@
+contest: allpc_eda_v1
+status: PROPOSAL ONLY. Not applied to any live config; the owner decides.
+written: '2026-11-01'
+criteria_quoted:
+  K1: 'at least 50 tickets in P (docs/eda/issues/scripts/03_issues.py: MIN_N = 50, ''An issue is listed only if it has >= 50 tickets in P'')'
+  K2: 'at least 30 in every block (03_issues.py MIN_BLOCK = 30; T3b/T3d/T4 flag_under_30; frame_v3b.yaml min_positives: 30)'
+  K3: 'the ticket is about the PC itself (DECISIONS.md 28A: the 8 issues of issue_rules.py; the 7 hardware issues of the same file are excluded; one issue per row, one model per issue)'
+  K4: 'Orion shows a signal (docs/eda/orion/SUMMARY.md item 9: strongest column per issue, Cohen d >= 0.2); here AUC >= 0.56 and >= 3 standard errors above 0.5'
+  K5: success = tickets named correctly and their hours (DECISIONS.md 28E)
+current_8:
+- Slow / unresponsive
+- Freezing / hanging
+- Crash / blue screen / restart
+- Boot / power
+- Disk space / storage
+- Driver reinstall
+- Wi-Fi
+- Battery / charger
+proposed_set:
+- issue: Slow / unresponsive
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 6408
+  cases_train: 1807
+  cases_validation: 702
+  tickets_test: 891
+  tickets_live: 222
+  hours_capped_30d: 428850.5
+  median_hours: 1.35
+  best_input: 'reading family: gpu'
+  best_auc_within_class: 0.6225
+  reasons: ''
+- issue: Driver reinstall
+  rules: current rules
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 2053
+  cases_train: 810
+  cases_validation: 219
+  tickets_test: 150
+  tickets_live: 46
+  hours_capped_30d: 111033.4
+  median_hours: 0.95
+  best_input: 'reading family: perf_summary'
+  best_auc_within_class: 0.6893
+  reasons: ''
+- issue: Wi-Fi
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 1112
+  cases_train: 566
+  cases_validation: 81
+  tickets_test: 72
+  tickets_live: 12
+  hours_capped_30d: 103084.9
+  median_hours: 3.0
+  best_input: 'reading family: dhcp'
+  best_auc_within_class: 0.5907
+  reasons: ''
+- issue: Disk space / storage
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 1225
+  cases_train: 368
+  cases_validation: 127
+  tickets_test: 152
+  tickets_live: 38
+  hours_capped_30d: 87489.2
+  median_hours: 5.67
+  best_input: 'reading family: netadapter'
+  best_auc_within_class: 0.7413
+  reasons: ''
+- issue: Freezing / hanging
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 1390
+  cases_train: 316
+  cases_validation: 182
+  tickets_test: 232
+  tickets_live: 52
+  hours_capped_30d: 138271.6
+  median_hours: 14.91
+  best_input: 'reading family: telemetry'
+  best_auc_within_class: 0.5933
+  reasons: ''
+- issue: Crash / blue screen / restart
+  rules: current rules
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 1260
+  cases_train: 333
+  cases_validation: 131
+  tickets_test: 126
+  tickets_live: 24
+  hours_capped_30d: 161120.6
+  median_hours: 25.33
+  best_input: 'reading family: system_events'
+  best_auc_within_class: 0.6069
+  reasons: ''
+- issue: Boot / power
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 959
+  cases_train: 250
+  cases_validation: 141
+  tickets_test: 122
+  tickets_live: 47
+  hours_capped_30d: 53109.3
+  median_hours: 1.13
+  best_input: 'reading family: hygiene'
+  best_auc_within_class: 0.5815
+  reasons: ''
+- issue: Battery / charger
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 638
+  cases_train: 166
+  cases_validation: 102
+  tickets_test: 87
+  tickets_live: 32
+  hours_capped_30d: 22095.4
+  median_hours: 0.59
+  best_input: 'reading family: events'
+  best_auc_within_class: 0.6334
+  reasons: ''
+- issue: Component failure
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 2093
+  cases_train: 655
+  cases_validation: 326
+  tickets_test: 316
+  tickets_live: 89
+  hours_capped_30d: 65133.7
+  median_hours: 1.42
+  best_input: 'reading family: battery'
+  best_auc_within_class: 0.5855
+  reasons: ''
+- issue: Windows OS issue
+  rules: current rules
+  kind: PC fault
+  verdict: in
+  tickets_all_pcs: 1585
+  cases_train: 490
+  cases_validation: 206
+  tickets_test: 251
+  tickets_live: 62
+  hours_capped_30d: 136652.8
+  median_hours: 18.65
+  best_input: 'reading family: telemetry'
+  best_auc_within_class: 0.6391
+  reasons: ''
+added_to_current_8:
+- Component failure
+- Windows OS issue
+dropped_from_current_8: []
+kept_from_current_8:
+- Slow / unresponsive
+- Freezing / hanging
+- Crash / blue screen / restart
+- Boot / power
+- Disk space / storage
+- Driver reinstall
+- Wi-Fi
+- Battery / charger
+watch:
+- issue: Network connectivity
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: PC fault
+  verdict: watch
+  tickets_all_pcs: 2140
+  cases_train: 578
+  cases_validation: 246
+  tickets_test: 285
+  tickets_live: 64
+  hours_capped_30d: 127107.7
+  median_hours: 1.48
+  best_input: own past tickets of any issue, 28 days before S
+  best_auc_within_class: 0.5576
+  reasons: no clear signal (best AUC under 0.56 or under 3 standard errors)
+- issue: Monitor / display / screen
+  rules: proposed rule (see issue_rules_proposal.yaml)
+  kind: peripheral or physical
+  verdict: watch
+  tickets_all_pcs: 4210
+  cases_train: 1044
+  cases_validation: 514
+  tickets_test: 594
+  tickets_live: 171
+  hours_capped_30d: 174878.4
+  median_hours: 2.65
+  best_input: 'reading family: perf_summary'
+  best_auc_within_class: 0.5627
+  reasons: 'peripheral or physical: Orion has no sensor for the part itself'
+- issue: Memory (RAM)
+  rules: current rules
+  kind: PC fault
+  verdict: watch
+  tickets_all_pcs: 53
+  cases_train: 13
+  cases_validation: 4
+  tickets_test: 7
+  tickets_live: 3
+  hours_capped_30d: 6828.2
+  median_hours: 21.44
+  best_input: 'reading family: system_events'
+  best_auc_within_class: 0.7741
+  reasons: under 30 cases in train or validation; under 30 test tickets; no clear signal (best AUC under 0.56 or under 3 standard errors)
+out:
+- PC offline
+- PC whole-unit / hardware replacement
+coverage_whole_period:
+  current 8 (current rules) | ALL PCs:
+    tickets: 13967
+    share_of_P_tickets: 0.1146
+    hours_capped_30d: 1005090.3
+    share_of_P_hours_capped: 0.1468
+  current 15 (current rules) | ALL PCs:
+    tickets: 29559
+    share_of_P_tickets: 0.2426
+    hours_capped_30d: 1905743.2
+    share_of_P_hours_capped: 0.2784
+  proposed set (current rules) | ALL PCs:
+    tickets: 17215
+    share_of_P_tickets: 0.1413
+    hours_capped_30d: 1107919.8
+    share_of_P_hours_capped: 0.1619
+  proposed set (proposed rule changes) | ALL PCs:
+    tickets: 15481
+    share_of_P_tickets: 0.1271
+    hours_capped_30d: 1031988.3
+    share_of_P_hours_capped: 0.1508
+  current 8 (proposed rule changes) | ALL PCs:
+    tickets: 13173
+    share_of_P_tickets: 0.1081
+    hours_capped_30d: 941227.5
+    share_of_P_hours_capped: 0.1375

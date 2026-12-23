@@ -1,0 +1,154 @@
+{
+ "id": "data__raw__orion__device_driver_errors_daily_detail.jsonl_gz",
+ "rows": 33509407,
+ "profiled_rows": 33509407,
+ "sample": null,
+ "ncols": 8,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "computer_id"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 33509407,
+   "rows_nonnull": 33509407,
+   "unparsed": 0,
+   "min_rows_week": 927,
+   "median_rows_week": 2699296,
+   "max_rows_week": 2719180,
+   "kind": "date",
+   "is_primary": true
+  },
+  "dataproc_processed_ts": {
+   "first": "2026-07-27 13:03:11.790845",
+   "last": "2026-09-13 13:21:35.771072",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 94127,
+   "rows_nonnull": 94127,
+   "unparsed": 0,
+   "min_rows_week": 5530,
+   "median_rows_week": 15571,
+   "max_rows_week": 17189,
+   "kind": "str",
+   "is_primary": false
+  },
+  "tanium_collected_ts": {
+   "first": "2026-07-27 11:15:57",
+   "last": "2026-09-13 12:11:25",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 94127,
+   "rows_nonnull": 94127,
+   "unparsed": 0,
+   "min_rows_week": 5530,
+   "median_rows_week": 15571,
+   "max_rows_week": 17189,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + load_date (day) -> 33,509,407 rows, 26,041,660 distinct, 7,467,747 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 33509407,
+   "distinct": 26041660,
+   "surplus": 7467747,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "error": "not computed in the light profile"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "fleet_uniform",
+   "rows": 31329707,
+   "files": 13,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 344634
+  },
+  {
+   "pull": "option_a",
+   "rows": 1079552,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-09 00:00:00",
+   "distinct_pc": 13107
+  },
+  {
+   "pull": "backfill_extra",
+   "rows": 449370,
+   "files": 11,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-10-07 00:00:00",
+   "distinct_pc": 12388
+  },
+  {
+   "pull": "oct_extend",
+   "rows": 406418,
+   "files": 3,
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 24504
+  },
+  {
+   "pull": "new_pcs",
+   "rows": 119025,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 2150
+  },
+  {
+   "pull": "sep_incident_pull",
+   "rows": 94127,
+   "files": 3,
+   "first": "2026-07-27 00:00:00",
+   "last": "2026-09-13 00:00:00",
+   "distinct_pc": 2040
+  },
+  {
+   "pull": "text_pcs",
+   "rows": 31208,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 922
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 76554,
+  "rows_with_file_week": 33509407
+ },
+ "copies": [],
+ "odd": [
+  "`computer_name`: 0.0% blank strings (not null)",
+  "`driver_error_name`: 2.3% blank strings (not null)",
+  "`driver_id`: 0.0% blank strings (not null)",
+  "`config_manager_error_code`: 7.4% blank strings (not null)",
+  "76,554 of 33,509,407 rows have a primary-date week different from the week in their file path"
+ ],
+ "notes": [
+  "LIGHT PROFILE: distinct counts only for identifier-like and date-like columns; key/duplicate tests limited; no per-column top values."
+ ],
+ "id_stored": [
+  "computer_name",
+  "computer_id"
+ ],
+ "seconds": 137.7
+}

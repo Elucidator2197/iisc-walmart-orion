@@ -1,0 +1,6 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,16192,exact,,,2,15,25,True,False,,hidden_id,"<id: 16,192 distinct>"
+kind,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,3,3,6,False,False,,top_values,"app (5,411,546) ; driver (763,130)"
+factor,VARCHAR,0.000000,0.000000,0.000000,66957,exact,,,2,36,374,False,True,,length_only,<text/list: length min 2 / median 36 / max 374>
+first_day,TIMESTAMP_NS,0.000000,0.000000,0.000000,75,exact,2026-07-27 00:00:00,2026-10-09 00:00:00,,,,False,False,date,sample,2026-10-08 00:00:00 ; 2026-07-27 00:00:00 ; 2026-08-08 00:00:00 ; 2026-09-20 00:00:00 ; 2026-10-09 00:00:00
+last_day,TIMESTAMP_NS,0.000000,0.000000,0.000000,75,exact,2026-07-27 00:00:00,2026-10-09 00:00:00,,,,False,False,date,sample,2026-10-09 00:00:00 ; 2026-09-24 00:00:00 ; 2026-09-19 00:00:00 ; 2026-09-17 00:00:00 ; 2026-09-21 00:00:00

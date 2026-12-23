@@ -1,0 +1,242 @@
+{
+ "id": "data__incoming__PULL_MANIFEST_D4.csv",
+ "rows": 1,
+ "ncols": 19,
+ "primary_date": "first_day",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "first_day": {
+   "first": "2026-10-23 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 1,
+   "rows_nonnull": 1,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": true
+  },
+  "last_day": {
+   "first": "2026-10-24 00:00:00",
+   "last": "2026-10-24 00:00:00",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 1,
+   "rows_nonnull": 1,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": false
+  },
+  "pulled_at": {
+   "first": "2026-10-25 03:53:05",
+   "last": "2026-10-25 03:53:05",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 1,
+   "rows_nonnull": 1,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `source` (distinct = rows = 1, no nulls)",
+ "key_tests": [
+  {
+   "key": "source",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "table",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pull",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "group",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "week",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "file",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "rows",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pcs",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "first_day",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "last_day",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "size_bytes",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_gz",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_plain_before_gzip",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "verified",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "bytes_scanned",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "cost_usd",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pulled_at",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "notes",
+   "rows_tested": 1,
+   "distinct": 1,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [
+  {
+   "a": "bytes_scanned",
+   "b": "cost_usd",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`source`: constant column (one distinct value, 0.0% null)",
+  "`table`: constant column (one distinct value, 0.0% null)",
+  "`pull`: constant column (one distinct value, 0.0% null)",
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "`week`: constant column (one distinct value, 0.0% null)",
+  "`file`: constant column (one distinct value, 0.0% null)",
+  "`rows`: constant column (one distinct value, 0.0% null)",
+  "`pcs`: constant column (one distinct value, 0.0% null)",
+  "`first_day`: constant column (one distinct value, 0.0% null)",
+  "`last_day`: constant column (one distinct value, 0.0% null)",
+  "`size_bytes`: constant column (one distinct value, 0.0% null)",
+  "`sha256_gz`: constant column (one distinct value, 0.0% null)",
+  "`sha256_plain_before_gzip`: constant column (one distinct value, 0.0% null)",
+  "`verified`: constant column (one distinct value, 0.0% null)",
+  "`bytes_scanned`: constant column (one distinct value, 0.0% null)",
+  "`cost_usd`: constant column (one distinct value, 0.0% null)",
+  "`query_job`: all values empty (null)",
+  "`pulled_at`: constant column (one distinct value, 0.0% null)",
+  "`notes`: constant column (one distinct value, 0.0% null)",
+  "`bytes_scanned` and `cost_usd` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [],
+ "seconds": 0.4
+}

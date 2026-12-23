@@ -1,0 +1,7 @@
+set,n,model,team_first_choice,team_top3,team_in_205_saved
+"all tickets of the 8 issues, test weeks 16-18",1001,,,,
+known team (resolved),965,B1,181.0,350.0,959.0
+known team (resolved),965,B2,447.0,651.0,959.0
+known team (resolved),965,B3,467.0,657.0,959.0
+known team (resolved),965,PRH,456.0,666.0,959.0
+known team (resolved),965,LTRH,483.0,673.0,959.0

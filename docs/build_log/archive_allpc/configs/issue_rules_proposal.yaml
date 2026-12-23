@@ -1,0 +1,529 @@
+contest: allpc_eda_v1
+status: 'PROPOSAL ONLY. Not applied: docs/eda/issues/scripts/issue_rules.py and configs/contests/*.yaml are unchanged. The owner decides.'
+written: '2026-11-01'
+evidence: docs/build_log/ALLPC_EDA_V1.md section 3 and reports/allpc_eda_v1/p3b_*.csv
+population: P (131,689 tickets, every registry group); counts below are for ALL PCs = Windows + Mac + VM, then per type
+changes:
+- id: C1
+  issue: Network connectivity
+  kind: exclude
+  rule_change: the title names VPN or AnyConnect (VPN is its own issue)
+  as_code: has('vpn!','anyconnect') removes the ticket from Network connectivity
+  why: '''connectivity'' in a VPN title fires the network rule: VPN titles are 926 of the 1,586 Mac tickets and 909 of the 2,357 Windows tickets of the issue'
+  tickets_whole_period:
+    ALL PCs:
+      before: 3982
+      after: 2140
+      removed: 1842
+      added: 0
+    Windows:
+      before: 2357
+      after: 1448
+      removed: 909
+      added: 0
+    Mac:
+      before: 1586
+      after: 660
+      removed: 926
+      added: 0
+    VM:
+      before: 39
+      after: 32
+      removed: 7
+      added: 0
+    retired:
+      before: 285
+      after: 156
+      removed: 129
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 1609
+      after: 887
+    train W22-W31:
+      before: 1169
+      after: 631
+    validation W32-W36:
+      before: 520
+      after: 273
+    test W37-W41:
+      before: 556
+      after: 285
+    live W42-W43:
+      before: 128
+      after: 64
+- id: C2
+  issue: Freezing / hanging
+  kind: exclude
+  rule_change: the title only says hang up / hung up (a phone call), with no freezing, froze or not responding word
+  as_code: title has 'hang up', 'hangs up', 'hung up', 'hanging up' or 'hangup' and none of freez / froze / not responding
+  why: '''hang'' fires on telephone ''hang up'' titles: 55 of the 87 VM tickets of the issue, 38 of 360 on Macs, 67 of 1,103 on Windows (nearly all fit the desk-phone rule too)'
+  tickets_whole_period:
+    ALL PCs:
+      before: 1550
+      after: 1390
+      removed: 160
+      added: 0
+    Windows:
+      before: 1103
+      after: 1036
+      removed: 67
+      added: 0
+    Mac:
+      before: 360
+      after: 322
+      removed: 38
+      added: 0
+    VM:
+      before: 87
+      after: 32
+      removed: 55
+      added: 0
+    retired:
+      before: 140
+      after: 121
+      removed: 19
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 629
+      after: 567
+    train W22-W31:
+      before: 404
+      after: 343
+    validation W32-W36:
+      before: 220
+      after: 196
+    test W37-W41:
+      before: 242
+      after: 232
+    live W42-W43:
+      before: 55
+      after: 52
+- id: C3
+  issue: Disk space / storage
+  kind: exclude
+  rule_change: the title names OneDrive, SharePoint, a shared or network drive, a file share, a mailbox or NAS (cloud or shared storage, not the PC's disk), unless the subcategory is Capacity under Hardware
+    / End user equipment
+  as_code: title has onedrive / one drive / sharepoint / shared drive / network drive / file share / mailbox / sitio / NAS, and not (subcategory Capacity and category Hardware or End user equipment)
+  why: '''storage'' fires on cloud and shared-storage titles: 429 of the 1,280 Windows tickets of the issue, 23 of 99 on Macs, 20 of 318 on VMs'
+  tickets_whole_period:
+    ALL PCs:
+      before: 1697
+      after: 1225
+      removed: 472
+      added: 0
+    Windows:
+      before: 1280
+      after: 851
+      removed: 429
+      added: 0
+    Mac:
+      before: 99
+      after: 76
+      removed: 23
+      added: 0
+    VM:
+      before: 318
+      after: 298
+      removed: 20
+      added: 0
+    retired:
+      before: 66
+      after: 51
+      removed: 15
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 704
+      after: 514
+    train W22-W31:
+      before: 530
+      after: 391
+    validation W32-W36:
+      before: 204
+      after: 130
+    test W37-W41:
+      before: 211
+      after: 152
+    live W42-W43:
+      before: 48
+      after: 38
+- id: C4
+  issue: Boot / power
+  kind: exclude
+  rule_change: the title is about a Microsoft Power product (Power BI, Power Apps, Power Automate, Power Platform, Power Query, Power User, PowerPoint written as two words, Power Shell) and has no boot
+    / power-on word
+  as_code: title has 'power bi' / 'power apps' / 'power automate' / 'power platform' / 'power query' / 'power user' / 'power point' / 'power pivot' / 'power shell' / 'power virtual', and none of boot /
+    power on / powering on / not turning on / won't start / power supply
+  why: 'the whole word ''power'' fires on Power products: 34 of the 158 VM tickets of the issue, 97 of 621 on Windows, 19 of 330 on Macs'
+  tickets_whole_period:
+    ALL PCs:
+      before: 1109
+      after: 959
+      removed: 150
+      added: 0
+    Windows:
+      before: 621
+      after: 524
+      removed: 97
+      added: 0
+    Mac:
+      before: 330
+      after: 311
+      removed: 19
+      added: 0
+    VM:
+      before: 158
+      after: 124
+      removed: 34
+      added: 0
+    retired:
+      before: 192
+      after: 184
+      removed: 8
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 430
+      after: 365
+    train W22-W31:
+      before: 313
+      after: 269
+    validation W32-W36:
+      before: 169
+      after: 156
+    test W37-W41:
+      before: 147
+      after: 122
+    live W42-W43:
+      before: 50
+      after: 47
+- id: C5
+  issue: Monitor / display / screen
+  kind: exclude
+  rule_change: the title only names a screen that is not hardware (screen share, screenshot, display name, display protocol, login / sign-in / lock / splash / welcome screen) and not a monitor
+  as_code: title has one of those phrases and not the whole word monitor / monitors
+  why: '''display'' and ''screen'' fire on session and software titles (display protocol of the virtual desktop, screen share, screenshot, display name, login screen): 58 of the 291 VM tickets of the issue,
+    83 of 3,327 on Windows, 72 of 805 on Macs'
+  tickets_whole_period:
+    ALL PCs:
+      before: 4423
+      after: 4210
+      removed: 213
+      added: 0
+    Windows:
+      before: 3327
+      after: 3244
+      removed: 83
+      added: 0
+    Mac:
+      before: 805
+      after: 733
+      removed: 72
+      added: 0
+    VM:
+      before: 291
+      after: 233
+      removed: 58
+      added: 0
+    retired:
+      before: 393
+      after: 383
+      removed: 10
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 1853
+      after: 1753
+    train W22-W31:
+      before: 1193
+      after: 1124
+    validation W32-W36:
+      before: 589
+      after: 568
+    test W37-W41:
+      before: 610
+      after: 594
+    live W42-W43:
+      before: 178
+      after: 171
+- id: C6
+  issue: Wi-Fi
+  kind: exclude
+  rule_change: the title says 'wireless' with a peripheral (mouse, keyboard, headset, printer, scanner, dock, display, adapter, charger, handheld, phone, device) and no wifi / wi-fi word
+  as_code: title has 'wireless <peripheral>' and neither 'wifi' nor 'wi-fi'
+  why: '''wireless'' fires on wireless peripherals: 51 of 926 Windows and 15 of 236 Mac tickets of the issue'
+  tickets_whole_period:
+    ALL PCs:
+      before: 1178
+      after: 1112
+      removed: 66
+      added: 0
+    Windows:
+      before: 926
+      after: 875
+      removed: 51
+      added: 0
+    Mac:
+      before: 236
+      after: 221
+      removed: 15
+      added: 0
+    VM:
+      before: 16
+      after: 16
+      removed: 0
+      added: 0
+    retired:
+      before: 119
+      after: 115
+      removed: 4
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 333
+      after: 310
+    train W22-W31:
+      before: 634
+      after: 621
+    validation W32-W36:
+      before: 109
+      after: 97
+    test W37-W41:
+      before: 87
+      after: 72
+    live W42-W43:
+      before: 15
+      after: 12
+- id: C7
+  issue: Battery / charger
+  kind: add
+  rule_change: the title has charging, adaptor, power adapter or ac adapter
+  as_code: add title words charging, adaptor, power adapter, ac adapter to the rule
+  why: 'charging-cable and charger-adaptor tickets fit no device rule today (Hardware category): 168 Mac and 173 Windows tickets would be added'
+  tickets_whole_period:
+    ALL PCs:
+      before: 297
+      after: 638
+      removed: 0
+      added: 341
+    Windows:
+      before: 181
+      after: 354
+      removed: 0
+      added: 173
+    Mac:
+      before: 115
+      after: 283
+      removed: 0
+      added: 168
+    VM:
+      before: 1
+      after: 1
+      removed: 0
+      added: 0
+    retired:
+      before: 42
+      after: 70
+      removed: 0
+      added: 28
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 122
+      after: 234
+    train W22-W31:
+      before: 89
+      after: 179
+    validation W32-W36:
+      before: 39
+      after: 106
+    test W37-W41:
+      before: 32
+      after: 87
+    live W42-W43:
+      before: 15
+      after: 32
+- id: C8
+  issue: Keyboard / mouse / dock
+  kind: add
+  rule_change: the title has trackpad, touchpad, touch pad or touch id
+  as_code: add title words trackpad, touchpad, touch pad, touch id to the rule
+  why: 'trackpad titles fit no hardware rule today (the rule has keyboard, mouse, dock, teclado only): 20 Mac and 43 Windows tickets would be added'
+  tickets_whole_period:
+    ALL PCs:
+      before: 1104
+      after: 1167
+      removed: 0
+      added: 63
+    Windows:
+      before: 955
+      after: 998
+      removed: 0
+      added: 43
+    Mac:
+      before: 140
+      after: 160
+      removed: 0
+      added: 20
+    VM:
+      before: 9
+      after: 9
+      removed: 0
+      added: 0
+    retired:
+      before: 113
+      after: 118
+      removed: 0
+      added: 5
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 367
+      after: 397
+    train W22-W31:
+      before: 328
+      after: 341
+    validation W32-W36:
+      before: 169
+      after: 179
+    test W37-W41:
+      before: 177
+      after: 186
+    live W42-W43:
+      before: 63
+      after: 64
+- id: C9
+  issue: Slow / unresponsive
+  kind: exclude (optional)
+  rule_change: the title also names a network or application service (VPN, internet, network, Wi-Fi, website, browser, Outlook, email, Teams, Zoom, Webex, OneDrive, SharePoint, download, upload, Citrix,
+    login, printer, print), unless the subcategory is Performance
+  as_code: title has any of those words and not (subcategory Performance under Hardware / Application / End user equipment)
+  why: 'slowness of a service, not of the PC (step 21f found Mac ''slow'' titles that are not a fault; this is the only title-only test for it, so it is marked optional): removes 58 of 951 Mac, 219 of 5,373
+    Windows and 121 of 482 VM tickets of the issue'
+  tickets_whole_period:
+    ALL PCs:
+      before: 6806
+      after: 6408
+      removed: 398
+      added: 0
+    Windows:
+      before: 5373
+      after: 5154
+      removed: 219
+      added: 0
+    Mac:
+      before: 951
+      after: 893
+      removed: 58
+      added: 0
+    VM:
+      before: 482
+      after: 361
+      removed: 121
+      added: 0
+    retired:
+      before: 556
+      after: 526
+      removed: 30
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 2781
+      after: 2581
+    train W22-W31:
+      before: 2073
+      after: 1958
+    validation W32-W36:
+      before: 794
+      after: 756
+    test W37-W41:
+      before: 930
+      after: 891
+    live W42-W43:
+      before: 228
+      after: 222
+- id: C10
+  issue: Component failure
+  kind: exclude
+  rule_change: the title is the hardware-refresh request template (hardware standards, hardware replacement, whole unit, validation) with no fault word (not powering, not working, broken, cracked, damage,
+    liquid, failed, dead)
+  as_code: title has 'hardware standards' / 'hardware replacement' / 'whole unit' / 'hardware issue validation' / 'peripherals validation' and none of not powering / powering on / won't turn on / not working
+    / broken / cracked / damage / liquid / spill / failed / failure / dead / no power
+  why: 'category Hardware, subcategory Component Failure carries the refresh template: 678 of the 2,118 Windows, 361 of the 1,009 Mac and 2 of the 7 VM tickets of the issue; they are requests, not part
+    failures'
+  tickets_whole_period:
+    ALL PCs:
+      before: 3134
+      after: 2093
+      removed: 1041
+      added: 0
+    Windows:
+      before: 2118
+      after: 1440
+      removed: 678
+      added: 0
+    Mac:
+      before: 1009
+      after: 648
+      removed: 361
+      added: 0
+    VM:
+      before: 7
+      after: 5
+      removed: 2
+      added: 0
+    retired:
+      before: 489
+      after: 372
+      removed: 117
+      added: 0
+  tickets_all_pcs_by_block:
+    W05-W21:
+      before: 821
+      after: 654
+    train W22-W31:
+      before: 1052
+      after: 690
+    validation W32-W36:
+      before: 598
+      after: 344
+    test W37-W41:
+      before: 519
+      after: 316
+    live W42-W43:
+      before: 144
+      after: 89
+all_changes_together_whole_period:
+  ALL PCs:
+    device15_before: 29559
+    device15_after: 26350
+    no_issue_before: 13448
+    no_issue_after: 13512
+  Windows:
+    device15_before: 23178
+    device15_after: 21324
+    no_issue_before: 9988
+    no_issue_after: 10041
+  Mac:
+    device15_before: 5091
+    device15_after: 4021
+    no_issue_before: 2616
+    no_issue_after: 2619
+  VM:
+    device15_before: 1290
+    device15_after: 1005
+    no_issue_before: 844
+    no_issue_after: 852
+  retired:
+    device15_before: 4778
+    device15_after: 4560
+    no_issue_before: 797
+    no_issue_after: 808
+not_proposed:
+- 'Mac ''not responding'' is not a missed word: it already fires Freezing / hanging (237 of the 360 Mac tickets of the issue); ''power on'' and ''powering on'' fire Boot / power; ''display'' and ''screen''
+  fire Monitor / display / screen.'
+- 'Application crashes (a named application with ''crash'': 34% of Windows, 35% of Mac, 29% of VM Crash tickets) are kept: Orion has application-crash readings.'
+- '''PC offline'' fits Windows only (2,678 of 2,685 tickets; 2 on Macs): the rule is a Windows template, not a rule that misfires.'
+- The tickets titled 'drivers disabled on laptop (Wi-Fi, Bluetooth, USB)' (about 350) fit Driver reinstall and Wi-Fi together and the access rule 'Account locked / disabled'; the access rule misfires on
+  them, the device issues are right.
+- 'Short-name links: a different layer (tickets to PCs), see section 2: P without the 1,141 Mac tickets linked by the short-name rule is reported as a sensitivity row.'

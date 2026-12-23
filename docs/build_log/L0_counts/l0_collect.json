@@ -1,0 +1,14 @@
+{
+ "store": {
+  "tables": [
+   "system_events",
+   "events"
+  ]
+ },
+ "system_events_daily_log": {
+  "files": 69
+ },
+ "event_details_daily_log": {
+  "files": 69
+ }
+}

@@ -1,0 +1,20 @@
+1:"""Synthetic stored results for the tests of the report (AG8, gate G7): rows, saved predictions and winner files for every contest the report reads, written with the real
+5:`build(results_dir, fix_winner=...)` returns the facts the tests assert on. Rows are written with fake hashes: the tests count rows by status (`counted_by_status`), the way
+110:def selector_winner(contest: str, candidate: str, params: Dict[str, Any], reference: bool = False) -> Dict[str, Any]:
+115:def detector_winner(contest: str, candidate: str, setting: Dict[str, Any]) -> Dict[str, Any]:
+117:            "winner": {"candidate": candidate, "setting": setting, "mean_metric": 0.8, "fold_scores": {}, "seeds": SEEDS, "reference": False, "detector_id": f"{candidate}__fixture"}}
+140:def build(results: Path, fix_winner: str = "text_logistic", with_locked: bool = True) -> Dict[str, Any]:
+144:    wp = lambda c: paths.get_winner_path(c, "full")            # noqa: E731
+149:    write_json(wp("metric_detectors"), detector_winner("metric_detectors", "ocsvm", {"gamma": "scale", "nu": 0.01}))
+153:    write_json(wp("log_detectors"), detector_winner("log_detectors", "count_pca", {"n_components": 5}))
+155:    write_json(wp("seq_detectors"), detector_winner("seq_detectors", "markov", {"order": 1}))
+171:    write_json(wp("predictor"), selector_winner("predictor", "logistic_regression", lr))
+172:    w.layer("predictor", "logistic_regression", lr, 1.8, scale="dev", seeds=[0], rank=2)                      # the dev screen: the same winner, and a setting only the dev screen ran
+180:                                "part2": {"family": "logistic_regression", "winner": {"candidate": "logistic_regression", "family": "logistic_regression", "setting": ab_setting}}})
+206:    write_json(wp("calibration"), selector_winner("calibration", "platt", {"method": "platt"}))
+227:    winner = {"setting": {} if fix_winner == "most_common_fix" else {"C": 1.0}, "candidate": fix_winner, "mean_metric": 0.5, "fold_scores": {}, "seeds": SEEDS, "reference": fix_winner == "most_common_fix"}
+228:    write_json(wp("fix_classifier"), {"contest": "fix_classifier", "scale": "full", "not_for_freeze": False, "winner": winner, "settings": []})
+231:    write_json(wp("issue_type"), selector_winner("issue_type", "issue_forest", {"model": "random_forest"}))
+237:    write_json(wp("kg"), {"contest": "kg", "scale": "full", "not_for_freeze": False, "winner": {"candidate": "tfidf_nearest_cases", "setting": {"k": 5}}, "settings": listed})
+244:    write_json(wp("vectordb"), {"contest": "vectordb", "scale": "full", "not_for_freeze": False, "winner": None, "status": "not measured", "reason": "not measured: hnswlib is not installed", "settings": []})
+     291 tests/fixtures/report_root.py

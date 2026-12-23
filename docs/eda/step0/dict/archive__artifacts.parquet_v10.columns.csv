@@ -1,0 +1,9 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,16078,exact,,,2,15,25,True,False,,hidden_id,"<id: 16,078 distinct>"
+ts,TIMESTAMP_NS,0.002020,0.000000,0.002020,5429885,exact,2025-09-07 19:06:55,2047-06-23 07:57:18,,,,False,False,date,sample,2026-08-29 10:46:10 ; 2026-08-10 22:00:01 ; 2026-09-13 22:01:33 ; 2026-09-03 08:55:11 ; 2026-07-23 10:57:42
+day,TIMESTAMP_NS,0.000000,0.000000,0.000000,75,exact,2026-07-27 00:00:00,2026-10-09 00:00:00,,,,False,False,date,sample,2026-08-30 00:00:00 ; 2026-08-11 00:00:00 ; 2026-09-23 00:00:00 ; 2026-09-03 00:00:00 ; 2026-10-06 00:00:00
+level,VARCHAR,0.000000,0.000000,0.000000,4,exact,,,5,5,8,False,False,,top_values,"Event (21,869,364) ; Error (13,756,372) ; Warning (1,338,493) ; Critical (60,748)"
+source,VARCHAR,0.000000,0.000000,0.000000,11,exact,,,4,12,43,False,False,,top_values,"EventDetails (21,869,364) ; Microsoft-Windows-StorDiag (13,281,335) ; Microsoft-Windows-Kernel-PnP (843,393) ; Microsoft-Windows-WindowsUpdateClient (395,919) ; Microsoft-Windows-WHEA-Logger (332,004)"
+event_id,VARCHAR,0.000000,0.000000,0.000000,30,exact,,,1,9,23,False,False,,top_values,"Process Network Latency (14,088,455) ; 507 (12,111,248) ; App Crash (2,188,324) ; WiFi Signal (1,830,377) ; Memory (1,321,288)"
+template_id,VARCHAR,0.000000,0.000000,0.000000,151,exact,,,6,26,52,False,False,,hidden_hicard,<string: 151 distinct>
+n,INTEGER,0.000000,0.000000,0.000000,7877,exact,1,12926,,,,False,False,,sample,1 ; 3 ; 7 ; 4 ; 15

@@ -1,0 +1,97 @@
+{
+ "id": "archive__artifacts.parquet_v13",
+ "rows": 669597,
+ "ncols": 10,
+ "primary_date": "opened_at",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [
+  "number",
+  "parent_incident"
+ ],
+ "other_id_cols": [
+  "assignment_group"
+ ],
+ "date_summary": {
+  "opened_at": {
+   "first": "2026-08-26 00:00:10",
+   "last": "2026-10-10 04:29:35",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 669597,
+   "rows_nonnull": 669597,
+   "unparsed": 0,
+   "min_rows_week": 65800,
+   "median_rows_week": 100723,
+   "max_rows_week": 107192,
+   "kind": "date",
+   "is_primary": true
+  },
+  "week": {
+   "first": "2026-W35",
+   "last": "2026-W41",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 669597,
+   "rows_nonnull": 669597,
+   "unparsed": 0,
+   "min_rows_week": 65800,
+   "median_rows_week": 100723,
+   "max_rows_week": 107192,
+   "kind": "weekstr",
+   "is_primary": false
+  },
+  "fixed_at": {
+   "first": "2026-08-26 00:01:12",
+   "last": "2026-10-10 05:40:01",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 551226,
+   "rows_nonnull": 551226,
+   "unparsed": 0,
+   "min_rows_week": 43277,
+   "median_rows_week": 84541,
+   "max_rows_week": 89501,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `number` (distinct = rows = 669,597, no nulls)",
+ "key_tests": [
+  {
+   "key": "number",
+   "rows_tested": 669597,
+   "distinct": 669597,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`assignment_group`: 0.0% blank strings (not null)",
+  "`host`: 57.3% blank strings (not null)",
+  "`parent_incident`: 96.9% blank strings (not null)",
+  "`problem_id`: 94.5% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "number",
+  "assignment_group",
+  "host",
+  "parent_incident",
+  "problem_id"
+ ],
+ "seconds": 1.3
+}

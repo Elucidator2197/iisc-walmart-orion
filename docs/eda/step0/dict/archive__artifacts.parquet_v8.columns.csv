@@ -1,0 +1,17 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,23108,exact,,,2,15,25,True,False,,hidden_id,"<id: 23,108 distinct>"
+pool,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,12,13,13,False,False,,top_values,"incident_pull (13,108) ; control_pull (10,000)"
+model,VARCHAR,0.000000,0.000087,0.000087,235,exact,,,0,13,116,False,False,,sample,"Latitude 7440 ; Azure Virtual Machine ; ThinkPad L14 Gen 5 ; ThinkPad P1 Gen 8 ; Mac17,3"
+manufacturer,VARCHAR,0.000000,0.000173,0.000173,15,exact,,,0,9,65,False,False,,top_values,"Dell Inc. (11,044) ; Apple (5,554) ; LENOVO (3,057) ; HP (2,076) ; Microsoft Corporation (709)"
+chassis_type,VARCHAR,0.000000,0.000130,0.000130,55,exact,,,0,7,60,False,False,,sample,"Notebook ; Virtual ; Mac17,3 ; Mac15,7 ; Desktop"
+operating_system,VARCHAR,0.000000,0.000000,0.000000,18,exact,,,5,21,62,False,False,,top_values,"Windows 11 Enterprise (15,933) ; macOS (5,550) ; Windows 10 Enterprise (1,258) ; Windows 11 企业版 (203) ; Windows 11 Enterprise multi-session (89)"
+os_version,VARCHAR,0.000000,0.002120,0.002120,35,exact,,,0,4,23,False,False,,sample,10.0 ; 26.7.1 ; 15.7.2 ; 27.0 ; 26.6.2
+is_virtual,VARCHAR,0.000000,0.000173,0.000173,7,exact,,,0,2,62,False,False,,top_values,"No (21,764) ; Yes (1,332) ;  (4) ; TSE-Error: Error (3) ; [no results] (3)"
+country,VARCHAR,0.000000,0.617838,0.617838,10,exact,,,0,0,23,False,False,,top_values," (14,277) ; Not Available in Tanium (5,554) ; US (2,887) ; IN (357) ; PR (13)"
+serial_number,VARCHAR,0.000000,0.000043,0.000043,22743,exact,,,0,8,60,True,False,,hidden_id,"<id: 22,743 distinct>"
+ram_gb,DOUBLE,0.000260,0.000000,0.000260,17,exact,4,128,,,,False,False,,sample,32 ; 16 ; 24 ; 36 ; 8
+reboot_required,VARCHAR,0.000000,0.002034,0.002034,31,exact (64-bit hash),,,0,133,262,False,True,,length_only,<text/list: length min 0 / median 133 / max 262>
+last_detail_date,VARCHAR,0.000000,0.000000,0.000000,75,exact,,,10,10,10,False,False,str,sample,2026-10-09 ; 2026-10-03 ; 2026-10-07 ; 2026-10-01 ; 2026-09-30
+first_seen,TIMESTAMP_NS,0.000000,0.000000,0.000000,74,exact,2026-07-27 00:00:00,2026-10-09 00:00:00,,,,False,False,date,sample,2026-07-27 00:00:00 ; 2026-08-25 00:00:00 ; 2026-07-28 00:00:00 ; 2026-08-26 00:00:00 ; 2026-09-28 00:00:00
+last_seen,TIMESTAMP_NS,0.000000,0.000000,0.000000,75,exact,2026-07-27 00:00:00,2026-10-09 00:00:00,,,,False,False,date,sample,2026-10-09 00:00:00 ; 2026-10-03 00:00:00 ; 2026-10-07 00:00:00 ; 2026-10-01 00:00:00 ; 2026-09-30 00:00:00
+days_reported,BIGINT,0.000000,0.000000,0.000000,75,exact,1,75,,,,False,False,,sample,75 ; 46 ; 45 ; 12 ; 17

@@ -1,0 +1,115 @@
+period,list_pct,method,measure,count,of,denominator,hours
+check week 19 (3 Oct),0.1,-,a1 PCs alerted a week (mean of the Saturdays),292.0,291952,mean scored PCs a week,
+check week 19 (3 Oct),0.1,-,a2 alerted PC-Saturdays,292.0,291952,scored PC-Saturdays,
+check week 19 (3 Oct),0.1,-,b tickets whose PC was on the list (any issue),14.0,269,scorable tickets (hours of base in 'hours_base'),269.7561111111111
+check week 19 (3 Oct),0.1,-,"c predicted tickets (PC on list, ticket issue in top 3)",14.0,269,scorable tickets,269.7561111111111
+check week 19 (3 Oct),0.1,-,d1 predicted with any recorded fix type (50 types),13.0,14,predicted,100.03777777777778
+check week 19 (3 Oct),0.1,-,d2 predicted with a real fix type (32 types),6.0,14,predicted,2.0041666666666664
+check week 19 (3 Oct),0.1,-,d2b predicted with a note-only type (9 types),6.0,14,predicted,97.84888888888888
+check week 19 (3 Oct),0.1,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",1.0,14,predicted,0.18472222222222223
+check week 19 (3 Oct),0.1,-,d3 predicted with no fix label,1.0,14,predicted,169.71833333333333
+check week 19 (3 Oct),0.1,-,d4 predicted with a known team,14.0,14,predicted,269.7561111111111
+check week 19 (3 Oct),0.1,ranker,e1 right fix in top 3 (41 types in the choices),9.0,14,predicted,98.93333333333332
+check week 19 (3 Oct),0.1,ranker,e2 right fix among predicted with a real fix type (41 in the choices),3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,ranker,f1 right team in top 3,14.0,14,predicted,269.7561111111111
+check week 19 (3 Oct),0.1,ranker,f2 right team among predicted with a known team,14.0,14,predicted with a known team,269.7561111111111
+check week 19 (3 Oct),0.1,ranker,g1 right fix AND right team (41 in the choices),9.0,14,predicted,98.93333333333332
+check week 19 (3 Oct),0.1,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,B3,e1 right fix in top 3 (41 types in the choices),9.0,14,predicted,98.93333333333332
+check week 19 (3 Oct),0.1,B3,e2 right fix among predicted with a real fix type (41 in the choices),3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,B3,f1 right team in top 3,14.0,14,predicted,269.7561111111111
+check week 19 (3 Oct),0.1,B3,f2 right team among predicted with a known team,14.0,14,predicted with a known team,269.7561111111111
+check week 19 (3 Oct),0.1,B3,g1 right fix AND right team (41 in the choices),9.0,14,predicted,98.93333333333332
+check week 19 (3 Oct),0.1,B3,"g2 right fix AND right team, real fix type (41 in the choices)",3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",3.0,6,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.1,random,"i random list of the same size, predicted tickets (seed 0 draw)",0.0,269,scorable tickets,0.0
+check week 19 (3 Oct),0.1,random,"i random list, expected predicted tickets (exact)",0.11,269,scorable tickets,5.9
+check week 19 (3 Oct),0.25,-,a1 PCs alerted a week (mean of the Saturdays),730.0,291952,mean scored PCs a week,
+check week 19 (3 Oct),0.25,-,a2 alerted PC-Saturdays,730.0,291952,scored PC-Saturdays,
+check week 19 (3 Oct),0.25,-,b tickets whose PC was on the list (any issue),24.0,269,scorable tickets (hours of base in 'hours_base'),331.1238888888889
+check week 19 (3 Oct),0.25,-,"c predicted tickets (PC on list, ticket issue in top 3)",23.0,269,scorable tickets,330.74777777777786
+check week 19 (3 Oct),0.25,-,d1 predicted with any recorded fix type (50 types),22.0,23,predicted,161.02944444444447
+check week 19 (3 Oct),0.25,-,d2 predicted with a real fix type (32 types),11.0,23,predicted,5.3227777777777785
+check week 19 (3 Oct),0.25,-,d2b predicted with a note-only type (9 types),10.0,23,predicted,155.52194444444444
+check week 19 (3 Oct),0.25,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",1.0,23,predicted,0.18472222222222223
+check week 19 (3 Oct),0.25,-,d3 predicted with no fix label,1.0,23,predicted,169.71833333333333
+check week 19 (3 Oct),0.25,-,d4 predicted with a known team,23.0,23,predicted,330.74777777777786
+check week 19 (3 Oct),0.25,ranker,e1 right fix in top 3 (41 types in the choices),14.0,23,predicted,157.36666666666667
+check week 19 (3 Oct),0.25,ranker,e2 right fix among predicted with a real fix type (41 in the choices),4.0,11,predicted with a real fix type,1.8447222222222224
+check week 19 (3 Oct),0.25,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),4.0,11,predicted with a real fix type,1.8447222222222224
+check week 19 (3 Oct),0.25,ranker,f1 right team in top 3,23.0,23,predicted,330.74777777777786
+check week 19 (3 Oct),0.25,ranker,f2 right team among predicted with a known team,23.0,23,predicted with a known team,330.74777777777786
+check week 19 (3 Oct),0.25,ranker,g1 right fix AND right team (41 in the choices),14.0,23,predicted,157.36666666666667
+check week 19 (3 Oct),0.25,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",4.0,11,predicted with a real fix type,1.8447222222222224
+check week 19 (3 Oct),0.25,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",4.0,11,predicted with a real fix type,1.8447222222222224
+check week 19 (3 Oct),0.25,B3,e1 right fix in top 3 (41 types in the choices),13.0,23,predicted,156.6063888888889
+check week 19 (3 Oct),0.25,B3,e2 right fix among predicted with a real fix type (41 in the choices),3.0,11,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.25,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),3.0,11,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.25,B3,f1 right team in top 3,22.0,23,predicted,329.9886111111112
+check week 19 (3 Oct),0.25,B3,f2 right team among predicted with a known team,22.0,23,predicted with a known team,329.9886111111112
+check week 19 (3 Oct),0.25,B3,g1 right fix AND right team (41 in the choices),13.0,23,predicted,156.6063888888889
+check week 19 (3 Oct),0.25,B3,"g2 right fix AND right team, real fix type (41 in the choices)",3.0,11,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.25,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",3.0,11,predicted with a real fix type,1.0844444444444443
+check week 19 (3 Oct),0.25,random,"i random list of the same size, predicted tickets (seed 0 draw)",1.0,269,scorable tickets,56.346944444444446
+check week 19 (3 Oct),0.25,random,"i random list, expected predicted tickets (exact)",0.28,269,scorable tickets,14.7
+check week 19 (3 Oct),1.0,-,a1 PCs alerted a week (mean of the Saturdays),2920.0,291952,mean scored PCs a week,
+check week 19 (3 Oct),1.0,-,a2 alerted PC-Saturdays,2920.0,291952,scored PC-Saturdays,
+check week 19 (3 Oct),1.0,-,b tickets whose PC was on the list (any issue),60.0,269,scorable tickets (hours of base in 'hours_base'),1380.6911111111115
+check week 19 (3 Oct),1.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",57.0,269,scorable tickets,871.0788888888889
+check week 19 (3 Oct),1.0,-,d1 predicted with any recorded fix type (50 types),56.0,57,predicted,701.3605555555556
+check week 19 (3 Oct),1.0,-,d2 predicted with a real fix type (32 types),31.0,57,predicted,329.113888888889
+check week 19 (3 Oct),1.0,-,d2b predicted with a note-only type (9 types),23.0,57,predicted,371.9155555555556
+check week 19 (3 Oct),1.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",2.0,57,predicted,0.33111111111111113
+check week 19 (3 Oct),1.0,-,d3 predicted with no fix label,1.0,57,predicted,169.71833333333333
+check week 19 (3 Oct),1.0,-,d4 predicted with a known team,57.0,57,predicted,871.0788888888889
+check week 19 (3 Oct),1.0,ranker,e1 right fix in top 3 (41 types in the choices),35.0,57,predicted,401.02722222222224
+check week 19 (3 Oct),1.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),12.0,31,predicted with a real fix type,29.111666666666665
+check week 19 (3 Oct),1.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),14.0,31,predicted with a real fix type,297.66583333333335
+check week 19 (3 Oct),1.0,ranker,f1 right team in top 3,57.0,57,predicted,871.0788888888889
+check week 19 (3 Oct),1.0,ranker,f2 right team among predicted with a known team,57.0,57,predicted with a known team,871.0788888888889
+check week 19 (3 Oct),1.0,ranker,g1 right fix AND right team (41 in the choices),35.0,57,predicted,401.02722222222224
+check week 19 (3 Oct),1.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",12.0,31,predicted with a real fix type,29.111666666666665
+check week 19 (3 Oct),1.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",14.0,31,predicted with a real fix type,297.66583333333335
+check week 19 (3 Oct),1.0,B3,e1 right fix in top 3 (41 types in the choices),35.0,57,predicted,668.3583333333333
+check week 19 (3 Oct),1.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),12.0,31,predicted with a real fix type,296.4427777777778
+check week 19 (3 Oct),1.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),13.0,31,predicted with a real fix type,296.90555555555557
+check week 19 (3 Oct),1.0,B3,f1 right team in top 3,56.0,57,predicted,870.3197222222223
+check week 19 (3 Oct),1.0,B3,f2 right team among predicted with a known team,56.0,57,predicted with a known team,870.3197222222223
+check week 19 (3 Oct),1.0,B3,g1 right fix AND right team (41 in the choices),35.0,57,predicted,668.3583333333333
+check week 19 (3 Oct),1.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",12.0,31,predicted with a real fix type,296.4427777777778
+check week 19 (3 Oct),1.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",13.0,31,predicted with a real fix type,296.90555555555557
+check week 19 (3 Oct),1.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",2.0,269,scorable tickets,59.51888888888889
+check week 19 (3 Oct),1.0,random,"i random list, expected predicted tickets (exact)",1.12,269,scorable tickets,58.7
+check week 19 (3 Oct),5.0,-,a1 PCs alerted a week (mean of the Saturdays),14598.0,291952,mean scored PCs a week,
+check week 19 (3 Oct),5.0,-,a2 alerted PC-Saturdays,14598.0,291952,scored PC-Saturdays,
+check week 19 (3 Oct),5.0,-,b tickets whose PC was on the list (any issue),112.0,269,scorable tickets (hours of base in 'hours_base'),3565.1980555555556
+check week 19 (3 Oct),5.0,-,"c predicted tickets (PC on list, ticket issue in top 3)",101.0,269,scorable tickets,2715.839166666666
+check week 19 (3 Oct),5.0,-,d1 predicted with any recorded fix type (50 types),98.0,101,predicted,2546.120833333333
+check week 19 (3 Oct),5.0,-,d2 predicted with a real fix type (32 types),57.0,101,predicted,1256.5794444444446
+check week 19 (3 Oct),5.0,-,d2b predicted with a note-only type (9 types),34.0,101,predicted,973.9683333333334
+check week 19 (3 Oct),5.0,-,"d2c predicted with a generic type, dropped from the 41 (9 types)",7.0,101,predicted,315.5730555555556
+check week 19 (3 Oct),5.0,-,d3 predicted with no fix label,3.0,101,predicted,169.71833333333333
+check week 19 (3 Oct),5.0,-,d4 predicted with a known team,99.0,101,predicted,2715.8391666666666
+check week 19 (3 Oct),5.0,ranker,e1 right fix in top 3 (41 types in the choices),55.0,101,predicted,1200.1458333333335
+check week 19 (3 Oct),5.0,ranker,e2 right fix among predicted with a real fix type (41 in the choices),25.0,57,predicted with a real fix type,737.5191666666667
+check week 19 (3 Oct),5.0,ranker,e3 right fix among predicted with a real fix type (9 note-only skipped),27.0,57,predicted with a real fix type,1006.0733333333333
+check week 19 (3 Oct),5.0,ranker,f1 right team in top 3,87.0,101,predicted,2465.641111111111
+check week 19 (3 Oct),5.0,ranker,f2 right team among predicted with a known team,87.0,99,predicted with a known team,2465.641111111111
+check week 19 (3 Oct),5.0,ranker,g1 right fix AND right team (41 in the choices),53.0,101,predicted,1198.7800000000002
+check week 19 (3 Oct),5.0,ranker,"g2 right fix AND right team, real fix type (41 in the choices)",23.0,57,predicted with a real fix type,736.1533333333333
+check week 19 (3 Oct),5.0,ranker,"g3 right fix AND right team, real fix type (9 note-only skipped)",25.0,57,predicted with a real fix type,1004.7075000000001
+check week 19 (3 Oct),5.0,B3,e1 right fix in top 3 (41 types in the choices),56.0,101,predicted,1808.4133333333334
+check week 19 (3 Oct),5.0,B3,e2 right fix among predicted with a real fix type (41 in the choices),25.0,57,predicted with a real fix type,982.9766666666666
+check week 19 (3 Oct),5.0,B3,e3 right fix among predicted with a real fix type (9 note-only skipped),26.0,57,predicted with a real fix type,983.4394444444443
+check week 19 (3 Oct),5.0,B3,f1 right team in top 3,85.0,101,predicted,2350.5225
+check week 19 (3 Oct),5.0,B3,f2 right team among predicted with a known team,85.0,99,predicted with a known team,2350.5225
+check week 19 (3 Oct),5.0,B3,g1 right fix AND right team (41 in the choices),54.0,101,predicted,1807.0475000000004
+check week 19 (3 Oct),5.0,B3,"g2 right fix AND right team, real fix type (41 in the choices)",23.0,57,predicted with a real fix type,981.6108333333333
+check week 19 (3 Oct),5.0,B3,"g3 right fix AND right team, real fix type (9 note-only skipped)",24.0,57,predicted with a real fix type,982.0736111111111
+check week 19 (3 Oct),5.0,random,"i random list of the same size, predicted tickets (seed 0 draw)",4.0,269,scorable tickets,61.792500000000004
+check week 19 (3 Oct),5.0,random,"i random list, expected predicted tickets (exact)",5.61,269,scorable tickets,293.7
+check week 19 (3 Oct),,-,base: scorable tickets,269.0,269,scorable tickets,13557.835833333334
+check week 19 (3 Oct),,-,base: scorable tickets with no resolved time,16.0,269,scorable tickets,

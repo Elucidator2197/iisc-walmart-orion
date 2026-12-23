@@ -1,0 +1,15 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,22446,exact,,,5,15,26,True,False,,hidden_id,"<id: 22,446 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,22446,exact,,,5,15,26,True,False,,hidden_id,"<id: 22,446 distinct>"
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-04-04 00:00:00 ; 2026-08-07 00:00:00 ; 2026-07-02 00:00:00 ; 2026-04-16 00:00:00 ; 2026-08-02 00:00:00
+computer_id,VARCHAR,0.000000,0.000000,0.000000,28437,exact,,,10,10,10,True,False,,hidden_id,"<id: 28,437 distinct>"
+memory_pressure_sample_count,DOUBLE,0.924508,0.000000,0.924508,288,exact,1,288,,,,False,False,,sample,258 ; 135 ; 30 ; 231 ; 67
+memory_pressure_min,DOUBLE,0.924508,0.000000,0.924508,106,exact,0,10389,,,,False,False,,sample,0 ; 306 ; 208
+memory_pressure_max,DOUBLE,0.924508,0.000000,0.924508,21007,exact,0,127480,,,,False,False,,sample,6871 ; 10893 ; 4207 ; 13090 ; 5564
+memory_pressure_lookback_hours,DOUBLE,0.924508,0.000000,0.924508,1,exact,24,24,,,,False,False,,sample,24
+max_cpu_queue_length,DOUBLE,0.763684,0.000000,0.763684,1286,exact,0,6137,,,,False,False,,sample,87 ; 11 ; 8 ; 97 ; 36
+max_cpu_kernel_utilization,DOUBLE,0.734129,0.000000,0.734129,101,exact,0,100,,,,False,False,,sample,63 ; 46 ; 22 ; 5 ; 42
+avg_cpu_interrupt,DOUBLE,0.763878,0.000000,0.763878,22,exact,0,22,,,,False,False,,sample,0 ; 1 ; 3 ; 2 ; 4
+max_cpu_interrupt,DOUBLE,0.763832,0.000000,0.763832,101,exact,0,100,,,,False,False,,sample,1 ; 0 ; 2 ; 5 ; 4
+avg_cpu_dpc,DOUBLE,0.762968,0.000000,0.762968,14,exact,0,17,,,,False,False,,sample,0 ; 1 ; 4 ; 2
+max_cpu_utilization,DOUBLE,0.734069,0.000000,0.734069,201,exact,0,200,,,,False,False,,sample,100 ; 43 ; 96 ; 26 ; 72

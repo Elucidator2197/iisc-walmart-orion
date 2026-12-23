@@ -1,0 +1,9 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,19725,exact,,,5,15,26,True,False,,hidden_id,"<id: 19,725 distinct>"
+load_date,DATE,0.000000,0.000000,0.000000,89,exact,2026-07-25,2026-10-21,,,,False,False,date,sample,2026-10-16 00:00:00 ; 2026-10-11 00:00:00 ; 2026-08-13 00:00:00 ; 2026-09-12 00:00:00 ; 2026-08-25 00:00:00
+metric_category,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,14,14,14,False,False,,top_values,"Avg CPU Kernel (7,709,566)"
+process_name,VARCHAR,0.014558,0.000000,0.014558,1742,exact,,,1,12,134,True,False,,hidden_id,"<id: 1,742 distinct>"
+metric,VARCHAR,0.000035,0.005442,0.005476,2386,exact,,,0,3,181,False,False,,sample,7.5 ; 2.5 ; 1.7 ; 2.8 ; 6.0
+computer_id,VARCHAR,0.996686,0.000000,0.996686,142,exact,,,10,10,10,True,False,,hidden_id,<id: 142 distinct>
+dataproc_processed_ts,VARCHAR,0.996686,0.000000,0.996686,98,exact,,,32,32,32,False,False,str,sample,2026-08-04 13:11:05.358483+00:00 ; 2026-08-26 13:08:09.497737+00:00 ; 2026-08-23 13:14:53.240348+00:00 ; 2026-08-12 13:30:57.619350+00:00 ; 2026-08-16 13:07:53.445511+00:00
+tanium_collected_ts,VARCHAR,0.996686,0.000000,0.996686,98,exact,,,25,25,25,False,False,str,sample,2026-08-04 11:16:37+00:00 ; 2026-08-26 11:16:49+00:00 ; 2026-08-23 11:15:15+00:00 ; 2026-08-12 11:16:43+00:00 ; 2026-08-16 11:16:39+00:00

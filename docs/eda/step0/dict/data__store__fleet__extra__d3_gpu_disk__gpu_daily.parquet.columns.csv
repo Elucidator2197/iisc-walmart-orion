@@ -1,0 +1,17 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,381241,exact,,,15,15,15,True,False,,hidden_id,"<id: 381,241 distinct>"
+date,DATE,0.000000,0.000000,0.000000,191,exact,2026-04-16,2026-10-23,,,,False,False,date,sample,2026-06-25 00:00:00 ; 2026-07-31 00:00:00 ; 2026-06-08 00:00:00 ; 2026-08-23 00:00:00 ; 2026-05-18 00:00:00
+day,DATE,0.000000,0.000000,0.000000,191,exact,2026-04-16,2026-10-23,,,,False,False,date,sample,2026-06-25 00:00:00 ; 2026-07-31 00:00:00 ; 2026-06-08 00:00:00 ; 2026-08-23 00:00:00 ; 2026-05-18 00:00:00
+gpu_rows,BIGINT,0.000000,0.000000,0.000000,16,exact,1,16,,,,False,False,,sample,1 ; 2 ; 3 ; 6 ; 4
+gpus,BIGINT,0.000000,0.000000,0.000000,11,exact,0,10,,,,False,False,,sample,1 ; 2 ; 3 ; 4 ; 0
+gpu_names,BIGINT,0.000000,0.000000,0.000000,6,exact,0,5,,,,False,False,,sample,1 ; 2 ; 3 ; 4 ; 0
+gpu_name,VARCHAR,0.018542,0.000000,0.018542,175,exact,,,10,25,51,False,False,,hidden_id,<id: 175 distinct>
+avg_utilization_max,DOUBLE,0.078911,0.000000,0.078911,21367,exact,0,1.828e+14,,,,False,False,,sample,2.76 ; 0.2 ; 0.21 ; 1.33 ; 0.01
+avg_utilization_mean,DOUBLE,0.078911,0.000000,0.078911,33506,exact,0,1.828e+14,,,,False,False,,sample,2.76 ; 0.2 ; 0.21 ; 1.33 ; 0.01
+min_utilization_max,DOUBLE,0.078911,0.000000,0.078911,10336,exact,0,1.828e+14,,,,False,False,,sample,0 ; 0.02 ; 0.05 ; 0.03 ; 0.04
+min_utilization_mean,DOUBLE,0.078911,0.000000,0.078911,16859,exact,0,1.828e+14,,,,False,False,,sample,0 ; 0.02 ; 0.05 ; 0.03 ; 0.025
+max_utilization_max,DOUBLE,0.078911,0.000000,0.078911,36650,exact,0,3.561e+14,,,,False,False,,sample,27.81 ; 2.37 ; 5.06 ; 37.33 ; 0.13
+max_utilization_mean,DOUBLE,0.078911,0.000000,0.078911,58727,exact,0,3.561e+14,,,,False,False,,sample,27.81 ; 2.37 ; 5.06 ; 37.33 ; 0.13
+sample_count_sum,DOUBLE,0.078911,0.000000,0.078911,313,exact,1,1941,,,,False,False,,sample,46 ; 48 ; 47 ; 1 ; 49
+sample_count_max,DOUBLE,0.078911,0.000000,0.078911,195,exact,1,1941,,,,False,False,,sample,46 ; 48 ; 47 ; 1 ; 49
+periods,BIGINT,0.000000,0.000000,0.000000,10,exact,0,9,,,,False,False,,sample,1 ; 2 ; 3 ; 0 ; 7

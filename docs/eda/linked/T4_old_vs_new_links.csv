@@ -1,0 +1,5 @@
+old_file,which,old_rows,old_linked,old_pcs,new_linked,new_pcs,in_both,same_pc_in_both,only_in_old,only_in_new,old_numbers_not_in_new_table
+data_old/fleet (earlier full-fleet build),all old links,2109256,351923,87380,139987,78093,78921,78505,273002,61066,0
+data_old/fleet (earlier full-fleet build),old links without 'caller',2109256,78886,48920,139987,78093,78582,78488,304,61405,0
+runs/2026-10-24_11f/replaced (before W34 fix),all old links,2008651,348223,85902,139987,78093,75236,74822,272987,64751,0
+runs/2026-10-24_11f/replaced (before W34 fix),old links without 'caller',2008651,75185,47141,139987,78093,74897,74805,288,65090,0

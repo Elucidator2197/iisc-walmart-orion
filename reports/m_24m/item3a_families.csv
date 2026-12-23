@@ -1,0 +1,13 @@
+family,label,tables_scored,source_columns,change_series
+cpu_kernel,CPU and kernel,fleet telemetry (13 readings) (3); D3 events (1); performance events (1),5,0
+memory,Memory,fleet telemetry (13 readings) (2); D3 events (1); performance events (1),4,0
+disk_space,Disk space,fleet telemetry (13 readings) (2); D3 events (1); performance events (1),4,0
+disk_health,Disk health,disk health / hygiene checks (4); D3 events (1); performance events (1),6,0
+restarts_uptime,Restarts and uptime,fleet telemetry (13 readings) (2); D3 events (3); performance events (3),8,0
+app_crash_perf,App crashes and app performance,fleet telemetry (13 readings) (1); D3 events (1); performance events (1); application crashes (4); application performance (10); change series (names changed per PC per day) (1),17,1
+orion_winlog,Orion events and Windows system log,fleet telemetry (13 readings) (1); D3 events (3); performance events (1); D3 system events (35),40,0
+battery,Battery,battery health (2),2,0
+network,"Network (adapters, DHCP, Wi-Fi)",fleet telemetry (13 readings) (2); D3 events (3); performance events (3); network adapter (17); DHCP (3),28,0
+drivers,Driver errors and driver changes,driver errors (10); change series (names changed per PC per day) (1),10,1
+gpu,Graphics card,GPU (12),12,0
+top_processes,Top processes,top processes (11),11,0

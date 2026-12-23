@@ -1,0 +1,4 @@
+list_pct,alerted_pc_saturdays,followed_by_any_8_issue_ticket,followed_by_ticket_with_issue_in_top3,tickets_on_alerted_pcs,tickets_predicted,rate_any_pct,rate_top3_pct
+1.0,14460,326,307,360,341,2.2544951590594744,2.123098201936376
+5.0,72305,576,522,618,561,0.7966254062651269,0.7219417744277713
+fleet (all scored PC-Saturdays),1446092,1283,1090,1346,1143,0.08872187938250126,0.07537556393369163

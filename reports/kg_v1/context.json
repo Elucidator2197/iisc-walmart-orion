@@ -1,0 +1,8 @@
+{
+ "faiss_qdrant_same_top5_share": 1.0,
+ "checked": 100,
+ "own_vector_share": 0.5100591715976331,
+ "queries": 845,
+ "pairs": 888,
+ "seconds": 165.58748126029968
+}

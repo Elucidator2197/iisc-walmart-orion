@@ -1,0 +1,145 @@
+method,issue,scorable,top3,top1,top3_hours,top1_hours
+"weekly A3r, step 16 as published (all training weeks)",TOTAL,1359,1162,792,88214.68777777778,50444.851111111115
+"weekly A3r, step 16 as published (all training weeks)",Slow / unresponsive,637,632,565,35415.612499999996,27452.93222222222
+"weekly A3r, step 16 as published (all training weeks)",Freezing / hanging,101,74,42,26494.54861111111,14048.720277777777
+"weekly A3r, step 16 as published (all training weeks)",Crash / blue screen / restart,75,35,1,9363.817500000001,665.6252777777778
+"weekly A3r, step 16 as published (all training weeks)",Boot / power,77,17,2,1679.7758333333331,123.0175
+"weekly A3r, step 16 as published (all training weeks)",Disk space / storage,166,137,126,6615.5072222222225,5527.790277777779
+"weekly A3r, step 16 as published (all training weeks)",Driver reinstall,225,214,51,4354.3052777777775,2586.374444444444
+"weekly A3r, step 16 as published (all training weeks)",Wi-Fi,57,41,3,4071.0655555555554,38.52472222222222
+"weekly A3r, step 16 as published (all training weeks)",Battery / charger,21,12,2,220.05527777777775,1.8663888888888889
+"weekly A3r, refitted, calibration of this step",TOTAL,1359,1166,795,89506.74583333333,49712.118055555555
+"weekly A3r, refitted, calibration of this step",Slow / unresponsive,637,631,538,35246.2,26832.484722222223
+"weekly A3r, refitted, calibration of this step",Freezing / hanging,101,76,42,26769.9875,12626.383333333333
+"weekly A3r, refitted, calibration of this step",Crash / blue screen / restart,75,56,3,12730.007222222222,1826.8380555555555
+"weekly A3r, refitted, calibration of this step",Boot / power,77,39,5,2898.913055555556,123.75583333333334
+"weekly A3r, refitted, calibration of this step",Disk space / storage,166,137,131,6817.5616666666665,5921.049444444444
+"weekly A3r, refitted, calibration of this step",Driver reinstall,225,205,75,4350.792777777777,2380.319444444444
+"weekly A3r, refitted, calibration of this step",Wi-Fi,57,9,0,472.63666666666666,0.0
+"weekly A3r, refitted, calibration of this step",Battery / charger,21,13,1,220.64694444444442,1.2872222222222223
+"weekly A4, step 16 as published (all training weeks)",TOTAL,1359,1168,781,87718.00027777777,50990.72222222222
+"weekly A4, step 16 as published (all training weeks)",Slow / unresponsive,637,632,557,35415.612499999996,28967.225555555553
+"weekly A4, step 16 as published (all training weeks)",Freezing / hanging,101,72,38,25182.694444444445,11964.443888888887
+"weekly A4, step 16 as published (all training weeks)",Crash / blue screen / restart,75,42,4,10431.965,2567.005
+"weekly A4, step 16 as published (all training weeks)",Boot / power,77,20,0,2150.1208333333334,0.0
+"weekly A4, step 16 as published (all training weeks)",Disk space / storage,166,136,124,6317.71,4990.04888888889
+"weekly A4, step 16 as published (all training weeks)",Driver reinstall,225,219,54,4688.57,2431.8025
+"weekly A4, step 16 as published (all training weeks)",Wi-Fi,57,35,3,3311.2722222222224,68.90916666666666
+"weekly A4, step 16 as published (all training weeks)",Battery / charger,21,12,1,220.05527777777775,1.2872222222222223
+"weekly A4, refitted, calibration of this step",TOTAL,1359,1153,776,87293.68805555555,49761.226388888885
+"weekly A4, refitted, calibration of this step",Slow / unresponsive,637,632,521,35398.27972222222,27006.633055555554
+"weekly A4, refitted, calibration of this step",Freezing / hanging,101,77,42,26689.572777777776,13468.787222222221
+"weekly A4, refitted, calibration of this step",Crash / blue screen / restart,75,47,3,10790.899999999998,2323.133611111111
+"weekly A4, refitted, calibration of this step",Boot / power,77,33,2,2606.445833333333,145.02
+"weekly A4, refitted, calibration of this step",Disk space / storage,166,135,124,6310.8358333333335,4990.04888888889
+"weekly A4, refitted, calibration of this step",Driver reinstall,225,205,84,4684.845833333333,1827.6036111111111
+"weekly A4, refitted, calibration of this step",Wi-Fi,57,11,0,592.4413888888889,0.0
+"weekly A4, refitted, calibration of this step",Battery / charger,21,13,0,220.36666666666665,0.0
+"daily A3r_rc, 1-day window, scored on the Saturday",TOTAL,1359,1148,761,79715.775,48302.953055555554
+"daily A3r_rc, 1-day window, scored on the Saturday",Slow / unresponsive,637,631,523,35409.61972222222,25062.485833333332
+"daily A3r_rc, 1-day window, scored on the Saturday",Freezing / hanging,101,71,45,24502.19111111111,14280.8
+"daily A3r_rc, 1-day window, scored on the Saturday",Crash / blue screen / restart,75,34,0,4990.587777777778,0.0
+"daily A3r_rc, 1-day window, scored on the Saturday",Boot / power,77,34,3,1849.118888888889,163.3613888888889
+"daily A3r_rc, 1-day window, scored on the Saturday",Disk space / storage,166,142,127,6901.279166666667,5710.073333333334
+"daily A3r_rc, 1-day window, scored on the Saturday",Driver reinstall,225,212,55,4986.049166666666,2960.9077777777775
+"daily A3r_rc, 1-day window, scored on the Saturday",Wi-Fi,57,15,1,970.0338888888889,18.763055555555557
+"daily A3r_rc, 1-day window, scored on the Saturday",Battery / charger,21,9,7,106.89527777777776,106.56166666666665
+"daily A3r_rc, 3-day window, scored on the Saturday",TOTAL,1359,1150,768,81113.47972222223,53208.32472222223
+"daily A3r_rc, 3-day window, scored on the Saturday",Slow / unresponsive,637,630,541,35393.99916666667,28938.30777777778
+"daily A3r_rc, 3-day window, scored on the Saturday",Freezing / hanging,101,73,42,24828.296944444446,15649.874166666665
+"daily A3r_rc, 3-day window, scored on the Saturday",Crash / blue screen / restart,75,39,1,6655.555833333333,140.53277777777777
+"daily A3r_rc, 3-day window, scored on the Saturday",Boot / power,77,34,4,1377.2530555555554,2.4697222222222224
+"daily A3r_rc, 3-day window, scored on the Saturday",Disk space / storage,166,142,127,7157.594722222222,5682.101666666667
+"daily A3r_rc, 3-day window, scored on the Saturday",Driver reinstall,225,208,50,4996.175000000001,2775.260555555555
+"daily A3r_rc, 3-day window, scored on the Saturday",Wi-Fi,57,12,1,383.52638888888896,18.763055555555557
+"daily A3r_rc, 3-day window, scored on the Saturday",Battery / charger,21,12,2,321.0786111111111,1.0150000000000001
+"daily A3r_rc, 7-day window, scored on the Saturday",TOTAL,1359,1153,772,84478.6061111111,50850.35111111111
+"daily A3r_rc, 7-day window, scored on the Saturday",Slow / unresponsive,637,631,540,35394.24888888889,28692.004166666666
+"daily A3r_rc, 7-day window, scored on the Saturday",Freezing / hanging,101,75,38,24877.24222222222,13230.122222222222
+"daily A3r_rc, 7-day window, scored on the Saturday",Crash / blue screen / restart,75,35,0,7225.544444444445,0.0
+"daily A3r_rc, 7-day window, scored on the Saturday",Boot / power,77,47,9,5173.939166666665,205.0575
+"daily A3r_rc, 7-day window, scored on the Saturday",Disk space / storage,166,140,129,6890.730277777778,5749.802777777778
+"daily A3r_rc, 7-day window, scored on the Saturday",Driver reinstall,225,197,50,4218.738333333333,2932.7816666666663
+"daily A3r_rc, 7-day window, scored on the Saturday",Wi-Fi,57,17,2,478.1580555555556,38.14638888888889
+"daily A3r_rc, 7-day window, scored on the Saturday",Battery / charger,21,11,4,220.00472222222223,2.436388888888889
+"daily A4_rc, 1-day window, scored on the Saturday",TOTAL,1359,1138,781,78190.64638888888,50176.417499999996
+"daily A4_rc, 1-day window, scored on the Saturday",Slow / unresponsive,637,631,544,35415.311111111114,28702.020555555555
+"daily A4_rc, 1-day window, scored on the Saturday",Freezing / hanging,101,72,39,24524.08972222222,11577.895555555555
+"daily A4_rc, 1-day window, scored on the Saturday",Crash / blue screen / restart,75,32,1,4281.5952777777775,1047.1372222222221
+"daily A4_rc, 1-day window, scored on the Saturday",Boot / power,77,35,1,1822.5605555555555,128.79666666666665
+"daily A4_rc, 1-day window, scored on the Saturday",Disk space / storage,166,140,129,6639.353611111112,5191.850833333333
+"daily A4_rc, 1-day window, scored on the Saturday",Driver reinstall,225,208,62,4663.113888888889,3507.5172222222227
+"daily A4_rc, 1-day window, scored on the Saturday",Wi-Fi,57,11,1,737.7269444444445,18.763055555555557
+"daily A4_rc, 1-day window, scored on the Saturday",Battery / charger,21,9,4,106.89527777777776,2.436388888888889
+"daily A4_rc, 3-day window, scored on the Saturday",TOTAL,1359,1150,769,81864.99222222221,48865.026666666665
+"daily A4_rc, 3-day window, scored on the Saturday",Slow / unresponsive,637,630,533,35415.06138888889,28726.720833333333
+"daily A4_rc, 3-day window, scored on the Saturday",Freezing / hanging,101,73,35,26095.22555555556,11895.751666666665
+"daily A4_rc, 3-day window, scored on the Saturday",Crash / blue screen / restart,75,41,1,6558.630833333333,46.25527777777778
+"daily A4_rc, 3-day window, scored on the Saturday",Boot / power,77,38,8,1617.0138888888887,195.9286111111111
+"daily A4_rc, 3-day window, scored on the Saturday",Disk space / storage,166,141,129,7026.1211111111115,5549.461388888889
+"daily A4_rc, 3-day window, scored on the Saturday",Driver reinstall,225,205,57,4683.360555555555,2404.418333333333
+"daily A4_rc, 3-day window, scored on the Saturday",Wi-Fi,57,10,2,361.99361111111114,43.25361111111111
+"daily A4_rc, 3-day window, scored on the Saturday",Battery / charger,21,12,4,107.58527777777776,3.236944444444444
+"daily A4_rc, 7-day window, scored on the Saturday",TOTAL,1359,1135,782,79178.655,50010.116111111114
+"daily A4_rc, 7-day window, scored on the Saturday",Slow / unresponsive,637,632,551,35415.612499999996,29424.05138888889
+"daily A4_rc, 7-day window, scored on the Saturday",Freezing / hanging,101,72,38,23260.403888888886,11692.951666666668
+"daily A4_rc, 7-day window, scored on the Saturday",Crash / blue screen / restart,75,40,1,6211.099722222221,124.54972222222223
+"daily A4_rc, 7-day window, scored on the Saturday",Boot / power,77,45,9,2586.3525000000004,578.8075
+"daily A4_rc, 7-day window, scored on the Saturday",Disk space / storage,166,142,129,7032.806666666667,5607.288611111111
+"daily A4_rc, 7-day window, scored on the Saturday",Driver reinstall,225,181,46,4206.265833333333,2392.285555555556
+"daily A4_rc, 7-day window, scored on the Saturday",Wi-Fi,57,12,3,459.7641666666667,185.65750000000003
+"daily A4_rc, 7-day window, scored on the Saturday",Battery / charger,21,11,5,6.349722222222223,4.524166666666667
+"daily A3r_base, 1-day window, scored on the Saturday",TOTAL,1359,1155,771,80650.14222222222,49358.60055555556
+"daily A3r_base, 1-day window, scored on the Saturday",Slow / unresponsive,637,631,533,35415.36277777778,25576.361388888887
+"daily A3r_base, 1-day window, scored on the Saturday",Freezing / hanging,101,71,43,25060.701111111113,14800.181111111111
+"daily A3r_base, 1-day window, scored on the Saturday",Crash / blue screen / restart,75,35,0,6089.9222222222215,0.0
+"daily A3r_base, 1-day window, scored on the Saturday",Boot / power,77,36,1,1788.2569444444443,0.03138888888888889
+"daily A3r_base, 1-day window, scored on the Saturday",Disk space / storage,166,139,127,6533.361111111111,5573.486666666667
+"daily A3r_base, 1-day window, scored on the Saturday",Driver reinstall,225,214,62,4980.207222222222,3286.301666666667
+"daily A3r_base, 1-day window, scored on the Saturday",Wi-Fi,57,17,1,461.15555555555557,18.763055555555557
+"daily A3r_base, 1-day window, scored on the Saturday",Battery / charger,21,12,4,321.17527777777775,103.47527777777778
+"daily A3r_base, 3-day window, scored on the Saturday",TOTAL,1359,1163,775,85498.13638888887,51080.137500000004
+"daily A3r_base, 3-day window, scored on the Saturday",Slow / unresponsive,637,631,530,35415.36277777778,27268.59
+"daily A3r_base, 3-day window, scored on the Saturday",Freezing / hanging,101,74,43,25646.50277777778,15301.096111111108
+"daily A3r_base, 3-day window, scored on the Saturday",Crash / blue screen / restart,75,38,0,8769.020277777778,0.0
+"daily A3r_base, 3-day window, scored on the Saturday",Boot / power,77,42,1,2808.8050000000003,0.5919444444444445
+"daily A3r_base, 3-day window, scored on the Saturday",Disk space / storage,166,141,129,7022.203888888889,5864.417222222222
+"daily A3r_base, 3-day window, scored on the Saturday",Driver reinstall,225,211,66,5008.183055555555,2410.438055555556
+"daily A3r_base, 3-day window, scored on the Saturday",Wi-Fi,57,13,1,506.2875000000001,18.763055555555557
+"daily A3r_base, 3-day window, scored on the Saturday",Battery / charger,21,13,5,321.7711111111111,216.2411111111111
+"daily A3r_base, 7-day window, scored on the Saturday",TOTAL,1359,1149,772,82374.8475,50435.57444444445
+"daily A3r_base, 7-day window, scored on the Saturday",Slow / unresponsive,637,630,550,35387.10194444445,28586.261944444443
+"daily A3r_base, 7-day window, scored on the Saturday",Freezing / hanging,101,70,38,23181.364166666666,13216.231944444446
+"daily A3r_base, 7-day window, scored on the Saturday",Crash / blue screen / restart,75,36,0,7624.393611111112,0.0
+"daily A3r_base, 7-day window, scored on the Saturday",Boot / power,77,46,9,4029.6775000000007,205.0575
+"daily A3r_base, 7-day window, scored on the Saturday",Disk space / storage,166,141,128,7147.398055555555,6038.7538888888885
+"daily A3r_base, 7-day window, scored on the Saturday",Driver reinstall,225,198,44,4219.864722222223,2387.4119444444445
+"daily A3r_base, 7-day window, scored on the Saturday",Wi-Fi,57,16,0,564.6569444444444,0.0
+"daily A3r_base, 7-day window, scored on the Saturday",Battery / charger,21,12,3,220.39055555555555,1.8572222222222223
+"daily A4_base, 1-day window, scored on the Saturday",TOTAL,1359,1155,773,80988.32500000001,50463.77694444444
+"daily A4_base, 1-day window, scored on the Saturday",Slow / unresponsive,637,629,531,35415.03361111111,28620.408055555552
+"daily A4_base, 1-day window, scored on the Saturday",Freezing / hanging,101,74,37,24828.3575,12252.248333333331
+"daily A4_base, 1-day window, scored on the Saturday",Crash / blue screen / restart,75,36,1,5056.872222222221,1047.1372222222221
+"daily A4_base, 1-day window, scored on the Saturday",Boot / power,77,33,4,1875.979722222222,2.1688888888888886
+"daily A4_base, 1-day window, scored on the Saturday",Disk space / storage,166,139,128,6529.678055555556,5352.112222222222
+"daily A4_base, 1-day window, scored on the Saturday",Driver reinstall,225,212,68,4979.344444444445,3169.79
+"daily A4_base, 1-day window, scored on the Saturday",Wi-Fi,57,19,1,1981.7319444444445,18.763055555555557
+"daily A4_base, 1-day window, scored on the Saturday",Battery / charger,21,13,3,321.3275,1.1491666666666667
+"daily A4_base, 3-day window, scored on the Saturday",TOTAL,1359,1151,778,84316.06305555555,47682.686944444446
+"daily A4_base, 3-day window, scored on the Saturday",Slow / unresponsive,637,630,543,35415.06138888889,29242.318611111106
+"daily A4_base, 3-day window, scored on the Saturday",Freezing / hanging,101,73,35,26061.48888888889,10316.732499999996
+"daily A4_base, 3-day window, scored on the Saturday",Crash / blue screen / restart,75,38,1,7143.748055555556,22.7125
+"daily A4_base, 3-day window, scored on the Saturday",Boot / power,77,37,3,2414.123333333334,40.545833333333334
+"daily A4_base, 3-day window, scored on the Saturday",Disk space / storage,166,143,128,7320.8613888888885,5336.022222222222
+"daily A4_base, 3-day window, scored on the Saturday",Driver reinstall,225,206,64,5006.20361111111,2721.918888888889
+"daily A4_base, 3-day window, scored on the Saturday",Wi-Fi,57,10,0,632.6388888888889,0.0
+"daily A4_base, 3-day window, scored on the Saturday",Battery / charger,21,14,4,321.9375,2.436388888888889
+"daily A4_base, 7-day window, scored on the Saturday",TOTAL,1359,1143,780,80818.13166666665,49398.05388888889
+"daily A4_base, 7-day window, scored on the Saturday",Slow / unresponsive,637,631,547,35415.311111111114,29922.62388888889
+"daily A4_base, 7-day window, scored on the Saturday",Freezing / hanging,101,72,35,23276.263055555555,10739.878888888887
+"daily A4_base, 7-day window, scored on the Saturday",Crash / blue screen / restart,75,40,0,6992.446944444445,0.0
+"daily A4_base, 7-day window, scored on the Saturday",Boot / power,77,45,12,3233.2861111111115,790.7524999999999
+"daily A4_base, 7-day window, scored on the Saturday",Disk space / storage,166,143,128,7032.986944444445,5329.375277777778
+"daily A4_base, 7-day window, scored on the Saturday",Driver reinstall,225,189,50,3902.541944444444,2376.0530555555556
+"daily A4_base, 7-day window, scored on the Saturday",Wi-Fi,57,13,4,745.602222222222,235.4252777777778
+"daily A4_base, 7-day window, scored on the Saturday",Battery / charger,21,10,4,219.69333333333333,3.9450000000000003

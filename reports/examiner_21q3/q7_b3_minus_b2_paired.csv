@@ -1,0 +1,19 @@
+target,group,tickets,comparison,points,lo,hi,tickets_difference
+fixtype,"A. past ticket, same issue",218,"B3 minus B2 (published, minimum 5)",3.669724770642202,-1.016585683650479,9.91388216015959,8
+fixtype,"A. past ticket, same issue",218,B3 minus B2 with minimum 10,4.587155963302752,0.0,10.555611390284755,10
+fixtype,"A. past ticket, same issue",218,B2 minimum 10 minus B2 minimum 5,-0.9174311926605505,-2.4277793641728533,0.0,-2
+fixtype,"B. past tickets, none about this issue",51,"B3 minus B2 (published, minimum 5)",7.8431372549019605,1.7849310776942355,16.666666666666664,4
+fixtype,"B. past tickets, none about this issue",51,B3 minus B2 with minimum 10,0.0,0.0,0.0,0
+fixtype,"B. past tickets, none about this issue",51,B2 minimum 10 minus B2 minimum 5,7.8431372549019605,1.7849310776942355,16.666666666666664,4
+fixtype,C. no past ticket,701,"B3 minus B2 (published, minimum 5)",-1.1412268188302426,-2.460236001335857,0.1441881383967395,-8
+fixtype,C. no past ticket,701,B3 minus B2 with minimum 10,0.0,0.0,0.0,0
+fixtype,C. no past ticket,701,B2 minimum 10 minus B2 minimum 5,-1.1412268188302426,-2.460236001335857,0.1441881383967395,-8
+team,"A. past ticket, same issue",241,"B3 minus B2 (published, minimum 5)",10.37344398340249,5.5035270989129605,15.919240848090208,25
+team,"A. past ticket, same issue",241,B3 minus B2 with minimum 10,10.78838174273859,5.982415902140673,16.3291654690045,26
+team,"A. past ticket, same issue",241,B2 minimum 10 minus B2 minimum 5,-0.4149377593360996,-1.422141091634731,0.0,-1
+team,"B. past tickets, none about this issue",71,"B3 minus B2 (published, minimum 5)",0.0,-4.285714285714286,3.6596657633242984,0
+team,"B. past tickets, none about this issue",71,B3 minus B2 with minimum 10,0.0,0.0,0.0,0
+team,"B. past tickets, none about this issue",71,B2 minimum 10 minus B2 minimum 5,0.0,-4.285714285714286,3.6596657633242984,0
+team,C. no past ticket,993,"B3 minus B2 (published, minimum 5)",-1.2084592145015105,-2.0080321285140563,-0.5116797105790916,-12
+team,C. no past ticket,993,B3 minus B2 with minimum 10,0.0,0.0,0.0,0
+team,C. no past ticket,993,B2 minimum 10 minus B2 minimum 5,-1.2084592145015105,-2.0080321285140563,-0.5116797105790916,-12

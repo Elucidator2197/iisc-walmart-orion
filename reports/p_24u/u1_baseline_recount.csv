@@ -1,0 +1,9 @@
+baseline,scope,rule,open_issue_rule,base,model_right,baseline_right,diff_tickets,diff_lo,diff_hi,diff_points,points_lo,points_hi
+"best three non-Slow (Boot, Disk, Driver)",713 tickets whose first issue is not Slow,ANY,on for both,713,516,463,53,24.0,86.0,7.433380084151473,3.36303673684597,12.023185938596725
+"best three non-Slow (Boot, Disk, Driver)",713 tickets whose first issue is not Slow,FIRST,on for both,713,515,462,53,23.0,86.0,7.433380084151473,3.318190947175026,11.99568286538124
+"best three non-Slow (Boot, Disk, Driver)",713 tickets whose first issue is not Slow,ANY,off for both,713,519,465,54,24.975000381469727,87.0,7.5736325385694245,3.491014614701271,12.103650718927383
+"best three non-Slow (Boot, Disk, Driver)",713 tickets whose first issue is not Slow,FIRST,off for both,713,518,464,54,24.0,87.0,7.5736325385694245,3.4334417432546616,12.117614597082138
+"three most common (Slow, Driver, Disk)","all 1,346 scorable tickets",ANY,on for both,1346,1143,1016,127,95.0,159.0250244140625,9.435364041604755,7.125922292470932,11.734534054994583
+"three most common (Slow, Driver, Disk)","all 1,346 scorable tickets",FIRST,on for both,1346,1142,1016,126,94.9749984741211,158.0,9.36106983655275,7.039003074169159,11.64865642786026
+"three most common (Slow, Driver, Disk)","all 1,346 scorable tickets",ANY,off for both,1346,1151,1021,130,98.0,161.0250244140625,9.658246656760772,7.350636273622513,11.96279525756836
+"three most common (Slow, Driver, Disk)","all 1,346 scorable tickets",FIRST,off for both,1346,1150,1021,129,97.0,161.0,9.583952451708766,7.279651612043381,11.89112663269043

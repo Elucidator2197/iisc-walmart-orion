@@ -1,0 +1,9 @@
+pull,selected_by_tickets,text_pcs,text_pcs_in_frame,case_pc_share
+frame,,52381,52381,0.08676810293808823
+backfill_extra,False,11841,2257,0.16216216216216217
+new_pcs,True,2118,404,0.25742574257425743
+oct_extend,False,22289,4242,0.1709099481376709
+option_a,False,12734,2459,0.19764131760878406
+sep_incident_pull,True,2038,509,0.27897838899803534
+text_pcs,True,896,420,0.780952380952381
+all unselected pulls,False,25389,4759,0.1794494641731456

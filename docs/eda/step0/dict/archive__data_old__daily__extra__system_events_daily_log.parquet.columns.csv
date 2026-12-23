@@ -1,0 +1,14 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,1416,exact,,,8,15,15,True,False,,hidden_id,"<id: 1,416 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,109,exact,,,10,10,10,False,False,str,sample,2026-08-15 ; 2026-09-13 ; 2026-08-29 ; 2026-10-01 ; 2026-08-07
+time_created,VARCHAR,0.000000,0.000000,0.000000,5248505,exact,,,19,19,19,True,False,str,hidden_id,"<id: 5,248,505 distinct>"
+log_name,VARCHAR,0.284348,0.000000,0.284348,5,exact (64-bit hash),,,6,46,46,False,True,,length_only,<text/list: length min 6 / median 46 / max 46>
+source,VARCHAR,0.000000,0.000000,0.000000,11,exact,,,4,26,43,False,False,,top_values,"Microsoft-Windows-StorDiag (12,172,575) ; Microsoft-Windows-Kernel-PnP (141,103) ; Microsoft-Windows-WindowsUpdateClient (118,563) ; Microsoft-Windows-Kernel-Processor-Power (58,834) ; Microsoft-Windows-WHEA-Logger (31,199)"
+level,VARCHAR,0.000000,0.000000,0.000000,4,exact,,,5,5,11,False,False,,top_values,"Error (12,276,100) ; Warning (159,831) ; Information (87,512) ; Critical (3,724)"
+event_id,VARCHAR,0.000000,0.000000,0.000000,20,exact,,,2,3,5,False,False,,top_values,"507 (12,109,279) ; 20 (103,158) ; 1010 (71,318) ; 219 (69,785) ; 37 (58,834)"
+message,VARCHAR,0.000000,0.000000,0.000000,18784,exact (64-bit hash),,,27,50,364,False,True,,length_only,<text/list: length min 27 / median 50 / max 364>
+n_raw,BIGINT,0.000000,0.000000,0.000000,36,exact,1,41,,,,False,False,,sample,1 ; 2 ; 4 ; 3 ; 7
+first_load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-15 ; 2026-09-14 ; 2026-08-30 ; 2026-10-02 ; 2026-08-08
+last_load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-15 ; 2026-09-14 ; 2026-08-30 ; 2026-10-02 ; 2026-08-08
+pulls,VARCHAR,0.000000,0.000000,0.000000,11,exact,,,7,10,37,False,False,,top_values,"option_a (4,814,823) ; backfill_extra (3,562,076) ; oct_extend (2,738,642) ; option_a+sep_incident_pull (601,567) ; new_pcs (452,109)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,1416,exact,,,15,15,15,True,False,,hidden_id,"<id: 1,416 distinct>"

@@ -1,0 +1,9 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,150,exact,,,19,19,19,True,False,,hidden_id,<id: 150 distinct>
+load_date,TIMESTAMP,0.000000,0.000000,0.000000,60,exact,2026-07-20 06:00:00,2026-09-17 06:00:00,,,,False,False,date,sample,2026-08-28 06:00:00 ; 2026-08-26 06:00:00 ; 2026-08-14 06:00:00 ; 2026-08-06 06:00:00 ; 2026-08-20 06:00:00
+performance_overall_score,DOUBLE,0.000000,0.000000,0.000000,333,exact,52.3,94.4,,,,False,False,,sample,67.3 ; 69.6 ; 74.2 ; 67.7 ; 76.9
+avg_cpu_utilization,VARCHAR,0.000000,0.000000,0.000000,52,exact,,,2,3,3,False,False,,hidden_hicard,<string: 52 distinct>
+avg_cpu_kernel_utilization,DOUBLE,0.000000,0.000000,0.000000,126,exact,0.2,13,,,,False,False,,sample,8.9 ; 6.3 ; 6.2 ; 7 ; 7.3
+avg_cpu_queue_length,DOUBLE,0.000000,0.000000,0.000000,343,exact,0,4.68,,,,False,False,,sample,1.86 ; 1.56 ; 1.36 ; 0.76 ; 1.43
+avg_memory_utilization,VARCHAR,0.000000,0.000000,0.000000,59,exact,,,3,3,3,False,False,,hidden_hicard,<string: 59 distinct>
+memory_pressure_avg,DOUBLE,0.000000,0.000000,0.000000,591,exact,0.197,0.911,,,,False,False,,sample,0.514 ; 0.512 ; 0.537 ; 0.625 ; 0.416

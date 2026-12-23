@@ -1,0 +1,22 @@
+{
+ "leakage_note": "inputs: opening text, PC profile, readings of the 7 days before opening, past tickets; assignment group, resolution, close notes, close code, category fields, priority, impact, urgency and any later field are NOT used; the description could have been edited after opening (the store cannot tell)",
+ "team_chosen_on_training_weeks": {
+  "model": "stack_lgbm",
+  "cv_hit_at_3_8_issue_tickets": {
+   "text_tfidf_lr": 0.9007633587786259,
+   "text_minilm_lr": 0.8859452177817692,
+   "stack_lgbm": 0.9254602604400539
+  }
+ },
+ "team_stack_candidate_recall_validation": 0.9941527743219707,
+ "fix_chosen_on_training_weeks": {
+  "model": "stack_lgbm",
+  "cv_hit_at_3_8_issue_tickets": {
+   "text_tfidf_lr": 0.7688585254768004,
+   "text_minilm_lr": 0.753487048107031,
+   "stack_lgbm": 0.7788215200683177
+  }
+ },
+ "fix_stack_candidate_recall_validation": 0.9976867717614805,
+ "seconds": 77.49376010894775
+}

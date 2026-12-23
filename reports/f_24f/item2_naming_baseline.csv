@@ -1,0 +1,15 @@
+period,method,right,of,pct,lo,hi,hours,hours_of
+validation weeks 11-15,model top 3,1143,1346,84.9182763744428,1074.9749755859375,1219.0,86771.94222222222,107866.30972222221
+validation weeks 11-15,"fixed three (Slow, Driver reinstall, Disk space)",1021,1346,75.85438335809806,956.0,1095.0250244140625,50834.128333333334,107866.30972222221
+validation weeks 11-15,own last three (reference),981,1346,72.88261515601783,916.9749755859375,1048.0250244140625,48603.630277777775,107866.30972222221
+validation weeks 11-15,difference: model minus fixed three (paired),122,1346,9.063893016344725,89.0,155.0,35937.813888888886,107866.30972222221
+validation weeks 11-15,tickets carrying Slow / unresponsive (any position),633,1346,47.028231797919766,,,,
+validation weeks 11-15,tickets carrying Disk space / storage (any position),170,1346,12.63001485884101,,,,
+validation weeks 11-15,tickets carrying Driver reinstall (any position),234,1346,17.38484398216939,,,,
+test weeks 16-18,model top 3,640,747,85.6760374832664,589.0,700.0,31752.913055555557,43061.90305555555
+test weeks 16-18,"fixed three (Slow, Driver reinstall, Disk space)",616,747,82.46318607764391,564.9749755859375,673.0,30728.881388888887,43061.90305555555
+test weeks 16-18,own last three (reference),591,747,79.11646586345381,543.0,645.0250244140625,29419.588333333337,43061.90305555555
+test weeks 16-18,difference: model minus fixed three (paired),24,747,3.21285140562249,4.0,45.0,1024.0316666666668,43061.90305555555
+test weeks 16-18,tickets carrying Slow / unresponsive (any position),455,747,60.9103078982597,,,,
+test weeks 16-18,tickets carrying Disk space / storage (any position),92,747,12.315930388219545,,,,
+test weeks 16-18,tickets carrying Driver reinstall (any position),79,747,10.575635876840696,,,,

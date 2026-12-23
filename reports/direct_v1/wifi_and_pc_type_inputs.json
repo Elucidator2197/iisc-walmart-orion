@@ -1,0 +1,36 @@
+{
+ "A3r": {
+  "wifi_gain_share_on_pc_type_inputs": 0.08381011844361147,
+  "wifi_top10_pc_type": 2,
+  "wifi_top_input": "pf_has_battery_reading",
+  "wifi_top_share": 0.051978528216192484,
+  "other_issues_gain_share_on_pc_type_inputs": 0.034161794712069066,
+  "wifi_gain_share_by_issue": {
+   "Slow / unresponsive": 0.07191685066726025,
+   "Freezing / hanging": 0.030030758699625494,
+   "Crash / blue screen / restart": 0.009468433997338956,
+   "Boot / power": 0.03292823080005471,
+   "Disk space / storage": 0.02938730433688244,
+   "Driver reinstall": 0.04293440719906876,
+   "Wi-Fi": 0.08381011844361147,
+   "Battery / charger": 0.022466577284252838
+  }
+ },
+ "A4": {
+  "wifi_gain_share_on_pc_type_inputs": 0.08964643225688873,
+  "wifi_top10_pc_type": 2,
+  "wifi_top_input": "pf_has_battery_reading",
+  "wifi_top_share": 0.049138232970510155,
+  "other_issues_gain_share_on_pc_type_inputs": 0.024718212864346913,
+  "wifi_gain_share_by_issue": {
+   "Slow / unresponsive": 0.04287860793514807,
+   "Freezing / hanging": 0.02707152590494222,
+   "Crash / blue screen / restart": 0.008354574734105011,
+   "Boot / power": 0.015380914278165816,
+   "Disk space / storage": 0.021417940876638848,
+   "Driver reinstall": 0.035443677094257546,
+   "Wi-Fi": 0.08964643225688873,
+   "Battery / charger": 0.022480249227170884
+  }
+ }
+}

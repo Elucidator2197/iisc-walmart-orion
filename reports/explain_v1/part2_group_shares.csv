@@ -1,0 +1,811 @@
+list,issue,how,group,alerts,share,rows
+5% list,ALL,group with the largest push,cpu_kernel,0,0.0,72305
+5% list,ALL,group with the largest push,memory,0,0.0,72305
+5% list,ALL,group with the largest push,disk_space,14281,0.19751054560542147,72305
+5% list,ALL,group with the largest push,disk_health,0,0.0,72305
+5% list,ALL,group with the largest push,restarts_uptime,563,0.007786460134153931,72305
+5% list,ALL,group with the largest push,app_crash_perf,3423,0.04734112440356822,72305
+5% list,ALL,group with the largest push,orion_winlog,3224,0.044588894267339745,72305
+5% list,ALL,group with the largest push,battery,0,0.0,72305
+5% list,ALL,group with the largest push,network,740,0.010234423622156144,72305
+5% list,ALL,group with the largest push,drivers,1068,0.014770762741165894,72305
+5% list,ALL,group with the largest push,gpu,163,0.0022543392573127724,72305
+5% list,ALL,group with the largest push,top_processes,0,0.0,72305
+5% list,ALL,group with the largest push,PROFILE,744,0.010289744830924557,72305
+5% list,ALL,group with the largest push,PRESENCE,35158,0.48624576446995366,72305
+5% list,ALL,group with the largest push,HISTORY,12941,0.1789779406680036,72305
+5% list,ALL,group of the largest single input,cpu_kernel,2,2.7660604384205795e-05,72305
+5% list,ALL,group of the largest single input,memory,0,0.0,72305
+5% list,ALL,group of the largest single input,disk_space,14290,0.1976350183251504,72305
+5% list,ALL,group of the largest single input,disk_health,2,2.7660604384205795e-05,72305
+5% list,ALL,group of the largest single input,restarts_uptime,241,0.0033331028282967985,72305
+5% list,ALL,group of the largest single input,app_crash_perf,1,1.3830302192102897e-05,72305
+5% list,ALL,group of the largest single input,orion_winlog,2924,0.04043980360970887,72305
+5% list,ALL,group of the largest single input,battery,0,0.0,72305
+5% list,ALL,group of the largest single input,network,0,0.0,72305
+5% list,ALL,group of the largest single input,drivers,1313,0.018159186778231105,72305
+5% list,ALL,group of the largest single input,gpu,1547,0.021395477491183184,72305
+5% list,ALL,group of the largest single input,top_processes,0,0.0,72305
+5% list,ALL,group of the largest single input,PROFILE,3314,0.045833621464629,72305
+5% list,ALL,group of the largest single input,PRESENCE,32895,0.4549477906092248,72305
+5% list,ALL,group of the largest single input,HISTORY,15776,0.21818684738261532,72305
+5% list,Slow / unresponsive,group with the largest push,cpu_kernel,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,memory,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,disk_space,2,4.715535331148469e-05,42413
+5% list,Slow / unresponsive,group with the largest push,disk_health,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,restarts_uptime,335,0.007898521679673686,42413
+5% list,Slow / unresponsive,group with the largest push,app_crash_perf,3399,0.08014052295286822,42413
+5% list,Slow / unresponsive,group with the largest push,orion_winlog,32,0.000754485652983755,42413
+5% list,Slow / unresponsive,group with the largest push,battery,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,network,38,0.000895951712918209,42413
+5% list,Slow / unresponsive,group with the largest push,drivers,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,gpu,33,0.0007780633296394973,42413
+5% list,Slow / unresponsive,group with the largest push,top_processes,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,PROFILE,0,0.0,42413
+5% list,Slow / unresponsive,group with the largest push,PRESENCE,27236,0.6421616013957985,42413
+5% list,Slow / unresponsive,group with the largest push,HISTORY,11338,0.2673236979228067,42413
+5% list,Slow / unresponsive,group of the largest single input,cpu_kernel,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,memory,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,disk_space,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,disk_health,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,restarts_uptime,1,2.3577676655742344e-05,42413
+5% list,Slow / unresponsive,group of the largest single input,app_crash_perf,1,2.3577676655742344e-05,42413
+5% list,Slow / unresponsive,group of the largest single input,orion_winlog,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,battery,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,network,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,drivers,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,gpu,1,2.3577676655742344e-05,42413
+5% list,Slow / unresponsive,group of the largest single input,top_processes,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,PROFILE,0,0.0,42413
+5% list,Slow / unresponsive,group of the largest single input,PRESENCE,29957,0.7063164595760734,42413
+5% list,Slow / unresponsive,group of the largest single input,HISTORY,12453,0.2936128073939594,42413
+5% list,Freezing / hanging,group with the largest push,cpu_kernel,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,memory,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,disk_space,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,disk_health,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,restarts_uptime,136,0.37057220708446864,367
+5% list,Freezing / hanging,group with the largest push,app_crash_perf,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,orion_winlog,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,battery,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,network,90,0.2452316076294278,367
+5% list,Freezing / hanging,group with the largest push,drivers,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,gpu,8,0.021798365122615803,367
+5% list,Freezing / hanging,group with the largest push,top_processes,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,PROFILE,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,PRESENCE,0,0.0,367
+5% list,Freezing / hanging,group with the largest push,HISTORY,133,0.36239782016348776,367
+5% list,Freezing / hanging,group of the largest single input,cpu_kernel,2,0.005449591280653951,367
+5% list,Freezing / hanging,group of the largest single input,memory,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,disk_space,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,disk_health,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,restarts_uptime,232,0.6321525885558583,367
+5% list,Freezing / hanging,group of the largest single input,app_crash_perf,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,orion_winlog,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,battery,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,network,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,drivers,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,gpu,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,top_processes,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,PROFILE,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,PRESENCE,0,0.0,367
+5% list,Freezing / hanging,group of the largest single input,HISTORY,133,0.36239782016348776,367
+5% list,Crash / blue screen / restart,group with the largest push,cpu_kernel,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,memory,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,disk_space,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,disk_health,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,restarts_uptime,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,app_crash_perf,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,orion_winlog,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,battery,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,network,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,drivers,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,gpu,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,top_processes,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,PROFILE,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,PRESENCE,0,,0
+5% list,Crash / blue screen / restart,group with the largest push,HISTORY,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,cpu_kernel,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,memory,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,disk_space,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,disk_health,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,restarts_uptime,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,app_crash_perf,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,orion_winlog,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,battery,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,network,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,drivers,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,gpu,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,top_processes,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,PROFILE,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,PRESENCE,0,,0
+5% list,Crash / blue screen / restart,group of the largest single input,HISTORY,0,,0
+5% list,Boot / power,group with the largest push,cpu_kernel,0,0.0,1129
+5% list,Boot / power,group with the largest push,memory,0,0.0,1129
+5% list,Boot / power,group with the largest push,disk_space,0,0.0,1129
+5% list,Boot / power,group with the largest push,disk_health,0,0.0,1129
+5% list,Boot / power,group with the largest push,restarts_uptime,0,0.0,1129
+5% list,Boot / power,group with the largest push,app_crash_perf,17,0.015057573073516387,1129
+5% list,Boot / power,group with the largest push,orion_winlog,602,0.5332152347209921,1129
+5% list,Boot / power,group with the largest push,battery,0,0.0,1129
+5% list,Boot / power,group with the largest push,network,5,0.0044286979627989375,1129
+5% list,Boot / power,group with the largest push,drivers,0,0.0,1129
+5% list,Boot / power,group with the largest push,gpu,0,0.0,1129
+5% list,Boot / power,group with the largest push,top_processes,0,0.0,1129
+5% list,Boot / power,group with the largest push,PROFILE,0,0.0,1129
+5% list,Boot / power,group with the largest push,PRESENCE,497,0.4402125775022144,1129
+5% list,Boot / power,group with the largest push,HISTORY,8,0.0070859167404783,1129
+5% list,Boot / power,group of the largest single input,cpu_kernel,0,0.0,1129
+5% list,Boot / power,group of the largest single input,memory,0,0.0,1129
+5% list,Boot / power,group of the largest single input,disk_space,0,0.0,1129
+5% list,Boot / power,group of the largest single input,disk_health,0,0.0,1129
+5% list,Boot / power,group of the largest single input,restarts_uptime,0,0.0,1129
+5% list,Boot / power,group of the largest single input,app_crash_perf,0,0.0,1129
+5% list,Boot / power,group of the largest single input,orion_winlog,66,0.05845881310894597,1129
+5% list,Boot / power,group of the largest single input,battery,0,0.0,1129
+5% list,Boot / power,group of the largest single input,network,0,0.0,1129
+5% list,Boot / power,group of the largest single input,drivers,0,0.0,1129
+5% list,Boot / power,group of the largest single input,gpu,2,0.001771479185119575,1129
+5% list,Boot / power,group of the largest single input,top_processes,0,0.0,1129
+5% list,Boot / power,group of the largest single input,PROFILE,0,0.0,1129
+5% list,Boot / power,group of the largest single input,PRESENCE,1004,0.8892825509300266,1129
+5% list,Boot / power,group of the largest single input,HISTORY,57,0.050487156775907885,1129
+5% list,Disk space / storage,group with the largest push,cpu_kernel,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,memory,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,disk_space,14279,0.972750187342462,14679
+5% list,Disk space / storage,group with the largest push,disk_health,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,restarts_uptime,92,0.006267456911233735,14679
+5% list,Disk space / storage,group with the largest push,app_crash_perf,7,0.0004768717215069146,14679
+5% list,Disk space / storage,group with the largest push,orion_winlog,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,battery,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,network,2,0.00013624906328768988,14679
+5% list,Disk space / storage,group with the largest push,drivers,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,gpu,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,top_processes,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,PROFILE,26,0.0017712378227399688,14679
+5% list,Disk space / storage,group with the largest push,PRESENCE,0,0.0,14679
+5% list,Disk space / storage,group with the largest push,HISTORY,273,0.01859799713876967,14679
+5% list,Disk space / storage,group of the largest single input,cpu_kernel,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,memory,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,disk_space,14290,0.9734995571905443,14679
+5% list,Disk space / storage,group of the largest single input,disk_health,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,restarts_uptime,8,0.0005449962531507595,14679
+5% list,Disk space / storage,group of the largest single input,app_crash_perf,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,orion_winlog,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,battery,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,network,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,drivers,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,gpu,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,top_processes,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,PROFILE,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,PRESENCE,0,0.0,14679
+5% list,Disk space / storage,group of the largest single input,HISTORY,381,0.025955446556304926,14679
+5% list,Driver reinstall,group with the largest push,cpu_kernel,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,memory,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,disk_space,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,disk_health,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,restarts_uptime,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,app_crash_perf,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,orion_winlog,2590,0.20204384117325844,12819
+5% list,Driver reinstall,group with the largest push,battery,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,network,19,0.0014821748966378032,12819
+5% list,Driver reinstall,group with the largest push,drivers,1068,0.08331383103206179,12819
+5% list,Driver reinstall,group with the largest push,gpu,122,0.00951712302051642,12819
+5% list,Driver reinstall,group with the largest push,top_processes,0,0.0,12819
+5% list,Driver reinstall,group with the largest push,PROFILE,407,0.03174974647008347,12819
+5% list,Driver reinstall,group with the largest push,PRESENCE,7425,0.5792183477650362,12819
+5% list,Driver reinstall,group with the largest push,HISTORY,1188,0.09267493564240581,12819
+5% list,Driver reinstall,group of the largest single input,cpu_kernel,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,memory,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,disk_space,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,disk_health,2,0.00015601841017240034,12819
+5% list,Driver reinstall,group of the largest single input,restarts_uptime,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,app_crash_perf,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,orion_winlog,2858,0.2229503081363601,12819
+5% list,Driver reinstall,group of the largest single input,battery,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,network,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,drivers,1313,0.10242608627818083,12819
+5% list,Driver reinstall,group of the largest single input,gpu,1544,0.12044621265309306,12819
+5% list,Driver reinstall,group of the largest single input,top_processes,0,0.0,12819
+5% list,Driver reinstall,group of the largest single input,PROFILE,2416,0.1884702394882596,12819
+5% list,Driver reinstall,group of the largest single input,PRESENCE,1934,0.15086980263671113,12819
+5% list,Driver reinstall,group of the largest single input,HISTORY,2752,0.21468133239722287,12819
+5% list,Wi-Fi,group with the largest push,cpu_kernel,0,0.0,10
+5% list,Wi-Fi,group with the largest push,memory,0,0.0,10
+5% list,Wi-Fi,group with the largest push,disk_space,0,0.0,10
+5% list,Wi-Fi,group with the largest push,disk_health,0,0.0,10
+5% list,Wi-Fi,group with the largest push,restarts_uptime,0,0.0,10
+5% list,Wi-Fi,group with the largest push,app_crash_perf,0,0.0,10
+5% list,Wi-Fi,group with the largest push,orion_winlog,0,0.0,10
+5% list,Wi-Fi,group with the largest push,battery,0,0.0,10
+5% list,Wi-Fi,group with the largest push,network,0,0.0,10
+5% list,Wi-Fi,group with the largest push,drivers,0,0.0,10
+5% list,Wi-Fi,group with the largest push,gpu,0,0.0,10
+5% list,Wi-Fi,group with the largest push,top_processes,0,0.0,10
+5% list,Wi-Fi,group with the largest push,PROFILE,9,0.9,10
+5% list,Wi-Fi,group with the largest push,PRESENCE,0,0.0,10
+5% list,Wi-Fi,group with the largest push,HISTORY,1,0.1,10
+5% list,Wi-Fi,group of the largest single input,cpu_kernel,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,memory,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,disk_space,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,disk_health,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,restarts_uptime,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,app_crash_perf,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,orion_winlog,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,battery,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,network,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,drivers,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,gpu,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,top_processes,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,PROFILE,10,1.0,10
+5% list,Wi-Fi,group of the largest single input,PRESENCE,0,0.0,10
+5% list,Wi-Fi,group of the largest single input,HISTORY,0,0.0,10
+5% list,Battery / charger,group with the largest push,cpu_kernel,0,0.0,888
+5% list,Battery / charger,group with the largest push,memory,0,0.0,888
+5% list,Battery / charger,group with the largest push,disk_space,0,0.0,888
+5% list,Battery / charger,group with the largest push,disk_health,0,0.0,888
+5% list,Battery / charger,group with the largest push,restarts_uptime,0,0.0,888
+5% list,Battery / charger,group with the largest push,app_crash_perf,0,0.0,888
+5% list,Battery / charger,group with the largest push,orion_winlog,0,0.0,888
+5% list,Battery / charger,group with the largest push,battery,0,0.0,888
+5% list,Battery / charger,group with the largest push,network,586,0.6599099099099099,888
+5% list,Battery / charger,group with the largest push,drivers,0,0.0,888
+5% list,Battery / charger,group with the largest push,gpu,0,0.0,888
+5% list,Battery / charger,group with the largest push,top_processes,0,0.0,888
+5% list,Battery / charger,group with the largest push,PROFILE,302,0.3400900900900901,888
+5% list,Battery / charger,group with the largest push,PRESENCE,0,0.0,888
+5% list,Battery / charger,group with the largest push,HISTORY,0,0.0,888
+5% list,Battery / charger,group of the largest single input,cpu_kernel,0,0.0,888
+5% list,Battery / charger,group of the largest single input,memory,0,0.0,888
+5% list,Battery / charger,group of the largest single input,disk_space,0,0.0,888
+5% list,Battery / charger,group of the largest single input,disk_health,0,0.0,888
+5% list,Battery / charger,group of the largest single input,restarts_uptime,0,0.0,888
+5% list,Battery / charger,group of the largest single input,app_crash_perf,0,0.0,888
+5% list,Battery / charger,group of the largest single input,orion_winlog,0,0.0,888
+5% list,Battery / charger,group of the largest single input,battery,0,0.0,888
+5% list,Battery / charger,group of the largest single input,network,0,0.0,888
+5% list,Battery / charger,group of the largest single input,drivers,0,0.0,888
+5% list,Battery / charger,group of the largest single input,gpu,0,0.0,888
+5% list,Battery / charger,group of the largest single input,top_processes,0,0.0,888
+5% list,Battery / charger,group of the largest single input,PROFILE,888,1.0,888
+5% list,Battery / charger,group of the largest single input,PRESENCE,0,0.0,888
+5% list,Battery / charger,group of the largest single input,HISTORY,0,0.0,888
+1% list,ALL,group with the largest push,cpu_kernel,0,0.0,14460
+1% list,ALL,group with the largest push,memory,0,0.0,14460
+1% list,ALL,group with the largest push,disk_space,4493,0.3107192254495159,14460
+1% list,ALL,group with the largest push,disk_health,0,0.0,14460
+1% list,ALL,group with the largest push,restarts_uptime,10,0.0006915629322268327,14460
+1% list,ALL,group with the largest push,app_crash_perf,13,0.0008990318118948824,14460
+1% list,ALL,group with the largest push,orion_winlog,191,0.013208852005532503,14460
+1% list,ALL,group with the largest push,battery,0,0.0,14460
+1% list,ALL,group with the largest push,network,9,0.0006224066390041493,14460
+1% list,ALL,group with the largest push,drivers,134,0.009266943291839557,14460
+1% list,ALL,group with the largest push,gpu,0,0.0,14460
+1% list,ALL,group with the largest push,top_processes,0,0.0,14460
+1% list,ALL,group with the largest push,PROFILE,0,0.0,14460
+1% list,ALL,group with the largest push,PRESENCE,4197,0.2902489626556017,14460
+1% list,ALL,group with the largest push,HISTORY,5413,0.3743430152143845,14460
+1% list,ALL,group of the largest single input,cpu_kernel,0,0.0,14460
+1% list,ALL,group of the largest single input,memory,0,0.0,14460
+1% list,ALL,group of the largest single input,disk_space,4394,0.30387275242047024,14460
+1% list,ALL,group of the largest single input,disk_health,1,6.915629322268326e-05,14460
+1% list,ALL,group of the largest single input,restarts_uptime,10,0.0006915629322268327,14460
+1% list,ALL,group of the largest single input,app_crash_perf,0,0.0,14460
+1% list,ALL,group of the largest single input,orion_winlog,66,0.004564315352697096,14460
+1% list,ALL,group of the largest single input,battery,0,0.0,14460
+1% list,ALL,group of the largest single input,network,0,0.0,14460
+1% list,ALL,group of the largest single input,drivers,113,0.007814661134163209,14460
+1% list,ALL,group of the largest single input,gpu,28,0.0019363762102351315,14460
+1% list,ALL,group of the largest single input,top_processes,0,0.0,14460
+1% list,ALL,group of the largest single input,PROFILE,75,0.005186721991701245,14460
+1% list,ALL,group of the largest single input,PRESENCE,3128,0.21632088520055326,14460
+1% list,ALL,group of the largest single input,HISTORY,6645,0.45954356846473027,14460
+1% list,Slow / unresponsive,group with the largest push,cpu_kernel,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,memory,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,disk_space,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,disk_health,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,restarts_uptime,2,0.0002589331952356292,7724
+1% list,Slow / unresponsive,group with the largest push,app_crash_perf,13,0.0016830657690315898,7724
+1% list,Slow / unresponsive,group with the largest push,orion_winlog,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,battery,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,network,2,0.0002589331952356292,7724
+1% list,Slow / unresponsive,group with the largest push,drivers,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,gpu,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,top_processes,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,PROFILE,0,0.0,7724
+1% list,Slow / unresponsive,group with the largest push,PRESENCE,2836,0.3671672708441222,7724
+1% list,Slow / unresponsive,group with the largest push,HISTORY,4871,0.630631796996375,7724
+1% list,Slow / unresponsive,group of the largest single input,cpu_kernel,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,memory,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,disk_space,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,disk_health,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,restarts_uptime,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,app_crash_perf,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,orion_winlog,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,battery,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,network,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,drivers,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,gpu,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,top_processes,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,PROFILE,0,0.0,7724
+1% list,Slow / unresponsive,group of the largest single input,PRESENCE,2590,0.33531848783013984,7724
+1% list,Slow / unresponsive,group of the largest single input,HISTORY,5134,0.6646815121698602,7724
+1% list,Freezing / hanging,group with the largest push,cpu_kernel,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,memory,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,disk_space,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,disk_health,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,restarts_uptime,4,0.07272727272727272,55
+1% list,Freezing / hanging,group with the largest push,app_crash_perf,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,orion_winlog,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,battery,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,network,6,0.10909090909090909,55
+1% list,Freezing / hanging,group with the largest push,drivers,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,gpu,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,top_processes,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,PROFILE,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,PRESENCE,0,0.0,55
+1% list,Freezing / hanging,group with the largest push,HISTORY,45,0.8181818181818182,55
+1% list,Freezing / hanging,group of the largest single input,cpu_kernel,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,memory,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,disk_space,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,disk_health,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,restarts_uptime,10,0.18181818181818182,55
+1% list,Freezing / hanging,group of the largest single input,app_crash_perf,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,orion_winlog,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,battery,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,network,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,drivers,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,gpu,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,top_processes,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,PROFILE,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,PRESENCE,0,0.0,55
+1% list,Freezing / hanging,group of the largest single input,HISTORY,45,0.8181818181818182,55
+1% list,Crash / blue screen / restart,group with the largest push,cpu_kernel,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,memory,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,disk_space,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,disk_health,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,restarts_uptime,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,app_crash_perf,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,orion_winlog,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,battery,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,network,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,drivers,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,gpu,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,top_processes,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,PROFILE,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,PRESENCE,0,,0
+1% list,Crash / blue screen / restart,group with the largest push,HISTORY,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,cpu_kernel,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,memory,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,disk_space,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,disk_health,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,restarts_uptime,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,app_crash_perf,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,orion_winlog,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,battery,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,network,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,drivers,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,gpu,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,top_processes,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,PROFILE,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,PRESENCE,0,,0
+1% list,Crash / blue screen / restart,group of the largest single input,HISTORY,0,,0
+1% list,Boot / power,group with the largest push,cpu_kernel,0,,0
+1% list,Boot / power,group with the largest push,memory,0,,0
+1% list,Boot / power,group with the largest push,disk_space,0,,0
+1% list,Boot / power,group with the largest push,disk_health,0,,0
+1% list,Boot / power,group with the largest push,restarts_uptime,0,,0
+1% list,Boot / power,group with the largest push,app_crash_perf,0,,0
+1% list,Boot / power,group with the largest push,orion_winlog,0,,0
+1% list,Boot / power,group with the largest push,battery,0,,0
+1% list,Boot / power,group with the largest push,network,0,,0
+1% list,Boot / power,group with the largest push,drivers,0,,0
+1% list,Boot / power,group with the largest push,gpu,0,,0
+1% list,Boot / power,group with the largest push,top_processes,0,,0
+1% list,Boot / power,group with the largest push,PROFILE,0,,0
+1% list,Boot / power,group with the largest push,PRESENCE,0,,0
+1% list,Boot / power,group with the largest push,HISTORY,0,,0
+1% list,Boot / power,group of the largest single input,cpu_kernel,0,,0
+1% list,Boot / power,group of the largest single input,memory,0,,0
+1% list,Boot / power,group of the largest single input,disk_space,0,,0
+1% list,Boot / power,group of the largest single input,disk_health,0,,0
+1% list,Boot / power,group of the largest single input,restarts_uptime,0,,0
+1% list,Boot / power,group of the largest single input,app_crash_perf,0,,0
+1% list,Boot / power,group of the largest single input,orion_winlog,0,,0
+1% list,Boot / power,group of the largest single input,battery,0,,0
+1% list,Boot / power,group of the largest single input,network,0,,0
+1% list,Boot / power,group of the largest single input,drivers,0,,0
+1% list,Boot / power,group of the largest single input,gpu,0,,0
+1% list,Boot / power,group of the largest single input,top_processes,0,,0
+1% list,Boot / power,group of the largest single input,PROFILE,0,,0
+1% list,Boot / power,group of the largest single input,PRESENCE,0,,0
+1% list,Boot / power,group of the largest single input,HISTORY,0,,0
+1% list,Disk space / storage,group with the largest push,cpu_kernel,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,memory,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,disk_space,4493,0.972932005197055,4618
+1% list,Disk space / storage,group with the largest push,disk_health,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,restarts_uptime,4,0.0008661758336942399,4618
+1% list,Disk space / storage,group with the largest push,app_crash_perf,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,orion_winlog,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,battery,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,network,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,drivers,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,gpu,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,top_processes,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,PROFILE,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,PRESENCE,0,0.0,4618
+1% list,Disk space / storage,group with the largest push,HISTORY,121,0.026201818969250758,4618
+1% list,Disk space / storage,group of the largest single input,cpu_kernel,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,memory,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,disk_space,4394,0.9514941533131226,4618
+1% list,Disk space / storage,group of the largest single input,disk_health,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,restarts_uptime,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,app_crash_perf,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,orion_winlog,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,battery,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,network,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,drivers,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,gpu,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,top_processes,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,PROFILE,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,PRESENCE,0,0.0,4618
+1% list,Disk space / storage,group of the largest single input,HISTORY,224,0.048505846686877435,4618
+1% list,Driver reinstall,group with the largest push,cpu_kernel,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,memory,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,disk_space,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,disk_health,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,restarts_uptime,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,app_crash_perf,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,orion_winlog,191,0.09258361609306835,2063
+1% list,Driver reinstall,group with the largest push,battery,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,network,1,0.0004847309743092584,2063
+1% list,Driver reinstall,group with the largest push,drivers,134,0.06495395055744062,2063
+1% list,Driver reinstall,group with the largest push,gpu,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,top_processes,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,PROFILE,0,0.0,2063
+1% list,Driver reinstall,group with the largest push,PRESENCE,1361,0.6597188560349007,2063
+1% list,Driver reinstall,group with the largest push,HISTORY,376,0.18225884634028114,2063
+1% list,Driver reinstall,group of the largest single input,cpu_kernel,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,memory,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,disk_space,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,disk_health,1,0.0004847309743092584,2063
+1% list,Driver reinstall,group of the largest single input,restarts_uptime,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,app_crash_perf,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,orion_winlog,66,0.031992244304411055,2063
+1% list,Driver reinstall,group of the largest single input,battery,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,network,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,drivers,113,0.054774600096946194,2063
+1% list,Driver reinstall,group of the largest single input,gpu,28,0.013572467280659235,2063
+1% list,Driver reinstall,group of the largest single input,top_processes,0,0.0,2063
+1% list,Driver reinstall,group of the largest single input,PROFILE,75,0.036354823073194376,2063
+1% list,Driver reinstall,group of the largest single input,PRESENCE,538,0.260785264178381,2063
+1% list,Driver reinstall,group of the largest single input,HISTORY,1242,0.6020358700920989,2063
+1% list,Wi-Fi,group with the largest push,cpu_kernel,0,,0
+1% list,Wi-Fi,group with the largest push,memory,0,,0
+1% list,Wi-Fi,group with the largest push,disk_space,0,,0
+1% list,Wi-Fi,group with the largest push,disk_health,0,,0
+1% list,Wi-Fi,group with the largest push,restarts_uptime,0,,0
+1% list,Wi-Fi,group with the largest push,app_crash_perf,0,,0
+1% list,Wi-Fi,group with the largest push,orion_winlog,0,,0
+1% list,Wi-Fi,group with the largest push,battery,0,,0
+1% list,Wi-Fi,group with the largest push,network,0,,0
+1% list,Wi-Fi,group with the largest push,drivers,0,,0
+1% list,Wi-Fi,group with the largest push,gpu,0,,0
+1% list,Wi-Fi,group with the largest push,top_processes,0,,0
+1% list,Wi-Fi,group with the largest push,PROFILE,0,,0
+1% list,Wi-Fi,group with the largest push,PRESENCE,0,,0
+1% list,Wi-Fi,group with the largest push,HISTORY,0,,0
+1% list,Wi-Fi,group of the largest single input,cpu_kernel,0,,0
+1% list,Wi-Fi,group of the largest single input,memory,0,,0
+1% list,Wi-Fi,group of the largest single input,disk_space,0,,0
+1% list,Wi-Fi,group of the largest single input,disk_health,0,,0
+1% list,Wi-Fi,group of the largest single input,restarts_uptime,0,,0
+1% list,Wi-Fi,group of the largest single input,app_crash_perf,0,,0
+1% list,Wi-Fi,group of the largest single input,orion_winlog,0,,0
+1% list,Wi-Fi,group of the largest single input,battery,0,,0
+1% list,Wi-Fi,group of the largest single input,network,0,,0
+1% list,Wi-Fi,group of the largest single input,drivers,0,,0
+1% list,Wi-Fi,group of the largest single input,gpu,0,,0
+1% list,Wi-Fi,group of the largest single input,top_processes,0,,0
+1% list,Wi-Fi,group of the largest single input,PROFILE,0,,0
+1% list,Wi-Fi,group of the largest single input,PRESENCE,0,,0
+1% list,Wi-Fi,group of the largest single input,HISTORY,0,,0
+1% list,Battery / charger,group with the largest push,cpu_kernel,0,,0
+1% list,Battery / charger,group with the largest push,memory,0,,0
+1% list,Battery / charger,group with the largest push,disk_space,0,,0
+1% list,Battery / charger,group with the largest push,disk_health,0,,0
+1% list,Battery / charger,group with the largest push,restarts_uptime,0,,0
+1% list,Battery / charger,group with the largest push,app_crash_perf,0,,0
+1% list,Battery / charger,group with the largest push,orion_winlog,0,,0
+1% list,Battery / charger,group with the largest push,battery,0,,0
+1% list,Battery / charger,group with the largest push,network,0,,0
+1% list,Battery / charger,group with the largest push,drivers,0,,0
+1% list,Battery / charger,group with the largest push,gpu,0,,0
+1% list,Battery / charger,group with the largest push,top_processes,0,,0
+1% list,Battery / charger,group with the largest push,PROFILE,0,,0
+1% list,Battery / charger,group with the largest push,PRESENCE,0,,0
+1% list,Battery / charger,group with the largest push,HISTORY,0,,0
+1% list,Battery / charger,group of the largest single input,cpu_kernel,0,,0
+1% list,Battery / charger,group of the largest single input,memory,0,,0
+1% list,Battery / charger,group of the largest single input,disk_space,0,,0
+1% list,Battery / charger,group of the largest single input,disk_health,0,,0
+1% list,Battery / charger,group of the largest single input,restarts_uptime,0,,0
+1% list,Battery / charger,group of the largest single input,app_crash_perf,0,,0
+1% list,Battery / charger,group of the largest single input,orion_winlog,0,,0
+1% list,Battery / charger,group of the largest single input,battery,0,,0
+1% list,Battery / charger,group of the largest single input,network,0,,0
+1% list,Battery / charger,group of the largest single input,drivers,0,,0
+1% list,Battery / charger,group of the largest single input,gpu,0,,0
+1% list,Battery / charger,group of the largest single input,top_processes,0,,0
+1% list,Battery / charger,group of the largest single input,PROFILE,0,,0
+1% list,Battery / charger,group of the largest single input,PRESENCE,0,,0
+1% list,Battery / charger,group of the largest single input,HISTORY,0,,0
+scorable tickets' PCs,ALL,group with the largest push,cpu_kernel,2,0.0014716703458425313,1359
+scorable tickets' PCs,ALL,group with the largest push,memory,1,0.0007358351729212656,1359
+scorable tickets' PCs,ALL,group with the largest push,disk_space,122,0.08977189109639441,1359
+scorable tickets' PCs,ALL,group with the largest push,disk_health,83,0.061074319352465045,1359
+scorable tickets' PCs,ALL,group with the largest push,restarts_uptime,46,0.03384841795437822,1359
+scorable tickets' PCs,ALL,group with the largest push,app_crash_perf,87,0.0640176600441501,1359
+scorable tickets' PCs,ALL,group with the largest push,orion_winlog,85,0.06254598969830757,1359
+scorable tickets' PCs,ALL,group with the largest push,battery,3,0.002207505518763797,1359
+scorable tickets' PCs,ALL,group with the largest push,network,13,0.009565857247976454,1359
+scorable tickets' PCs,ALL,group with the largest push,drivers,12,0.008830022075055188,1359
+scorable tickets' PCs,ALL,group with the largest push,gpu,48,0.03532008830022075,1359
+scorable tickets' PCs,ALL,group with the largest push,top_processes,3,0.002207505518763797,1359
+scorable tickets' PCs,ALL,group with the largest push,PROFILE,79,0.058130978660779986,1359
+scorable tickets' PCs,ALL,group with the largest push,PRESENCE,558,0.4105960264900662,1359
+scorable tickets' PCs,ALL,group with the largest push,HISTORY,217,0.15967623252391464,1359
+scorable tickets' PCs,ALL,group of the largest single input,cpu_kernel,2,0.0014716703458425313,1359
+scorable tickets' PCs,ALL,group of the largest single input,memory,1,0.0007358351729212656,1359
+scorable tickets' PCs,ALL,group of the largest single input,disk_space,130,0.09565857247976453,1359
+scorable tickets' PCs,ALL,group of the largest single input,disk_health,56,0.041206769683590876,1359
+scorable tickets' PCs,ALL,group of the largest single input,restarts_uptime,45,0.033112582781456956,1359
+scorable tickets' PCs,ALL,group of the largest single input,app_crash_perf,58,0.042678440029433405,1359
+scorable tickets' PCs,ALL,group of the largest single input,orion_winlog,67,0.049300956585724795,1359
+scorable tickets' PCs,ALL,group of the largest single input,battery,1,0.0007358351729212656,1359
+scorable tickets' PCs,ALL,group of the largest single input,network,8,0.005886681383370125,1359
+scorable tickets' PCs,ALL,group of the largest single input,drivers,10,0.007358351729212656,1359
+scorable tickets' PCs,ALL,group of the largest single input,gpu,45,0.033112582781456956,1359
+scorable tickets' PCs,ALL,group of the largest single input,top_processes,0,0.0,1359
+scorable tickets' PCs,ALL,group of the largest single input,PROFILE,98,0.07211184694628403,1359
+scorable tickets' PCs,ALL,group of the largest single input,PRESENCE,569,0.41869021339220014,1359
+scorable tickets' PCs,ALL,group of the largest single input,HISTORY,269,0.19793966151582046,1359
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,cpu_kernel,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,memory,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,disk_space,2,0.0031397174254317113,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,disk_health,24,0.03767660910518053,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,restarts_uptime,19,0.029827315541601257,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,app_crash_perf,68,0.10675039246467818,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,orion_winlog,8,0.012558869701726845,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,battery,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,network,1,0.0015698587127158557,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,drivers,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,gpu,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,top_processes,1,0.0015698587127158557,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,PROFILE,3,0.004709576138147566,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,PRESENCE,342,0.5368916797488226,637
+scorable tickets' PCs,Slow / unresponsive,group with the largest push,HISTORY,169,0.2653061224489796,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,cpu_kernel,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,memory,1,0.0015698587127158557,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,disk_space,2,0.0031397174254317113,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,disk_health,8,0.012558869701726845,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,restarts_uptime,18,0.0282574568288854,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,app_crash_perf,23,0.03610675039246468,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,orion_winlog,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,battery,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,network,2,0.0031397174254317113,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,drivers,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,gpu,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,top_processes,0,0.0,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,PROFILE,1,0.0015698587127158557,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,PRESENCE,399,0.6263736263736264,637
+scorable tickets' PCs,Slow / unresponsive,group of the largest single input,HISTORY,183,0.28728414442700156,637
+scorable tickets' PCs,Freezing / hanging,group with the largest push,cpu_kernel,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,memory,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,disk_space,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,disk_health,21,0.2079207920792079,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,restarts_uptime,18,0.1782178217821782,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,app_crash_perf,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,orion_winlog,6,0.0594059405940594,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,battery,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,network,1,0.009900990099009901,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,drivers,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,gpu,32,0.31683168316831684,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,top_processes,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,PROFILE,2,0.019801980198019802,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,PRESENCE,15,0.1485148514851485,101
+scorable tickets' PCs,Freezing / hanging,group with the largest push,HISTORY,6,0.0594059405940594,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,cpu_kernel,1,0.009900990099009901,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,memory,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,disk_space,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,disk_health,41,0.40594059405940597,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,restarts_uptime,18,0.1782178217821782,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,app_crash_perf,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,orion_winlog,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,battery,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,network,5,0.04950495049504951,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,drivers,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,gpu,30,0.297029702970297,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,top_processes,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,PROFILE,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,PRESENCE,0,0.0,101
+scorable tickets' PCs,Freezing / hanging,group of the largest single input,HISTORY,6,0.0594059405940594,101
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,cpu_kernel,1,0.013333333333333334,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,memory,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,disk_space,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,disk_health,11,0.14666666666666667,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,restarts_uptime,4,0.05333333333333334,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,app_crash_perf,2,0.02666666666666667,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,orion_winlog,12,0.16,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,battery,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,network,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,drivers,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,gpu,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,top_processes,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,PROFILE,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,PRESENCE,45,0.6,75
+scorable tickets' PCs,Crash / blue screen / restart,group with the largest push,HISTORY,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,cpu_kernel,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,memory,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,disk_space,2,0.02666666666666667,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,disk_health,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,restarts_uptime,7,0.09333333333333334,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,app_crash_perf,3,0.04,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,orion_winlog,5,0.06666666666666667,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,battery,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,network,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,drivers,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,gpu,1,0.013333333333333334,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,top_processes,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,PROFILE,0,0.0,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,PRESENCE,57,0.76,75
+scorable tickets' PCs,Crash / blue screen / restart,group of the largest single input,HISTORY,0,0.0,75
+scorable tickets' PCs,Boot / power,group with the largest push,cpu_kernel,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,memory,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,disk_space,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,disk_health,11,0.14285714285714285,77
+scorable tickets' PCs,Boot / power,group with the largest push,restarts_uptime,2,0.025974025974025976,77
+scorable tickets' PCs,Boot / power,group with the largest push,app_crash_perf,2,0.025974025974025976,77
+scorable tickets' PCs,Boot / power,group with the largest push,orion_winlog,14,0.18181818181818182,77
+scorable tickets' PCs,Boot / power,group with the largest push,battery,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,network,2,0.025974025974025976,77
+scorable tickets' PCs,Boot / power,group with the largest push,drivers,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,gpu,6,0.07792207792207792,77
+scorable tickets' PCs,Boot / power,group with the largest push,top_processes,1,0.012987012987012988,77
+scorable tickets' PCs,Boot / power,group with the largest push,PROFILE,0,0.0,77
+scorable tickets' PCs,Boot / power,group with the largest push,PRESENCE,37,0.4805194805194805,77
+scorable tickets' PCs,Boot / power,group with the largest push,HISTORY,2,0.025974025974025976,77
+scorable tickets' PCs,Boot / power,group of the largest single input,cpu_kernel,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,memory,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,disk_space,2,0.025974025974025976,77
+scorable tickets' PCs,Boot / power,group of the largest single input,disk_health,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,restarts_uptime,1,0.012987012987012988,77
+scorable tickets' PCs,Boot / power,group of the largest single input,app_crash_perf,1,0.012987012987012988,77
+scorable tickets' PCs,Boot / power,group of the largest single input,orion_winlog,3,0.03896103896103896,77
+scorable tickets' PCs,Boot / power,group of the largest single input,battery,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,network,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,drivers,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,gpu,6,0.07792207792207792,77
+scorable tickets' PCs,Boot / power,group of the largest single input,top_processes,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,PROFILE,0,0.0,77
+scorable tickets' PCs,Boot / power,group of the largest single input,PRESENCE,59,0.7662337662337663,77
+scorable tickets' PCs,Boot / power,group of the largest single input,HISTORY,5,0.06493506493506493,77
+scorable tickets' PCs,Disk space / storage,group with the largest push,cpu_kernel,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,memory,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,disk_space,120,0.7228915662650602,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,disk_health,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,restarts_uptime,2,0.012048192771084338,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,app_crash_perf,13,0.0783132530120482,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,orion_winlog,6,0.03614457831325301,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,battery,3,0.018072289156626505,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,network,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,drivers,3,0.018072289156626505,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,gpu,7,0.04216867469879518,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,top_processes,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,PROFILE,2,0.012048192771084338,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,PRESENCE,3,0.018072289156626505,166
+scorable tickets' PCs,Disk space / storage,group with the largest push,HISTORY,5,0.030120481927710843,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,cpu_kernel,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,memory,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,disk_space,124,0.7469879518072289,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,disk_health,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,restarts_uptime,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,app_crash_perf,28,0.1686746987951807,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,orion_winlog,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,battery,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,network,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,drivers,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,gpu,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,top_processes,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,PROFILE,1,0.006024096385542169,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,PRESENCE,0,0.0,166
+scorable tickets' PCs,Disk space / storage,group of the largest single input,HISTORY,10,0.060240963855421686,166
+scorable tickets' PCs,Driver reinstall,group with the largest push,cpu_kernel,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,memory,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,disk_space,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,disk_health,15,0.06666666666666667,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,restarts_uptime,1,0.0044444444444444444,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,app_crash_perf,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,orion_winlog,39,0.17333333333333334,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,battery,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,network,2,0.008888888888888889,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,drivers,8,0.035555555555555556,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,gpu,3,0.013333333333333334,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,top_processes,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,PROFILE,10,0.044444444444444446,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,PRESENCE,116,0.5155555555555555,225
+scorable tickets' PCs,Driver reinstall,group with the largest push,HISTORY,31,0.13777777777777778,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,cpu_kernel,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,memory,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,disk_space,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,disk_health,7,0.03111111111111111,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,restarts_uptime,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,app_crash_perf,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,orion_winlog,59,0.26222222222222225,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,battery,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,network,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,drivers,9,0.04,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,gpu,8,0.035555555555555556,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,top_processes,0,0.0,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,PROFILE,23,0.10222222222222223,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,PRESENCE,54,0.24,225
+scorable tickets' PCs,Driver reinstall,group of the largest single input,HISTORY,65,0.28888888888888886,225
+scorable tickets' PCs,Wi-Fi,group with the largest push,cpu_kernel,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,memory,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,disk_space,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,disk_health,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,restarts_uptime,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,app_crash_perf,2,0.03508771929824561,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,orion_winlog,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,battery,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,network,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,drivers,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,gpu,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,top_processes,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,PROFILE,47,0.8245614035087719,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,PRESENCE,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group with the largest push,HISTORY,4,0.07017543859649122,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,cpu_kernel,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,memory,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,disk_space,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,disk_health,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,restarts_uptime,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,app_crash_perf,3,0.05263157894736842,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,orion_winlog,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,battery,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,network,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,drivers,1,0.017543859649122806,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,gpu,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,top_processes,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,PROFILE,52,0.9122807017543859,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,PRESENCE,0,0.0,57
+scorable tickets' PCs,Wi-Fi,group of the largest single input,HISTORY,0,0.0,57
+scorable tickets' PCs,Battery / charger,group with the largest push,cpu_kernel,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,memory,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,disk_space,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,disk_health,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,restarts_uptime,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,app_crash_perf,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,orion_winlog,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,battery,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,network,6,0.2857142857142857,21
+scorable tickets' PCs,Battery / charger,group with the largest push,drivers,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,gpu,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,top_processes,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,PROFILE,15,0.7142857142857143,21
+scorable tickets' PCs,Battery / charger,group with the largest push,PRESENCE,0,0.0,21
+scorable tickets' PCs,Battery / charger,group with the largest push,HISTORY,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,cpu_kernel,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,memory,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,disk_space,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,disk_health,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,restarts_uptime,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,app_crash_perf,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,orion_winlog,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,battery,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,network,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,drivers,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,gpu,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,top_processes,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,PROFILE,21,1.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,PRESENCE,0,0.0,21
+scorable tickets' PCs,Battery / charger,group of the largest single input,HISTORY,0,0.0,21

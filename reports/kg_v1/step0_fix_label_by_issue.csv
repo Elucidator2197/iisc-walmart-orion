@@ -1,0 +1,9 @@
+issue,tickets,known_fix_share,top_fix,top_fix_share_of_known,classes_seen
+Slow / unresponsive,5929,0.6132568729971327,Restart / power cycle,0.16254125412541254,11
+Freezing / hanging,1308,0.573394495412844,Restart / power cycle,0.20133333333333334,11
+Crash / blue screen / restart,1187,0.607413647851727,User guidance / no fault,0.2538141470180305,11
+Boot / power,1033,0.6253630203291385,Hardware replaced / repaired,0.30340557275541796,11
+Disk space / storage,1452,0.2699724517906336,Disk cleanup,0.413265306122449,11
+Driver reinstall,1889,0.7840127051349921,Known problem / workaround,0.32275489534098584,11
+Wi-Fi,1130,0.7610619469026548,User guidance / no fault,0.2127906976744186,11
+Battery / charger,269,0.6356877323420075,Hardware replaced / repaired,0.783625730994152,10

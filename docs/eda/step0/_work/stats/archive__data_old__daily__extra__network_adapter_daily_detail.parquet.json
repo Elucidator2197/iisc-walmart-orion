@@ -1,0 +1,214 @@
+{
+ "id": "archive__data_old__daily__extra__network_adapter_daily_detail.parquet",
+ "rows": 8317030,
+ "ncols": 13,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "pc_key",
+  "mac_address"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 8317030,
+   "rows_nonnull": 8317030,
+   "unparsed": 0,
+   "min_rows_week": 4213,
+   "median_rows_week": 675203,
+   "max_rows_week": 890926,
+   "kind": "str",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 8317030,
+   "rows_nonnull": 8317030,
+   "unparsed": 0,
+   "min_rows_week": 4213,
+   "median_rows_week": 675203,
+   "max_rows_week": 890926,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + load_date (day) + adapter_name -> 8,317,030 rows, 8,311,642 distinct, 5,388 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 8317030,
+   "distinct": 39424,
+   "surplus": 8277606,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 8317030,
+   "distinct": 2162309,
+   "surplus": 6154721,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 8317030,
+   "distinct": 2162309,
+   "surplus": 6154721,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 8317030,
+   "distinct": 37013,
+   "surplus": 8280017,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 8317030,
+   "distinct": 2159630,
+   "surplus": 6157400,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 8317030,
+   "distinct": 2159630,
+   "surplus": 6157400,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + adapter_type",
+   "rows_tested": 8317030,
+   "distinct": 2708961,
+   "surplus": 5608069,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + adapter_manufacturer",
+   "rows_tested": 8317030,
+   "distinct": 2242243,
+   "surplus": 6074787,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + network_connection_id",
+   "rows_tested": 8317030,
+   "distinct": 4501086,
+   "surplus": 3815944,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + adapter_name",
+   "rows_tested": 8317030,
+   "distinct": 8311642,
+   "surplus": 5388,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + adapter_speed",
+   "rows_tested": 8317030,
+   "distinct": 4743006,
+   "surplus": 3574024,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pc_key",
+   "rows_tested": 8317030,
+   "distinct": 2162309,
+   "surplus": 6154721,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pulls",
+   "rows_tested": 8317030,
+   "distinct": 2181808,
+   "surplus": 6135222,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + day",
+   "rows_tested": 8317030,
+   "distinct": 2162309,
+   "surplus": 6154721,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + load_date (day)",
+  "groups_with_dups": 1813116,
+  "surplus_rows": 6154721,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 1813116,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 8317030,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 39424
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 8317030
+ },
+ "copies": [
+  {
+   "a": "day",
+   "b": "load_date",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`adapter_name`: 0.0% blank strings (not null)",
+  "`adapter_type`: 2.2% blank strings (not null)",
+  "`adapter_speed`: 1.2% blank strings (not null)",
+  "`network_connection_id`: 41.9% blank strings (not null)",
+  "`adapter_manufacturer`: 0.1% blank strings (not null)",
+  "`mac_address`: 0.3% blank strings (not null)",
+  "`day` and `load_date` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "computer_name",
+  "adapter_name",
+  "adapter_speed",
+  "network_connection_id",
+  "mac_address",
+  "pc_key"
+ ],
+ "seconds": 4.2
+}

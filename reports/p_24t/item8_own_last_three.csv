@@ -1,0 +1,6 @@
+measure,value,of,lo,hi
+own last three issues named right,981.0,1346,,
+model top three named right,1143.0,1346,,
+own last three minus model (paired),-162.0,1346,-199.0,-129.0
+model minus own last three (paired),162.0,1346,129.0,199.0
+"own last three, first place right",708.0,1346,,

@@ -1,0 +1,469 @@
+week,issue_type_v5,tickets
+2026-W05,Software / Application,3344
+2026-W05,Other,2834
+2026-W05,Peripheral / Accessory,1049
+2026-W05,Access / Account,1045
+2026-W05,Not the PC (store device),1032
+2026-W05,Network,559
+2026-W05,Hardware Fault,538
+2026-W05,Performance / Slowness,251
+2026-W05,Boot / Power,176
+2026-W05,Disk / Storage,88
+2026-W05,Crash / Freeze,70
+2026-W05,Physical damage,44
+2026-W06,Software / Application,41251
+2026-W06,Access / Account,17963
+2026-W06,Other,15145
+2026-W06,Peripheral / Accessory,11848
+2026-W06,Not the PC (store device),8162
+2026-W06,Network,8065
+2026-W06,Hardware Fault,5324
+2026-W06,Performance / Slowness,2091
+2026-W06,Boot / Power,1591
+2026-W06,Disk / Storage,838
+2026-W06,Crash / Freeze,834
+2026-W06,Physical damage,473
+2026-W07,Software / Application,41526
+2026-W07,Access / Account,16878
+2026-W07,Other,13152
+2026-W07,Peripheral / Accessory,9838
+2026-W07,Not the PC (store device),8432
+2026-W07,Network,6394
+2026-W07,Hardware Fault,6109
+2026-W07,Performance / Slowness,2290
+2026-W07,Boot / Power,1751
+2026-W07,Crash / Freeze,828
+2026-W07,Disk / Storage,602
+2026-W07,Physical damage,406
+2026-W08,Software / Application,36846
+2026-W08,Access / Account,16714
+2026-W08,Other,13789
+2026-W08,Peripheral / Accessory,10194
+2026-W08,Not the PC (store device),8092
+2026-W08,Hardware Fault,6871
+2026-W08,Network,6228
+2026-W08,Performance / Slowness,2000
+2026-W08,Boot / Power,1519
+2026-W08,Disk / Storage,540
+2026-W08,Crash / Freeze,474
+2026-W08,Physical damage,339
+2026-W09,Software / Application,40626
+2026-W09,Access / Account,17655
+2026-W09,Other,16644
+2026-W09,Peripheral / Accessory,11216
+2026-W09,Not the PC (store device),8212
+2026-W09,Network,7357
+2026-W09,Hardware Fault,6186
+2026-W09,Crash / Freeze,2285
+2026-W09,Performance / Slowness,2069
+2026-W09,Boot / Power,1438
+2026-W09,Disk / Storage,541
+2026-W09,Physical damage,418
+2026-W10,Software / Application,41484
+2026-W10,Access / Account,17585
+2026-W10,Other,16526
+2026-W10,Peripheral / Accessory,10691
+2026-W10,Not the PC (store device),8647
+2026-W10,Network,8007
+2026-W10,Hardware Fault,6614
+2026-W10,Performance / Slowness,4085
+2026-W10,Boot / Power,1355
+2026-W10,Crash / Freeze,989
+2026-W10,Physical damage,467
+2026-W10,Disk / Storage,464
+2026-W11,Software / Application,40424
+2026-W11,Access / Account,18539
+2026-W11,Other,18206
+2026-W11,Peripheral / Accessory,10644
+2026-W11,Not the PC (store device),8961
+2026-W11,Hardware Fault,8172
+2026-W11,Network,7906
+2026-W11,Performance / Slowness,2083
+2026-W11,Boot / Power,1701
+2026-W11,Crash / Freeze,787
+2026-W11,Disk / Storage,460
+2026-W11,Physical damage,401
+2026-W12,Software / Application,39267
+2026-W12,Access / Account,18438
+2026-W12,Other,15366
+2026-W12,Peripheral / Accessory,10181
+2026-W12,Not the PC (store device),8996
+2026-W12,Network,7686
+2026-W12,Hardware Fault,5837
+2026-W12,Performance / Slowness,2121
+2026-W12,Boot / Power,1641
+2026-W12,Crash / Freeze,1309
+2026-W12,Disk / Storage,493
+2026-W12,Physical damage,356
+2026-W13,Software / Application,38793
+2026-W13,Access / Account,17763
+2026-W13,Other,14330
+2026-W13,Peripheral / Accessory,9949
+2026-W13,Not the PC (store device),9200
+2026-W13,Network,7029
+2026-W13,Hardware Fault,5286
+2026-W13,Performance / Slowness,2008
+2026-W13,Boot / Power,1338
+2026-W13,Crash / Freeze,1039
+2026-W13,Disk / Storage,472
+2026-W13,Physical damage,348
+2026-W14,Software / Application,40950
+2026-W14,Access / Account,17604
+2026-W14,Other,14303
+2026-W14,Peripheral / Accessory,9906
+2026-W14,Not the PC (store device),8777
+2026-W14,Network,6913
+2026-W14,Hardware Fault,5509
+2026-W14,Performance / Slowness,2134
+2026-W14,Boot / Power,1241
+2026-W14,Crash / Freeze,761
+2026-W14,Disk / Storage,408
+2026-W14,Physical damage,351
+2026-W15,Software / Application,38740
+2026-W15,Access / Account,18285
+2026-W15,Other,15035
+2026-W15,Peripheral / Accessory,10666
+2026-W15,Not the PC (store device),8868
+2026-W15,Hardware Fault,6593
+2026-W15,Network,6527
+2026-W15,Performance / Slowness,2147
+2026-W15,Boot / Power,1285
+2026-W15,Crash / Freeze,637
+2026-W15,Disk / Storage,420
+2026-W15,Physical damage,358
+2026-W16,Software / Application,42188
+2026-W16,Other,19237
+2026-W16,Access / Account,18225
+2026-W16,Peripheral / Accessory,10523
+2026-W16,Not the PC (store device),8996
+2026-W16,Network,7760
+2026-W16,Hardware Fault,5355
+2026-W16,Performance / Slowness,2222
+2026-W16,Boot / Power,1696
+2026-W16,Crash / Freeze,712
+2026-W16,Disk / Storage,438
+2026-W16,Physical damage,311
+2026-W17,Software / Application,41233
+2026-W17,Other,12143
+2026-W17,Access / Account,10960
+2026-W17,Peripheral / Accessory,10224
+2026-W17,Not the PC (store device),8666
+2026-W17,Network,6814
+2026-W17,Hardware Fault,5686
+2026-W17,Performance / Slowness,2271
+2026-W17,Boot / Power,1485
+2026-W17,Crash / Freeze,695
+2026-W17,Disk / Storage,435
+2026-W17,Physical damage,247
+2026-W18,Software / Application,39521
+2026-W18,Peripheral / Accessory,10670
+2026-W18,Other,10081
+2026-W18,Access / Account,9296
+2026-W18,Not the PC (store device),9042
+2026-W18,Network,7163
+2026-W18,Hardware Fault,6560
+2026-W18,Performance / Slowness,2063
+2026-W18,Boot / Power,1439
+2026-W18,Crash / Freeze,771
+2026-W18,Disk / Storage,413
+2026-W18,Physical damage,391
+2026-W19,Software / Application,49724
+2026-W19,Peripheral / Accessory,11162
+2026-W19,Other,10277
+2026-W19,Access / Account,9402
+2026-W19,Not the PC (store device),8373
+2026-W19,Hardware Fault,7197
+2026-W19,Network,6181
+2026-W19,Performance / Slowness,2115
+2026-W19,Boot / Power,1266
+2026-W19,Crash / Freeze,670
+2026-W19,Disk / Storage,401
+2026-W19,Physical damage,360
+2026-W20,Software / Application,39711
+2026-W20,Peripheral / Accessory,10851
+2026-W20,Other,9297
+2026-W20,Access / Account,8534
+2026-W20,Not the PC (store device),8475
+2026-W20,Hardware Fault,6156
+2026-W20,Network,5917
+2026-W20,Performance / Slowness,2259
+2026-W20,Boot / Power,1507
+2026-W20,Crash / Freeze,667
+2026-W20,Disk / Storage,435
+2026-W20,Physical damage,335
+2026-W21,Software / Application,39315
+2026-W21,Other,12157
+2026-W21,Peripheral / Accessory,10895
+2026-W21,Access / Account,9374
+2026-W21,Not the PC (store device),8878
+2026-W21,Hardware Fault,7480
+2026-W21,Network,5979
+2026-W21,Performance / Slowness,2373
+2026-W21,Boot / Power,1551
+2026-W21,Crash / Freeze,695
+2026-W21,Disk / Storage,371
+2026-W21,Physical damage,327
+2026-W22,Software / Application,38772
+2026-W22,Other,10914
+2026-W22,Peripheral / Accessory,10623
+2026-W22,Not the PC (store device),9137
+2026-W22,Access / Account,8581
+2026-W22,Hardware Fault,7258
+2026-W22,Network,5707
+2026-W22,Performance / Slowness,2196
+2026-W22,Boot / Power,1310
+2026-W22,Crash / Freeze,751
+2026-W22,Physical damage,341
+2026-W22,Disk / Storage,290
+2026-W23,Software / Application,41669
+2026-W23,Other,14739
+2026-W23,Peripheral / Accessory,10675
+2026-W23,Not the PC (store device),9373
+2026-W23,Access / Account,9103
+2026-W23,Network,6603
+2026-W23,Hardware Fault,6352
+2026-W23,Performance / Slowness,2864
+2026-W23,Boot / Power,1448
+2026-W23,Crash / Freeze,789
+2026-W23,Disk / Storage,409
+2026-W23,Physical damage,343
+2026-W24,Software / Application,40959
+2026-W24,Other,15274
+2026-W24,Peripheral / Accessory,9894
+2026-W24,Access / Account,9112
+2026-W24,Not the PC (store device),9101
+2026-W24,Network,6500
+2026-W24,Hardware Fault,6308
+2026-W24,Performance / Slowness,2426
+2026-W24,Boot / Power,2004
+2026-W24,Crash / Freeze,881
+2026-W24,Disk / Storage,382
+2026-W24,Physical damage,280
+2026-W25,Software / Application,39989
+2026-W25,Other,14626
+2026-W25,Peripheral / Accessory,9910
+2026-W25,Not the PC (store device),9254
+2026-W25,Access / Account,8959
+2026-W25,Network,7832
+2026-W25,Hardware Fault,7036
+2026-W25,Performance / Slowness,2254
+2026-W25,Boot / Power,1918
+2026-W25,Crash / Freeze,583
+2026-W25,Disk / Storage,400
+2026-W25,Physical damage,317
+2026-W26,Software / Application,38995
+2026-W26,Other,11858
+2026-W26,Peripheral / Accessory,9919
+2026-W26,Not the PC (store device),9194
+2026-W26,Access / Account,9055
+2026-W26,Hardware Fault,6537
+2026-W26,Network,5992
+2026-W26,Performance / Slowness,2279
+2026-W26,Boot / Power,1816
+2026-W26,Crash / Freeze,613
+2026-W26,Disk / Storage,342
+2026-W26,Physical damage,303
+2026-W27,Software / Application,36332
+2026-W27,Other,13388
+2026-W27,Peripheral / Accessory,9892
+2026-W27,Not the PC (store device),9228
+2026-W27,Access / Account,8927
+2026-W27,Network,8235
+2026-W27,Hardware Fault,5086
+2026-W27,Performance / Slowness,2444
+2026-W27,Boot / Power,1849
+2026-W27,Crash / Freeze,494
+2026-W27,Disk / Storage,311
+2026-W27,Physical damage,286
+2026-W28,Software / Application,37274
+2026-W28,Other,13033
+2026-W28,Peripheral / Accessory,9938
+2026-W28,Not the PC (store device),9833
+2026-W28,Access / Account,9418
+2026-W28,Network,7162
+2026-W28,Hardware Fault,5657
+2026-W28,Performance / Slowness,2371
+2026-W28,Boot / Power,1699
+2026-W28,Crash / Freeze,558
+2026-W28,Disk / Storage,339
+2026-W28,Physical damage,321
+2026-W29,Software / Application,36773
+2026-W29,Other,11472
+2026-W29,Peripheral / Accessory,10027
+2026-W29,Not the PC (store device),9941
+2026-W29,Access / Account,9906
+2026-W29,Network,6123
+2026-W29,Hardware Fault,5254
+2026-W29,Performance / Slowness,2320
+2026-W29,Boot / Power,1507
+2026-W29,Crash / Freeze,474
+2026-W29,Disk / Storage,384
+2026-W29,Physical damage,311
+2026-W30,Software / Application,39884
+2026-W30,Other,17099
+2026-W30,Peripheral / Accessory,9917
+2026-W30,Not the PC (store device),9915
+2026-W30,Access / Account,9852
+2026-W30,Hardware Fault,8377
+2026-W30,Network,6612
+2026-W30,Performance / Slowness,2334
+2026-W30,Boot / Power,1598
+2026-W30,Crash / Freeze,628
+2026-W30,Disk / Storage,476
+2026-W30,Physical damage,359
+2026-W31,Software / Application,37997
+2026-W31,Other,13144
+2026-W31,Not the PC (store device),10422
+2026-W31,Access / Account,10411
+2026-W31,Peripheral / Accessory,9788
+2026-W31,Hardware Fault,9512
+2026-W31,Network,6201
+2026-W31,Performance / Slowness,2379
+2026-W31,Boot / Power,2099
+2026-W31,Crash / Freeze,788
+2026-W31,Disk / Storage,585
+2026-W31,Physical damage,338
+2026-W32,Software / Application,39320
+2026-W32,Other,12979
+2026-W32,Peripheral / Accessory,10082
+2026-W32,Not the PC (store device),10052
+2026-W32,Access / Account,9988
+2026-W32,Hardware Fault,8254
+2026-W32,Network,5700
+2026-W32,Performance / Slowness,2309
+2026-W32,Boot / Power,1664
+2026-W32,Crash / Freeze,815
+2026-W32,Disk / Storage,565
+2026-W32,Physical damage,326
+2026-W33,Software / Application,39031
+2026-W33,Other,12719
+2026-W33,Not the PC (store device),10488
+2026-W33,Access / Account,9944
+2026-W33,Peripheral / Accessory,9911
+2026-W33,Hardware Fault,5689
+2026-W33,Network,5597
+2026-W33,Performance / Slowness,2322
+2026-W33,Boot / Power,1902
+2026-W33,Disk / Storage,1019
+2026-W33,Crash / Freeze,697
+2026-W33,Physical damage,344
+2026-W34,Software / Application,40847
+2026-W34,Other,12095
+2026-W34,Peripheral / Accessory,10417
+2026-W34,Access / Account,9800
+2026-W34,Not the PC (store device),9786
+2026-W34,Hardware Fault,5722
+2026-W34,Network,5167
+2026-W34,Boot / Power,2515
+2026-W34,Performance / Slowness,2315
+2026-W34,Crash / Freeze,1084
+2026-W34,Disk / Storage,536
+2026-W34,Physical damage,327
+2026-W35,Software / Application,38838
+2026-W35,Other,11711
+2026-W35,Access / Account,11576
+2026-W35,Peripheral / Accessory,10543
+2026-W35,Not the PC (store device),9691
+2026-W35,Hardware Fault,5836
+2026-W35,Network,4804
+2026-W35,Performance / Slowness,2431
+2026-W35,Boot / Power,1814
+2026-W35,Crash / Freeze,777
+2026-W35,Disk / Storage,341
+2026-W35,Physical damage,310
+2026-W36,Software / Application,42949
+2026-W36,Other,13860
+2026-W36,Access / Account,13388
+2026-W36,Peripheral / Accessory,10655
+2026-W36,Not the PC (store device),10267
+2026-W36,Hardware Fault,5818
+2026-W36,Network,4700
+2026-W36,Performance / Slowness,2348
+2026-W36,Boot / Power,1889
+2026-W36,Crash / Freeze,657
+2026-W36,Disk / Storage,356
+2026-W36,Physical damage,305
+2026-W37,Software / Application,41266
+2026-W37,Access / Account,12331
+2026-W37,Other,11476
+2026-W37,Peripheral / Accessory,10588
+2026-W37,Not the PC (store device),8725
+2026-W37,Hardware Fault,6222
+2026-W37,Network,4572
+2026-W37,Performance / Slowness,2493
+2026-W37,Boot / Power,2081
+2026-W37,Crash / Freeze,689
+2026-W37,Disk / Storage,360
+2026-W37,Physical damage,340
+2026-W38,Software / Application,43816
+2026-W38,Other,13911
+2026-W38,Peripheral / Accessory,11632
+2026-W38,Access / Account,11435
+2026-W38,Not the PC (store device),8863
+2026-W38,Hardware Fault,5951
+2026-W38,Network,5032
+2026-W38,Performance / Slowness,1677
+2026-W38,Boot / Power,1627
+2026-W38,Crash / Freeze,703
+2026-W38,Physical damage,412
+2026-W38,Disk / Storage,204
+2026-W39,Software / Application,45542
+2026-W39,Other,12019
+2026-W39,Access / Account,11377
+2026-W39,Peripheral / Accessory,11169
+2026-W39,Not the PC (store device),8190
+2026-W39,Hardware Fault,5756
+2026-W39,Network,4993
+2026-W39,Performance / Slowness,2296
+2026-W39,Boot / Power,1597
+2026-W39,Crash / Freeze,850
+2026-W39,Physical damage,409
+2026-W39,Disk / Storage,366
+2026-W40,Software / Application,41253
+2026-W40,Other,12395
+2026-W40,Peripheral / Accessory,10990
+2026-W40,Access / Account,10317
+2026-W40,Not the PC (store device),8117
+2026-W40,Network,5964
+2026-W40,Hardware Fault,5811
+2026-W40,Performance / Slowness,2749
+2026-W40,Boot / Power,1423
+2026-W40,Crash / Freeze,964
+2026-W40,Physical damage,411
+2026-W40,Disk / Storage,331
+2026-W41,Software / Application,46813
+2026-W41,Other,16592
+2026-W41,Peripheral / Accessory,10959
+2026-W41,Access / Account,9940
+2026-W41,Not the PC (store device),8259
+2026-W41,Network,5896
+2026-W41,Hardware Fault,5827
+2026-W41,Performance / Slowness,2710
+2026-W41,Boot / Power,1627
+2026-W41,Crash / Freeze,744
+2026-W41,Physical damage,449
+2026-W41,Disk / Storage,369
+2026-W42,Software / Application,41380
+2026-W42,Other,11638
+2026-W42,Peripheral / Accessory,10087
+2026-W42,Access / Account,9815
+2026-W42,Not the PC (store device),8161
+2026-W42,Hardware Fault,5228
+2026-W42,Network,4405
+2026-W42,Performance / Slowness,2868
+2026-W42,Boot / Power,1491
+2026-W42,Crash / Freeze,615
+2026-W42,Physical damage,492
+2026-W42,Disk / Storage,326
+2026-W43,Software / Application,36589
+2026-W43,Other,10257
+2026-W43,Access / Account,9323
+2026-W43,Peripheral / Accessory,8912
+2026-W43,Not the PC (store device),6724
+2026-W43,Hardware Fault,4681
+2026-W43,Network,4255
+2026-W43,Performance / Slowness,2081
+2026-W43,Boot / Power,1218
+2026-W43,Crash / Freeze,525
+2026-W43,Physical damage,335
+2026-W43,Disk / Storage,273

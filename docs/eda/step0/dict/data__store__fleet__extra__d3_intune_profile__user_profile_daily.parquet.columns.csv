@@ -1,0 +1,10 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,301021,exact,,,15,15,15,True,False,,hidden_id,"<id: 301,021 distinct>"
+date,DATE,0.000000,0.000000,0.000000,10,exact,2026-10-14,2026-10-23,,,,False,False,date,sample,2026-10-22 00:00:00 ; 2026-10-20 00:00:00 ; 2026-10-23 00:00:00 ; 2026-10-18 00:00:00 ; 2026-10-19 00:00:00
+day,DATE,0.000000,0.000000,0.000000,10,exact,2026-10-14,2026-10-23,,,,False,False,date,sample,2026-10-22 00:00:00 ; 2026-10-20 00:00:00 ; 2026-10-23 00:00:00 ; 2026-10-18 00:00:00 ; 2026-10-19 00:00:00
+profiles,BIGINT,0.000000,0.000000,0.000000,433,exact,1,500,,,,False,False,,sample,1 ; 16 ; 5 ; 7 ; 9
+cache_size_bytes_max,DOUBLE,0.067440,0.000000,0.067440,1738879,exact,0,2.965e+11,,,,False,False,,sample,1.087e+09 ; 1.656e+09 ; 9.599e+08 ; 3.233e+08 ; 1.334e+09
+cache_size_bytes_mean,DOUBLE,0.067440,0.000000,0.067440,2336394,exact,0,1.786e+11,,,,False,False,,sample,1.087e+09 ; 1.75e+08 ; 9.599e+08 ; 9.917e+07 ; 5.128e+08
+cache_size_bytes_sum,DOUBLE,0.067440,0.000000,0.067440,2332720,exact,0,3.571e+11,,,,False,False,,sample,1.087e+09 ; 2.8e+09 ; 9.599e+08 ; 4.959e+08 ; 3.59e+09
+staleness_days_max,DOUBLE,0.067440,0.000000,0.067440,1150,exact,0,2573,,,,False,False,,sample,0 ; 162 ; 18 ; 104 ; 172
+staleness_days_mean,DOUBLE,0.067440,0.000000,0.067440,128111,exact,0,1551,,,,False,False,,sample,0 ; 64 ; 7.2 ; 39 ; 70.44

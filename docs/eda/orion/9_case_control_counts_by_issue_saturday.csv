@@ -1,0 +1,233 @@
+issue,week,cases,controls,controls_same_model,controls_per_case
+Slow / unresponsive,2026-W13,214,1070,1070,5.0
+Freezing / hanging,2026-W13,59,295,295,5.0
+Crash / blue screen / restart,2026-W13,67,335,335,5.0
+Boot / power,2026-W13,43,215,215,5.0
+Disk space / storage,2026-W13,59,295,295,5.0
+Driver reinstall,2026-W13,103,515,515,5.0
+Wi-Fi,2026-W13,17,85,85,5.0
+Battery / charger,2026-W13,6,30,30,5.0
+Slow / unresponsive,2026-W14,225,1125,1125,5.0
+Freezing / hanging,2026-W14,67,335,335,5.0
+Crash / blue screen / restart,2026-W14,52,260,260,5.0
+Boot / power,2026-W14,45,225,225,5.0
+Disk space / storage,2026-W14,83,415,415,5.0
+Driver reinstall,2026-W14,102,510,510,5.0
+Wi-Fi,2026-W14,21,105,105,5.0
+Battery / charger,2026-W14,9,45,45,5.0
+Slow / unresponsive,2026-W15,229,1145,1145,5.0
+Freezing / hanging,2026-W15,60,300,300,5.0
+Crash / blue screen / restart,2026-W15,66,330,330,5.0
+Boot / power,2026-W15,33,165,165,5.0
+Disk space / storage,2026-W15,77,385,385,5.0
+Driver reinstall,2026-W15,85,425,425,5.0
+Wi-Fi,2026-W15,27,135,135,5.0
+Battery / charger,2026-W15,9,45,45,5.0
+Slow / unresponsive,2026-W16,224,1120,1120,5.0
+Freezing / hanging,2026-W16,45,225,225,5.0
+Crash / blue screen / restart,2026-W16,65,325,325,5.0
+Boot / power,2026-W16,31,155,155,5.0
+Disk space / storage,2026-W16,44,220,220,5.0
+Driver reinstall,2026-W16,89,445,445,5.0
+Wi-Fi,2026-W16,36,180,180,5.0
+Battery / charger,2026-W16,6,30,30,5.0
+Slow / unresponsive,2026-W17,230,1150,1146,5.0
+Freezing / hanging,2026-W17,51,255,255,5.0
+Crash / blue screen / restart,2026-W17,51,255,255,5.0
+Boot / power,2026-W17,31,155,155,5.0
+Disk space / storage,2026-W17,53,265,265,5.0
+Driver reinstall,2026-W17,86,430,430,5.0
+Wi-Fi,2026-W17,44,220,220,5.0
+Battery / charger,2026-W17,6,30,30,5.0
+Slow / unresponsive,2026-W18,254,1270,1266,5.0
+Freezing / hanging,2026-W18,68,340,340,5.0
+Crash / blue screen / restart,2026-W18,53,265,265,5.0
+Boot / power,2026-W18,30,150,150,5.0
+Disk space / storage,2026-W18,59,295,295,5.0
+Driver reinstall,2026-W18,90,450,450,5.0
+Wi-Fi,2026-W18,54,270,270,5.0
+Battery / charger,2026-W18,7,35,35,5.0
+Slow / unresponsive,2026-W19,265,1325,1325,5.0
+Freezing / hanging,2026-W19,57,285,285,5.0
+Crash / blue screen / restart,2026-W19,55,275,275,5.0
+Boot / power,2026-W19,36,180,180,5.0
+Disk space / storage,2026-W19,59,295,295,5.0
+Driver reinstall,2026-W19,83,415,415,5.0
+Wi-Fi,2026-W19,57,285,285,5.0
+Battery / charger,2026-W19,8,40,40,5.0
+Slow / unresponsive,2026-W20,266,1330,1330,5.0
+Freezing / hanging,2026-W20,61,305,305,5.0
+Crash / blue screen / restart,2026-W20,53,265,265,5.0
+Boot / power,2026-W20,31,155,155,5.0
+Disk space / storage,2026-W20,54,270,270,5.0
+Driver reinstall,2026-W20,58,290,290,5.0
+Wi-Fi,2026-W20,56,280,280,5.0
+Battery / charger,2026-W20,12,60,60,5.0
+Slow / unresponsive,2026-W21,259,1295,1295,5.0
+Freezing / hanging,2026-W21,62,310,310,5.0
+Crash / blue screen / restart,2026-W21,51,255,255,5.0
+Boot / power,2026-W21,41,205,205,5.0
+Disk space / storage,2026-W21,83,415,415,5.0
+Driver reinstall,2026-W21,56,280,280,5.0
+Wi-Fi,2026-W21,43,215,215,5.0
+Battery / charger,2026-W21,13,65,65,5.0
+Slow / unresponsive,2026-W22,305,1525,1525,5.0
+Freezing / hanging,2026-W22,56,280,280,5.0
+Crash / blue screen / restart,2026-W22,55,275,275,5.0
+Boot / power,2026-W22,55,275,275,5.0
+Disk space / storage,2026-W22,88,440,440,5.0
+Driver reinstall,2026-W22,74,370,370,5.0
+Wi-Fi,2026-W22,38,190,190,5.0
+Battery / charger,2026-W22,10,50,50,5.0
+Slow / unresponsive,2026-W23,329,1645,1645,5.0
+Freezing / hanging,2026-W23,66,330,330,5.0
+Crash / blue screen / restart,2026-W23,64,320,320,5.0
+Boot / power,2026-W23,44,220,220,5.0
+Disk space / storage,2026-W23,62,310,310,5.0
+Driver reinstall,2026-W23,192,960,960,5.0
+Wi-Fi,2026-W23,196,980,980,5.0
+Battery / charger,2026-W23,13,65,65,5.0
+Slow / unresponsive,2026-W24,330,1650,1650,5.0
+Freezing / hanging,2026-W24,51,255,255,5.0
+Crash / blue screen / restart,2026-W24,84,420,420,5.0
+Boot / power,2026-W24,34,170,170,5.0
+Disk space / storage,2026-W24,80,400,400,5.0
+Driver reinstall,2026-W24,372,1860,1860,5.0
+Wi-Fi,2026-W24,366,1830,1830,5.0
+Battery / charger,2026-W24,17,85,85,5.0
+Slow / unresponsive,2026-W25,305,1525,1525,5.0
+Freezing / hanging,2026-W25,36,180,180,5.0
+Crash / blue screen / restart,2026-W25,71,355,355,5.0
+Boot / power,2026-W25,33,165,165,5.0
+Disk space / storage,2026-W25,72,360,360,5.0
+Driver reinstall,2026-W25,307,1535,1535,5.0
+Wi-Fi,2026-W25,269,1345,1345,5.0
+Battery / charger,2026-W25,13,65,65,5.0
+Slow / unresponsive,2026-W26,338,1690,1687,5.0
+Freezing / hanging,2026-W26,56,280,280,5.0
+Crash / blue screen / restart,2026-W26,45,225,225,5.0
+Boot / power,2026-W26,30,150,150,5.0
+Disk space / storage,2026-W26,69,345,345,5.0
+Driver reinstall,2026-W26,133,665,665,5.0
+Wi-Fi,2026-W26,95,475,475,5.0
+Battery / charger,2026-W26,7,35,35,5.0
+Slow / unresponsive,2026-W27,404,2020,2017,5.0
+Freezing / hanging,2026-W27,60,300,300,5.0
+Crash / blue screen / restart,2026-W27,52,260,260,5.0
+Boot / power,2026-W27,62,310,310,5.0
+Disk space / storage,2026-W27,84,420,420,5.0
+Driver reinstall,2026-W27,122,610,610,5.0
+Wi-Fi,2026-W27,56,280,280,5.0
+Battery / charger,2026-W27,12,60,60,5.0
+Slow / unresponsive,2026-W28,344,1720,1720,5.0
+Freezing / hanging,2026-W28,45,225,225,5.0
+Crash / blue screen / restart,2026-W28,58,290,290,5.0
+Boot / power,2026-W28,75,375,375,5.0
+Disk space / storage,2026-W28,79,395,395,5.0
+Driver reinstall,2026-W28,139,695,695,5.0
+Wi-Fi,2026-W28,37,185,185,5.0
+Battery / charger,2026-W28,13,65,65,5.0
+Slow / unresponsive,2026-W29,297,1485,1485,5.0
+Freezing / hanging,2026-W29,52,260,260,5.0
+Crash / blue screen / restart,2026-W29,58,290,290,5.0
+Boot / power,2026-W29,47,235,235,5.0
+Disk space / storage,2026-W29,79,395,395,5.0
+Driver reinstall,2026-W29,202,1010,1010,5.0
+Wi-Fi,2026-W29,40,200,200,5.0
+Battery / charger,2026-W29,8,40,40,5.0
+Slow / unresponsive,2026-W30,296,1480,1480,5.0
+Freezing / hanging,2026-W30,63,315,315,5.0
+Crash / blue screen / restart,2026-W30,58,290,290,5.0
+Boot / power,2026-W30,40,200,200,5.0
+Disk space / storage,2026-W30,69,345,345,5.0
+Driver reinstall,2026-W30,174,870,870,5.0
+Wi-Fi,2026-W30,34,170,170,5.0
+Battery / charger,2026-W30,7,35,35,5.0
+Slow / unresponsive,2026-W31,284,1420,1420,5.0
+Freezing / hanging,2026-W31,66,330,330,5.0
+Crash / blue screen / restart,2026-W31,58,290,290,5.0
+Boot / power,2026-W31,38,190,190,5.0
+Disk space / storage,2026-W31,75,375,375,5.0
+Driver reinstall,2026-W31,79,395,395,5.0
+Wi-Fi,2026-W31,27,135,135,5.0
+Battery / charger,2026-W31,9,45,45,5.0
+Slow / unresponsive,2026-W32,252,1260,1260,5.0
+Freezing / hanging,2026-W32,80,400,400,5.0
+Crash / blue screen / restart,2026-W32,55,275,275,5.0
+Boot / power,2026-W32,43,215,215,5.0
+Disk space / storage,2026-W32,72,360,360,5.0
+Driver reinstall,2026-W32,87,435,435,5.0
+Wi-Fi,2026-W32,28,140,140,5.0
+Battery / charger,2026-W32,14,70,70,5.0
+Slow / unresponsive,2026-W33,236,1180,1180,5.0
+Freezing / hanging,2026-W33,68,340,340,5.0
+Crash / blue screen / restart,2026-W33,46,230,230,5.0
+Boot / power,2026-W33,45,225,225,5.0
+Disk space / storage,2026-W33,70,350,350,5.0
+Driver reinstall,2026-W33,100,500,500,5.0
+Wi-Fi,2026-W33,28,140,140,5.0
+Battery / charger,2026-W33,13,65,65,5.0
+Slow / unresponsive,2026-W34,234,1170,1170,5.0
+Freezing / hanging,2026-W34,54,270,270,5.0
+Crash / blue screen / restart,2026-W34,34,170,170,5.0
+Boot / power,2026-W34,44,220,220,5.0
+Disk space / storage,2026-W34,73,365,365,5.0
+Driver reinstall,2026-W34,108,540,540,5.0
+Wi-Fi,2026-W34,33,165,165,5.0
+Battery / charger,2026-W34,9,45,45,5.0
+Slow / unresponsive,2026-W35,248,1240,1240,5.0
+Freezing / hanging,2026-W35,53,265,265,5.0
+Crash / blue screen / restart,2026-W35,38,190,190,5.0
+Boot / power,2026-W35,36,180,180,5.0
+Disk space / storage,2026-W35,54,270,270,5.0
+Driver reinstall,2026-W35,99,495,495,5.0
+Wi-Fi,2026-W35,29,145,145,5.0
+Battery / charger,2026-W35,7,35,35,5.0
+Slow / unresponsive,2026-W36,279,1395,1395,5.0
+Freezing / hanging,2026-W36,49,245,245,5.0
+Crash / blue screen / restart,2026-W36,39,195,195,5.0
+Boot / power,2026-W36,30,150,150,5.0
+Disk space / storage,2026-W36,49,245,245,5.0
+Driver reinstall,2026-W36,67,335,335,5.0
+Wi-Fi,2026-W36,28,140,140,5.0
+Battery / charger,2026-W36,6,30,30,5.0
+Slow / unresponsive,2026-W37,297,1485,1485,5.0
+Freezing / hanging,2026-W37,58,290,290,5.0
+Crash / blue screen / restart,2026-W37,41,205,205,5.0
+Boot / power,2026-W37,35,175,175,5.0
+Disk space / storage,2026-W37,62,310,310,5.0
+Driver reinstall,2026-W37,53,265,265,5.0
+Wi-Fi,2026-W37,23,115,115,5.0
+Battery / charger,2026-W37,7,35,35,5.0
+Slow / unresponsive,2026-W38,299,1495,1495,5.0
+Freezing / hanging,2026-W38,63,315,315,5.0
+Crash / blue screen / restart,2026-W38,41,205,205,5.0
+Boot / power,2026-W38,34,170,170,5.0
+Disk space / storage,2026-W38,58,290,290,5.0
+Driver reinstall,2026-W38,53,265,265,5.0
+Wi-Fi,2026-W38,19,95,95,5.0
+Battery / charger,2026-W38,6,30,30,5.0
+Slow / unresponsive,2026-W39,292,1460,1460,5.0
+Freezing / hanging,2026-W39,92,460,460,5.0
+Crash / blue screen / restart,2026-W39,35,175,175,5.0
+Boot / power,2026-W39,35,175,175,5.0
+Disk space / storage,2026-W39,76,380,380,5.0
+Driver reinstall,2026-W39,53,265,265,5.0
+Wi-Fi,2026-W39,19,95,95,5.0
+Battery / charger,2026-W39,6,30,30,5.0
+Slow / unresponsive,2026-W40,269,1345,1345,5.0
+Freezing / hanging,2026-W40,100,500,500,5.0
+Crash / blue screen / restart,2026-W40,40,200,200,5.0
+Boot / power,2026-W40,35,175,175,5.0
+Disk space / storage,2026-W40,95,475,475,5.0
+Driver reinstall,2026-W40,64,320,320,5.0
+Wi-Fi,2026-W40,15,75,75,5.0
+Battery / charger,2026-W40,9,45,45,5.0
+Slow / unresponsive,2026-W41,244,1220,1220,5.0
+Freezing / hanging,2026-W41,67,335,335,5.0
+Crash / blue screen / restart,2026-W41,30,150,150,5.0
+Boot / power,2026-W41,33,165,165,5.0
+Disk space / storage,2026-W41,77,385,385,5.0
+Driver reinstall,2026-W41,65,325,325,5.0
+Wi-Fi,2026-W41,16,80,80,5.0
+Battery / charger,2026-W41,13,65,65,5.0

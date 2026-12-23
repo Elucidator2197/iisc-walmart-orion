@@ -1,0 +1,5 @@
+block,where,driver_tickets,with_a_fix_type,top_type,top_words,top_share_pct,second_type,second_share_pct,FT25_or_FT15_share_pct
+training W22-W31,other models,797,787,FT06,problem related resolved,19.313850063532403,FT01,16.64548919949174,0.5082592121982211
+training W22-W31,tower model,172,172,FT15,live caption language pack ready,46.51162790697674,FT25,45.93023255813954,92.44186046511628
+validation W32-W36,other models,171,115,FT01,resolved,46.95652173913044,FT06,12.173913043478262,6.086956521739131
+validation W32-W36,tower model,89,86,FT25,live caption learn language voice,94.18604651162791,FT15,2.3255813953488373,96.51162790697676

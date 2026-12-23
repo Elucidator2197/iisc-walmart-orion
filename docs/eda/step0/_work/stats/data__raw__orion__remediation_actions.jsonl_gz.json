@@ -1,0 +1,182 @@
+{
+ "id": "data__raw__orion__remediation_actions.jsonl_gz",
+ "rows": 32460,
+ "ncols": 23,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-07-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 15,
+   "weeks_with_rows": 13,
+   "missing_weeks": [
+    "2026-W31",
+    "2026-W32"
+   ],
+   "rows_parsed": 32460,
+   "rows_nonnull": 32460,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 2835,
+   "max_rows_week": 9296,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + day (day) + computer_id -> 32,460 rows, 30,572 distinct, 1,888 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 32460,
+   "distinct": 9948,
+   "surplus": 22512,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 32460,
+   "distinct": 30429,
+   "surplus": 2031,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 32460,
+   "distinct": 9535,
+   "surplus": 22925,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 32460,
+   "distinct": 30362,
+   "surplus": 2098,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + computer_id",
+   "rows_tested": 32460,
+   "distinct": 30572,
+   "surplus": 1888,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + os",
+   "rows_tested": 32460,
+   "distinct": 30430,
+   "surplus": 2030,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + user_profile_resolved",
+   "rows_tested": 32460,
+   "distinct": 30477,
+   "surplus": 1983,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + remediation_tag",
+   "rows_tested": 32460,
+   "distinct": 30430,
+   "surplus": 2030,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + retry_count",
+   "rows_tested": 32460,
+   "distinct": 30430,
+   "surplus": 2030,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + action_version",
+   "rows_tested": 32460,
+   "distinct": 30555,
+   "surplus": 1905,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + action",
+   "rows_tested": 32460,
+   "distinct": 30553,
+   "surplus": 1907,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + status",
+   "rows_tested": 32460,
+   "distinct": 30457,
+   "surplus": 2003,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + day (day)",
+  "groups_with_dups": 1950,
+  "surplus_rows": 2031,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 1950,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_remediation",
+   "rows": 32460,
+   "files": 13,
+   "first": "2026-07-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 9948
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 32460
+ },
+ "copies": [
+  {
+   "a": "disk_total_gb_before",
+   "b": "disk_total_gb_after",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`model_version`: constant column (one distinct value, 0.0% null)",
+  "`precondition_detail`: 16.8% blank strings (not null)",
+  "`error`: 82.6% blank strings (not null)",
+  "date column `day`: 2 ISO weeks between first and last have no rows",
+  "`disk_total_gb_before` and `disk_total_gb_after` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "serial",
+  "computer_id",
+  "user_profile_resolved"
+ ],
+ "seconds": 3.1
+}

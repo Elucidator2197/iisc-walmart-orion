@@ -1,0 +1,13 @@
+scan,files_with_hits,total_hits,names_searched,where
+pc_key (pc_ + 12 hex),0,0,,{}
+operating-system name,0,0,,{}
+language word,0,0,,{}
+ticket number (INC/CS/TASK/RITM + digits),0,0,,{}
+e-mail address,0,0,,{}
+calendar date (yyyy-mm-dd),0,0,,{}
+month name with a day,0,0,,{}
+"week code (W22-W44, 2026-Wnn)",0,0,,{}
+absolute path,0,0,,{}
+secrets/token words,8,37,,"{""data/week_11.js"": 6, ""data/week_12.js"": 5, ""data/week_13.js"": 5, ""data/week_14.js"": 4, ""data/week_15.js"": 5, ""data/week_16.js"": 4, ""data/week_17.js"": 4, ""data/week_18.js"": 4}"
+"raw team name (205, searched as text)",0,0,205,{}
+"raw hardware-model name (registry, searched as text)",0,0,575,{}

@@ -1,0 +1,11 @@
+contrast,target,right_in_top3_tickets_difference,lo,hi,hours_difference,hours_lo,hours_hi,algorithm
+Logistic regression (saga) minus built choice: mixed_v2_F3,fixtype,2.0,-9.0,13.0,300.2122222222223,-398.2520555555555,1111.064173611111,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,team,4.0,-10.0,18.0,694.5994444444445,-174.60425694444442,1761.3957291666661,Logistic regression (saga)
+Random forest minus built choice: mixed_v2_F3,fixtype,1.0,-8.0,11.024999999999977,432.43972222222226,-535.5606944444444,1678.570840277778,Random forest
+Random forest minus built choice: mixed_v2_F3,team,-4.0,-16.0,8.0,55.69166666666669,-1068.325013888889,1352.3710416666665,Random forest
+XGBoost (early stopping) minus built choice: mixed_v2_F3,fixtype,-19.0,-33.0,-7.0,-1299.8952777777777,-2985.3807361111103,236.81358333333333,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,team,-19.0,-35.0,-4.0,-322.16,-2004.6014027777776,1390.4860069444446,XGBoost (early stopping)
+LightGBM minus built choice: mixed_v2_F3,fixtype,-26.0,-43.0,-8.0,-805.7280555555556,-2056.9629999999997,359.0058958333331,LightGBM
+LightGBM minus built choice: mixed_v2_F3,team,-25.0,-43.0,-6.975000000000023,-558.4383333333333,-1872.5824999999995,774.3048819444449,LightGBM
+Multilayer perceptron minus built choice: mixed_v2_F3,fixtype,-11.0,-24.0,3.0,-1014.877777777778,-2145.218875,45.74315277777775,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,team,-13.0,-29.0,4.0,-1271.8830555555555,-2715.2445069444448,88.04686111111107,Multilayer perceptron

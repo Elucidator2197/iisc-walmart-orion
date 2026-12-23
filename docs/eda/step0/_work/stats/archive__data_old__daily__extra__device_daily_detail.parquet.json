@@ -1,0 +1,325 @@
+{
+ "id": "archive__data_old__daily__extra__device_daily_detail.parquet",
+ "rows": 5343521,
+ "ncols": 60,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "pc_key",
+  "device_last_reboot_ts"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "operating_system_build_number",
+  "network_dns_server",
+  "network_gateway",
+  "os_install_date",
+  "primary_disk_free_space_gb"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 5343521,
+   "rows_nonnull": 5343521,
+   "unparsed": 0,
+   "min_rows_week": 1151,
+   "median_rows_week": 426480,
+   "max_rows_week": 447595,
+   "kind": "str",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 5343521,
+   "rows_nonnull": 5343521,
+   "unparsed": 0,
+   "min_rows_week": 1151,
+   "median_rows_week": 426480,
+   "max_rows_week": 447595,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: network_dns_server + load_date (day) + cpu_logical_processors -> 569,915 rows, 300,605 distinct, 269,310 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 5343521,
+   "distinct": 39701,
+   "surplus": 5303820,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 5343521,
+   "distinct": 2795385,
+   "surplus": 2548136,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 5343521,
+   "distinct": 2795385,
+   "surplus": 2548136,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 5343521,
+   "distinct": 37228,
+   "surplus": 5306293,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 5343521,
+   "distinct": 2792397,
+   "surplus": 2551124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 5343521,
+   "distinct": 2792397,
+   "surplus": 2551124,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "operating_system_build_number",
+   "rows_tested": 2849374,
+   "distinct": 288,
+   "surplus": 2849086,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "operating_system_build_number + load_date (day)",
+   "rows_tested": 2849374,
+   "distinct": 16268,
+   "surplus": 2833106,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "operating_system_build_number + day (day)",
+   "rows_tested": 2849374,
+   "distinct": 16268,
+   "surplus": 2833106,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server",
+   "rows_tested": 569915,
+   "distinct": 8591,
+   "surplus": 561324,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "network_dns_server + load_date (day)",
+   "rows_tested": 569915,
+   "distinct": 214722,
+   "surplus": 355193,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + day (day)",
+   "rows_tested": 569915,
+   "distinct": 214722,
+   "surplus": 355193,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + cpu_physical_processors",
+   "rows_tested": 569915,
+   "distinct": 215359,
+   "surplus": 354556,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + win11_processor_compatible",
+   "rows_tested": 569915,
+   "distinct": 236786,
+   "surplus": 333129,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + cpu_system_type",
+   "rows_tested": 569915,
+   "distinct": 217559,
+   "surplus": 352356,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + device_role_type",
+   "rows_tested": 569915,
+   "distinct": 245154,
+   "surplus": 324761,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + ram_slots_unused",
+   "rows_tested": 569915,
+   "distinct": 261900,
+   "surplus": 308015,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + ram_slots_used",
+   "rows_tested": 569915,
+   "distinct": 264008,
+   "surplus": 305907,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + cpu_logical_processors",
+   "rows_tested": 569915,
+   "distinct": 300605,
+   "surplus": 269310,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "network_dns_server + load_date (day) + os_release_id",
+   "rows_tested": 569915,
+   "distinct": 249279,
+   "surplus": 320636,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "network_dns_server + load_date (day)",
+  "groups_with_dups": 66921,
+  "surplus_rows": 355193,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 66921,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 5343521,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 39701
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 5343521
+ },
+ "copies": [
+  {
+   "a": "day",
+   "b": "load_date",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`os_version`: 0.1% blank strings (not null)",
+  "`operating_system_build_number`: 0.0% blank strings (not null)",
+  "`os_release_id`: 0.0% blank strings (not null)",
+  "`bios_version`: 0.0% blank strings (not null)",
+  "`device_uptime_days`: 0.0% blank strings (not null)",
+  "`disk_used_percent`: 0.0% blank strings (not null)",
+  "`disk_free_space_gb`: 0.0% blank strings (not null)",
+  "`disk_total_space_gb`: 0.0% blank strings (not null)",
+  "`ram_gb`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu`: 0.0% blank strings (not null)",
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)",
+  "`is_virtual`: 0.0% blank strings (not null)",
+  "`country`: 36.2% blank strings (not null)",
+  "`serial_number`: 0.0% blank strings (not null)",
+  "`reboot_required`: 0.0% blank strings (not null)",
+  "`domain`: 0.0% blank strings (not null)",
+  "`device_ipv4_address`: 0.0% blank strings (not null)",
+  "`network_dns_server`: 0.0% blank strings (not null)",
+  "`network_gateway`: 0.0% blank strings (not null)",
+  "`device_last_online_ts`: 0.0% blank strings (not null)",
+  "`device_last_reboot_ts`: 0.0% blank strings (not null)",
+  "`last_logged_in_user`: 0.0% blank strings (not null)",
+  "`ad_primary_user`: 0.0% blank strings (not null)",
+  "`custom_tags`: 0.0% blank strings (not null)",
+  "`win11_tpm_compatible`: 8.2% blank strings (not null)",
+  "`primary_disk_total_space_gb`: stored as text but 99.9% of sampled values are numbers",
+  "`win11_secure_boot_compatible`: 8.2% blank strings (not null)",
+  "`os_available_ram_gb`: stored as text but 99.9% of sampled values are numbers",
+  "`win11_processor_compatible`: 8.2% blank strings (not null)",
+  "`bios_release_date`: 0.0% blank strings (not null)",
+  "`win11_memory_compatible`: 8.2% blank strings (not null)",
+  "`last_managed_reboot_triggered_ts`: 8.5% blank strings (not null)",
+  "`cpu_total_cores`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_total_cores`: 0.0% blank strings (not null)",
+  "`ram_slots_unused`: stored as text but 100.0% of sampled values are numbers",
+  "`ram_slots_unused`: 1.6% blank strings (not null)",
+  "`cpu_speed`: 0.0% blank strings (not null)",
+  "`cpu_logical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_logical_processors`: 0.0% blank strings (not null)",
+  "`ram_max_capacity_gb`: 0.0% blank strings (not null)",
+  "`action_lock_status`: 0.0% blank strings (not null)",
+  "`cpu_physical_processors`: stored as text but 100.0% of sampled values are numbers",
+  "`cpu_physical_processors`: 0.0% blank strings (not null)",
+  "`hardware_model`: 0.0% blank strings (not null)",
+  "`day` and `load_date` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "computer_name",
+  "operating_system_build_number",
+  "bios_version",
+  "device_uptime_days",
+  "cpu",
+  "serial_number",
+  "domain",
+  "device_ipv4_address",
+  "network_dns_server",
+  "network_gateway",
+  "device_last_online_ts",
+  "device_last_reboot_ts",
+  "last_logged_in_user",
+  "os_install_date",
+  "ad_primary_user",
+  "provisioning_method",
+  "device_first_seen_ts",
+  "fqdn",
+  "primary_disk_free_space_gb",
+  "bios_release_date",
+  "last_managed_reboot_triggered_ts",
+  "cpu_speed",
+  "pc_key"
+ ],
+ "seconds": 5.8
+}

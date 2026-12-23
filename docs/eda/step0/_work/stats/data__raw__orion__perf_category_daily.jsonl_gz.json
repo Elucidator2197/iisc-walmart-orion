@@ -1,0 +1,121 @@
+{
+ "id": "data__raw__orion__perf_category_daily.jsonl_gz",
+ "rows": 46148006,
+ "profiled_rows": 2305658,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 39,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 39,
+   "weeks_with_rows": 39,
+   "missing_weeks": [],
+   "rows_parsed": 46148006,
+   "rows_nonnull": 46148006,
+   "unparsed": null,
+   "min_rows_week": 249934,
+   "median_rows_week": 257460,
+   "max_rows_week": 2348598,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) (all 2,305,658 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 2305658,
+   "distinct": 21684,
+   "surplus": 2283974,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 2305658,
+   "distinct": 2305658,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 2305658,
+   "distinct": 21684,
+   "surplus": 2283974,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 2305658,
+   "distinct": 2305658,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "d3_perf_category",
+   "rows": 46148006,
+   "files": 39,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 434512
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 46148006
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  },
+  {
+   "a": "cat_boot_time_weight",
+   "b": "cat_logon_time_weight",
+   "rows_differ": 0
+  },
+  {
+   "a": "cat_wifi_signal_weight",
+   "b": "cat_process_network_latency_weight",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`cat_cpu_weight`: constant column (one distinct value, 3.7% null)",
+  "`cat_lookback_seconds`: constant column (one distinct value, 3.7% null)",
+  "`computer_name` and `host` are identical in every row",
+  "`cat_boot_time_weight` and `cat_logon_time_weight` are identical in every row",
+  "`cat_wifi_signal_weight` and `cat_process_network_latency_weight` are identical in every row"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "seconds": 54.9
+}

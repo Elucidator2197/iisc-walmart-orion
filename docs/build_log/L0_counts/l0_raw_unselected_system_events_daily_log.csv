@@ -1,0 +1,4 @@
+table,set,pcs,pcs_with_text_on_or_before_cutoff,windows_population_pcs,first_day,last_day
+system_events_daily_log,"pulls not selected by tickets: option_a, backfill_extra, oct_extend",25389,24249.0,24022.0,2026-07-27,2026-10-21
+system_events_daily_log,"pulls selected by tickets (never used): new_pcs, sep_incident_pull, text_pcs",5052,4748.0,4650.0,2026-07-25,2026-10-21
+system_events_daily_log,"of the selected-by-tickets PCs, also in the unselected pulls",2015,,,,

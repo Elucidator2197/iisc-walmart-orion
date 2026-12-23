@@ -1,0 +1,28 @@
+method,set,tickets,right_in_top3,pct,lo,hi
+B1 issue popularity,all tickets with a known fix type,970,354,36.49484536082474,33.194874957945494,39.86646019685011
+B1 issue popularity,real fixes only (9 note-only types out),723,227,31.3969571230982,27.767829627999124,35.35392992424242
+B1 issue popularity,the 9 note-only types only,247,127,51.417004048582996,44.53017347440945,57.83620636486986
+B2 issue + hardware model,all tickets with a known fix type,970,488,50.30927835051546,46.85957696827262,53.70586629820176
+B2 issue + hardware model,real fixes only (9 note-only types out),723,333,46.058091286307054,42.13195537608651,50.0
+B2 issue + hardware model,the 9 note-only types only,247,155,62.75303643724697,56.27328830926874,69.40344763784384
+B3 the PC's own last fix,all tickets with a known fix type,970,492,50.72164948453608,47.49698500442056,54.35527319665843
+B3 the PC's own last fix,real fixes only (9 note-only types out),723,341,47.16459197786998,43.45265993239648,51.14685187817486
+B3 the PC's own last fix,the 9 note-only types only,247,151,61.1336032388664,54.77153724560364,67.18334643113404
+"walk alone (PageRank, history-only graph)",all tickets with a known fix type,970,501,51.64948453608248,48.23204334365325,54.9115724848529
+"walk alone (PageRank, history-only graph)",real fixes only (9 note-only types out),723,338,46.749654218533884,42.97092369477912,50.67749126677698
+"walk alone (PageRank, history-only graph)",the 9 note-only types only,247,163,65.9919028340081,59.84199240719911,71.92378048780488
+ranker without graph,all tickets with a known fix type,970,493,50.824742268041234,47.626677737177545,54.25996682258239
+ranker without graph,real fixes only (9 note-only types out),723,335,46.334716459197786,42.7406431984628,50.33785303388634
+ranker without graph,the 9 note-only types only,247,158,63.96761133603239,57.89159152862236,69.96642246642246
+ranker with graph (GraphH),all tickets with a known fix type,970,534,55.05154639175258,51.62567535888907,58.48120859685555
+ranker with graph (GraphH),real fixes only (9 note-only types out),723,362,50.06915629322268,46.205723104948895,53.986970001675886
+ranker with graph (GraphH),the 9 note-only types only,247,172,69.63562753036437,63.74976145038167,75.4188002008032
+triage (opening text),all tickets with a known fix type,970,795,81.95876288659794,79.4734492481203,84.4592071795364
+triage (opening text),real fixes only (9 note-only types out),723,578,79.94467496542185,77.2027972027972,83.04118346714243
+triage (opening text),the 9 note-only types only,247,217,87.85425101214574,83.61344537815127,91.57027390136084
+B1 issue popularity,"real fixes only, the 9 types removed from the choices too",723,244,33.748271092669434,30.087089509327882,37.638967803030305
+B2 issue + hardware model,"real fixes only, the 9 types removed from the choices too",723,354,48.96265560165975,45.14330576713411,52.72976749857895
+B3 the PC's own last fix,"real fixes only, the 9 types removed from the choices too",723,362,50.06915629322268,46.36429790223828,53.9347577731806
+"walk alone (PageRank, history-only graph)","real fixes only, the 9 types removed from the choices too",723,360,49.79253112033195,45.99059721717288,53.6899208368674
+ranker without graph,"real fixes only, the 9 types removed from the choices too",723,357,49.37759336099585,45.78809348546191,53.19851576994434
+ranker with graph (GraphH),"real fixes only, the 9 types removed from the choices too",723,389,53.80359612724758,50.0,57.80613126908819

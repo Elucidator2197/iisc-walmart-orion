@@ -1,0 +1,91 @@
+{
+ "n_sat": [
+  289815,
+  289620,
+  289009,
+  288630,
+  289018
+ ],
+ "u7": 1127,
+ "u7_hours": 97586.14694444445,
+ "best_daily_step17": {
+  "1": "daily|A4_base|w7|1",
+  "5": "daily|A4_rc|soonest|5"
+ },
+ "simulators_agree": {
+  "weekly|A4|w7|1 vs weekly|1": true,
+  "daily|A4_base|w7|1 vs daily|1": true,
+  "weekly|A4|w7|5 vs weekly|5": true,
+  "daily|A4_base|w7|5 vs daily|5": true
+ },
+ "choices": {
+  "n_sat_choice": [
+   288117,
+   289054,
+   289359,
+   289664
+  ],
+  "tickets_choice_universe": 1074,
+  "m1_1": {
+   "cadence": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "S",
+    "S",
+    "D"
+   ],
+   "share": [
+    0.6001037792960304,
+    0.003978206347833607,
+    0.0,
+    0.0,
+    0.2711234108795295,
+    0.12479460347660641,
+    0.0,
+    0.0
+   ]
+  },
+  "m1_5": {
+   "cadence": [
+    "D",
+    "S",
+    "D",
+    "D",
+    "S",
+    "S",
+    "D",
+    "D"
+   ],
+   "share": [
+    0.6258086836187511,
+    0.004480193738107594,
+    0.0,
+    0.009911779968863518,
+    0.1492302369832209,
+    0.203425012973534,
+    0.001072478809894482,
+    0.006071613907628438
+   ]
+  },
+  "m2_1": {
+   "x": 60.0,
+   "tickets_caught_choice_weeks": 181.0
+  },
+  "m3_1": {
+   "x": 80.0,
+   "tickets_caught_choice_weeks": 172.0
+  },
+  "m2_5": {
+   "x": 60.0,
+   "tickets_caught_choice_weeks": 295.0
+  },
+  "m3_5": {
+   "x": 90.0,
+   "tickets_caught_choice_weeks": 287.0
+  }
+ },
+ "calibration": "last4"
+}

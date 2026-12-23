@@ -1,0 +1,106 @@
+{
+ "numbers": {
+  "predicted_per_week": 70.20588235294119,
+  "hours_per_week": 1243.25364379085,
+  "median_days": 3.0,
+  "right3": 1143,
+  "const3": 1021,
+  "right3_pct": 84.9182763744428,
+  "const3_pct": 75.85438335809806
+ },
+ "fig45": {
+  "per_year": {
+   "0.1": 6058.741339869281,
+   "0.25": 14667.763627450984,
+   "1.0": 64649.1894771242,
+   "5.0": 207738.7016993464
+  },
+  "paired": [
+   {
+    "measure": "Right issue in top 3",
+    "direct": 1143.0,
+    "mixed": 1131.0,
+    "diff": 12.0,
+    "lo": -10.024999618530272,
+    "hi": 36.0250244140625,
+    "significant": false
+   },
+   {
+    "measure": "Tickets, 0.1% list",
+    "direct": 71.0,
+    "mixed": 65.0,
+    "diff": 6.0,
+    "lo": -10.0,
+    "hi": 22.0,
+    "significant": false
+   },
+   {
+    "measure": "Tickets, 0.25% list",
+    "direct": 145.0,
+    "mixed": 152.0,
+    "diff": -7.0,
+    "lo": -25.0,
+    "hi": 10.0,
+    "significant": false
+   },
+   {
+    "measure": "Tickets, 1% list",
+    "direct": 341.0,
+    "mixed": 270.0,
+    "diff": 71.0,
+    "lo": 44.0,
+    "hi": 99.0,
+    "significant": true
+   },
+   {
+    "measure": "Tickets, 5% list",
+    "direct": 561.0,
+    "mixed": 523.0,
+    "diff": 38.0,
+    "lo": 7.0,
+    "hi": 69.0,
+    "significant": true
+   },
+   {
+    "measure": "Hours, 0.1% list",
+    "direct": 565.9263888888888,
+    "mixed": 1102.3280555555557,
+    "diff": -536.4016666666666,
+    "lo": -1005.4221801757812,
+    "hi": -144.80906677246094,
+    "significant": true
+   },
+   {
+    "measure": "Hours, 0.25% list",
+    "direct": 1370.065833333333,
+    "mixed": 2166.133611111111,
+    "diff": -796.0677777777778,
+    "lo": -1979.533447265625,
+    "hi": -83.87127685546875,
+    "significant": true
+   },
+   {
+    "measure": "Hours, 1% list",
+    "direct": 6038.660555555556,
+    "mixed": 7950.858888888889,
+    "diff": -1912.1983333333333,
+    "lo": -4062.4365234375,
+    "hi": 116.49237060546876,
+    "significant": false
+   },
+   {
+    "measure": "Hours, 5% list",
+    "direct": 19404.164444444446,
+    "mixed": 16298.327222222222,
+    "diff": 3105.8372222222215,
+    "lo": -1210.951416015625,
+    "hi": 7514.65673828125,
+    "significant": false
+   }
+  ]
+ },
+ "fig315": {
+  "X_pcs": 802,
+  "scored": 299172
+ }
+}

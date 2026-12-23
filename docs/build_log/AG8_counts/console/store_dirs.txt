@@ -1,0 +1,28 @@
+. dirs=2 files={}
+fleet dirs=2 files={'.parquet': 3, '.json': 1}
+fleet/extra dirs=21 files={}
+fleet/extra/d3_app_perf__app_perf_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_device_extra__device_extra_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_drivers__driver_class_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_events__events_daily dirs=0 files={'.parquet': 38}
+fleet/extra/d3_gpu_disk__disk_latency_daily dirs=0 files={'.parquet': 11}
+fleet/extra/d3_gpu_disk__gpu_daily dirs=0 files={'.parquet': 28}
+fleet/extra/d3_intune_profile__intune_cert_daily dirs=0 files={'.parquet': 2}
+fleet/extra/d3_intune_profile__user_profile_daily dirs=0 files={'.parquet': 2}
+fleet/extra/d3_netadapter__netadapter_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_perf_category__perf_category_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_perf_extra__perf_extra_daily dirs=0 files={'.parquet': 39}
+fleet/extra/d3_predictions__slowness_predictions dirs=0 files={'.parquet': 7}
+fleet/extra/d3_predictions__stability_predictions dirs=0 files={'.parquet': 7}
+fleet/extra/d3_predictions__storage_predictions dirs=0 files={'.parquet': 13}
+fleet/extra/d3_remediation__remediation_actions dirs=0 files={'.parquet': 13}
+fleet/extra/d3_system_events__system_events_daily dirs=0 files={'.parquet': 31}
+fleet/extra/d3_targets__slowness_tanium_targets dirs=0 files={'.parquet': 7}
+fleet/extra/d3_targets__stability_tanium_targets dirs=0 files={'.parquet': 7}
+fleet/extra/d3_targets__tanium_targets dirs=0 files={'.parquet': 12}
+fleet/extra/d3_users_all__device_user_all_weekly dirs=0 files={'.parquet': 39}
+fleet/telemetry dirs=0 files={'.parquet': 59}
+tickets dirs=2 files={'.parquet': 40, '.json': 2}
+tickets/_by_folder dirs=0 files={'.parquet': 39}
+tickets/labels dirs=0 files={'.parquet': 39}

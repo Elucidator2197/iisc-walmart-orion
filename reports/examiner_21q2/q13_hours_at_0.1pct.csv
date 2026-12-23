@@ -1,0 +1,2 @@
+alerts_0.1pct,predicted_tickets,of_base,with_resolved_time,hours,hours_lo,hours_hi,share_of_all_hours_pct,all_hours,median_h,mean_h,mean_h_cap30d,hours_cap30d,by_issue_first
+1447,71,1346,71,565.9263888888889,228.04150390625,1048.2496337890625,0.524655372327342,107866.30972222221,0.47555555555555556,7.970794209702661,7.970794209702661,565.9263888888889,"Slow 30, Freezing 0, Crash 0, Boot 0, Disk 20, Driver 21, Wi-Fi 0, Battery 0"

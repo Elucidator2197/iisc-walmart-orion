@@ -1,0 +1,9 @@
+target,group,tickets,B2_min5_chosen_right,B2_min10_right,B3_right,B3_has_an_own_last_fix,B3_without_own_fix_top3_equal_to_B2_min10,B3_minus_B2_min5,B3_minus_B2_min10
+fixtype,"A. past ticket, same issue",218,140,138,148,216,2 of 2,8,10
+fixtype,"B. past tickets, none about this issue",51,23,27,27,0,51 of 51,4,0
+fixtype,C. no past ticket,701,325,317,317,0,701 of 701,-8,0
+fixtype,All validation tickets,970,488,482,492,216,754 of 754,4,10
+team,"A. past ticket, same issue",241,208,207,233,241,0 of 0,25,26
+team,"B. past tickets, none about this issue",71,43,43,43,0,71 of 71,0,0
+team,C. no past ticket,993,670,658,658,0,993 of 993,-12,0
+team,All validation tickets,1305,921,908,934,241,1064 of 1064,13,26

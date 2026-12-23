@@ -1,0 +1,10 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,385644,exact,,,1,15,52,True,False,,hidden_id,"<id: 385,644 distinct>"
+country,VARCHAR,0.832729,0.000000,0.832729,15,exact,,,2,23,23,False,False,,top_values,"Not Available in Tanium (41,074) ; US (20,723) ; IN (2,087) ; CL (270) ; [no results] (95)"
+device_role_type,VARCHAR,0.000000,0.000000,0.000000,11,exact,,,5,8,25,False,False,,top_values,"Standard (231,566) ; Kiosk (94,513) ; Not Available in Tanium (41,064) ; Empty string found (14,619) ; Vendor (2,077)"
+manufacturer,VARCHAR,0.000036,0.000000,0.000036,44,exact,,,2,9,134,False,False,,sample,"LENOVO ; Dell Inc. ; VMware, Inc. ; HP ; Microsoft Corporation"
+model,VARCHAR,0.000029,0.000049,0.000078,609,exact,,,1,13,147,False,False,,hidden_hicard,<string: 609 distinct>
+chassis_type,VARCHAR,0.000039,0.000000,0.000039,110,exact,,,5,7,138,False,False,,sample,"Notebook ; Desktop ; Convertible ; Virtual ; MacBookPro18,1"
+operating_system,VARCHAR,0.000000,0.000000,0.000000,23,exact,,,2,21,38,False,False,,top_values,"Windows 11 Enterprise (301,754) ; macOS (40,720) ; Windows 10 Enterprise (29,036) ; Windows 11 企业版 (9,220) ; Windows 11 Enterprise multi-session (2,682)"
+first_day,DATE,0.000000,0.000000,0.000000,87,exact,2026-07-27,2026-10-21,,,,False,False,date,sample,2026-07-27 00:00:00 ; 2026-10-06 00:00:00 ; 2026-09-30 00:00:00 ; 2026-09-10 00:00:00 ; 2026-09-16 00:00:00
+last_day,DATE,0.000000,0.000000,0.000000,87,exact,2026-07-27,2026-10-21,,,,False,False,date,sample,2026-10-21 00:00:00 ; 2026-10-18 00:00:00 ; 2026-10-17 00:00:00 ; 2026-09-26 00:00:00 ; 2026-09-19 00:00:00

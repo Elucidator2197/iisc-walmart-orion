@@ -1,0 +1,17 @@
+set,rule,tickets,with_text_vector,with_a_fix_type_of_the_50,with_a_usable_fix_type_41,share_usable,with_pc_key
+"A: thesis 12,332 (tickets of the 8 issues resolved before 7 Sep)","any of the 8 issues, resolved < 2026-09-07 00:00, opened < 2026-09-07, any PC of population P",12332,12332,12025,9905,0.8031949399935128,12332
+"B: week-15 graph 12,304 (past tickets of Saturday 5 Sep)","any of the 8 issues, has a text vector, resolved < 2026-09-05 00:00 (the day before the Saturday is the last full day)",12304,12304,11997,9880,0.8029908972691807,12304
+B': same without the text-vector condition,resolved < 2026-09-05 00:00,12304,12304,11997,9880,0.8029908972691807,12304
+"A and not B (in A, not in the graph)",difference of the two sets,28,28,28,25,0.8928571428571429,28
+"week-15 resolutions: resolved 5 Sep 00:00 - 6 Sep 23:59 (after the graph cut, before the 7 Sep cut)","resolved in [2026-09-05, 2026-09-07)",28,28,28,25,0.8928571428571429,28
+week-15 resolutions: resolved 29 Aug 00:00 - 4 Sep 23:59 (the 7 days before the week-15 Saturday),"resolved in [2026-08-29, 2026-09-05)",368,368,359,288,0.782608695652174,368
+week-15 resolutions: resolved Mon 31 Aug - Sun 6 Sep (ISO week 36),"resolved in [2026-08-31, 2026-09-07)",357,357,348,276,0.773109243697479,357
+resolved on 2026-08-29,calendar day,15,15,15,14,,15
+resolved on 2026-08-30,calendar day,24,24,24,23,,24
+resolved on 2026-08-31,calendar day,80,80,79,59,,80
+resolved on 2026-09-01,calendar day,64,64,63,46,,64
+resolved on 2026-09-02,calendar day,62,62,61,47,,62
+resolved on 2026-09-03,calendar day,65,65,62,53,,65
+resolved on 2026-09-04,calendar day,58,58,55,46,,58
+resolved on 2026-09-05,calendar day,17,17,17,15,,17
+resolved on 2026-09-06,calendar day,11,11,11,10,,11

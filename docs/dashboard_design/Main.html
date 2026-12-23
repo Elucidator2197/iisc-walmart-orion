@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>This week's alerts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FC}
+a{color:#1D4ED8}a:hover{color:#1E40AF}
+</style>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #F5F8FC; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px; min-height: 64px">
+  <div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: #0B2545">
+    <span style="width: 30px; height: 30px; border-radius: 8px; background: #1D4ED8; display: flex; align-items: center; justify-content: center">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+    </span>
+    Orion Early Warning
+  </div>
+  <nav aria-label="Pages" style="display: flex; flex-wrap: wrap; gap: 24px; flex: 1 1 auto">
+<a href="Main.html" style="color: #1D4ED8; font-weight: 600; border-bottom: 2px solid #1D4ED8; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">This week's alerts</a>
+<a href="PC.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">One PC</a>
+<a href="Fleet.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">Fleet health</a>
+<a href="Results.html" style="color: #475569; font-weight: 500; border-bottom: 2px solid transparent; padding: 0 4px; min-height: 64px; display: flex; align-items: center; text-decoration: none; font-size: 14px">How well it works</a>
+  </nav>
+  <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569">Week
+    <select style="font: inherit; color: #0F172A; background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 9px 12px; min-height: 40px"><option>Sat [date] · alerts for the next 7 days</option></select>
+  </label>
+</header>
+<main style="max-width: 1376px; margin: 0 auto; padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px">
+  <div>
+    <h1 style="margin: 0; font-size: 26px; font-weight: 700; color: #0B2545">Who to alert this week</h1>
+    <p style="margin: 6px 0 0; color: #475569; font-size: 15px; max-width: 820px">Every Saturday each PC gets a chance of a support ticket in the next 7 days for eight issues. The PCs most at risk get an alert with the likely fix, before the user has to raise a ticket.</p>
+  </div>
+  <p style="margin: 0; font-size: 12px; color: #475569; background: #EFF4FF; border: 1px solid #DBE7FE; padding: 6px 10px; border-radius: 8px">Tiles: weekly averages from the validation weeks · rows: illustrative, PC names masked</p>
+</div>
+<section aria-label="Key numbers" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+  <div style="background: #1D4ED8; border: 1px solid #1D4ED8; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #DCE6FF; font-weight: 500">Alerts this week</span>
+    <span style="font-size: 30px; font-weight: 700; color: #FFFFFF; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">2,892</span>
+    <span style="font-size: 12px; color: #DCE6FF">top 1% of about 289,000 PCs scored</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Tickets caught ahead</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">~42</span>
+    <span style="font-size: 12px; color: #475569">a week, at the validation rate</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Ticket hours caught</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">~860 h</span>
+    <span style="font-size: 12px; color: #475569">a week, about 44,700 h a year</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Median warning</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">3–4 days</span>
+    <span style="font-size: 12px; color: #475569">before the user raises the ticket</span>
+  </div>
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+    <span style="font-size: 13px; color: #475569; font-weight: 500">Right issue named</span>
+    <span style="font-size: 30px; font-weight: 700; color: #0B2545; font-variant-numeric: tabular-nums; letter-spacing: -0.01em">85%</span>
+    <span style="font-size: 12px; color: #475569">in the alert's top three</span>
+  </div>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<section aria-label="Alert list" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; flex: 999 1 780px; min-width: 0">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid #E2E8F0">
+    <div>
+      <h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Alert list</h2>
+      <p style="margin: 4px 0 0; font-size: 13px; color: #475569">Ranked by each PC's highest chance of a ticket in the next 7 days</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+      <div role="group" aria-label="List size" style="display: flex; gap: 4px; background: #F1F5F9; padding: 4px; border-radius: 10px">
+  <button style="font: inherit; font-size: 13px; font-weight: 600; border: 0; border-radius: 8px; padding: 10px 14px; min-height: 40px; background: #FFFFFF; color: #1E40AF; box-shadow: 0 1px 2px rgba(15,23,42,.12)">Top 1% · 2,892 PCs</button>
+  <button style="font: inherit; font-size: 13px; font-weight: 500; border: 0; border-radius: 8px; padding: 10px 14px; min-height: 40px; background: transparent; color: #475569">Top 5% · 14,460 PCs</button>
+</div>
+      <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569">Issue
+        <select style="font: inherit; color: #0F172A; border: 1px solid #CBD5E1; border-radius: 8px; padding: 9px 10px; min-height: 40px; background: #FFFFFF"><option>All eight issues</option><option>Slow</option><option>Driver reinstall</option><option>Disk space</option><option>Freezing</option><option>Boot / power</option><option>Crash</option><option>Wi-Fi</option><option>Battery</option></select>
+      </label>
+    </div>
+  </div>
+  <div style="overflow-x: auto">
+    <table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 900px">
+      <thead>
+        <tr style="text-align: left; color: #475569; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; background: #F8FAFD">
+          <th style="padding: 12px 20px; font-weight: 600">#</th>
+          <th style="padding: 12px 8px; font-weight: 600">PC</th>
+          <th style="padding: 12px 8px; font-weight: 600">Likely issue</th>
+          <th style="padding: 12px 8px; font-weight: 600">Chance</th>
+          <th style="padding: 12px 8px; font-weight: 600">Main reason</th>
+          <th style="padding: 12px 8px; font-weight: 600">Likely fix</th>
+          <th style="padding: 12px 8px; font-weight: 600">Team if needed</th>
+          <th style="padding: 12px 8px; font-weight: 600">Alert</th>
+          <th style="padding: 12px 20px; font-weight: 600"><span style="position: absolute; left: -9999px">Open</span></th>
+        </tr>
+      </thead>
+      <tbody>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">1</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····1027</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Notebook · Model A</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Disk space</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 78%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">31%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Free disk 6% and falling every day</td>
+  <td style="padding: 14px 8px; color: #334155">Disk cleanup</td>
+  <td style="padding: 14px 8px; color: #334155">Desktop support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #E7F6EC; color: #15803D; white-space: nowrap">Fixed early</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">2</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····4410</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Desktop · Model C</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Driver reinstall</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 68%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">27%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Driver errors on 5 of 7 days, none before</td>
+  <td style="padding: 14px 8px; color: #334155">Driver update</td>
+  <td style="padding: 14px 8px; color: #334155">Endpoint engineering</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #EFF4FF; color: #1E40AF; white-space: nowrap">Read</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">3</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····0388</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Notebook · Model B</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Slow</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 55%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">22%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Performance score far below its usual</td>
+  <td style="padding: 14px 8px; color: #334155">Restart and clear startup apps</td>
+  <td style="padding: 14px 8px; color: #334155">Desktop support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #EFF4FF; color: #1E40AF; white-space: nowrap">Read</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">4</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····7752</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Notebook · Model A</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Battery</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 45%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">18%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Battery health falling week on week</td>
+  <td style="padding: 14px 8px; color: #334155">Battery replaced</td>
+  <td style="padding: 14px 8px; color: #334155">Field services</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #F1F5F9; color: #475569; white-space: nowrap">Sent</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">5</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····2296</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Desktop · Model D</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Disk space</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 38%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">15%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Free space under the unusual line</td>
+  <td style="padding: 14px 8px; color: #334155">Disk cleanup</td>
+  <td style="padding: 14px 8px; color: #334155">Desktop support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #E7F6EC; color: #15803D; white-space: nowrap">Fixed early</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">6</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····6631</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Notebook · Model B</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Freezing</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 30%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">12%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Memory use high on most days</td>
+  <td style="padding: 14px 8px; color: #334155">Known workaround</td>
+  <td style="padding: 14px 8px; color: #334155">Desktop support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #F1F5F9; color: #475569; white-space: nowrap">Sent</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">7</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····5170</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Notebook · Model E</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Wi-Fi</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 22%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">9%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Network adapter drops this week</td>
+  <td style="padding: 14px 8px; color: #334155">Wi-Fi driver update</td>
+  <td style="padding: 14px 8px; color: #334155">Network support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #F1F5F9; color: #475569; white-space: nowrap">Sent</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+<tr style="border-top: 1px solid #E2E8F0">
+  <td style="padding: 14px 20px; color: #475569; font-variant-numeric: tabular-nums">8</td>
+  <td style="padding: 14px 8px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">PC ····8843</div><div style="font-size: 12px; color: #475569; white-space: nowrap">Desktop · Model C</div></td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #DBE7FE; color: #1E40AF; white-space: nowrap">Crash</span></td>
+  <td style="padding: 14px 8px"><div style="display: flex; align-items: center; gap: 8px"><div style="width: 72px; height: 6px; background: #EFF4FF; border-radius: 3px"><div style="width: 18%; height: 6px; background: #1D4ED8; border-radius: 3px"></div></div><span style="font-variant-numeric: tabular-nums; font-weight: 600">7%</span></div></td>
+  <td style="padding: 14px 8px; color: #334155">Application crashes above its usual</td>
+  <td style="padding: 14px 8px; color: #334155">Update the crashing app</td>
+  <td style="padding: 14px 8px; color: #334155">App support</td>
+  <td style="padding: 14px 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #F1F5F9; color: #475569; white-space: nowrap">Sent</span></td>
+  <td style="padding: 14px 20px"><a href="PC.html" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; min-height: 44px; align-items: center">Open</a></td>
+</tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 20px; border-top: 1px solid #E2E8F0; font-size: 13px; color: #475569">
+    <span>Showing 8 of 2,892 PCs</span>
+    <a href="#" style="font-weight: 600; text-decoration: none; display: inline-flex; min-height: 44px; align-items: center">Download list (CSV)</a>
+  </div>
+</section>
+<aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section aria-label="Alert preview" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+  <div>
+    <h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">What the user receives</h2>
+    <p style="margin: 4px 0 0; font-size: 13px; color: #475569">Alert for PC ····1027, sent Saturday</p>
+  </div>
+  <div style="border: 1px solid #DBE7FE; background: #EFF4FF; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+    <span style="font-size: 12px; font-weight: 600; color: #1E40AF; text-transform: uppercase; letter-spacing: 0.04em">PC health alert</span>
+    <p style="margin: 0; font-size: 14px; font-weight: 600; color: #0B2545">Your PC is close to running out of disk space.</p>
+    <p style="margin: 0; font-size: 13px; color: #334155">PCs in this state often slow down or stop saving files within a few days. A disk cleanup usually fixes it in a few minutes.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px">
+      <a href="#" style="background: #1D4ED8; color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 10px 14px; border-radius: 8px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; box-sizing: border-box">Run disk cleanup</a>
+      <a href="#" style="background: #FFFFFF; color: #1E40AF; border: 1px solid #93B4F5; font-size: 13px; font-weight: 600; padding: 10px 14px; border-radius: 8px; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; box-sizing: border-box">Show me how</a>
+    </div>
+  </div>
+  <p style="margin: 0; font-size: 12px; color: #475569">If a ticket is raised anyway, the likely fix and team are already attached to it.</p>
+</section>
+<section aria-label="Issues covered" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+  <div>
+    <h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">Issues the alerts cover</h2>
+    <p style="margin: 4px 0 0; font-size: 13px; color: #475569">Each PC gets a chance for each issue; the alert names the highest</p>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Slow</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Driver reinstall</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Disk space</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Freezing</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Boot / power</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Crash</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Wi-Fi</span> <span style="display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #F1F5F9; color: #475569; white-space: nowrap">Battery</span> </div>
+</section>
+<section aria-label="How the list is made" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+  <h2 style="margin: 0; font-size: 16px; font-weight: 600; color: #0F172A">How this list is made</h2>
+  <ol style="margin: 0; padding-left: 18px; font-size: 13px; color: #334155; display: flex; flex-direction: column; gap: 6px">
+    <li>Readings from the days before Saturday are summarised per PC.</li>
+    <li>One model per issue gives a calibrated chance of a ticket.</li>
+    <li>The knowledge graph adds the likely fix and team.</li>
+    <li>The riskiest PCs are alerted with the fix attached.</li>
+  </ol>
+</section>
+</aside>
+</div>
+</main>
+</div>
+</body>
+</html>

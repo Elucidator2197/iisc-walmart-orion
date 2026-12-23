@@ -1,0 +1,20 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,37228,exact,,,2,15,52,True,False,,hidden_id,"<id: 37,228 distinct>"
+date,TIMESTAMP_NS,0.000000,0.000000,0.000000,89,exact,2026-07-25 00:00:00,2026-10-21 00:00:00,,,,False,False,date,sample,2026-09-15 00:00:00 ; 2026-09-05 00:00:00 ; 2026-08-15 00:00:00 ; 2026-09-03 00:00:00 ; 2026-10-07 00:00:00
+perf_score,FLOAT,0.038739,0.000000,0.038739,67,exact,2,100,,,,False,False,,sample,100 ; 98 ; 82 ; 85 ; 95
+cpu_util,FLOAT,0.037577,0.000000,0.037577,115,exact,0,158,,,,False,False,,sample,5 ; 4 ; 19 ; 10 ; 22
+cpu_kernel,FLOAT,0.037358,0.000000,0.037358,87,exact,0,100,,,,False,False,,sample,3 ; 2 ; 12 ; 6 ; 11
+cpu_queue,FLOAT,0.374705,0.000000,0.374705,387,exact,0,1311,,,,False,False,,sample,0 ; 1 ; 6 ; 2 ; 5
+mem_util,FLOAT,0.040409,0.000000,0.040409,96,exact,2,100,,,,False,False,,sample,54 ; 55 ; 67 ; 58 ; 62
+mem_pressure,FLOAT,0.798400,0.000000,0.798400,3336,exact,0,12837,,,,False,False,,sample,46 ; 0 ; 164 ; 87 ; 334
+disk_pct,FLOAT,0.000443,0.000000,0.000443,101,exact,0,100,,,,False,False,,sample,31 ; 35 ; 36 ; 96 ; 27
+disk_free,FLOAT,0.000466,0.000000,0.000466,3021,exact,1,9988,,,,False,False,,sample,162 ; 154 ; 150 ; 8 ; 344
+uptime,FLOAT,0.000420,0.000000,0.000420,464,exact,0.5,6954,,,,False,False,,sample,2 ; 4 ; 11 ; 0.5 ; 12
+event_total,FLOAT,0.000000,0.000000,0.000000,1496,exact,0,1350,,,,False,False,,sample,0 ; 2.5 ; 5 ; 77 ; 74.5
+event_netlat,FLOAT,0.000000,0.000000,0.000000,11,exact,0,500,,,,False,False,,sample,0 ; 2.5 ; 74.5 ; 7 ; 500
+event_appcrash,FLOAT,0.000000,0.000000,0.000000,11,exact,0,500,,,,False,False,,sample,0 ; 2.5 ; 74.5 ; 22 ; 39.5
+event_mem,FLOAT,0.000000,0.000000,0.000000,10,exact,0,399.5,,,,False,False,,sample,0 ; 12 ; 22 ; 2.5 ; 39.5
+event_netoutage,FLOAT,0.000000,0.000000,0.000000,9,exact,0,249.5,,,,False,False,,sample,0 ; 2.5 ; 22 ; 7 ; 12
+crash_count,FLOAT,0.000000,0.000000,0.000000,1718,exact,0,34078,,,,False,False,,sample,0 ; 2 ; 3 ; 54 ; 28
+pulls,VARCHAR,0.000000,0.000000,0.000000,20,exact,,,7,29,41,False,False,,top_values,"backfill_extra+fresh_controls (644,001) ; backfill_extra+option_a (504,130) ; backfill_extra+option_a_topup (425,872) ; backfill_extra+option_a+sep_controls (420,674) ; backfill_extra+oct_extend (347,621)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,37228,exact,,,15,15,15,True,False,,hidden_id,"<id: 37,228 distinct>"

@@ -1,0 +1,13 @@
+os,win,days,devices,mean_rows_per_device_day
+mac,A,1,141,1.0
+mac,A,2,68,1.0
+mac,A,3,52,1.0
+mac,A,4,1,1.0
+mac,E,0,262,
+mac,L,1,141,1.0
+mac,L,2,68,1.0
+mac,L,3,52,1.0
+mac,L,4,1,1.0
+windows,A,1,508,1.0
+windows,E,0,508,
+windows,L,1,508,1.0

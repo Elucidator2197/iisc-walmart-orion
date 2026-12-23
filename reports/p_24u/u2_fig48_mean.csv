@@ -1,0 +1,14 @@
+measure,value,note
+days in the window,43,
+days the PC reported (telemetry row),38,pk n_days_with_a_reading = 38
+values in the plotted series (non-reporting days zero-filled),43,
+sum of the 43 plotted values,68.0,
+non-zero plotted days,7; 16; 7; 8; 11; 3; 8; 8,
+sum on the 5 non-reporting days,0.0,the zero-filled days
+sum on the 38 reporting days,68.0,
+dashboard: sum / 43,1.5813953488372092,shown as 1.6
+model rule on the reporting days: sum / 38,1.7894736842105263,
+model input: days with a value (kernel n) for this column,43.0,"the events table holds 0, not NaN, on non-reporting days"
+model input: window mean (kernel),1.5813953876495361,
+value stored for the reason in the explained alert (why_direct),1.5813953876495361,the number the page prints
+NaN on non-reporting days in this column,0,of the 5 non-reporting days

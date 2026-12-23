@@ -1,0 +1,20 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+source,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,4,4,4,False,False,,top_values,snow (19)
+table,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,9,9,9,False,False,,top_values,incidents (19)
+pull,VARCHAR,0.000000,0.000000,0.000000,2,exact,,,14,14,14,False,False,,top_values,snow_history_2 (18) ; snow_repull_D3 (1)
+group,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,7,7,7,False,False,,top_values,tickets (19)
+week,VARCHAR,0.000000,0.000000,0.000000,19,exact,,,8,8,17,False,False,,top_values,2026-W05 (1) ; 2026-W06 (1) ; 2026-W07 (1) ; 2026-W08 (1) ; 2026-W09 (1)
+file,VARCHAR,0.000000,0.000000,0.000000,19,exact (64-bit hash),,,49,52,52,False,True,,length_only,<text/list: length min 49 / median 52 / max 52>
+rows,BIGINT,0.000000,0.000000,0.000000,19,exact,11023,118283,,,,False,False,,sample,107128 ; 111693 ; 108204 ; 107551 ; 113588
+pcs,BIGINT,0.000000,0.000000,0.000000,19,exact,1866,15313,,,,False,False,,sample,8160 ; 13229 ; 9774 ; 12165 ; 9883
+first_day,DATE,0.000000,0.000000,0.000000,19,exact,2026-01-31,2026-10-22,,,,False,False,date,sample,2026-05-03 00:00:00 ; 2026-03-15 00:00:00 ; 2026-02-08 00:00:00 ; 2026-03-22 00:00:00 ; 2026-02-01 00:00:00
+last_day,DATE,0.000000,0.000000,0.000000,19,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-05-10 00:00:00 ; 2026-03-22 00:00:00 ; 2026-02-15 00:00:00 ; 2026-03-29 00:00:00 ; 2026-02-08 00:00:00
+size_bytes,BIGINT,0.000000,0.000000,0.000000,19,exact,5.605e+06,6.559e+07,,,,False,False,,sample,62322577 ; 62427868 ; 63496814 ; 60996999 ; 64911081
+sha256_gz,VARCHAR,0.000000,0.000000,0.000000,19,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+sha256_plain_before_gzip,VARCHAR,0.000000,0.000000,0.000000,19,exact (64-bit hash),,,64,64,64,False,True,,length_only,<text/list: length min 64 / median 64 / max 64>
+verified,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,29,29,29,False,False,,top_values,gunzip sha256 == plain sha256 (19)
+bytes_scanned,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+cost_usd,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+query_job,VARCHAR,1.000000,0.000000,1.000000,0,exact,,,,,,False,False,,top_values,
+pulled_at,TIMESTAMP,0.000000,0.000000,0.000000,19,exact,2026-10-24 20:37:46,2026-10-24 22:16:31,,,,False,False,date,sample,2026-10-24 21:18:21 ; 2026-10-24 22:16:31 ; 2026-10-24 21:31:39 ; 2026-10-24 22:07:59 ; 2026-10-24 21:22:50
+notes,VARCHAR,0.000000,0.000000,0.000000,19,exact (64-bit hash),,,122,247,248,False,True,,length_only,<text/list: length min 122 / median 247 / max 248>

@@ -1,0 +1,72 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__store_pcs.csv",
+ "rows": 33108,
+ "ncols": 4,
+ "primary_date": "end_day",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "end_day": {
+   "first": "2026-10-21 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 33108,
+   "rows_nonnull": 33108,
+   "unparsed": 0,
+   "min_rows_week": 33108,
+   "median_rows_week": 33108,
+   "max_rows_week": 33108,
+   "kind": "date",
+   "is_primary": true
+  },
+  "start_day": {
+   "first": "2026-10-08 00:00:00",
+   "last": "2026-10-08 00:00:00",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 33108,
+   "rows_nonnull": 33108,
+   "unparsed": 0,
+   "min_rows_week": 33108,
+   "median_rows_week": 33108,
+   "max_rows_week": 33108,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `host` (distinct = rows = 33,108, no nulls)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 33108,
+   "distinct": 33108,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "`start_day`: constant column (one distinct value, 0.0% null)",
+  "`end_day`: constant column (one distinct value, 0.0% null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 0.8
+}

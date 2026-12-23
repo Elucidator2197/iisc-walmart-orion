@@ -1,0 +1,25 @@
+contrast,flag_share_pct,measure,difference,lo,hi,algorithm
+Robust z-score minus built choice: mixed_v2 F3,1.0,tickets,-15.36884692418107,-29.0,-4.0,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,1.0,hours,-654.7053109267227,-2272.581782320222,699.2582630601653,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,5.0,tickets,4.0,-12.024999999999999,20.0,Robust z-score
+Robust z-score minus built choice: mixed_v2 F3,5.0,hours,494.30277777777775,16.549249999999997,1231.8053263888885,Robust z-score
+Isolation Forest minus built choice: mixed_v2 F3,1.0,tickets,-16.0,-30.0,-3.0,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,1.0,hours,-908.898611111111,-1955.215888888889,-170.4048888888889,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,5.0,tickets,-19.0,-39.025,1.0,Isolation Forest
+Isolation Forest minus built choice: mixed_v2 F3,5.0,hours,-631.4075,-2206.528486111111,795.1699791666654,Isolation Forest
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,1.0,tickets,-18.0,-31.0,-5.0,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,1.0,hours,-1267.6363888888889,-2864.4591458333325,11.444826388888446,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,5.0,tickets,-15.0,-34.0,2.0,Local Outlier Factor (novelty)
+Local Outlier Factor (novelty) minus built choice: mixed_v2 F3,5.0,hours,-383.9277777777777,-1734.2445624999991,682.5731666666667,Local Outlier Factor (novelty)
+ECOD (PyOD) minus built choice: mixed_v2 F3,1.0,tickets,-17.0,-31.0,-4.0,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,1.0,hours,-1116.3466666666668,-2371.444118055556,-139.00552777777847,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,5.0,tickets,-12.0,-31.0,7.0,ECOD (PyOD)
+ECOD (PyOD) minus built choice: mixed_v2 F3,5.0,hours,-553.5719444444445,-1969.4650416666664,673.9094999999999,ECOD (PyOD)
+Autoencoder minus built choice: mixed_v2 F3,1.0,tickets,-11.0,-26.0,3.0,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,1.0,hours,-702.4394444444445,-1811.9105069444445,273.4674652777775,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,5.0,tickets,-10.0,-31.0,8.0,Autoencoder
+Autoencoder minus built choice: mixed_v2 F3,5.0,hours,-275.04138888888895,-1677.4301319444437,966.934361111111,Autoencoder
+CUSUM change point minus built choice: mixed_v2 F3,1.0,tickets,-10.0,-23.0,2.0,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,1.0,hours,323.1969444444445,-439.94550694444456,1375.4257638888887,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,5.0,tickets,1.0,-20.0,22.0,CUSUM change point
+CUSUM change point minus built choice: mixed_v2 F3,5.0,hours,849.0472222222221,-910.8592361111106,2885.817604166666,CUSUM change point

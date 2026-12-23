@@ -1,0 +1,56 @@
+seconds 3.0
+tables 29 columns 790
+                                                               table   kind files first_week last_week      rows column_count locked_files_not_opened
+              fleet/extra/d3_app_perf__app_perf_daily/<week>.parquet weekly    35   2026-W05  2026-W39  80002960           14                       4
+fleet/extra/d3_app_perf_by_app__app_perf_by_app_daily/<week>.parquet weekly    35   2026-W05  2026-W39  80002960           40                       4
+      fleet/extra/d3_device_extra__device_extra_daily/<week>.parquet weekly    35   2026-W05  2026-W39  80002775           42                       4
+           fleet/extra/d3_drivers__driver_class_daily/<week>.parquet weekly    35   2026-W05  2026-W39  15381054           10                       4
+                  fleet/extra/d3_events__events_daily/<week>.parquet weekly    34   2026-W06  2026-W39  78688631           17                       4
+          fleet/extra/d3_gpu_disk__disk_latency_daily/<week>.parquet weekly     7   2026-W33  2026-W39  15800086           13                       4
+                   fleet/extra/d3_gpu_disk__gpu_daily/<week>.parquet weekly    24   2026-W16  2026-W39  49322530           16                       4
+     fleet/extra/d3_intune_profile__intune_cert_daily/<week>.parquet weekly     0                              0            0                       2
+    fleet/extra/d3_intune_profile__user_profile_daily/<week>.parquet weekly     0                              0            0                       2
+          fleet/extra/d3_netadapter__netadapter_daily/<week>.parquet weekly    35   2026-W05  2026-W39  80010825           23                       4
+    fleet/extra/d3_perf_category__perf_category_daily/<week>.parquet weekly    35   2026-W05  2026-W39  37515177           37                       4
+          fleet/extra/d3_perf_extra__perf_extra_daily/<week>.parquet weekly    35   2026-W05  2026-W39  80011682           13                       4
+     fleet/extra/d3_predictions__slowness_predictions/<week>.parquet weekly     3   2026-W37  2026-W39    948444           65                       4
+    fleet/extra/d3_predictions__stability_predictions/<week>.parquet weekly     3   2026-W37  2026-W39    524492           65                       4
+      fleet/extra/d3_predictions__storage_predictions/<week>.parquet weekly     9   2026-W31  2026-W39   2562816           38                       4
+      fleet/extra/d3_remediation__remediation_actions/<week>.parquet weekly     9   2026-W29  2026-W39     10238           23                       4
+    fleet/extra/d3_system_events__system_events_daily/<week>.parquet weekly    27   2026-W13  2026-W39  56477001           49                       4
+      fleet/extra/d3_targets__slowness_tanium_targets/<week>.parquet weekly     3   2026-W37  2026-W39    130231            6                       4
+     fleet/extra/d3_targets__stability_tanium_targets/<week>.parquet weekly     3   2026-W37  2026-W39     98632            6                       4
+               fleet/extra/d3_targets__tanium_targets/<week>.parquet weekly     8   2026-W32  2026-W39     97377            6                       4
+     fleet/extra/d3_users_all__device_user_all_weekly/<week>.parquet weekly    35   2026-W05  2026-W39  17627337            5                       4
+                                                   fleet/pcs.parquet single     1                         439223           17                       0
+                                              fleet/pcs_base.parquet single     1                         385644           15                       0
+                                       fleet/profile_history.parquet single     1                         402226            6                       0
+                                      fleet/telemetry/<week>.parquet weekly    55   2025-W37  2026-W39 117747210           19                       4
+                                              tickets/<week>.parquet weekly    35   2026-W05  2026-W39   3562328          117                       4
+                                   tickets/_by_folder/<week>.parquet weekly    35   2026-W05  2026-W39   3562325          118                       4
+                                       tickets/labels/<week>.parquet weekly    35   2026-W05  2026-W39   7124656            7                       4
+                                        tickets/ticket_links.parquet single     1                        3954917            3                       0
+
+statistics
+no statistics    2
+
+         column          type files_with_column share_filled statistics
+         pc_key        string                55       1.0000  all files
+           host        string                55       1.0000  all files
+           date timestamp[us]                55       1.0000  all files
+     perf_score         float                55       0.9670  all files
+       cpu_util         float                55       0.6355  all files
+     cpu_kernel         float                55       0.6354  all files
+      cpu_queue         float                55       0.1142  all files
+       mem_util         float                55       0.6337  all files
+   mem_pressure         float                55       0.0497  all files
+       disk_pct         float                55       0.9995  all files
+      disk_free         float                55       0.9995  all files
+         uptime         float                55       0.9995  all files
+    event_total         float                55       1.0000  all files
+   event_netlat         float                55       1.0000  all files
+ event_appcrash         float                55       1.0000  all files
+      event_mem         float                55       1.0000  all files
+event_netoutage         float                55       1.0000  all files
+    crash_count         float                55       1.0000  all files
+          pulls        string                55       1.0000  all files

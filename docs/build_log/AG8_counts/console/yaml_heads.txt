@@ -1,0 +1,179 @@
+# configs/contests/predictor.yaml — architecture B: 12 families, 393 settings (docs/PLAN.md 4.1).
+# MACHINE-EXPANDED (AG4) from the grids and the Tier 1 subsets of the plan table; counts per family are checked by
+# tests/unit/test_predictor_families.py (393 settings, 87 of them Tier 1). Every setting carries profile_codes: false
+# (decision AG4-3: the reference stays "no"; the add-on contest tries "yes"). The reference setting (random forest,
+# 400 trees, depth none, leaf 5, max features sqrt, balanced) is marked reference: true.
+contest: predictor
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05        # precision at the top 5%, false alarms at the top 5%
+  list_size: 50             # weekly list of 50 PCs
+  high_size: 10             # High = top 10 of the weekly list
+  elevated_size: 40         # Elevated = the next 40
+  recall_ks: [50]           # Recall@k and Precision@k on the weekly list
+  fleet_share: 0.005        # weighted precision in the top share of the fleet
+  nab_train_sample: 20000   # training rows scored to set the NAB threshold (training weeks only)
+  known_problem_days: 14    # PCs with a ticket in the last 14 days are known problems and leave the list
+
+# AG7: the smoke chain scores two folds (W38, W39) of the predictor, because the calibration and list contests learn from the EARLIER weeks' saved predictions
+# (calibration scores W39 from W38). The other smoke contests run one fold (W39: the 1% slice has a case there). Dev and full use the four forward folds of project.yaml.
+scales:
+  smoke: {fold_list: [2026-W38, 2026-W39], seeds: 1}
+
+candidates:
+  - name: dummy_prior
+    family: most_frequent
+    simplicity_rank: 1
+    settings:
+      - {params: {strategy: prior, profile_codes: false}, tier: 1}
+  - name: gaussian_nb
+    family: gaussian_nb
+    simplicity_rank: 2
+    settings:
+      - {params: {var_smoothing: 1.0e-09, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-08, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-07, profile_codes: false}, tier: 1}
+      - {params: {var_smoothing: 1.0e-06, profile_codes: false}, tier: 1}
+  - name: logistic_regression
+    family: logistic_regression
+    simplicity_rank: 3
+    settings:
+      - {params: {C: 0.03, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.03, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.1, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l1, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 1}
+      - {params: {C: 0.1, penalty: l2, class_weight: null, profile_codes: false}, tier: 1}
+      - {params: {C: 0.3, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l1, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l2, class_weight: balanced, profile_codes: false}, tier: 2}
+      - {params: {C: 0.3, penalty: l2, class_weight: null, profile_codes: false}, tier: 2}
+      - {params: {C: 1, penalty: l1, class_weight: balanced, profile_codes: false}, tier: 1}
+=======
+# configs/contests/a_plus_b.yaml — contest "a_plus_b": B plus the detector scores as extra inputs (PLAN 6).
+# Part 1 (stage 1, "test"): B's winning setting with and without each score set, 4 forward folds, full scale; add-on rule
+# (+0.02 mean ROC-AUC, better on 3 of 4 folds). Part 2 (stage 2, "finalists"): only if a set passed, B's finalists rerun with that set
+# (the better one if both passed), the best 3 get seeds 1 and 2, and the setting is chosen by the tie and switching rules.
+# Settings are produced at run time from the predictor contest (winner and finalists): the entries below only name the 12 families
+# (B's grids are in predictor.yaml). Score sets: none; top1 = the best detector of each of the metric and log contests (2 columns);
+# top3 = the best three of each (6 columns). No availability flag (AG6 decision 2); a missing score is median-filled. The log contest here is
+# the served one (event-ID counts and simple rules); the sequence detectors are not served.
+# Scores are read from data/features/detector_scores/ (written by AG5): see the schema in src/ew/predictor/a_plus_b.py.
+contest: a_plus_b
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 20000
+  known_problem_days: 14
+
+a_plus_b:
+  source_contest: predictor
+  detector_contests: [metric_detectors, log_detectors]      # the "top 1 of each" refers to these two
+  score_sets: {none: 0, top1: 1, top3: 3}                  # detectors taken from each contest
+  ranking_file: ranking.json                                # in data/features/detector_scores/: {contest: [detector ids, best first]}
+
+candidates:
+  - {name: dummy_prior, family: dummy_prior, simplicity_rank: 1, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: gaussian_nb, family: gaussian_nb, simplicity_rank: 2, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: logistic_regression, family: logistic_regression, simplicity_rank: 3, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: linear_svm, family: linear_svm, simplicity_rank: 4, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: sgd, family: sgd, simplicity_rank: 5, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: knn, family: knn, simplicity_rank: 6, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: decision_tree, family: decision_tree, simplicity_rank: 7, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: random_forest, family: random_forest, simplicity_rank: 8, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: extra_trees, family: extra_trees, simplicity_rank: 9, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: hist_gradient_boosting, family: hist_gradient_boosting, simplicity_rank: 10, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: lightgbm, family: lightgbm, simplicity_rank: 11, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+  - {name: xgboost, family: xgboost, simplicity_rank: 12, settings: [{params: {score_set: none, part: test}, tier: 2}]}
+=======
+# configs/contests/fusion.yaml — contest "fusion": 10 ways to combine detector scores (PLAN 5.4).
+# Inputs: top1 (the best detector of each of the two detector contests: 2 columns) or top3 (the best three of each: 6 columns); scores are the
+# out-of-fold training scores and the validation scores written by ew.detectors.scores. Methods without weights (average, maximum, geometric mean,
+# noisy-OR, rank average) skip a missing score; the learning methods use the median percentile for it. No flag and no population split by the
+# availability of log data (AG6 decision 2); one population, all R1 rows. A fusion beats the best single detector only with +0.02 mean ROC-AUC and better on 3 of 4 folds.
+# Stacking uses the top 3 of each contest whatever the input set (one setting). The weight of the weighted rank average (0.0 to 1.0, step 0.1)
+# is picked on the out-of-fold training rows, so it is not a setting.
+contest: fusion
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.02, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+  high_size: 10
+  elevated_size: 40
+  recall_ks: [50]
+  fleet_share: 0.005
+  nab_train_sample: 0
+  known_problem_days: 14
+
+fusion:
+  metric_contest: metric_detectors
+  log_contest: log_detectors
+
+candidates:
+  - name: average
+    family: average
+    simplicity_rank: 1
+    settings:
+      - {params: {inputs: top1}, tier: 1}
+      - {params: {inputs: top3}, tier: 1}
+
+  - name: maximum
+    family: maximum
+    simplicity_rank: 2
+    settings:
+      - {params: {inputs: top1}, tier: 1}
+      - {params: {inputs: top3}, tier: 1}
+
+  - name: geometric_mean
+    family: geometric_mean
+    simplicity_rank: 3
+    settings:
+      - {params: {inputs: top1}, tier: 1}
+      - {params: {inputs: top3}, tier: 1}
+
+  - name: noisy_or
+    family: noisy_or
+    simplicity_rank: 4
+    settings:
+      - {params: {inputs: top1}, tier: 1}
+      - {params: {inputs: top3}, tier: 1}
+
+  - name: rank_average
+    family: rank_average
+    simplicity_rank: 5
+    settings:
+      - {params: {inputs: top1}, tier: 1}
+      - {params: {inputs: top3}, tier: 1}
+
+  - name: weighted_rank_average
+    family: weighted_rank_average
+    simplicity_rank: 6
+    settings:

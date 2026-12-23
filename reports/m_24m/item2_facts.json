@@ -1,0 +1,17 @@
+{
+ "test_X_pcs_scored_distinct": 804,
+ "test_X_pc_saturdays": 2403,
+ "test_X_scorable_tickets": 68,
+ "val_X_pcs_scored_distinct": 802,
+ "val_X_pc_saturdays": 3869,
+ "val_X_scorable_tickets": 171,
+ "val_pc_saturdays": 1446092,
+ "test_pc_saturdays": 870568,
+ "val_pred_1pct": 341,
+ "test_pred": {
+  "0.1": 22,
+  "0.25": 77,
+  "1.0": 181,
+  "5.0": 309
+ }
+}

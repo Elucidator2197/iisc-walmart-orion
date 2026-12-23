@@ -1,0 +1,216 @@
+{
+ "id": "archive__data_old__daily__extra__system_events_daily_log.parquet",
+ "rows": 247222745,
+ "profiled_rows": 12527167,
+ "sample": "PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 13,
+ "primary_date": "day",
+ "pc_cols": [
+  "host",
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "time_created"
+ ],
+ "date_summary": {
+  "day": {
+   "first": "2026-06-12 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 20,
+   "weeks_with_rows": 20,
+   "missing_weeks": [],
+   "rows_parsed": 247222745,
+   "rows_nonnull": 247222745,
+   "unparsed": null,
+   "min_rows_week": 126,
+   "median_rows_week": 12946396,
+   "max_rows_week": 38341834,
+   "kind": "str",
+   "is_primary": true
+  },
+  "first_load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 247222745,
+   "rows_nonnull": 247222745,
+   "unparsed": null,
+   "min_rows_week": 110417,
+   "median_rows_week": 15919761,
+   "max_rows_week": 38826547,
+   "kind": "str",
+   "is_primary": false
+  },
+  "last_load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 247222745,
+   "rows_nonnull": 247222745,
+   "unparsed": null,
+   "min_rows_week": 109022,
+   "median_rows_week": 15629062,
+   "max_rows_week": 38794334,
+   "kind": "str",
+   "is_primary": false
+  },
+  "time_created": {
+   "first": "2026-06-12 20:16:13",
+   "last": "2026-10-21 20:00:42",
+   "weeks_total": 20,
+   "weeks_with_rows": 20,
+   "missing_weeks": [],
+   "rows_parsed": 247222745,
+   "rows_nonnull": 247222745,
+   "unparsed": null,
+   "min_rows_week": 126,
+   "median_rows_week": 12946396,
+   "max_rows_week": 38341834,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: time_created + first_load_date (day) + pc_key -> 12,527,167 rows, 12,353,915 distinct, 173,252 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 12527167,
+   "distinct": 1416,
+   "surplus": 12525751,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 12527167,
+   "distinct": 35057,
+   "surplus": 12492110,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + first_load_date (day)",
+   "rows_tested": 12527167,
+   "distinct": 34761,
+   "surplus": 12492406,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key",
+   "rows_tested": 12527167,
+   "distinct": 1416,
+   "surplus": 12525751,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 12527167,
+   "distinct": 35057,
+   "surplus": 12492110,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + first_load_date (day)",
+   "rows_tested": 12527167,
+   "distinct": 34761,
+   "surplus": 12492406,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "time_created",
+   "rows_tested": 12527167,
+   "distinct": 5248505,
+   "surplus": 7278662,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "time_created + day (day)",
+   "rows_tested": 12527167,
+   "distinct": 5248505,
+   "surplus": 7278662,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "time_created + first_load_date (day)",
+   "rows_tested": 12527167,
+   "distinct": 5311853,
+   "surplus": 7215314,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "time_created + first_load_date (day) + source",
+   "rows_tested": 12527167,
+   "distinct": 5461988,
+   "surplus": 7065179,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "time_created + first_load_date (day) + event_id",
+   "rows_tested": 12527167,
+   "distinct": 5521026,
+   "surplus": 7006141,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "time_created + first_load_date (day) + pc_key",
+   "rows_tested": 12527167,
+   "distinct": 12353915,
+   "surplus": 173252,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "time_created + first_load_date (day)",
+  "groups_with_dups": 3223218,
+  "surplus_rows": 7215314,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 3223218,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 247222745,
+   "files": 20,
+   "first": "2026-06-12 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 28354
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 247222745
+ },
+ "copies": [],
+ "odd": [
+  "`event_id`: stored as text but 100.0% of sampled values are numbers"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `host` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "host",
+  "time_created",
+  "pc_key"
+ ],
+ "seconds": 57.5
+}

@@ -1,0 +1,25 @@
+target,group,method,method_name,tickets,right_in_top3,rate_points,lo_points,hi_points,pcs
+right fix type,"A. past ticket, same issue",LTRNOPR,ranker without PageRank,218,152,69.72477064220183,62.89592760180995,76.66891891891893,184
+right fix type,"A. past ticket, same issue",LTR,"ranker, PageRank of GraphC",218,150,68.80733944954129,62.15983224603914,76.00425531914892,184
+right fix type,"A. past ticket, same issue",LTRH,"ranker, PageRank of GraphH",218,153,70.18348623853211,63.63443759630201,77.13004484304933,184
+right fix type,"B. past tickets, none about this issue",LTRNOPR,ranker without PageRank,51,22,43.13725490196079,29.725122850122855,57.41452991452991,48
+right fix type,"B. past tickets, none about this issue",LTR,"ranker, PageRank of GraphC",51,27,52.94117647058824,39.46245186136072,66.0,48
+right fix type,"B. past tickets, none about this issue",LTRH,"ranker, PageRank of GraphH",51,27,52.94117647058824,39.58333333333333,65.45611285266457,48
+right fix type,C. no past ticket,LTRNOPR,ranker without PageRank,701,319,45.50641940085592,41.84019533113618,49.486511113933126,667
+right fix type,C. no past ticket,LTR,"ranker, PageRank of GraphC",701,347,49.50071326676177,45.821435240659184,53.53456033907161,667
+right fix type,C. no past ticket,LTRH,"ranker, PageRank of GraphH",701,354,50.499286733238236,46.50345622119815,54.39750247843168,667
+right fix type,All validation tickets,LTRNOPR,ranker without PageRank,970,493,50.824742268041234,47.626677737177545,54.25996682258239,872
+right fix type,All validation tickets,LTR,"ranker, PageRank of GraphC",970,524,54.02061855670103,50.626506750241084,57.53769841269841,872
+right fix type,All validation tickets,LTRH,"ranker, PageRank of GraphH",970,534,55.05154639175258,51.62567535888907,58.48120859685555,872
+right team,"A. past ticket, same issue",LTRNOPR,ranker without PageRank,241,233,96.6804979253112,93.92707820954254,98.72908061529697,206
+right team,"A. past ticket, same issue",LTR,"ranker, PageRank of GraphC",241,235,97.5103734439834,95.07554525071342,99.20326629987984,206
+right team,"A. past ticket, same issue",LTRH,"ranker, PageRank of GraphH",241,235,97.5103734439834,95.07554525071342,99.20326629987984,206
+right team,"B. past tickets, none about this issue",LTRNOPR,ranker without PageRank,71,40,56.33802816901409,43.99848484848485,68.00289855072464,68
+right team,"B. past tickets, none about this issue",LTR,"ranker, PageRank of GraphC",71,58,81.69014084507043,71.66554054054053,90.66851851851851,68
+right team,"B. past tickets, none about this issue",LTRH,"ranker, PageRank of GraphH",71,58,81.69014084507043,71.66554054054053,90.66851851851851,68
+right team,C. no past ticket,LTRNOPR,ranker without PageRank,993,655,65.96173212487412,62.772135272135266,69.14133860422923,949
+right team,C. no past ticket,LTR,"ranker, PageRank of GraphC",993,690,69.48640483383686,66.39983606557377,72.50146484375,949
+right team,C. no past ticket,LTRH,"ranker, PageRank of GraphH",993,685,68.9828801611279,65.89277022615303,71.96157221310084,949
+right team,All validation tickets,LTRNOPR,ranker without PageRank,1305,928,71.11111111111111,68.22647718048583,73.53827704411037,1191
+right team,All validation tickets,LTR,"ranker, PageRank of GraphC",1305,983,75.32567049808429,72.7961908555316,77.70952233734482,1191
+right team,All validation tickets,LTRH,"ranker, PageRank of GraphH",1305,978,74.94252873563218,72.31095369936688,77.26392799793872,1191

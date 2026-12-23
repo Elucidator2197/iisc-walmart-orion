@@ -1,0 +1,20 @@
+     165 src/ew/predictor/a_plus_b.py
+45:    n = int(cfg["score_sets"][set_name])
+82:    """A family of B with the detector scores of a set (setting score_set) as extra inputs."""
+93:        mparams = {k: v for k, v in params.items() if k not in ("score_set", "part")}
+95:        tr, cols = attach_scores(train, fold, params["score_set"], self.ab, "train", self.root, self.rank)
+96:        va, _ = attach_scores(valid, fold, params["score_set"], self.ab, "valid", self.root, self.rank)
+120:    for name in cfg["a_plus_b"]["score_sets"]:
+121:        p = {**win["params"], "score_set": name, "part": "test"}
+122:        out.append(Setting(win["candidate"], win["family"], p, tier=1, reference=(name == "none"), simplicity_rank=1))
+128:    table = [e for e in selector.setting_table(rows, scale, rules["metric"]) if e["setting"].get("part") == "test"]
+129:    by = {e["setting"]["score_set"]: e for e in table}
+143:def part2_settings(finalists: List[Dict[str, Any]], set_name: str, win: Dict[str, Any]) -> List[Setting]:
+147:        p = {**f["setting"], "score_set": set_name, "part": "finalists"}
+149:        out.append(Setting(f["candidate"], f["family"], p, tier=1, reference=is_ref, simplicity_rank=int(f.get("simplicity_rank", 1))))
+154:    """winner.json: adopted or not adopted, with the numbers of both parts."""
+156:    body: Dict[str, Any] = {"part1": p1, "adopted": bool(p1["best"]), "rule": rules["addon"]}
+158:        t2 = [e for e in selector.setting_table(rows, scale, rules["metric"]) if e["setting"].get("part") == "finalists"]
+161:            body["part2"] = {"winner": studies._brief(winner), "rule": rule, "tie_flag": tie,
+162:                             "runner_up": studies._brief(runner_up) if runner_up else None, "family": winner["family"]}
+164:        body["note"] = "not adopted: no score set passed the add-on rule; B stays"

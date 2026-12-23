@@ -1,0 +1,14 @@
+..............................................                           [100%]
+=============================== warnings summary ===============================
+tests/unit/test_serving.py::test_the_api_answers_every_endpoint_on_results_and_says_not_computed_yet_on_empty_results
+  <root>/.venv/lib/python3.13/site-packages/tornado/ioloop.py:271: DeprecationWarning: There is no current event loop
+    loop = asyncio.get_event_loop()
+
+tests/unit/test_detector_scores.py::test_score_columns_do_not_change_when_readings_after_the_window_end_are_replaced
+tests/unit/test_detector_scores.py::test_score_columns_do_not_change_when_readings_after_the_window_end_are_replaced
+  <root>/src/ew/detectors/base.py:191: RuntimeWarning: All-NaN slice encountered
+    med = np.nanmedian(a[:, :, j], axis=1)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+46 passed, 3 warnings in 51.66s
+exit 0

@@ -1,0 +1,21 @@
+run,family,mean_abs_shap_sum_over_8_issues,rank
+m_logs_only,D3 system events | evid_219,3.2632633959292434,1
+m_logs_only,D3 system events | evid_1010,2.123234407044947,2
+m_logs_only,D3 system events | evid_7026,1.8613605991922668,3
+m_logs_only,fleet telemetry (13 readings) | event_total,1.2538451240689028,4
+m_logs_only,driver errors | de_code_22,1.2102393449749798,5
+m_logs_only,D3 events | ev_no_results,1.0132841606100556,6
+m_logs_only,fleet telemetry (13 readings) | event_netlat,1.0085151102975942,7
+m_logs_only,D3 system events | all_information,0.9929967949865386,8
+m_logs_only,performance events | pe_rows,0.9674556351383217,9
+m_logs_only,driver and application change counts | hc_apps_names,0.9524305062368512,10
+m_metrics_only,disk health / hygiene checks | hyg_disk_errors,4.3532126151403645,1
+m_metrics_only,DHCP | dh_wifi,2.307784348158748,2
+m_metrics_only,fleet telemetry (13 readings) | perf_score,1.9580371889896924,3
+m_metrics_only,fleet telemetry (13 readings) | disk_free,1.8431062673371343,4
+m_metrics_only,fleet telemetry (13 readings) | mem_util,1.6436354207689874,5
+m_metrics_only,fleet telemetry (13 readings) | uptime,1.57533003037679,6
+m_metrics_only,"GPU (D3 aggregate, from 16 Apr) | sample_count_max",1.551385895581916,7
+m_metrics_only,fleet telemetry (13 readings) | disk_pct,1.5279836674308171,8
+m_metrics_only,application performance (D3 aggregate) | app_cpu_rows,1.2713712455843051,9
+m_metrics_only,network adapter (D3 aggregate) | adapters,0.979433882777812,10

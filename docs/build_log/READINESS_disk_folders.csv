@@ -1,0 +1,16 @@
+Index,bytes,folder,gb
+919,66001907712,./data,66.0
+915,51419840512,./data/raw,51.42
+912,47543533568,./data/raw/orion,47.54
+918,10774904832,./data/store,10.77
+868,8440078336,./_archive,8.44
+917,7482388480,./data/store/fleet,7.48
+705,4833255424,./_archive/data_old,4.83
+916,3292516352,./data/store/tickets,3.29
+911,3149324288,./data/incoming,3.15
+908,3039076352,./data/incoming/fleet_names,3.04
+696,2786295808,./_archive/data_old/daily,2.79
+913,2668240896,./data/raw/snow,2.67
+146,1815465984,./.venv,1.82
+142,1779568640,./.venv/lib,1.78
+141,1779568640,./.venv/lib/python3.13,1.78

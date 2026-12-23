@@ -1,0 +1,24 @@
+{
+ "differing_tickets": 1,
+ "week": 18,
+ "first_issue": 6,
+ "true_class_index": 26,
+ "new_rank_of_true": 4,
+ "saved_h3": true,
+ "score_true": 0.02403661422431469,
+ "score_3rd": 0.1006779819726944,
+ "score_4th": 0.02403661422431469,
+ "gap_true_minus_3rd": -0.07664136588573456,
+ "top5_scores": [
+  0.5942251086235046,
+  0.34630176424980164,
+  0.1006779819726944,
+  0.02403661422431469,
+  -0.036251358687877655
+ ],
+ "n_classes_tied_with_true": 1,
+ "rank_of_true_alone": 4,
+ "max_abs_score_difference_alone": 0.0,
+ "rank_of_true_with_first_50_queries": 4,
+ "max_abs_score_difference_with_first_50_queries": 0.0
+}

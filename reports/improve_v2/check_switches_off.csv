@@ -1,0 +1,15 @@
+output,max_abs_difference,same_missing_pattern,values
+validation raw chances (8 issues),0.0,True,527544
+out-of-fold training chances,0.0,True,573048
+validation calibrated chances,0.0,True,527544
+"fleet list, ticket vector h3",0.0,True,1798
+"fleet list, ticket vector h1",0.0,True,1798
+"fleet list, ticket vector c025",0.0,True,1798
+"fleet list, ticket vector c1",0.0,True,1798
+"fleet list, ticket vector c5",0.0,True,1798
+"per-issue list, ticket vector c025",0.0,True,1798
+"per-issue list, ticket vector c1",0.0,True,1798
+"per-issue list, ticket vector c5",0.0,True,1798
+"per-issue list, h3 and h1 (same as the fleet naming)",0.0,True,3596
+"ranker scores fixtype (learned ranker with PageRank, validation queries)",0.0,True,67281
+"ranker scores team (learned ranker with PageRank, validation queries)",0.0,True,336405

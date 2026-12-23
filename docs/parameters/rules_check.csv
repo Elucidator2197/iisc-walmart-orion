@@ -1,0 +1,76 @@
+contest,rule,code_value,plan_line,plan_value,status
+issue_b,tie margin (roc_auc),0.006,,,not stated
+issue_b,switching: min_gain / folds_better of 4,None / None,299,0.008 / 3,differs
+issue_b,add-on: min_gain / folds_better of 4,None / None,,,unused (the contest never applies the add-on rule)
+issue_b2,tie margin (roc_auc),0.006,,,not stated
+issue_b2,switching: min_gain / folds_better of 4,None / None,299,0.008 / 3,differs
+issue_b2,add-on: min_gain / folds_better of 4,None / None,,,unused (the contest never applies the add-on rule)
+gap,tie margin (roc_auc),0.006,298,0.006,ok
+gap,switching: min_gain / folds_better of 4,0.008 / 3,1009,0.008 / 3,ok
+gap,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+window,tie margin (roc_auc),0.006,298,0.006,ok
+window,switching: min_gain / folds_better of 4,0.008 / 3,1009,0.008 / 3,ok
+window,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+metric_detectors,tie margin (roc_auc),0.006,535,0.006,ok
+metric_detectors,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+metric_detectors,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+log_detectors,tie margin (roc_auc),0.006,535,0.006,ok
+log_detectors,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+log_detectors,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+seq_detectors,tie margin (roc_auc),0.006,535,0.006,ok
+seq_detectors,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+seq_detectors,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+fusion,tie margin (roc_auc),0.006,535,0.006,ok
+fusion,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+fusion,add-on: min_gain / folds_better of 4,0.02 / 3,536,0.02 / 3,ok
+predictor,tie margin (roc_auc),0.006,298,0.006,ok
+predictor,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok
+predictor,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+addons,tie margin (roc_auc),0.006,298,0.006,ok
+addons,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+addons,add-on: min_gain / folds_better of 4,0.02 / 3,1012,0.02 / 3,ok
+learning_curve,tie margin (roc_auc),0.006,298,0.006,ok
+learning_curve,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+learning_curve,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+a_plus_b,tie margin (roc_auc),0.006,298,0.006,ok
+a_plus_b,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok
+a_plus_b,add-on: min_gain / folds_better of 4,0.02 / 3,547,0.02 / 3,ok
+calibration,tie margin (neg_brier),0.01,562,0.01,ok
+calibration,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+calibration,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+lists,tie margin (precision),0.006,,,not stated
+lists,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+lists,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+macs,tie margin (roc_auc),0.006,298,0.006,ok
+macs,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok
+macs,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+extras,tie margin (roc_auc),0.006,,,not stated
+extras,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+extras,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+label_classifier,tie margin (roc_auc),0.006,,,not stated
+label_classifier,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+label_classifier,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+fix_classifier,tie margin (f1_macro),0.006,,,not stated
+fix_classifier,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+fix_classifier,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+issue_type,tie margin (f1_macro),0.006,,,not stated
+issue_type,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+issue_type,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+vectordb,tie margin (recall_at_10),0.006,,,not stated
+vectordb,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+vectordb,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+retrieval,tie margin (mrr),0.006,,,not stated
+retrieval,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+retrieval,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+duplicates,tie margin (pair_f1),0.006,,,not stated
+duplicates,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+duplicates,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+kg,tie margin (top1),0.006,,,not stated
+kg,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+kg,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+ticket_triage,tie margin (roc_auc),0.006,,,not stated
+ticket_triage,switching: min_gain / folds_better of 4,0.008 / 3,299,0.008 / 3,ok (the general switching rule; the contest has no reference setting that it is applied to)
+ticket_triage,add-on: min_gain / folds_better of 4,0.02 / 3,,,unused (the contest never applies the add-on rule)
+variants,tie margin (roc_auc),0.006,,,not stated
+variants,switching: min_gain / folds_better of 4,0.008 / 3,667,0.008 / 3,ok
+variants,add-on: min_gain / folds_better of 4,0.02 / 3,666,0.02 / 3,ok

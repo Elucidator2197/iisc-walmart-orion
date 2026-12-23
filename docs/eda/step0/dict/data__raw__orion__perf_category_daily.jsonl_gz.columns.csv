@@ -1,0 +1,40 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,21684,exact,,,5,15,26,True,False,,hidden_id,"<id: 21,684 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,21684,exact,,,5,15,26,True,False,,hidden_id,"<id: 21,684 distinct>"
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-08-04 00:00:00 ; 2026-10-23 00:00:00 ; 2026-06-18 00:00:00 ; 2026-03-17 00:00:00 ; 2026-10-05 00:00:00
+computer_id,VARCHAR,0.000000,0.000000,0.000000,21675,exact,,,10,10,10,True,False,,hidden_id,"<id: 21,675 distinct>"
+serial,VARCHAR,0.000000,0.000000,0.000000,21013,exact,,,7,7,120,True,False,,hidden_id,"<id: 21,013 distinct>"
+cat_boot_time_score,DOUBLE,0.037116,0.000000,0.037116,20,exact,0,100,,,,False,False,,sample,100 ; 50 ; 33 ; 25 ; 20
+cat_boot_time_status,BIGINT,0.037116,0.000000,0.037116,3,exact,0,3,,,,False,False,,sample,0 ; 2 ; 3
+cat_boot_time_weight,DOUBLE,0.037116,0.000000,0.037116,2,exact,0,5,,,,False,False,,sample,5 ; 0
+cat_cpu_score,DOUBLE,0.037035,0.000000,0.037035,19,exact,1,100,,,,False,False,,sample,5 ; 100 ; 50 ; 7 ; 33
+cat_cpu_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,3 ; 0 ; 2
+cat_cpu_weight,DOUBLE,0.037035,0.000000,0.037035,1,exact,10,10,,,,False,False,,sample,10
+cat_app_crash_score,DOUBLE,0.037035,0.000000,0.037035,20,exact,0,100,,,,False,False,,sample,100 ; 33 ; 2 ; 13 ; 50
+cat_app_crash_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,0 ; 2 ; 3
+cat_app_crash_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,15,20,,,,False,False,,sample,15 ; 20
+cat_disk_capacity_score,DOUBLE,0.037035,0.000000,0.037035,20,exact,0,100,,,,False,False,,sample,100 ; 17 ; 50 ; 20 ; 33
+cat_disk_capacity_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,0 ; 3 ; 2
+cat_disk_capacity_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,10,20,,,,False,False,,sample,10 ; 20
+cat_disk_latency_score,DOUBLE,0.037035,0.000000,0.037035,20,exact,0,100,,,,False,False,,sample,100 ; 2 ; 7 ; 50 ; 33
+cat_disk_latency_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,0 ; 3 ; 2
+cat_disk_latency_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,5,10,,,,False,False,,sample,5 ; 10
+cat_logon_time_score,DOUBLE,0.037116,0.000000,0.037116,19,exact,1,100,,,,False,False,,sample,100 ; 33 ; 50 ; 20 ; 25
+cat_logon_time_status,BIGINT,0.037116,0.000000,0.037116,3,exact,0,3,,,,False,False,,sample,0 ; 2 ; 3
+cat_logon_time_weight,DOUBLE,0.037116,0.000000,0.037116,2,exact,0,5,,,,False,False,,sample,5 ; 0
+cat_memory_score,DOUBLE,0.037035,0.000000,0.037035,20,exact,0,100,,,,False,False,,sample,100 ; 10 ; 17 ; 33 ; 50
+cat_memory_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,0 ; 3 ; 2
+cat_memory_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,10,15,,,,False,False,,sample,15 ; 10
+cat_network_outage_score,DOUBLE,0.037035,0.000000,0.037035,19,exact,1,100,,,,False,False,,sample,20 ; 100 ; 9 ; 25 ; 33
+cat_network_outage_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,3 ; 0 ; 2
+cat_network_outage_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,0,10,,,,False,False,,sample,10 ; 0
+cat_wifi_signal_score,DOUBLE,0.037035,0.000000,0.037035,19,exact,1,100,,,,False,False,,sample,4 ; 100 ; 7 ; 33 ; 50
+cat_wifi_signal_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,3 ; 0 ; 2
+cat_wifi_signal_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,0,5,,,,False,False,,sample,5 ; 0
+cat_system_crash_score,DOUBLE,0.037035,0.000000,0.037035,19,exact,1,100,,,,False,False,,sample,100 ; 50 ; 33 ; 25
+cat_system_crash_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,0 ; 2 ; 3
+cat_system_crash_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,15,30,,,,False,False,,sample,15 ; 30
+cat_process_network_latency_score,DOUBLE,0.037035,0.000000,0.037035,20,exact,0,100,,,,False,False,,sample,1 ; 9 ; 17 ; 3 ; 25
+cat_process_network_latency_status,BIGINT,0.037035,0.000000,0.037035,3,exact,0,3,,,,False,False,,sample,3 ; 2 ; 0
+cat_process_network_latency_weight,DOUBLE,0.037035,0.000000,0.037035,2,exact,0,5,,,,False,False,,sample,5 ; 0
+cat_lookback_seconds,DOUBLE,0.037035,0.000000,0.037035,1,exact,86400,86400,,,,False,False,,sample,86400

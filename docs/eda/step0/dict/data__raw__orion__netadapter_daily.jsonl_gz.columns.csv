@@ -1,0 +1,25 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,22446,exact,,,5,15,26,True,False,,hidden_id,"<id: 22,446 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,22446,exact,,,5,15,26,True,False,,hidden_id,"<id: 22,446 distinct>"
+day,DATE,0.000000,0.000000,0.000000,265,exact,2026-02-01,2026-10-23,,,,False,False,date,sample,2026-05-08 00:00:00 ; 2026-07-28 00:00:00 ; 2026-05-25 00:00:00 ; 2026-04-05 00:00:00 ; 2026-07-24 00:00:00
+computer_id,VARCHAR,0.000000,0.000000,0.000000,28439,exact,,,10,10,10,True,False,,hidden_id,"<id: 28,439 distinct>"
+adapters,BIGINT,0.000000,0.000000,0.000000,26,exact,1,26,,,,False,False,,sample,1 ; 4 ; 6 ; 2 ; 5
+man_microsoft,BIGINT,0.000000,0.000000,0.000000,18,exact,0,17,,,,False,False,,sample,0 ; 3 ; 4 ; 1 ; 2
+man_intel,BIGINT,0.000000,0.000000,0.000000,6,exact,0,5,,,,False,False,,sample,0 ; 1 ; 2 ; 3 ; 4
+man_realtek,BIGINT,0.000000,0.000000,0.000000,6,exact,0,6,,,,False,False,,sample,0 ; 1 ; 2 ; 3 ; 4
+man_cisco,BIGINT,0.000000,0.000000,0.000000,3,exact,0,2,,,,False,False,,sample,0 ; 1
+man_broadcom,BIGINT,0.000000,0.000000,0.000000,3,exact,0,2,,,,False,False,,sample,0 ; 1
+man_vmware,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_mellanox,BIGINT,0.000000,0.000000,0.000000,12,exact,0,11,,,,False,False,,sample,0 ; 1 ; 2 ; 5 ; 3
+man_asix,BIGINT,0.000000,0.000000,0.000000,3,exact,0,2,,,,False,False,,sample,0 ; 1 ; 2
+man_nutanix,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+man_fortinet,BIGINT,0.000000,0.000000,0.000000,4,exact,0,3,,,,False,False,,sample,0 ; 2 ; 1
+man_displaylink,BIGINT,0.000000,0.000000,0.000000,3,exact,0,2,,,,False,False,,sample,0 ; 1
+man_mediatek,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_qualcomm,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_wwan,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_dell,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_hp,BIGINT,0.000000,0.000000,0.000000,1,exact,0,0,,,,False,False,,sample,0
+man_marvell,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_other,BIGINT,0.000000,0.000000,0.000000,2,exact,0,1,,,,False,False,,sample,0 ; 1
+man_missing,BIGINT,0.000000,0.000000,0.000000,13,exact,0,12,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 5

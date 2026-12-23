@@ -1,0 +1,54 @@
+{
+ "healthy_per_case": 5,
+ "training_days": 70,
+ "scorable_pcdays_train": 20081490,
+ "cases_pcdays": 22763,
+ "healthy_pcdays": 20033815,
+ "excluded_only_pcdays": 24912,
+ "rows": 136578,
+ "case_rows": 22763,
+ "healthy_rows": 113815,
+ "weight_sum_healthy": 19379915.000000004,
+ "window_1": {
+  "rows_after_purge": 136578,
+  "positive_rows_any_issue": 3476,
+  "positives_by_issue": {
+   "Slow / unresponsive": 1598,
+   "Freezing / hanging": 276,
+   "Crash / blue screen / restart": 277,
+   "Boot / power": 223,
+   "Disk space / storage": 379,
+   "Driver reinstall": 856,
+   "Wi-Fi": 581,
+   "Battery / charger": 59
+  }
+ },
+ "window_3": {
+  "rows_after_purge": 136350,
+  "positive_rows_any_issue": 10167,
+  "positives_by_issue": {
+   "Slow / unresponsive": 4664,
+   "Freezing / hanging": 806,
+   "Crash / blue screen / restart": 815,
+   "Boot / power": 659,
+   "Disk space / storage": 1117,
+   "Driver reinstall": 2509,
+   "Wi-Fi": 1719,
+   "Battery / charger": 177
+  }
+ },
+ "window_7": {
+  "rows_after_purge": 132390,
+  "positive_rows_any_issue": 22065,
+  "positives_by_issue": {
+   "Slow / unresponsive": 10134,
+   "Freezing / hanging": 1724,
+   "Crash / blue screen / restart": 1771,
+   "Boot / power": 1467,
+   "Disk space / storage": 2443,
+   "Driver reinstall": 5451,
+   "Wi-Fi": 3846,
+   "Battery / charger": 380
+  }
+ }
+}

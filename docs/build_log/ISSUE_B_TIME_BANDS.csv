@@ -1,0 +1,821 @@
+table,block,rule,issue,band,metric,value
+table1,train W22-W31,,,under 1 hour,tickets,2031
+table1,train W22-W31,,,under 1 hour,share_of_tickets,0.4334186939820743
+table1,train W22-W31,,,under 1 hour,total_hours,616.3391666666666
+table1,train W22-W31,,,under 1 hour,share_of_hours,0.0018204095589844837
+table1,train W22-W31,,,1 to 8 hours,tickets,978
+table1,train W22-W31,,,1 to 8 hours,share_of_tickets,0.2087067861715749
+table1,train W22-W31,,,1 to 8 hours,total_hours,2782.5847222222224
+table1,train W22-W31,,,1 to 8 hours,share_of_hours,0.00821859797489886
+table1,train W22-W31,,,8 to 24 hours,tickets,272
+table1,train W22-W31,,,8 to 24 hours,share_of_tickets,0.05804524114383269
+table1,train W22-W31,,,8 to 24 hours,total_hours,4796.243888888888
+table1,train W22-W31,,,8 to 24 hours,share_of_hours,0.014166109659677498
+table1,train W22-W31,,,1 to 3 days,tickets,366
+table1,train W22-W31,,,1 to 3 days,share_of_tickets,0.07810499359795134
+table1,train W22-W31,,,1 to 3 days,total_hours,15131.145555555555
+table1,train W22-W31,,,1 to 3 days,share_of_hours,0.04469111083218886
+table1,train W22-W31,,,3 to 7 days,tickets,435
+table1,train W22-W31,,,3 to 7 days,share_of_tickets,0.09282970550576185
+table1,train W22-W31,,,3 to 7 days,total_hours,51050.022777777776
+table1,train W22-W31,,,3 to 7 days,share_of_hours,0.15078053525892907
+table1,train W22-W31,,,7 to 30 days,tickets,457
+table1,train W22-W31,,,7 to 30 days,share_of_tickets,0.09752454118651302
+table1,train W22-W31,,,7 to 30 days,total_hours,144839.12527777776
+table1,train W22-W31,,,7 to 30 days,share_of_hours,0.4277945365643394
+table1,train W22-W31,,,over 30 days,tickets,98
+table1,train W22-W31,,,over 30 days,share_of_tickets,0.020913358941527956
+table1,train W22-W31,,,over 30 days,total_hours,119356.24277777778
+table1,train W22-W31,,,over 30 days,share_of_hours,0.352528700150982
+table1,train W22-W31,,,no resolved time,tickets,49
+table1,train W22-W31,,,no resolved time,share_of_tickets,0.010456679470763978
+table1,train W22-W31,,,no resolved time,total_hours,0.0
+table1,train W22-W31,,,no resolved time,share_of_hours,
+table1,train W22-W31,,,TOTAL,tickets,4686
+table1,train W22-W31,,,TOTAL,share_of_tickets,1.0
+table1,train W22-W31,,,TOTAL,total_hours,338571.7041666666
+table1,train W22-W31,,,TOTAL,share_of_hours,1.0
+table1,validation W32-W36,,,under 1 hour,tickets,815
+table1,validation W32-W36,,,under 1 hour,share_of_tickets,0.4560716284275322
+table1,validation W32-W36,,,under 1 hour,total_hours,240.2797222222222
+table1,validation W32-W36,,,under 1 hour,share_of_hours,0.0022884024561835915
+table1,validation W32-W36,,,1 to 8 hours,tickets,246
+table1,validation W32-W36,,,1 to 8 hours,share_of_tickets,0.13766088416340236
+table1,validation W32-W36,,,1 to 8 hours,total_hours,692.2619444444445
+table1,validation W32-W36,,,1 to 8 hours,share_of_hours,0.00659304047523401
+table1,validation W32-W36,,,8 to 24 hours,tickets,120
+table1,validation W32-W36,,,8 to 24 hours,share_of_tickets,0.06715165081141578
+table1,validation W32-W36,,,8 to 24 hours,total_hours,2221.3955555555553
+table1,validation W32-W36,,,8 to 24 hours,share_of_hours,0.021156371409432675
+table1,validation W32-W36,,,1 to 3 days,tickets,159
+table1,validation W32-W36,,,1 to 3 days,share_of_tickets,0.0889759373251259
+table1,validation W32-W36,,,1 to 3 days,total_hours,6711.275555555556
+table1,validation W32-W36,,,1 to 3 days,share_of_hours,0.06391758456943082
+table1,validation W32-W36,,,3 to 7 days,tickets,138
+table1,validation W32-W36,,,3 to 7 days,share_of_tickets,0.07722439843312814
+table1,validation W32-W36,,,3 to 7 days,total_hours,15998.881388888887
+table1,validation W32-W36,,,3 to 7 days,share_of_hours,0.15237190690882713
+table1,validation W32-W36,,,7 to 30 days,tickets,165
+table1,validation W32-W36,,,7 to 30 days,share_of_tickets,0.0923335198656967
+table1,validation W32-W36,,,7 to 30 days,total_hours,51520.549999999996
+table1,validation W32-W36,,,7 to 30 days,share_of_hours,0.49067708283302486
+table1,validation W32-W36,,,over 30 days,tickets,25
+table1,validation W32-W36,,,over 30 days,share_of_tickets,0.013989927252378288
+table1,validation W32-W36,,,over 30 days,total_hours,27614.24777777778
+table1,validation W32-W36,,,over 30 days,share_of_hours,0.26299561134786686
+table1,validation W32-W36,,,no resolved time,tickets,119
+table1,validation W32-W36,,,no resolved time,share_of_tickets,0.06659205372132065
+table1,validation W32-W36,,,no resolved time,total_hours,0.0
+table1,validation W32-W36,,,no resolved time,share_of_hours,
+table1,validation W32-W36,,,TOTAL,tickets,1787
+table1,validation W32-W36,,,TOTAL,share_of_tickets,1.0
+table1,validation W32-W36,,,TOTAL,total_hours,104998.89194444445
+table1,validation W32-W36,,,TOTAL,share_of_hours,1.0
+table1,test W37-W41,,,under 1 hour,tickets,702
+table1,test W37-W41,,,under 1 hour,share_of_tickets,0.41391509433962265
+table1,test W37-W41,,,under 1 hour,total_hours,216.50861111111112
+table1,test W37-W41,,,under 1 hour,share_of_hours,0.0033351234626094557
+table1,test W37-W41,,,1 to 8 hours,tickets,283
+table1,test W37-W41,,,1 to 8 hours,share_of_tickets,0.16686320754716982
+table1,test W37-W41,,,1 to 8 hours,total_hours,771.1099999999999
+table1,test W37-W41,,,1 to 8 hours,share_of_hours,0.011878266827608855
+table1,test W37-W41,,,8 to 24 hours,tickets,127
+table1,test W37-W41,,,8 to 24 hours,share_of_tickets,0.07488207547169812
+table1,test W37-W41,,,8 to 24 hours,total_hours,2260.012222222222
+table1,test W37-W41,,,8 to 24 hours,share_of_hours,0.03481348732244789
+table1,test W37-W41,,,1 to 3 days,tickets,175
+table1,test W37-W41,,,1 to 3 days,share_of_tickets,0.10318396226415094
+table1,test W37-W41,,,1 to 3 days,total_hours,7136.541666666667
+table1,test W37-W41,,,1 to 3 days,share_of_hours,0.10993210585132483
+table1,test W37-W41,,,3 to 7 days,tickets,140
+table1,test W37-W41,,,3 to 7 days,share_of_tickets,0.08254716981132075
+table1,test W37-W41,,,3 to 7 days,total_hours,16459.31805555556
+table1,test W37-W41,,,3 to 7 days,share_of_hours,0.25354122195843537
+table1,test W37-W41,,,7 to 30 days,tickets,155
+table1,test W37-W41,,,7 to 30 days,share_of_tickets,0.09139150943396226
+table1,test W37-W41,,,7 to 30 days,total_hours,37183.36305555556
+table1,test W37-W41,,,7 to 30 days,share_of_hours,0.5727767866085801
+table1,test W37-W41,,,over 30 days,tickets,1
+table1,test W37-W41,,,over 30 days,share_of_tickets,0.0005896226415094339
+table1,test W37-W41,,,over 30 days,total_hours,890.8663888888889
+table1,test W37-W41,,,over 30 days,share_of_hours,0.013723007968993502
+table1,test W37-W41,,,no resolved time,tickets,113
+table1,test W37-W41,,,no resolved time,share_of_tickets,0.06662735849056604
+table1,test W37-W41,,,no resolved time,total_hours,0.0
+table1,test W37-W41,,,no resolved time,share_of_hours,
+table1,test W37-W41,,,TOTAL,tickets,1696
+table1,test W37-W41,,,TOTAL,share_of_tickets,1.0
+table1,test W37-W41,,,TOTAL,total_hours,64917.72
+table1,test W37-W41,,,TOTAL,share_of_hours,1.0
+table1,live W42-W43,,,under 1 hour,tickets,129
+table1,live W42-W43,,,under 1 hour,share_of_tickets,0.4479166666666667
+table1,live W42-W43,,,under 1 hour,total_hours,39.885555555555555
+table1,live W42-W43,,,under 1 hour,share_of_hours,0.018030613668472934
+table1,live W42-W43,,,1 to 8 hours,tickets,50
+table1,live W42-W43,,,1 to 8 hours,share_of_tickets,0.1736111111111111
+table1,live W42-W43,,,1 to 8 hours,total_hours,145.08444444444444
+table1,live W42-W43,,,1 to 8 hours,share_of_hours,0.06558668998452577
+table1,live W42-W43,,,8 to 24 hours,tickets,19
+table1,live W42-W43,,,8 to 24 hours,share_of_tickets,0.06597222222222222
+table1,live W42-W43,,,8 to 24 hours,total_hours,334.7386111111111
+table1,live W42-W43,,,8 to 24 hours,share_of_hours,0.1513215120812068
+table1,live W42-W43,,,1 to 3 days,tickets,22
+table1,live W42-W43,,,1 to 3 days,share_of_tickets,0.0763888888888889
+table1,live W42-W43,,,1 to 3 days,total_hours,930.2008333333334
+table1,live W42-W43,,,1 to 3 days,share_of_hours,0.42050540919665774
+table1,live W42-W43,,,3 to 7 days,tickets,8
+table1,live W42-W43,,,3 to 7 days,share_of_tickets,0.027777777777777776
+table1,live W42-W43,,,3 to 7 days,total_hours,762.1925
+table1,live W42-W43,,,3 to 7 days,share_of_hours,0.3445557750691367
+table1,live W42-W43,,,7 to 30 days,tickets,0
+table1,live W42-W43,,,7 to 30 days,share_of_tickets,0.0
+table1,live W42-W43,,,7 to 30 days,total_hours,0.0
+table1,live W42-W43,,,7 to 30 days,share_of_hours,0.0
+table1,live W42-W43,,,over 30 days,tickets,0
+table1,live W42-W43,,,over 30 days,share_of_tickets,0.0
+table1,live W42-W43,,,over 30 days,total_hours,0.0
+table1,live W42-W43,,,over 30 days,share_of_hours,0.0
+table1,live W42-W43,,,no resolved time,tickets,60
+table1,live W42-W43,,,no resolved time,share_of_tickets,0.20833333333333334
+table1,live W42-W43,,,no resolved time,total_hours,0.0
+table1,live W42-W43,,,no resolved time,share_of_hours,
+table1,live W42-W43,,,TOTAL,tickets,288
+table1,live W42-W43,,,TOTAL,share_of_tickets,1.0
+table1,live W42-W43,,,TOTAL,total_hours,2212.1019444444446
+table1,live W42-W43,,,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Slow / unresponsive,under 1 hour,tickets,422
+table1b,validation W32-W36,,Slow / unresponsive,under 1 hour,share_of_tickets,0.5362134688691232
+table1b,validation W32-W36,,Slow / unresponsive,under 1 hour,total_hours,130.69722222222225
+table1b,validation W32-W36,,Slow / unresponsive,under 1 hour,share_of_hours,0.004059650240566482
+table1b,validation W32-W36,,Slow / unresponsive,1 to 8 hours,tickets,102
+table1b,validation W32-W36,,Slow / unresponsive,1 to 8 hours,share_of_tickets,0.12960609911054638
+table1b,validation W32-W36,,Slow / unresponsive,1 to 8 hours,total_hours,265.0916666666667
+table1b,validation W32-W36,,Slow / unresponsive,1 to 8 hours,share_of_hours,0.008234141705978217
+table1b,validation W32-W36,,Slow / unresponsive,8 to 24 hours,tickets,37
+table1b,validation W32-W36,,Slow / unresponsive,8 to 24 hours,share_of_tickets,0.04701397712833545
+table1b,validation W32-W36,,Slow / unresponsive,8 to 24 hours,total_hours,684.4002777777777
+table1b,validation W32-W36,,Slow / unresponsive,8 to 24 hours,share_of_hours,0.021258491229447958
+table1b,validation W32-W36,,Slow / unresponsive,1 to 3 days,tickets,53
+table1b,validation W32-W36,,Slow / unresponsive,1 to 3 days,share_of_tickets,0.06734434561626429
+table1b,validation W32-W36,,Slow / unresponsive,1 to 3 days,total_hours,2221.685
+table1b,validation W32-W36,,Slow / unresponsive,1 to 3 days,share_of_hours,0.0690088426621466
+table1b,validation W32-W36,,Slow / unresponsive,3 to 7 days,tickets,70
+table1b,validation W32-W36,,Slow / unresponsive,3 to 7 days,share_of_tickets,0.08894536213468869
+table1b,validation W32-W36,,Slow / unresponsive,3 to 7 days,total_hours,8029.903611111112
+table1b,validation W32-W36,,Slow / unresponsive,3 to 7 days,share_of_hours,0.24942075716916193
+table1b,validation W32-W36,,Slow / unresponsive,7 to 30 days,tickets,59
+table1b,validation W32-W36,,Slow / unresponsive,7 to 30 days,share_of_tickets,0.07496823379923762
+table1b,validation W32-W36,,Slow / unresponsive,7 to 30 days,total_hours,17980.362777777777
+table1b,validation W32-W36,,Slow / unresponsive,7 to 30 days,share_of_hours,0.5584968282812297
+table1b,validation W32-W36,,Slow / unresponsive,over 30 days,tickets,3
+table1b,validation W32-W36,,Slow / unresponsive,over 30 days,share_of_tickets,0.0038119440914866584
+table1b,validation W32-W36,,Slow / unresponsive,over 30 days,total_hours,2882.0669444444447
+table1b,validation W32-W36,,Slow / unresponsive,over 30 days,share_of_hours,0.08952128871146912
+table1b,validation W32-W36,,Slow / unresponsive,no resolved time,tickets,41
+table1b,validation W32-W36,,Slow / unresponsive,no resolved time,share_of_tickets,0.052096569250317665
+table1b,validation W32-W36,,Slow / unresponsive,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Slow / unresponsive,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Slow / unresponsive,TOTAL,tickets,787
+table1b,validation W32-W36,,Slow / unresponsive,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Slow / unresponsive,TOTAL,total_hours,32194.2075
+table1b,validation W32-W36,,Slow / unresponsive,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Freezing / hanging,under 1 hour,tickets,54
+table1b,validation W32-W36,,Freezing / hanging,under 1 hour,share_of_tickets,0.34838709677419355
+table1b,validation W32-W36,,Freezing / hanging,under 1 hour,total_hours,7.258333333333333
+table1b,validation W32-W36,,Freezing / hanging,under 1 hour,share_of_hours,0.0002623555350240623
+table1b,validation W32-W36,,Freezing / hanging,1 to 8 hours,tickets,8
+table1b,validation W32-W36,,Freezing / hanging,1 to 8 hours,share_of_tickets,0.05161290322580645
+table1b,validation W32-W36,,Freezing / hanging,1 to 8 hours,total_hours,21.823888888888888
+table1b,validation W32-W36,,Freezing / hanging,1 to 8 hours,share_of_hours,0.0007888337146842894
+table1b,validation W32-W36,,Freezing / hanging,8 to 24 hours,tickets,23
+table1b,validation W32-W36,,Freezing / hanging,8 to 24 hours,share_of_tickets,0.14838709677419354
+table1b,validation W32-W36,,Freezing / hanging,8 to 24 hours,total_hours,426.72972222222216
+table1b,validation W32-W36,,Freezing / hanging,8 to 24 hours,share_of_hours,0.015424326693586305
+table1b,validation W32-W36,,Freezing / hanging,1 to 3 days,tickets,16
+table1b,validation W32-W36,,Freezing / hanging,1 to 3 days,share_of_tickets,0.1032258064516129
+table1b,validation W32-W36,,Freezing / hanging,1 to 3 days,total_hours,654.246388888889
+table1b,validation W32-W36,,Freezing / hanging,1 to 3 days,share_of_hours,0.02364801305090772
+table1b,validation W32-W36,,Freezing / hanging,3 to 7 days,tickets,11
+table1b,validation W32-W36,,Freezing / hanging,3 to 7 days,share_of_tickets,0.07096774193548387
+table1b,validation W32-W36,,Freezing / hanging,3 to 7 days,total_hours,1291.5516666666667
+table1b,validation W32-W36,,Freezing / hanging,3 to 7 days,share_of_hours,0.04668368245963987
+table1b,validation W32-W36,,Freezing / hanging,7 to 30 days,tickets,15
+table1b,validation W32-W36,,Freezing / hanging,7 to 30 days,share_of_tickets,0.0967741935483871
+table1b,validation W32-W36,,Freezing / hanging,7 to 30 days,total_hours,5634.939444444444
+table1b,validation W32-W36,,Freezing / hanging,7 to 30 days,share_of_hours,0.20367727477962086
+table1b,validation W32-W36,,Freezing / hanging,over 30 days,tickets,17
+table1b,validation W32-W36,,Freezing / hanging,over 30 days,share_of_tickets,0.10967741935483871
+table1b,validation W32-W36,,Freezing / hanging,over 30 days,total_hours,19629.469999999998
+table1b,validation W32-W36,,Freezing / hanging,over 30 days,share_of_hours,0.7095155137665369
+table1b,validation W32-W36,,Freezing / hanging,no resolved time,tickets,11
+table1b,validation W32-W36,,Freezing / hanging,no resolved time,share_of_tickets,0.07096774193548387
+table1b,validation W32-W36,,Freezing / hanging,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Freezing / hanging,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Freezing / hanging,TOTAL,tickets,155
+table1b,validation W32-W36,,Freezing / hanging,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Freezing / hanging,TOTAL,total_hours,27666.019444444442
+table1b,validation W32-W36,,Freezing / hanging,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Crash / blue screen / restart,under 1 hour,tickets,19
+table1b,validation W32-W36,,Crash / blue screen / restart,under 1 hour,share_of_tickets,0.17592592592592593
+table1b,validation W32-W36,,Crash / blue screen / restart,under 1 hour,total_hours,6.821666666666666
+table1b,validation W32-W36,,Crash / blue screen / restart,under 1 hour,share_of_hours,0.0004115706834773241
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 8 hours,tickets,15
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 8 hours,share_of_tickets,0.1388888888888889
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 8 hours,total_hours,42.7911111111111
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 8 hours,share_of_hours,0.0025817102633893156
+table1b,validation W32-W36,,Crash / blue screen / restart,8 to 24 hours,tickets,2
+table1b,validation W32-W36,,Crash / blue screen / restart,8 to 24 hours,share_of_tickets,0.018518518518518517
+table1b,validation W32-W36,,Crash / blue screen / restart,8 to 24 hours,total_hours,43.46138888888889
+table1b,validation W32-W36,,Crash / blue screen / restart,8 to 24 hours,share_of_hours,0.0026221500410271853
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 3 days,tickets,15
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 3 days,share_of_tickets,0.1388888888888889
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 3 days,total_hours,616.1922222222223
+table1b,validation W32-W36,,Crash / blue screen / restart,1 to 3 days,share_of_hours,0.03717664120010915
+table1b,validation W32-W36,,Crash / blue screen / restart,3 to 7 days,tickets,8
+table1b,validation W32-W36,,Crash / blue screen / restart,3 to 7 days,share_of_tickets,0.07407407407407407
+table1b,validation W32-W36,,Crash / blue screen / restart,3 to 7 days,total_hours,944.22
+table1b,validation W32-W36,,Crash / blue screen / restart,3 to 7 days,share_of_hours,0.05696749632342424
+table1b,validation W32-W36,,Crash / blue screen / restart,7 to 30 days,tickets,35
+table1b,validation W32-W36,,Crash / blue screen / restart,7 to 30 days,share_of_tickets,0.32407407407407407
+table1b,validation W32-W36,,Crash / blue screen / restart,7 to 30 days,total_hours,13087.697777777776
+table1b,validation W32-W36,,Crash / blue screen / restart,7 to 30 days,share_of_hours,0.7896182828553122
+table1b,validation W32-W36,,Crash / blue screen / restart,over 30 days,tickets,2
+table1b,validation W32-W36,,Crash / blue screen / restart,over 30 days,share_of_tickets,0.018518518518518517
+table1b,validation W32-W36,,Crash / blue screen / restart,over 30 days,total_hours,1833.5305555555556
+table1b,validation W32-W36,,Crash / blue screen / restart,over 30 days,share_of_hours,0.11062214863326036
+table1b,validation W32-W36,,Crash / blue screen / restart,no resolved time,tickets,12
+table1b,validation W32-W36,,Crash / blue screen / restart,no resolved time,share_of_tickets,0.1111111111111111
+table1b,validation W32-W36,,Crash / blue screen / restart,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Crash / blue screen / restart,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Crash / blue screen / restart,TOTAL,tickets,108
+table1b,validation W32-W36,,Crash / blue screen / restart,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Crash / blue screen / restart,TOTAL,total_hours,16574.714722222223
+table1b,validation W32-W36,,Crash / blue screen / restart,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Boot / power,under 1 hour,tickets,60
+table1b,validation W32-W36,,Boot / power,under 1 hour,share_of_tickets,0.375
+table1b,validation W32-W36,,Boot / power,under 1 hour,total_hours,18.969722222222224
+table1b,validation W32-W36,,Boot / power,under 1 hour,share_of_hours,0.002387628566094283
+table1b,validation W32-W36,,Boot / power,1 to 8 hours,tickets,28
+table1b,validation W32-W36,,Boot / power,1 to 8 hours,share_of_tickets,0.175
+table1b,validation W32-W36,,Boot / power,1 to 8 hours,total_hours,67.68722222222222
+table1b,validation W32-W36,,Boot / power,1 to 8 hours,share_of_hours,0.008519468205392487
+table1b,validation W32-W36,,Boot / power,8 to 24 hours,tickets,9
+table1b,validation W32-W36,,Boot / power,8 to 24 hours,share_of_tickets,0.05625
+table1b,validation W32-W36,,Boot / power,8 to 24 hours,total_hours,193.88166666666666
+table1b,validation W32-W36,,Boot / power,8 to 24 hours,share_of_hours,0.0244029617488555
+table1b,validation W32-W36,,Boot / power,1 to 3 days,tickets,17
+table1b,validation W32-W36,,Boot / power,1 to 3 days,share_of_tickets,0.10625
+table1b,validation W32-W36,,Boot / power,1 to 3 days,total_hours,738.4952777777778
+table1b,validation W32-W36,,Boot / power,1 to 3 days,share_of_hours,0.09295088249011783
+table1b,validation W32-W36,,Boot / power,3 to 7 days,tickets,17
+table1b,validation W32-W36,,Boot / power,3 to 7 days,share_of_tickets,0.10625
+table1b,validation W32-W36,,Boot / power,3 to 7 days,total_hours,2096.6966666666667
+table1b,validation W32-W36,,Boot / power,3 to 7 days,share_of_hours,0.26390122096271523
+table1b,validation W32-W36,,Boot / power,7 to 30 days,tickets,11
+table1b,validation W32-W36,,Boot / power,7 to 30 days,share_of_tickets,0.06875
+table1b,validation W32-W36,,Boot / power,7 to 30 days,total_hours,2620.0166666666664
+table1b,validation W32-W36,,Boot / power,7 to 30 days,share_of_hours,0.32976901631423233
+table1b,validation W32-W36,,Boot / power,over 30 days,tickets,2
+table1b,validation W32-W36,,Boot / power,over 30 days,share_of_tickets,0.0125
+table1b,validation W32-W36,,Boot / power,over 30 days,total_hours,2209.258333333333
+table1b,validation W32-W36,,Boot / power,over 30 days,share_of_hours,0.27806882171259234
+table1b,validation W32-W36,,Boot / power,no resolved time,tickets,16
+table1b,validation W32-W36,,Boot / power,no resolved time,share_of_tickets,0.1
+table1b,validation W32-W36,,Boot / power,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Boot / power,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Boot / power,TOTAL,tickets,160
+table1b,validation W32-W36,,Boot / power,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Boot / power,TOTAL,total_hours,7945.0055555555555
+table1b,validation W32-W36,,Boot / power,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Disk space / storage,under 1 hour,tickets,35
+table1b,validation W32-W36,,Disk space / storage,under 1 hour,share_of_tickets,0.1794871794871795
+table1b,validation W32-W36,,Disk space / storage,under 1 hour,total_hours,5.564444444444445
+table1b,validation W32-W36,,Disk space / storage,under 1 hour,share_of_hours,0.0005720625464950746
+table1b,validation W32-W36,,Disk space / storage,1 to 8 hours,tickets,49
+table1b,validation W32-W36,,Disk space / storage,1 to 8 hours,share_of_tickets,0.2512820512820513
+table1b,validation W32-W36,,Disk space / storage,1 to 8 hours,total_hours,161.28138888888887
+table1b,validation W32-W36,,Disk space / storage,1 to 8 hours,share_of_hours,0.016580818256197317
+table1b,validation W32-W36,,Disk space / storage,8 to 24 hours,tickets,26
+table1b,validation W32-W36,,Disk space / storage,8 to 24 hours,share_of_tickets,0.13333333333333333
+table1b,validation W32-W36,,Disk space / storage,8 to 24 hours,total_hours,439.45333333333326
+table1b,validation W32-W36,,Disk space / storage,8 to 24 hours,share_of_hours,0.04517877668513856
+table1b,validation W32-W36,,Disk space / storage,1 to 3 days,tickets,38
+table1b,validation W32-W36,,Disk space / storage,1 to 3 days,share_of_tickets,0.19487179487179487
+table1b,validation W32-W36,,Disk space / storage,1 to 3 days,total_hours,1684.5188888888893
+table1b,validation W32-W36,,Disk space / storage,1 to 3 days,share_of_hours,0.17317994182850407
+table1b,validation W32-W36,,Disk space / storage,3 to 7 days,tickets,20
+table1b,validation W32-W36,,Disk space / storage,3 to 7 days,share_of_tickets,0.10256410256410256
+table1b,validation W32-W36,,Disk space / storage,3 to 7 days,total_hours,2127.2975
+table1b,validation W32-W36,,Disk space / storage,3 to 7 days,share_of_hours,0.21870057957315203
+table1b,validation W32-W36,,Disk space / storage,7 to 30 days,tickets,22
+table1b,validation W32-W36,,Disk space / storage,7 to 30 days,share_of_tickets,0.11282051282051282
+table1b,validation W32-W36,,Disk space / storage,7 to 30 days,total_hours,5308.870555555555
+table1b,validation W32-W36,,Disk space / storage,7 to 30 days,share_of_hours,0.5457878211105129
+table1b,validation W32-W36,,Disk space / storage,over 30 days,tickets,0
+table1b,validation W32-W36,,Disk space / storage,over 30 days,share_of_tickets,0.0
+table1b,validation W32-W36,,Disk space / storage,over 30 days,total_hours,0.0
+table1b,validation W32-W36,,Disk space / storage,over 30 days,share_of_hours,0.0
+table1b,validation W32-W36,,Disk space / storage,no resolved time,tickets,5
+table1b,validation W32-W36,,Disk space / storage,no resolved time,share_of_tickets,0.02564102564102564
+table1b,validation W32-W36,,Disk space / storage,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Disk space / storage,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Disk space / storage,TOTAL,tickets,195
+table1b,validation W32-W36,,Disk space / storage,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Disk space / storage,TOTAL,total_hours,9726.986111111111
+table1b,validation W32-W36,,Disk space / storage,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Driver reinstall,under 1 hour,tickets,180
+table1b,validation W32-W36,,Driver reinstall,under 1 hour,share_of_tickets,0.7142857142857143
+table1b,validation W32-W36,,Driver reinstall,under 1 hour,total_hours,52.51527777777778
+table1b,validation W32-W36,,Driver reinstall,under 1 hour,share_of_hours,0.011280249720999459
+table1b,validation W32-W36,,Driver reinstall,1 to 8 hours,tickets,26
+table1b,validation W32-W36,,Driver reinstall,1 to 8 hours,share_of_tickets,0.10317460317460317
+table1b,validation W32-W36,,Driver reinstall,1 to 8 hours,total_hours,73.98333333333333
+table1b,validation W32-W36,,Driver reinstall,1 to 8 hours,share_of_hours,0.015891574995059617
+table1b,validation W32-W36,,Driver reinstall,8 to 24 hours,tickets,9
+table1b,validation W32-W36,,Driver reinstall,8 to 24 hours,share_of_tickets,0.03571428571428571
+table1b,validation W32-W36,,Driver reinstall,8 to 24 hours,total_hours,163.0647222222222
+table1b,validation W32-W36,,Driver reinstall,8 to 24 hours,share_of_hours,0.03502620313912604
+table1b,validation W32-W36,,Driver reinstall,1 to 3 days,tickets,3
+table1b,validation W32-W36,,Driver reinstall,1 to 3 days,share_of_tickets,0.011904761904761904
+table1b,validation W32-W36,,Driver reinstall,1 to 3 days,total_hours,132.54916666666668
+table1b,validation W32-W36,,Driver reinstall,1 to 3 days,share_of_hours,0.0284714803687676
+table1b,validation W32-W36,,Driver reinstall,3 to 7 days,tickets,3
+table1b,validation W32-W36,,Driver reinstall,3 to 7 days,share_of_tickets,0.011904761904761904
+table1b,validation W32-W36,,Driver reinstall,3 to 7 days,total_hours,396.2875
+table1b,validation W32-W36,,Driver reinstall,3 to 7 days,share_of_hours,0.08512231393360695
+table1b,validation W32-W36,,Driver reinstall,7 to 30 days,tickets,10
+table1b,validation W32-W36,,Driver reinstall,7 to 30 days,share_of_tickets,0.03968253968253968
+table1b,validation W32-W36,,Driver reinstall,7 to 30 days,total_hours,3837.1066666666666
+table1b,validation W32-W36,,Driver reinstall,7 to 30 days,share_of_hours,0.8242081778424404
+table1b,validation W32-W36,,Driver reinstall,over 30 days,tickets,0
+table1b,validation W32-W36,,Driver reinstall,over 30 days,share_of_tickets,0.0
+table1b,validation W32-W36,,Driver reinstall,over 30 days,total_hours,0.0
+table1b,validation W32-W36,,Driver reinstall,over 30 days,share_of_hours,0.0
+table1b,validation W32-W36,,Driver reinstall,no resolved time,tickets,21
+table1b,validation W32-W36,,Driver reinstall,no resolved time,share_of_tickets,0.08333333333333333
+table1b,validation W32-W36,,Driver reinstall,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Driver reinstall,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Driver reinstall,TOTAL,tickets,252
+table1b,validation W32-W36,,Driver reinstall,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Driver reinstall,TOTAL,total_hours,4655.506666666666
+table1b,validation W32-W36,,Driver reinstall,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Wi-Fi,under 1 hour,tickets,26
+table1b,validation W32-W36,,Wi-Fi,under 1 hour,share_of_tickets,0.2736842105263158
+table1b,validation W32-W36,,Wi-Fi,under 1 hour,total_hours,11.428888888888888
+table1b,validation W32-W36,,Wi-Fi,under 1 hour,share_of_hours,0.0020153427419888114
+table1b,validation W32-W36,,Wi-Fi,1 to 8 hours,tickets,12
+table1b,validation W32-W36,,Wi-Fi,1 to 8 hours,share_of_tickets,0.12631578947368421
+table1b,validation W32-W36,,Wi-Fi,1 to 8 hours,total_hours,46.032222222222224
+table1b,validation W32-W36,,Wi-Fi,1 to 8 hours,share_of_hours,0.008117211205313482
+table1b,validation W32-W36,,Wi-Fi,8 to 24 hours,tickets,12
+table1b,validation W32-W36,,Wi-Fi,8 to 24 hours,share_of_tickets,0.12631578947368421
+table1b,validation W32-W36,,Wi-Fi,8 to 24 hours,total_hours,233.9925
+table1b,validation W32-W36,,Wi-Fi,8 to 24 hours,share_of_hours,0.04126167391593771
+table1b,validation W32-W36,,Wi-Fi,1 to 3 days,tickets,15
+table1b,validation W32-W36,,Wi-Fi,1 to 3 days,share_of_tickets,0.15789473684210525
+table1b,validation W32-W36,,Wi-Fi,1 to 3 days,total_hours,588.478888888889
+table1b,validation W32-W36,,Wi-Fi,1 to 3 days,share_of_hours,0.10377095000799888
+table1b,validation W32-W36,,Wi-Fi,3 to 7 days,tickets,7
+table1b,validation W32-W36,,Wi-Fi,3 to 7 days,share_of_tickets,0.07368421052631578
+table1b,validation W32-W36,,Wi-Fi,3 to 7 days,total_hours,893.3347222222222
+table1b,validation W32-W36,,Wi-Fi,3 to 7 days,share_of_hours,0.15752849346076533
+table1b,validation W32-W36,,Wi-Fi,7 to 30 days,tickets,12
+table1b,validation W32-W36,,Wi-Fi,7 to 30 days,share_of_tickets,0.12631578947368421
+table1b,validation W32-W36,,Wi-Fi,7 to 30 days,total_hours,2837.7513888888893
+table1b,validation W32-W36,,Wi-Fi,7 to 30 days,share_of_hours,0.5004022456396368
+table1b,validation W32-W36,,Wi-Fi,over 30 days,tickets,1
+table1b,validation W32-W36,,Wi-Fi,over 30 days,share_of_tickets,0.010526315789473684
+table1b,validation W32-W36,,Wi-Fi,over 30 days,total_hours,1059.9219444444445
+table1b,validation W32-W36,,Wi-Fi,over 30 days,share_of_hours,0.18690408302835912
+table1b,validation W32-W36,,Wi-Fi,no resolved time,tickets,10
+table1b,validation W32-W36,,Wi-Fi,no resolved time,share_of_tickets,0.10526315789473684
+table1b,validation W32-W36,,Wi-Fi,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Wi-Fi,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Wi-Fi,TOTAL,tickets,95
+table1b,validation W32-W36,,Wi-Fi,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Wi-Fi,TOTAL,total_hours,5670.940555555556
+table1b,validation W32-W36,,Wi-Fi,TOTAL,share_of_hours,1.0
+table1b,validation W32-W36,,Battery / charger,under 1 hour,tickets,19
+table1b,validation W32-W36,,Battery / charger,under 1 hour,share_of_tickets,0.5428571428571428
+table1b,validation W32-W36,,Battery / charger,under 1 hour,total_hours,7.024166666666667
+table1b,validation W32-W36,,Battery / charger,under 1 hour,share_of_hours,0.012420911063290305
+table1b,validation W32-W36,,Battery / charger,1 to 8 hours,tickets,6
+table1b,validation W32-W36,,Battery / charger,1 to 8 hours,share_of_tickets,0.17142857142857143
+table1b,validation W32-W36,,Battery / charger,1 to 8 hours,total_hours,13.571111111111112
+table1b,validation W32-W36,,Battery / charger,1 to 8 hours,share_of_hours,0.02399794482967972
+table1b,validation W32-W36,,Battery / charger,8 to 24 hours,tickets,2
+table1b,validation W32-W36,,Battery / charger,8 to 24 hours,share_of_tickets,0.05714285714285714
+table1b,validation W32-W36,,Battery / charger,8 to 24 hours,total_hours,36.411944444444444
+table1b,validation W32-W36,,Battery / charger,8 to 24 hours,share_of_hours,0.06438764127453961
+table1b,validation W32-W36,,Battery / charger,1 to 3 days,tickets,2
+table1b,validation W32-W36,,Battery / charger,1 to 3 days,share_of_tickets,0.05714285714285714
+table1b,validation W32-W36,,Battery / charger,1 to 3 days,total_hours,75.10972222222222
+table1b,validation W32-W36,,Battery / charger,1 to 3 days,share_of_hours,0.13281734673778547
+table1b,validation W32-W36,,Battery / charger,3 to 7 days,tickets,2
+table1b,validation W32-W36,,Battery / charger,3 to 7 days,share_of_tickets,0.05714285714285714
+table1b,validation W32-W36,,Battery / charger,3 to 7 days,total_hours,219.58972222222224
+table1b,validation W32-W36,,Battery / charger,3 to 7 days,share_of_hours,0.38830291756576274
+table1b,validation W32-W36,,Battery / charger,7 to 30 days,tickets,1
+table1b,validation W32-W36,,Battery / charger,7 to 30 days,share_of_tickets,0.02857142857142857
+table1b,validation W32-W36,,Battery / charger,7 to 30 days,total_hours,213.8047222222222
+table1b,validation W32-W36,,Battery / charger,7 to 30 days,share_of_hours,0.37807323852894203
+table1b,validation W32-W36,,Battery / charger,over 30 days,tickets,0
+table1b,validation W32-W36,,Battery / charger,over 30 days,share_of_tickets,0.0
+table1b,validation W32-W36,,Battery / charger,over 30 days,total_hours,0.0
+table1b,validation W32-W36,,Battery / charger,over 30 days,share_of_hours,0.0
+table1b,validation W32-W36,,Battery / charger,no resolved time,tickets,3
+table1b,validation W32-W36,,Battery / charger,no resolved time,share_of_tickets,0.08571428571428572
+table1b,validation W32-W36,,Battery / charger,no resolved time,total_hours,0.0
+table1b,validation W32-W36,,Battery / charger,no resolved time,share_of_hours,
+table1b,validation W32-W36,,Battery / charger,TOTAL,tickets,35
+table1b,validation W32-W36,,Battery / charger,TOTAL,share_of_tickets,1.0
+table1b,validation W32-W36,,Battery / charger,TOTAL,total_hours,565.511388888889
+table1b,validation W32-W36,,Battery / charger,TOTAL,share_of_hours,1.0
+table2,validation W32-W36,"random forest, top 3",,under 1 hour,tickets,541
+table2,validation W32-W36,"random forest, top 3",,under 1 hour,total_hours,171.3261111111111
+table2,validation W32-W36,"random forest, top 3",,under 1 hour,scorable_tickets,614
+table2,validation W32-W36,"random forest, top 3",,under 1 hour,scorable_hours,195.07333333333332
+table2,validation W32-W36,"random forest, top 3",,1 to 8 hours,tickets,149
+table2,validation W32-W36,"random forest, top 3",,1 to 8 hours,total_hours,410.67083333333335
+table2,validation W32-W36,"random forest, top 3",,1 to 8 hours,scorable_tickets,175
+table2,validation W32-W36,"random forest, top 3",,1 to 8 hours,scorable_hours,492.69083333333333
+table2,validation W32-W36,"random forest, top 3",,8 to 24 hours,tickets,83
+table2,validation W32-W36,"random forest, top 3",,8 to 24 hours,total_hours,1485.1230555555555
+table2,validation W32-W36,"random forest, top 3",,8 to 24 hours,scorable_tickets,96
+table2,validation W32-W36,"random forest, top 3",,8 to 24 hours,scorable_hours,1736.8594444444443
+table2,validation W32-W36,"random forest, top 3",,1 to 3 days,tickets,93
+table2,validation W32-W36,"random forest, top 3",,1 to 3 days,total_hours,3999.9980555555553
+table2,validation W32-W36,"random forest, top 3",,1 to 3 days,scorable_tickets,115
+table2,validation W32-W36,"random forest, top 3",,1 to 3 days,scorable_hours,4884.678888888889
+table2,validation W32-W36,"random forest, top 3",,3 to 7 days,tickets,90
+table2,validation W32-W36,"random forest, top 3",,3 to 7 days,total_hours,10203.344722222224
+table2,validation W32-W36,"random forest, top 3",,3 to 7 days,scorable_tickets,103
+table2,validation W32-W36,"random forest, top 3",,3 to 7 days,scorable_hours,11787.770555555557
+table2,validation W32-W36,"random forest, top 3",,7 to 30 days,tickets,88
+table2,validation W32-W36,"random forest, top 3",,7 to 30 days,total_hours,27462.78638888889
+table2,validation W32-W36,"random forest, top 3",,7 to 30 days,scorable_tickets,132
+table2,validation W32-W36,"random forest, top 3",,7 to 30 days,scorable_hours,43111.645000000004
+table2,validation W32-W36,"random forest, top 3",,over 30 days,tickets,19
+table2,validation W32-W36,"random forest, top 3",,over 30 days,total_hours,22135.3925
+table2,validation W32-W36,"random forest, top 3",,over 30 days,scorable_tickets,22
+table2,validation W32-W36,"random forest, top 3",,over 30 days,scorable_hours,24748.527222222223
+table2,validation W32-W36,"random forest, top 3",,no resolved time,tickets,68
+table2,validation W32-W36,"random forest, top 3",,no resolved time,total_hours,0.0
+table2,validation W32-W36,"random forest, top 3",,no resolved time,scorable_tickets,88
+table2,validation W32-W36,"random forest, top 3",,no resolved time,scorable_hours,0.0
+table2,validation W32-W36,"random forest, top 3",,TOTAL,tickets,1131
+table2,validation W32-W36,"random forest, top 3",,TOTAL,total_hours,65868.64166666666
+table2,validation W32-W36,"random forest, top 3",,TOTAL,scorable_tickets,1345
+table2,validation W32-W36,"random forest, top 3",,TOTAL,scorable_hours,86957.24527777778
+table2,validation W32-W36,"random forest, top 1",,under 1 hour,tickets,293
+table2,validation W32-W36,"random forest, top 1",,under 1 hour,total_hours,96.6263888888889
+table2,validation W32-W36,"random forest, top 1",,under 1 hour,scorable_tickets,614
+table2,validation W32-W36,"random forest, top 1",,under 1 hour,scorable_hours,195.07333333333332
+table2,validation W32-W36,"random forest, top 1",,1 to 8 hours,tickets,99
+table2,validation W32-W36,"random forest, top 1",,1 to 8 hours,total_hours,275.0391666666667
+table2,validation W32-W36,"random forest, top 1",,1 to 8 hours,scorable_tickets,175
+table2,validation W32-W36,"random forest, top 1",,1 to 8 hours,scorable_hours,492.69083333333333
+table2,validation W32-W36,"random forest, top 1",,8 to 24 hours,tickets,64
+table2,validation W32-W36,"random forest, top 1",,8 to 24 hours,total_hours,1127.0
+table2,validation W32-W36,"random forest, top 1",,8 to 24 hours,scorable_tickets,96
+table2,validation W32-W36,"random forest, top 1",,8 to 24 hours,scorable_hours,1736.8594444444443
+table2,validation W32-W36,"random forest, top 1",,1 to 3 days,tickets,69
+table2,validation W32-W36,"random forest, top 1",,1 to 3 days,total_hours,2964.8600000000006
+table2,validation W32-W36,"random forest, top 1",,1 to 3 days,scorable_tickets,115
+table2,validation W32-W36,"random forest, top 1",,1 to 3 days,scorable_hours,4884.678888888889
+table2,validation W32-W36,"random forest, top 1",,3 to 7 days,tickets,51
+table2,validation W32-W36,"random forest, top 1",,3 to 7 days,total_hours,5520.7225
+table2,validation W32-W36,"random forest, top 1",,3 to 7 days,scorable_tickets,103
+table2,validation W32-W36,"random forest, top 1",,3 to 7 days,scorable_hours,11787.770555555557
+table2,validation W32-W36,"random forest, top 1",,7 to 30 days,tickets,51
+table2,validation W32-W36,"random forest, top 1",,7 to 30 days,total_hours,15064.179166666667
+table2,validation W32-W36,"random forest, top 1",,7 to 30 days,scorable_tickets,132
+table2,validation W32-W36,"random forest, top 1",,7 to 30 days,scorable_hours,43111.645000000004
+table2,validation W32-W36,"random forest, top 1",,over 30 days,tickets,14
+table2,validation W32-W36,"random forest, top 1",,over 30 days,total_hours,16486.158888888887
+table2,validation W32-W36,"random forest, top 1",,over 30 days,scorable_tickets,22
+table2,validation W32-W36,"random forest, top 1",,over 30 days,scorable_hours,24748.527222222223
+table2,validation W32-W36,"random forest, top 1",,no resolved time,tickets,38
+table2,validation W32-W36,"random forest, top 1",,no resolved time,total_hours,0.0
+table2,validation W32-W36,"random forest, top 1",,no resolved time,scorable_tickets,88
+table2,validation W32-W36,"random forest, top 1",,no resolved time,scorable_hours,0.0
+table2,validation W32-W36,"random forest, top 1",,TOTAL,tickets,679
+table2,validation W32-W36,"random forest, top 1",,TOTAL,total_hours,41534.586111111115
+table2,validation W32-W36,"random forest, top 1",,TOTAL,scorable_tickets,1345
+table2,validation W32-W36,"random forest, top 1",,TOTAL,scorable_hours,86957.24527777778
+table2,validation W32-W36,"rule b (own last 3), top 3",,under 1 hour,tickets,528
+table2,validation W32-W36,"rule b (own last 3), top 3",,under 1 hour,total_hours,171.2788888888889
+table2,validation W32-W36,"rule b (own last 3), top 3",,under 1 hour,scorable_tickets,614
+table2,validation W32-W36,"rule b (own last 3), top 3",,under 1 hour,scorable_hours,195.07333333333332
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 8 hours,tickets,135
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 8 hours,total_hours,374.195
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 8 hours,scorable_tickets,175
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 8 hours,scorable_hours,492.69083333333333
+table2,validation W32-W36,"rule b (own last 3), top 3",,8 to 24 hours,tickets,62
+table2,validation W32-W36,"rule b (own last 3), top 3",,8 to 24 hours,total_hours,1110.8277777777782
+table2,validation W32-W36,"rule b (own last 3), top 3",,8 to 24 hours,scorable_tickets,96
+table2,validation W32-W36,"rule b (own last 3), top 3",,8 to 24 hours,scorable_hours,1736.8594444444443
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 3 days,tickets,67
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 3 days,total_hours,2821.599444444445
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 3 days,scorable_tickets,115
+table2,validation W32-W36,"rule b (own last 3), top 3",,1 to 3 days,scorable_hours,4884.678888888889
+table2,validation W32-W36,"rule b (own last 3), top 3",,3 to 7 days,tickets,70
+table2,validation W32-W36,"rule b (own last 3), top 3",,3 to 7 days,total_hours,7973.284166666667
+table2,validation W32-W36,"rule b (own last 3), top 3",,3 to 7 days,scorable_tickets,103
+table2,validation W32-W36,"rule b (own last 3), top 3",,3 to 7 days,scorable_hours,11787.770555555557
+table2,validation W32-W36,"rule b (own last 3), top 3",,7 to 30 days,tickets,65
+table2,validation W32-W36,"rule b (own last 3), top 3",,7 to 30 days,total_hours,20086.189166666663
+table2,validation W32-W36,"rule b (own last 3), top 3",,7 to 30 days,scorable_tickets,132
+table2,validation W32-W36,"rule b (own last 3), top 3",,7 to 30 days,scorable_hours,43111.645000000004
+table2,validation W32-W36,"rule b (own last 3), top 3",,over 30 days,tickets,3
+table2,validation W32-W36,"rule b (own last 3), top 3",,over 30 days,total_hours,2883.269166666667
+table2,validation W32-W36,"rule b (own last 3), top 3",,over 30 days,scorable_tickets,22
+table2,validation W32-W36,"rule b (own last 3), top 3",,over 30 days,scorable_hours,24748.527222222223
+table2,validation W32-W36,"rule b (own last 3), top 3",,no resolved time,tickets,57
+table2,validation W32-W36,"rule b (own last 3), top 3",,no resolved time,total_hours,0.0
+table2,validation W32-W36,"rule b (own last 3), top 3",,no resolved time,scorable_tickets,88
+table2,validation W32-W36,"rule b (own last 3), top 3",,no resolved time,scorable_hours,0.0
+table2,validation W32-W36,"rule b (own last 3), top 3",,TOTAL,tickets,987
+table2,validation W32-W36,"rule b (own last 3), top 3",,TOTAL,total_hours,35420.64361111111
+table2,validation W32-W36,"rule b (own last 3), top 3",,TOTAL,scorable_tickets,1345
+table2,validation W32-W36,"rule b (own last 3), top 3",,TOTAL,scorable_hours,86957.24527777778
+table2,validation W32-W36,"rule b (own last 3), top 1",,under 1 hour,tickets,354
+table2,validation W32-W36,"rule b (own last 3), top 1",,under 1 hour,total_hours,119.32555555555555
+table2,validation W32-W36,"rule b (own last 3), top 1",,under 1 hour,scorable_tickets,614
+table2,validation W32-W36,"rule b (own last 3), top 1",,under 1 hour,scorable_hours,195.07333333333332
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 8 hours,tickets,106
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 8 hours,total_hours,289.06277777777774
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 8 hours,scorable_tickets,175
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 8 hours,scorable_hours,492.69083333333333
+table2,validation W32-W36,"rule b (own last 3), top 1",,8 to 24 hours,tickets,46
+table2,validation W32-W36,"rule b (own last 3), top 1",,8 to 24 hours,total_hours,818.8944444444444
+table2,validation W32-W36,"rule b (own last 3), top 1",,8 to 24 hours,scorable_tickets,96
+table2,validation W32-W36,"rule b (own last 3), top 1",,8 to 24 hours,scorable_hours,1736.8594444444443
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 3 days,tickets,52
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 3 days,total_hours,2188.0850000000005
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 3 days,scorable_tickets,115
+table2,validation W32-W36,"rule b (own last 3), top 1",,1 to 3 days,scorable_hours,4884.678888888889
+table2,validation W32-W36,"rule b (own last 3), top 1",,3 to 7 days,tickets,59
+table2,validation W32-W36,"rule b (own last 3), top 1",,3 to 7 days,total_hours,6546.3125
+table2,validation W32-W36,"rule b (own last 3), top 1",,3 to 7 days,scorable_tickets,103
+table2,validation W32-W36,"rule b (own last 3), top 1",,3 to 7 days,scorable_hours,11787.770555555557
+table2,validation W32-W36,"rule b (own last 3), top 1",,7 to 30 days,tickets,48
+table2,validation W32-W36,"rule b (own last 3), top 1",,7 to 30 days,total_hours,14567.58
+table2,validation W32-W36,"rule b (own last 3), top 1",,7 to 30 days,scorable_tickets,132
+table2,validation W32-W36,"rule b (own last 3), top 1",,7 to 30 days,scorable_hours,43111.645000000004
+table2,validation W32-W36,"rule b (own last 3), top 1",,over 30 days,tickets,3
+table2,validation W32-W36,"rule b (own last 3), top 1",,over 30 days,total_hours,2883.269166666667
+table2,validation W32-W36,"rule b (own last 3), top 1",,over 30 days,scorable_tickets,22
+table2,validation W32-W36,"rule b (own last 3), top 1",,over 30 days,scorable_hours,24748.527222222223
+table2,validation W32-W36,"rule b (own last 3), top 1",,no resolved time,tickets,40
+table2,validation W32-W36,"rule b (own last 3), top 1",,no resolved time,total_hours,0.0
+table2,validation W32-W36,"rule b (own last 3), top 1",,no resolved time,scorable_tickets,88
+table2,validation W32-W36,"rule b (own last 3), top 1",,no resolved time,scorable_hours,0.0
+table2,validation W32-W36,"rule b (own last 3), top 1",,TOTAL,tickets,708
+table2,validation W32-W36,"rule b (own last 3), top 1",,TOTAL,total_hours,27412.529444444444
+table2,validation W32-W36,"rule b (own last 3), top 1",,TOTAL,scorable_tickets,1345
+table2,validation W32-W36,"rule b (own last 3), top 1",,TOTAL,scorable_hours,86957.24527777778
+table3,validation W32-W36,,Boot / power,rank 1,opened,2026-08-09
+table3,validation W32-W36,,Boot / power,rank 1,resolved,2026-10-09
+table3,validation W32-W36,,Boot / power,rank 1,hours,1455.1594444444445
+table3,validation W32-W36,,Boot / power,rank 1,group,STAR - Parts
+table3,validation W32-W36,,Boot / power,rank 1,same_day_group_tickets,18
+table3,validation W32-W36,,Boot / power,rank 1,ten_or_more_others,True
+table3,validation W32-W36,,Boot / power,rank 1,forest_top3,yes
+table3,validation W32-W36,,Boot / power,rank 1,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 2,opened,2026-08-14
+table3,validation W32-W36,,Freezing / hanging,rank 2,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 2,hours,1265.9555555555555
+table3,validation W32-W36,,Freezing / hanging,rank 2,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 2,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 2,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 2,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 2,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 3,opened,2026-08-17
+table3,validation W32-W36,,Freezing / hanging,rank 3,resolved,2026-10-08
+table3,validation W32-W36,,Freezing / hanging,rank 3,hours,1244.131111111111
+table3,validation W32-W36,,Freezing / hanging,rank 3,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 3,same_day_group_tickets,89
+table3,validation W32-W36,,Freezing / hanging,rank 3,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 3,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 3,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 4,opened,2026-08-15
+table3,validation W32-W36,,Freezing / hanging,rank 4,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 4,hours,1239.485
+table3,validation W32-W36,,Freezing / hanging,rank 4,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 4,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 4,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 4,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 4,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 5,opened,2026-08-16
+table3,validation W32-W36,,Freezing / hanging,rank 5,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 5,hours,1221.8330555555556
+table3,validation W32-W36,,Freezing / hanging,rank 5,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 5,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 5,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 5,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 5,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 6,opened,2026-08-17
+table3,validation W32-W36,,Freezing / hanging,rank 6,resolved,2026-10-07
+table3,validation W32-W36,,Freezing / hanging,rank 6,hours,1217.4702777777777
+table3,validation W32-W36,,Freezing / hanging,rank 6,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 6,same_day_group_tickets,104
+table3,validation W32-W36,,Freezing / hanging,rank 6,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 6,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 6,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 7,opened,2026-08-16
+table3,validation W32-W36,,Freezing / hanging,rank 7,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 7,hours,1213.7822222222221
+table3,validation W32-W36,,Freezing / hanging,rank 7,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 7,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 7,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 7,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 7,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 8,opened,2026-08-19
+table3,validation W32-W36,,Freezing / hanging,rank 8,resolved,2026-10-08
+table3,validation W32-W36,,Freezing / hanging,rank 8,hours,1201.6988888888889
+table3,validation W32-W36,,Freezing / hanging,rank 8,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 8,same_day_group_tickets,89
+table3,validation W32-W36,,Freezing / hanging,rank 8,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 8,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 8,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 9,opened,2026-08-17
+table3,validation W32-W36,,Freezing / hanging,rank 9,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 9,hours,1201.0583333333334
+table3,validation W32-W36,,Freezing / hanging,rank 9,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 9,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 9,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 9,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 9,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 10,opened,2026-08-17
+table3,validation W32-W36,,Freezing / hanging,rank 10,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 10,hours,1198.4144444444444
+table3,validation W32-W36,,Freezing / hanging,rank 10,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 10,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 10,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 10,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 10,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 11,opened,2026-08-17
+table3,validation W32-W36,,Freezing / hanging,rank 11,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 11,hours,1193.6419444444443
+table3,validation W32-W36,,Freezing / hanging,rank 11,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 11,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 11,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 11,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 11,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 12,opened,2026-08-18
+table3,validation W32-W36,,Freezing / hanging,rank 12,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 12,hours,1170.651388888889
+table3,validation W32-W36,,Freezing / hanging,rank 12,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 12,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 12,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 12,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 12,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 13,opened,2026-08-18
+table3,validation W32-W36,,Freezing / hanging,rank 13,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 13,hours,1168.1352777777777
+table3,validation W32-W36,,Freezing / hanging,rank 13,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 13,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 13,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 13,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 13,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 14,opened,2026-08-19
+table3,validation W32-W36,,Freezing / hanging,rank 14,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 14,hours,1154.7655555555555
+table3,validation W32-W36,,Freezing / hanging,rank 14,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 14,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 14,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 14,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 14,ruleb_top3,no
+table3,validation W32-W36,,Freezing / hanging,rank 15,opened,2026-08-19
+table3,validation W32-W36,,Freezing / hanging,rank 15,resolved,2026-10-06
+table3,validation W32-W36,,Freezing / hanging,rank 15,hours,1152.8558333333333
+table3,validation W32-W36,,Freezing / hanging,rank 15,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 15,same_day_group_tickets,221
+table3,validation W32-W36,,Freezing / hanging,rank 15,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 15,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 15,ruleb_top3,no
+table3,validation W32-W36,,Wi-Fi,rank 16,opened,2026-08-17
+table3,validation W32-W36,,Wi-Fi,rank 16,resolved,2026-09-30
+table3,validation W32-W36,,Wi-Fi,rank 16,hours,1059.9219444444445
+table3,validation W32-W36,,Wi-Fi,rank 16,group,SD - FS - NOC - Enterprise
+table3,validation W32-W36,,Wi-Fi,rank 16,same_day_group_tickets,244
+table3,validation W32-W36,,Wi-Fi,rank 16,ten_or_more_others,True
+table3,validation W32-W36,,Wi-Fi,rank 16,forest_top3,no
+table3,validation W32-W36,,Wi-Fi,rank 16,ruleb_top3,yes
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,opened,2026-08-19
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,resolved,2026-10-02
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,hours,1058.7197222222221
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,group,NCR - Canada - Dispatched
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,same_day_group_tickets,143
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,ten_or_more_others,True
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,forest_top3,no row (not scorable)
+table3,validation W32-W36,,Slow / unresponsive + Freezing / hanging,rank 17,ruleb_top3,no row (not scorable)
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,opened,2026-08-13
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,resolved,2026-09-25
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,hours,1034.4166666666667
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,group,APEX - Enterprise Tech Spot - Hoboken
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,same_day_group_tickets,8
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,ten_or_more_others,False
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,forest_top3,no row (not scorable)
+table3,validation W32-W36,,Crash / blue screen / restart,rank 18,ruleb_top3,no row (not scorable)
+table3,validation W32-W36,,Freezing / hanging,rank 19,opened,2026-08-26
+table3,validation W32-W36,,Freezing / hanging,rank 19,resolved,2026-10-08
+table3,validation W32-W36,,Freezing / hanging,rank 19,hours,1026.5719444444444
+table3,validation W32-W36,,Freezing / hanging,rank 19,group,OPS - PS - Learning
+table3,validation W32-W36,,Freezing / hanging,rank 19,same_day_group_tickets,89
+table3,validation W32-W36,,Freezing / hanging,rank 19,ten_or_more_others,True
+table3,validation W32-W36,,Freezing / hanging,rank 19,forest_top3,yes
+table3,validation W32-W36,,Freezing / hanging,rank 19,ruleb_top3,no
+table3,validation W32-W36,,Slow / unresponsive,rank 20,opened,2026-08-14
+table3,validation W32-W36,,Slow / unresponsive,rank 20,resolved,2026-09-24
+table3,validation W32-W36,,Slow / unresponsive,rank 20,hours,990.3969444444444
+table3,validation W32-W36,,Slow / unresponsive,rank 20,group,Infosec - NADA
+table3,validation W32-W36,,Slow / unresponsive,rank 20,same_day_group_tickets,2
+table3,validation W32-W36,,Slow / unresponsive,rank 20,ten_or_more_others,False
+table3,validation W32-W36,,Slow / unresponsive,rank 20,forest_top3,yes
+table3,validation W32-W36,,Slow / unresponsive,rank 20,ruleb_top3,yes
+check,,,,train W22-W31: band tickets / total tickets,this_document,"4,686"
+check,,,,train W22-W31: band tickets / total tickets,report_tables,"4,686"
+check,,,,train W22-W31: band tickets / total tickets,same,True
+check,,,,train W22-W31: no-resolved-time row / no resolved time,this_document,49
+check,,,,train W22-W31: no-resolved-time row / no resolved time,report_tables,49
+check,,,,train W22-W31: no-resolved-time row / no resolved time,same,True
+check,,,,train W22-W31: band hours / total hours,this_document,"338,571.7"
+check,,,,train W22-W31: band hours / total hours,report_tables,"338,571.7"
+check,,,,train W22-W31: band hours / total hours,same,True
+check,,,,train W22-W31: 7+ day bands / tickets open over 7 days and their hours,this_document,"555 / 264,195.4"
+check,,,,train W22-W31: 7+ day bands / tickets open over 7 days and their hours,report_tables,"555 / 264,195.4"
+check,,,,train W22-W31: 7+ day bands / tickets open over 7 days and their hours,same,True
+check,,,,validation W32-W36: band tickets / total tickets,this_document,"1,787"
+check,,,,validation W32-W36: band tickets / total tickets,report_tables,"1,787"
+check,,,,validation W32-W36: band tickets / total tickets,same,True
+check,,,,validation W32-W36: no-resolved-time row / no resolved time,this_document,119
+check,,,,validation W32-W36: no-resolved-time row / no resolved time,report_tables,119
+check,,,,validation W32-W36: no-resolved-time row / no resolved time,same,True
+check,,,,validation W32-W36: band hours / total hours,this_document,"104,998.9"
+check,,,,validation W32-W36: band hours / total hours,report_tables,"104,998.9"
+check,,,,validation W32-W36: band hours / total hours,same,True
+check,,,,validation W32-W36: 7+ day bands / tickets open over 7 days and their hours,this_document,"190 / 79,134.8"
+check,,,,validation W32-W36: 7+ day bands / tickets open over 7 days and their hours,report_tables,"190 / 79,134.8"
+check,,,,validation W32-W36: 7+ day bands / tickets open over 7 days and their hours,same,True
+check,,,,test W37-W41: band tickets / total tickets,this_document,"1,696"
+check,,,,test W37-W41: band tickets / total tickets,report_tables,"1,696"
+check,,,,test W37-W41: band tickets / total tickets,same,True
+check,,,,test W37-W41: no-resolved-time row / no resolved time,this_document,113
+check,,,,test W37-W41: no-resolved-time row / no resolved time,report_tables,113
+check,,,,test W37-W41: no-resolved-time row / no resolved time,same,True
+check,,,,test W37-W41: band hours / total hours,this_document,"64,917.7"
+check,,,,test W37-W41: band hours / total hours,report_tables,"64,917.7"
+check,,,,test W37-W41: band hours / total hours,same,True
+check,,,,test W37-W41: 7+ day bands / tickets open over 7 days and their hours,this_document,"156 / 38,074.2"
+check,,,,test W37-W41: 7+ day bands / tickets open over 7 days and their hours,report_tables,"156 / 38,074.2"
+check,,,,test W37-W41: 7+ day bands / tickets open over 7 days and their hours,same,True
+check,,,,live W42-W43: band tickets / total tickets,this_document,288
+check,,,,live W42-W43: band tickets / total tickets,report_tables,288
+check,,,,live W42-W43: band tickets / total tickets,same,True
+check,,,,live W42-W43: no-resolved-time row / no resolved time,this_document,60
+check,,,,live W42-W43: no-resolved-time row / no resolved time,report_tables,60
+check,,,,live W42-W43: no-resolved-time row / no resolved time,same,True
+check,,,,live W42-W43: band hours / total hours,this_document,"2,212.1"
+check,,,,live W42-W43: band hours / total hours,report_tables,"2,212.1"
+check,,,,live W42-W43: band hours / total hours,same,True
+check,,,,live W42-W43: 7+ day bands / tickets open over 7 days and their hours,this_document,0 / 0.0
+check,,,,live W42-W43: 7+ day bands / tickets open over 7 days and their hours,report_tables,0 / 0.0
+check,,,,live W42-W43: 7+ day bands / tickets open over 7 days and their hours,same,True
+check,,,,"validation named random forest, top 3: band tickets / hours",this_document,"1,131 / 65,868.6"
+check,,,,"validation named random forest, top 3: band tickets / hours",report_tables,"1,131 / 65,868.6"
+check,,,,"validation named random forest, top 3: band tickets / hours",same,True
+check,,,,"validation named random forest, top 1: band tickets / hours",this_document,"679 / 41,534.6"
+check,,,,"validation named random forest, top 1: band tickets / hours",report_tables,"679 / 41,534.6"
+check,,,,"validation named random forest, top 1: band tickets / hours",same,True
+check,,,,"validation named rule b (own last 3), top 3: band tickets / hours",this_document,"987 / 35,420.6"
+check,,,,"validation named rule b (own last 3), top 3: band tickets / hours",report_tables,"987 / 35,420.6"
+check,,,,"validation named rule b (own last 3), top 3: band tickets / hours",same,True
+check,,,,"validation named rule b (own last 3), top 1: band tickets / hours",this_document,"708 / 27,412.5"
+check,,,,"validation named rule b (own last 3), top 1: band tickets / hours",report_tables,"708 / 27,412.5"
+check,,,,"validation named rule b (own last 3), top 1: band tickets / hours",same,True
+check,,,,validation / Slow / unresponsive: band tickets / hours,this_document,"787 / 32,194.2"
+check,,,,validation / Slow / unresponsive: band tickets / hours,report_tables,"787 / 32,194.2"
+check,,,,validation / Slow / unresponsive: band tickets / hours,same,True
+check,,,,validation / Freezing / hanging: band tickets / hours,this_document,"155 / 27,666.0"
+check,,,,validation / Freezing / hanging: band tickets / hours,report_tables,"155 / 27,666.0"
+check,,,,validation / Freezing / hanging: band tickets / hours,same,True
+check,,,,validation / Crash / blue screen / restart: band tickets / hours,this_document,"108 / 16,574.7"
+check,,,,validation / Crash / blue screen / restart: band tickets / hours,report_tables,"108 / 16,574.7"
+check,,,,validation / Crash / blue screen / restart: band tickets / hours,same,True
+check,,,,validation / Boot / power: band tickets / hours,this_document,"160 / 7,945.0"
+check,,,,validation / Boot / power: band tickets / hours,report_tables,"160 / 7,945.0"
+check,,,,validation / Boot / power: band tickets / hours,same,True
+check,,,,validation / Disk space / storage: band tickets / hours,this_document,"195 / 9,727.0"
+check,,,,validation / Disk space / storage: band tickets / hours,report_tables,"195 / 9,727.0"
+check,,,,validation / Disk space / storage: band tickets / hours,same,True
+check,,,,validation / Driver reinstall: band tickets / hours,this_document,"252 / 4,655.5"
+check,,,,validation / Driver reinstall: band tickets / hours,report_tables,"252 / 4,655.5"
+check,,,,validation / Driver reinstall: band tickets / hours,same,True
+check,,,,validation / Wi-Fi: band tickets / hours,this_document,"95 / 5,670.9"
+check,,,,validation / Wi-Fi: band tickets / hours,report_tables,"95 / 5,670.9"
+check,,,,validation / Wi-Fi: band tickets / hours,same,True
+check,,,,validation / Battery / charger: band tickets / hours,this_document,35 / 565.5
+check,,,,validation / Battery / charger: band tickets / hours,report_tables,35 / 565.5
+check,,,,validation / Battery / charger: band tickets / hours,same,True

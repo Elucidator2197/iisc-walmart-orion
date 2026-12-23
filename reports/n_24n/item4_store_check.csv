@@ -1,0 +1,9 @@
+item,saturday,tickets,with_stored_vector,without_stored_vector
+past tickets of the 8 issues resolved before the Saturday,2026-08-08,10780,10780,0
+past tickets of the 8 issues resolved before the Saturday,2026-08-15,11199,11199,0
+past tickets of the 8 issues resolved before the Saturday,2026-08-22,11598,11598,0
+past tickets of the 8 issues resolved before the Saturday,2026-08-29,11936,11936,0
+past tickets of the 8 issues resolved before the Saturday,2026-09-05,12304,12304,0
+validation tickets (queries),all five,1346,971,375
+  of them: in the saved ticket table (opened before 7 Sep) but no stored vector,all five,156,0,156
+  of them: opened from 7 Sep (not in the saved ticket table),all five,219,0,219

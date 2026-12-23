@@ -1,0 +1,50 @@
+# Orion Early Warning: one command per step. `make plan` prints the run order below (built from run_order in configs/project.yaml).
+#   make run TIER=1   every Tier-1 contest in run_order, `variants` last
+#   make run TIER=2   Tier 1 first (a stored job is skipped), then the rest of the grids, then the matched sequence detectors
+#                     ("restricted, matched, not served"), then `variants` again; they never enter A, A+B, the fusion or serving
+#   make freeze       fit A, B and A+B on W05-W39 and write models/ (gate G6); writes the freeze marker that unlocks W40-W43
+#   make score-locked score A, B and A+B once on W40-W41 and once on W42-W43 (a second call is refused)
+#   make report       tables, figures and docs/RESULTS.md from results/ (gate G7)
+PY := .venv/bin/python
+export PYTHONPATH := src
+TIER ?= 1
+
+.PHONY: setup smoke plan run status doctor freeze score-locked report snapshot audit test
+
+setup:
+	$(PY) -m ew setup
+
+smoke:
+	$(PY) -m ew smoke
+
+plan:
+	$(PY) -m ew plan
+
+run:
+	caffeinate -i $(PY) -m ew run --tier $(TIER)
+
+status:
+	$(PY) -m ew status
+
+doctor:
+	$(PY) -m ew doctor
+
+audit:
+	$(PY) -m ew audit
+
+freeze:
+	$(PY) -m ew freeze
+
+score-locked:
+	$(PY) -m ew score-locked
+
+report:
+	$(PY) -m ew audit
+	$(PY) -m ew report
+
+snapshot:
+	$(PY) -m ew snapshot --name $(NAME)
+
+
+test:
+	PYTHONPATH=src:. $(PY) -m pytest -q tests

@@ -1,0 +1,9 @@
+group,duration,pairs_with_both_times,removed_total,removed_opened_out_of_range,removed_end_out_of_range,removed_negative,kept
+G0,resolved-opened,3641314,2,0,0,2,3641312
+G0,closed-opened,3655844,1,0,0,1,3655843
+G1,resolved-opened,133587,0,0,0,0,133587
+G1,closed-opened,130446,0,0,0,0,130446
+G2,resolved-opened,124928,0,0,0,0,124928
+G2,closed-opened,121505,0,0,0,0,121505
+G3,resolved-opened,33192,0,0,0,0,33192
+G3,closed-opened,31123,0,0,0,0,31123

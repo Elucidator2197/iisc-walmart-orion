@@ -1,0 +1,4 @@
+frame,check,tickets,of,A_B_C_with_vector,A_B_C_main
+validation,group changed when a past ticket must also have a stored text vector,0,1346,275 / 84 / 987,275 / 84 / 987
+validation,past tickets (min / median / max) of the PC before the Saturday,0,0,10,275 / 84 / 987
+test,past tickets (min / median / max) of the PC before the Saturday,0,0,10,156 / 62 / 529

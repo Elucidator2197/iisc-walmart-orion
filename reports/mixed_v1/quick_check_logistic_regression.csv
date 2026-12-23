@@ -1,0 +1,3 @@
+input_set,algorithm,setting,top3_tickets,top1_tickets,top3_hours,xgboost_top3_tickets,xgboost_top1_tickets,xgboost_top3_hours,top3_difference_tickets,top3_difference_relative,more_than_2_percent_better
+F2,logistic regression,library default C=1 (class weight balanced),1139,699,85703.28055555555,1127,750,85696.7636111111,12,0.01064773735581189,False
+F3,logistic regression,library default C=1 (class weight balanced),1132,696,84969.85166666667,1141,765,86439.24083333333,-9,-0.007887817703768623,False

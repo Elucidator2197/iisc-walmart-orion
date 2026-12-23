@@ -1,0 +1,76 @@
+== log_detectors read
+RESULT: winner simple_rule_any_critical, setting rule=any_critical, mean roc_auc 0.3839 over 1 fold(s); runner-up simple_rule_volume 0.2768; best three: simple_rule_any_critical, simple_rule_volume, count_pca; tie flag: no
+DECISION: the log detectors that feed the fusion and A+B (the best one and the best three). Outcome: simple_rule_any_critical is the best detector
+REASON: the setting with the highest mean over the folds: highest_mean
+== seq_detectors read
+RESULT: winner markov, setting drain_depth=4, drain_sim=0.5, order=1, smoothing=0.5, mean roc_auc 0.0000 over 1 fold(s); runner-up lstm 0.0000; best three: markov, lstm; tie flag: yes
+DECISION: nothing that is served; the result is reported as restricted, matched, not served. Outcome: markov is the best detector
+REASON: settings within the margin of the best are tied and the simplest of them is kept: tie_kept_top
+== fusion read
+RESULT: best fusion: average on top1; mean ROC-AUC 0.8103, best single detector 0.8103, gain 0.0000, better in 0 of 1 fold(s)
+DECISION: architecture A (the way the scores are combined). Outcome: A is fitted with average on top1; it passed the add-on rule against the best single detector: no
+REASON: a fusion beats the best single detector only under the add-on or switching rule: a gain of at least 0.0200 and better in at least 3 folds
+== predictor read
+RESULT: winner logistic_regression (logistic_regression), setting C=0.1, class_weight=balanced, penalty=l1, profile_codes=false, mean roc_auc 0.8952 over 2 fold(s); runner-up sgd 0.8952; tie flag: yes
+DECISION: architecture B (the model that is frozen). Outcome: logistic_regression is chosen
+REASON: settings within the margin of the best are tied and the simplest of them is kept: tie_kept_top
+== addons read
+RESULT: ledger_system_events: gain -0.0172, better in 0 fold(s), kept: no
+DECISION: which groups join B (the default stays unless a group passes the add-on rule). Outcome: groups kept: none; the default is unchanged
+REASON: the add-on or switching rule: a gain of at least 0.0200 and better in at least 3 folds
+== learning_curve read
+RESULT: 5 weeks: 0.1293; all weeks: 0.9483
+DECISION: nothing (a curve is reported; no setting changes). Outcome: no setting changes
+REASON: a learning curve is reported; it is never a reason to change a setting
+== a_plus_b read
+RESULT: score set top3: mean roc_auc with the scores 0.8621, without 0.9483, gain -0.0862, better in 0 fold(s), passed: no; score set top1: mean roc_auc with the scores 0.8448, without 0.9483, gain -0.1034, better in 0 fold(s), passed: no
+DECISION: whether A+B is adopted. Outcome: A+B is not adopted; B stays
+REASON: the add-on or switching rule: a gain of at least 0.0200 and better in at least 3 folds; not adopted: no score set passed the add-on rule; B stays
+== calibration read
+RESULT: winner none (none), setting method=none, mean neg_brier -0.1345 over 1 fold(s); runner-up histogram -0.0151; tie flag: yes
+DECISION: the calibration method fitted at the freeze. Outcome: none is chosen (the reference setting)
+REASON: the challenger did not pass the switching rule, so the reference stays: switching_failed_kept_reference (gain=0.118188435, folds_better=1)
+== lists read
+RESULT: design in use: weekly list of 50 PCs, horizon 14 days, mean precision 0.0200; best precision 0.0200 shared by 3 design(s); a winner is claimed: no
+DECISION: the design in use (it stays unless the user changes it). Outcome: the design in use stays
+REASON: Validation rows are one row per PC and reference day, and in the v6 design every case is referenced on its ticket day, so every case has a lead time of 0 days. Horizons of 7 and 14 days therefore give the same cases, and a horizon above 14 gives the same cases as 14 because rows carry only the 14-day label. Designs that differ only in the horizon give the same lists and the same metrics, so the contest cannot tell them apart and claims no winner between them. The frame and the label are unchanged (OQ-29). the design in use stays unless the user changes it; no winner is claimed between designs that cannot be told apart
+== macs read
+RESULT: random_forest: 1.0000; extra_trees: 1.0000; xgboost: 1.0000
+DECISION: nothing is changed; the Mac result is reported beside the Windows result. Outcome: no setting changes
+REASON: the same code on the Mac group, with the settings the Windows contest chose; reported beside the Windows result
+== extras read
+RESULT: winner extras (extras), setting kind=survival_cox, model=reference, penalizer=2.0, mean roc_auc 0.6034 over 1 fold(s); tie flag: no
+DECISION: an extra is adopted only through the add-on or the switching rule. Outcome: extras is chosen
+REASON: only_setting
+== label_classifier read
+RESULT: winner minilm_logistic (minilm_logistic), setting C=0.1, mean roc_auc 0.9919 over 1 fold(s); runner-up complement_nb 0.9850; tie flag: no
+DECISION: whether a text model backs the keyword rules. Outcome: minilm_logistic is chosen
+REASON: the setting with the highest mean over the folds: highest_mean
+== fix_classifier read
+RESULT: winner most_common_fix, setting (default), mean f1_macro 0.0237 over 1 fold(s); mean top-three accuracy 0.3000 (floor 0.3000); runner-up hybrid_text_telemetry 0.2864
+DECISION: the likely-fix model of the ticket side. Outcome: most_common_fix is chosen (the simple rule: always the most common fix)
+REASON: the challenger did not pass the switching rule, so the reference stays: switching_failed_kept_reference (gain=0.262648221, folds_better=1); floor: mean top-3 accuracy at least that of always the most common fix
+== issue_type read
+RESULT: winner issue_logistic (linear), setting model=logistic_regression, profile_codes=false, mean f1_macro 0.0000 over 1 fold(s); runner-up issue_forest 0.0000; tie flag: yes
+DECISION: the issue-type model. Outcome: issue_logistic is chosen (the reference setting)
+REASON: settings within the margin of the best are tied and the simplest of them is kept: tie_kept_top
+== vectordb read
+RESULT: not measured: no HNSW job ran: hnswlib is not installed (OQ-51); the Qdrant server result is not measured (OQ-48)
+DECISION: the index settings of the ticket search. Outcome: no index setting is chosen
+REASON: highest mean Recall@10, then lowest p95 query time, then size
+== retrieval read
+RESULT: random_past_ticket: MRR 0.3413, precision at three 0.2267; tfidf_cosine: MRR 0.8050, precision at three 0.7067; embedding_cosine: MRR 0.7647, precision at three 0.7133; folds: 1
+DECISION: the retrieval method that is served. Outcome: served: tfidf_cosine; embeddings adopted over TF-IDF: no; best by MRR: tfidf_cosine
+REASON: embeddings are adopted over TF-IDF only if they beat it on both MRR and Precision@3 (means over the folds)
+== duplicates read
+RESULT: winner average_link (average_link), setting same_ci=true, same_group=true, template_cut=20, threshold=0.6, window_days=3, mean pair_f1 0.0441 over 1 fold(s); runner-up leader 0.0275; tie flag: no
+DECISION: the settings of the duplicate groups. Outcome: average_link is chosen
+REASON: the setting with the highest mean over the folds: highest_mean
+== kg read
+RESULT: best method tfidf_nearest_cases, setting k=5: top-one accuracy 0.5000 on 80 tickets; methods compared: 7
+DECISION: the fix-suggestion method of the explanation. Outcome: tfidf_nearest_cases beats the reference
+REASON: top-1 accuracy; a method beats the reference only with McNemar p < 0.05 (pooled over the folds)
+== variants not run
+RESULT: not run at this scale (results/variants/winner_smoke.json does not exist)
+DECISION: none yet: the variant of the serving pipeline
+REASON: no rule has been applied yet

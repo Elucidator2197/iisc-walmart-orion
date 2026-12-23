@@ -1,0 +1,17 @@
+......F..............                                                    [100%]
+=================================== FAILURES ===================================
+____________ test_a_detector_list_that_is_too_short_stops_the_plan _____________
+
+    def test_a_detector_list_that_is_too_short_stops_the_plan():
+        toy_winners()
+        put("log_detectors", {"top3": top("l", ["count_pca__dddd4444"])})
+        put("a_plus_b", {"adopted": True, "part1": {"best": "top3"}, "part2": {"winner": {"setting": {"score_set": "top3", "part": "finalists"}}, "family": "extra_trees"}})
+>       with pytest.raises(IndexError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE IndexError
+
+tests/unit/test_freeze_modules.py:98: Failed
+=========================== short test summary info ============================
+FAILED tests/unit/test_freeze_modules.py::test_a_detector_list_that_is_too_short_stops_the_plan
+1 failed, 20 passed in 2.08s
+exit 1

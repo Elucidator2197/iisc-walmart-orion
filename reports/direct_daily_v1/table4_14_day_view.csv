@@ -1,0 +1,487 @@
+input_set,cadence,window_selector,budget,setup,issue,tickets_in_universe,caught_within_7_days,caught_within_14_days,hours_within_7_days,hours_within_14_days,alerts
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,TOTAL,560.0,110.0,117.0,2068.290277777778,2220.3186111111113,14460.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Slow / unresponsive,249.0,70.0,74.0,781.4080555555556,877.6852777777779,7827.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,319.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,418.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Disk space / storage,75.0,38.0,41.0,1286.7072222222223,1342.4583333333333,5806.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Driver reinstall,107.0,1.0,1.0,0.1436111111111111,0.1436111111111111,90.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w1,1,daily|A3r_rc|w1|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,TOTAL,560.0,152.0,176.0,2995.211111111111,4874.1475,72305.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Slow / unresponsive,249.0,96.0,106.0,1254.9802777777777,2319.223055555555,35429.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1935.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,2383.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Disk space / storage,75.0,46.0,49.0,1736.6119444444444,1831.4361111111114,15998.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Driver reinstall,107.0,9.0,20.0,3.5458333333333334,723.4152777777776,16543.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,17.0
+A3r_rc,daily,w1,5,daily|A3r_rc|w1|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,TOTAL,560.0,82.0,98.0,1236.1183333333333,2190.2730555555554,14459.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Slow / unresponsive,249.0,59.0,64.0,553.723888888889,670.6922222222221,5324.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Crash / blue screen / restart,26.0,0.0,1.0,0.0,0.0,967.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,897.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Disk space / storage,75.0,19.0,23.0,681.1983333333333,827.4286111111112,1351.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Driver reinstall,107.0,3.0,9.0,1.1647222222222222,692.1208333333333,2423.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_rc,daily,w1,split,daily|A3r_rc|w1|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,TOTAL,560.0,101.0,106.0,1857.0477777777778,1877.226388888889,14460.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Slow / unresponsive,249.0,59.0,62.0,286.0619444444444,286.9747222222222,5818.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,310.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Boot / power,36.0,0.0,0.0,0.0,0.0,111.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Disk space / storage,75.0,42.0,44.0,1570.9858333333334,1590.2516666666668,8172.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Driver reinstall,107.0,0.0,0.0,0.0,0.0,49.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w3,1,daily|A3r_rc|w3|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,TOTAL,560.0,166.0,187.0,4813.921944444444,5728.308611111111,72305.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Slow / unresponsive,249.0,112.0,120.0,3218.7736111111108,3261.4300000000003,46770.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,629.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Boot / power,36.0,0.0,0.0,0.0,0.0,131.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Disk space / storage,75.0,43.0,46.0,1590.1394444444445,1702.0616666666667,9593.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Driver reinstall,107.0,11.0,21.0,5.008888888888889,764.8169444444444,13925.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,63.0
+A3r_rc,daily,w3,5,daily|A3r_rc|w3|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,1194.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,TOTAL,560.0,86.0,100.0,955.8636111111109,1762.2116666666666,14459.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Slow / unresponsive,249.0,59.0,61.0,173.72750000000002,174.72833333333335,5324.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Crash / blue screen / restart,26.0,0.0,1.0,0.0,0.02277777777777778,967.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Disk space / storage,75.0,20.0,24.0,777.3152777777777,888.6391666666667,1351.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Driver reinstall,107.0,7.0,14.0,4.820833333333333,698.821388888889,2423.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_rc,daily,w3,split,daily|A3r_rc|w3|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,TOTAL,560.0,108.0,114.0,1385.913611111111,1473.1219444444446,14460.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Slow / unresponsive,249.0,69.0,71.0,149.17777777777778,150.32166666666666,8165.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,300.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Crash / blue screen / restart,26.0,0.0,1.0,0.0,0.02277777777777778,42.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Boot / power,36.0,0.0,0.0,0.0,0.0,196.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Disk space / storage,75.0,38.0,41.0,1236.4844444444443,1322.526111111111,5240.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Driver reinstall,107.0,1.0,1.0,0.2513888888888889,0.2513888888888889,461.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,2.0
+A3r_rc,daily,w7,1,daily|A3r_rc|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,54.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,TOTAL,560.0,166.0,184.0,3925.410555555555,4913.698333333334,72305.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Slow / unresponsive,249.0,114.0,124.0,2167.9624999999996,2370.1919444444443,45853.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,295.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,430.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Boot / power,36.0,3.0,3.0,149.48083333333335,149.48083333333335,7371.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Disk space / storage,75.0,44.0,46.0,1606.743888888889,1701.5500000000002,12659.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Driver reinstall,107.0,4.0,10.0,1.2005555555555556,692.4527777777778,5478.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,13.0
+A3r_rc,daily,w7,5,daily|A3r_rc|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,206.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,TOTAL,560.0,83.0,95.0,892.7911111111111,1681.5625,14459.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Slow / unresponsive,249.0,59.0,63.0,172.36638888888888,175.16305555555556,5324.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Disk space / storage,75.0,20.0,21.0,719.535,812.1913888888889,1351.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Driver reinstall,107.0,3.0,10.0,0.8669444444444445,694.1852777777779,2423.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_rc,daily,w7,split,daily|A3r_rc|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,TOTAL,560.0,110.0,115.0,2057.7433333333333,2158.672777777778,14460.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Slow / unresponsive,249.0,69.0,69.0,784.7933333333334,784.7933333333334,7047.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,589.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Crash / blue screen / restart,26.0,0.0,1.0,0.0,0.02277777777777778,41.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,596.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Disk space / storage,75.0,38.0,42.0,1272.5236111111112,1373.4302777777777,6000.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Driver reinstall,107.0,2.0,2.0,0.395,0.395,131.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_rc,daily,soonest,1,daily|A3r_rc|soonest|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,56.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,TOTAL,560.0,160.0,177.0,3657.559444444444,4738.288888888889,72305.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Slow / unresponsive,249.0,103.0,107.0,1970.5163888888887,2137.4483333333333,35256.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1996.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,352.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Boot / power,36.0,2.0,3.0,149.44944444444445,149.48083333333335,6039.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Disk space / storage,75.0,43.0,48.0,1529.8908333333331,1752.983888888889,15398.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Driver reinstall,107.0,11.0,18.0,7.680000000000001,698.3530555555554,12335.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,39.0
+A3r_rc,daily,soonest,5,daily|A3r_rc|soonest|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,890.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,TOTAL,560.0,88.0,102.0,1453.726111111111,2244.498888888889,14459.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Slow / unresponsive,249.0,62.0,65.0,669.8177777777778,671.2608333333333,5324.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,897.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Disk space / storage,75.0,21.0,25.0,783.1466666666666,879.0944444444444,1351.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Driver reinstall,107.0,3.0,10.0,0.7075,694.0894444444444,2423.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_rc,daily,soonest,split,daily|A3r_rc|soonest|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,TOTAL,560.0,122.0,128.0,3229.261111111111,3311.017777777777,14460.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Slow / unresponsive,249.0,85.0,88.0,2016.3111111111111,2017.6016666666667,9893.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Boot / power,36.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Disk space / storage,75.0,35.0,37.0,1211.8036111111112,1292.1230555555555,4435.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Driver reinstall,107.0,2.0,3.0,1.146388888888889,1.2930555555555556,111.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,21.0
+A4_rc,daily,w1,1,daily|A4_rc|w1|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,TOTAL,560.0,177.0,201.0,6134.290555555555,7611.183611111111,72305.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Slow / unresponsive,249.0,122.0,133.0,4410.390555555556,5033.271111111112,46389.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,44.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Boot / power,36.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Disk space / storage,75.0,47.0,50.0,1698.6580555555554,1793.4822222222222,18924.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Driver reinstall,107.0,8.0,18.0,25.241944444444442,784.4302777777777,6915.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,33.0
+A4_rc,daily,w1,5,daily|A4_rc|w1|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,TOTAL,560.0,97.0,114.0,3189.0333333333333,3449.8430555555556,14459.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Slow / unresponsive,249.0,66.0,71.0,1803.4858333333334,1958.5386111111113,5324.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Crash / blue screen / restart,26.0,0.0,1.0,0.0,0.02277777777777778,967.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Disk space / storage,75.0,18.0,22.0,644.9813888888889,748.5991666666666,1351.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Driver reinstall,107.0,12.0,19.0,717.6491666666666,719.7655555555556,2423.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Wi-Fi,24.0,1.0,1.0,22.916944444444443,22.916944444444443,1726.0
+A4_rc,daily,w1,split,daily|A4_rc|w1|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,TOTAL,560.0,115.0,123.0,3050.5224999999996,3250.0669444444447,14460.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Slow / unresponsive,249.0,78.0,82.0,1902.0988888888887,1953.5519444444444,8804.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,650.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,72.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Boot / power,36.0,0.0,0.0,0.0,0.0,51.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Disk space / storage,75.0,36.0,39.0,1148.1975,1295.286111111111,4662.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Driver reinstall,107.0,1.0,2.0,0.22611111111111112,1.228888888888889,221.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w3,1,daily|A4_rc|w3|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,TOTAL,560.0,184.0,203.0,6968.698333333334,8009.719444444445,72305.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Slow / unresponsive,249.0,129.0,139.0,5287.853611111111,5524.210555555556,50996.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,770.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Crash / blue screen / restart,26.0,1.0,1.0,46.25527777777778,46.25527777777778,1269.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Boot / power,36.0,0.0,0.0,0.0,0.0,36.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Disk space / storage,75.0,44.0,47.0,1606.743888888889,1718.6661111111114,9929.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Driver reinstall,107.0,10.0,16.0,27.845555555555556,720.5875,8870.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,89.0
+A4_rc,daily,w3,5,daily|A4_rc|w3|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,346.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,TOTAL,560.0,113.0,125.0,2589.1466666666665,3374.7694444444446,14459.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Slow / unresponsive,249.0,64.0,66.0,1598.6166666666668,1599.4150000000002,5324.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Crash / blue screen / restart,26.0,1.0,1.0,46.25527777777778,46.25527777777778,967.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Disk space / storage,75.0,26.0,27.0,771.013888888889,863.6702777777779,1351.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Driver reinstall,107.0,21.0,30.0,30.856944444444437,723.0250000000001,2423.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Wi-Fi,24.0,1.0,1.0,142.4038888888889,142.4038888888889,1726.0
+A4_rc,daily,w3,split,daily|A4_rc|w3|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,TOTAL,560.0,119.0,129.0,2456.9330555555553,3247.7699999999995,14460.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Slow / unresponsive,249.0,79.0,85.0,1329.3641666666667,1336.0302777777777,9681.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,378.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,142.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Boot / power,36.0,0.0,0.0,0.0,0.0,173.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Disk space / storage,75.0,35.0,37.0,1125.9986111111111,1220.8047222222222,3552.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Driver reinstall,107.0,5.0,7.0,1.5702777777777779,690.935,523.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,w7,1,daily|A4_rc|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,11.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,TOTAL,560.0,184.0,199.0,6619.842222222222,7446.5761111111115,72305.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Slow / unresponsive,249.0,129.0,134.0,4853.0536111111105,4894.4925,43013.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1431.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,699.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Boot / power,36.0,2.0,2.0,149.4077777777778,149.4077777777778,8371.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Disk space / storage,75.0,43.0,45.0,1590.1394444444445,1684.9455555555558,13154.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Driver reinstall,107.0,10.0,18.0,27.241388888888885,717.7302777777777,5326.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,19.0
+A4_rc,daily,w7,5,daily|A4_rc|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,292.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,TOTAL,560.0,118.0,134.0,2000.5480555555555,3075.043055555556,14459.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Slow / unresponsive,249.0,57.0,62.0,887.1172222222222,1172.1325,5324.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Disk space / storage,75.0,29.0,32.0,933.3127777777778,1030.6058333333333,1351.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Driver reinstall,107.0,31.0,39.0,37.714166666666664,729.9008333333334,2423.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Wi-Fi,24.0,1.0,1.0,142.4038888888889,142.4038888888889,1726.0
+A4_rc,daily,w7,split,daily|A4_rc|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,TOTAL,560.0,122.0,131.0,3494.191111111111,3761.352222222222,14460.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Slow / unresponsive,249.0,85.0,90.0,2329.4402777777777,2484.886388888889,9344.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,602.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,175.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Boot / power,36.0,0.0,0.0,0.0,0.0,209.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Disk space / storage,75.0,36.0,39.0,1164.5247222222222,1275.2369444444444,3854.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Driver reinstall,107.0,1.0,2.0,0.22611111111111112,1.228888888888889,265.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_rc,daily,soonest,1,daily|A4_rc|soonest|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,11.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,TOTAL,560.0,198.0,209.0,6823.406944444445,7611.070555555556,72305.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Slow / unresponsive,249.0,135.0,136.0,5062.798333333332,5063.161666666666,43911.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1132.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Crash / blue screen / restart,26.0,1.0,1.0,46.25527777777778,46.25527777777778,1437.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Boot / power,36.0,0.0,0.0,0.0,0.0,597.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Disk space / storage,75.0,46.0,49.0,1682.0536111111112,1776.877777777778,17044.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Driver reinstall,107.0,16.0,23.0,32.299722222222215,724.7758333333331,7800.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,100.0
+A4_rc,daily,soonest,5,daily|A4_rc|soonest|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,284.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,TOTAL,560.0,120.0,136.0,3715.473611111111,4154.173333333333,14459.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Slow / unresponsive,249.0,62.0,68.0,1965.414722222222,2303.5230555555554,5324.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Crash / blue screen / restart,26.0,2.0,2.0,46.278055555555554,46.278055555555554,967.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Disk space / storage,75.0,28.0,31.0,818.3727777777777,915.6658333333334,1351.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Driver reinstall,107.0,26.0,33.0,720.0872222222221,723.3855555555556,2423.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Wi-Fi,24.0,2.0,2.0,165.32083333333335,165.32083333333335,1726.0
+A4_rc,daily,soonest,split,daily|A4_rc|soonest|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,TOTAL,560.0,107.0,116.0,2135.4061111111114,2163.341944444445,14460.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Slow / unresponsive,249.0,66.0,71.0,760.1066666666666,763.9297222222222,6440.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,63.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,211.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,963.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Disk space / storage,75.0,38.0,42.0,1375.053611111111,1399.1663888888888,6581.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Driver reinstall,107.0,2.0,2.0,0.21444444444444444,0.21444444444444444,202.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,w1,1,daily|A3r_base|w1|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,TOTAL,560.0,160.0,177.0,4249.258611111111,4891.936111111111,72305.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Slow / unresponsive,249.0,93.0,101.0,1686.6305555555555,2084.1066666666666,28224.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,353.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,214.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,980.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Disk space / storage,75.0,48.0,50.0,1840.4933333333333,1935.2994444444446,21296.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Driver reinstall,107.0,18.0,25.0,722.1033333333332,872.498611111111,21163.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,75.0
+A3r_base,daily,w1,5,daily|A3r_base|w1|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,TOTAL,560.0,86.0,104.0,1176.766388888889,2251.2230555555557,14459.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Slow / unresponsive,249.0,63.0,67.0,646.2933333333333,648.8588888888888,5324.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,897.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Disk space / storage,75.0,17.0,27.0,527.4497222222222,906.6452777777779,1351.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Driver reinstall,107.0,4.0,8.0,2.9691666666666663,695.6647222222222,2423.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_base,daily,w1,split,daily|A3r_base|w1|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,TOTAL,560.0,105.0,111.0,1608.401388888889,1630.1861111111111,14460.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Slow / unresponsive,249.0,62.0,64.0,286.6272222222222,288.45138888888886,5966.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,191.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,923.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Boot / power,36.0,0.0,0.0,0.0,0.0,117.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Disk space / storage,75.0,40.0,42.0,1320.3763888888889,1339.6422222222222,6662.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Driver reinstall,107.0,3.0,5.0,1.3977777777777778,2.0925,587.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,w3,1,daily|A3r_base|w3|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,14.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,TOTAL,560.0,161.0,178.0,3730.4249999999997,4810.090277777777,72305.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Slow / unresponsive,249.0,104.0,113.0,2111.431944444444,2406.264166666667,42960.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,189.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,1967.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Boot / power,36.0,0.0,0.0,0.0,0.0,138.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Disk space / storage,75.0,44.0,46.0,1607.2555555555557,1702.0616666666667,13883.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Driver reinstall,107.0,13.0,19.0,11.7375,701.7644444444444,13135.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,22.0
+A3r_base,daily,w3,5,daily|A3r_base|w3|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,11.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,TOTAL,560.0,82.0,96.0,804.2997222222223,1701.7208333333333,14459.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Slow / unresponsive,249.0,56.0,60.0,33.047222222222224,173.44750000000002,5324.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Disk space / storage,75.0,20.0,22.0,766.9925000000001,830.4358333333334,1351.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Driver reinstall,107.0,6.0,14.0,4.260000000000001,697.8375000000001,2423.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_base,daily,w3,split,daily|A3r_base|w3|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,TOTAL,560.0,110.0,114.0,1565.075277777778,2301.9555555555553,14460.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Slow / unresponsive,249.0,69.0,69.0,289.7905555555555,289.7905555555555,6901.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,289.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,35.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Boot / power,36.0,0.0,0.0,0.0,0.0,462.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Disk space / storage,75.0,39.0,41.0,1275.0105555555556,1322.526111111111,6192.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Driver reinstall,107.0,1.0,3.0,0.2513888888888889,689.6161111111111,366.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,w7,1,daily|A3r_base|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,215.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,TOTAL,560.0,163.0,175.0,4074.698333333333,4968.277222222222,72305.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Slow / unresponsive,249.0,113.0,119.0,2443.257222222222,2534.9466666666667,50365.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,511.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,446.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,2338.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Disk space / storage,75.0,45.0,48.0,1630.6377777777777,1742.5600000000002,14222.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Driver reinstall,107.0,3.0,6.0,0.7075,690.6747222222222,4154.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,107.0
+A3r_base,daily,w7,5,daily|A3r_base|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,162.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,TOTAL,560.0,81.0,91.0,851.0119444444445,1630.1763888888888,14459.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Slow / unresponsive,249.0,55.0,59.0,138.1047222222222,167.81666666666666,5324.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Disk space / storage,75.0,18.0,20.0,710.6363888888889,768.0836111111112,1351.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Driver reinstall,107.0,7.0,11.0,2.2480555555555557,694.2533333333333,2423.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_base,daily,w7,split,daily|A3r_base|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,TOTAL,560.0,115.0,118.0,1610.9955555555557,1614.7808333333332,14460.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Slow / unresponsive,249.0,70.0,72.0,290.09916666666663,291.7347222222222,6957.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,349.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,212.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,1166.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Disk space / storage,75.0,40.0,41.0,1320.3763888888889,1322.526111111111,5395.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Driver reinstall,107.0,3.0,3.0,0.4658333333333333,0.4658333333333333,168.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A3r_base,daily,soonest,1,daily|A3r_base|soonest|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,213.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,TOTAL,560.0,165.0,180.0,4076.570833333333,5104.6241666666665,72305.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Slow / unresponsive,249.0,102.0,110.0,2383.7194444444444,2627.3005555555555,34669.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,406.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,1933.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Boot / power,36.0,2.0,2.0,0.10444444444444445,0.10444444444444445,2781.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Disk space / storage,75.0,46.0,48.0,1658.1777777777777,1752.983888888889,19289.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Driver reinstall,107.0,14.0,19.0,34.546388888888885,724.2124999999999,13026.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,27.0
+A3r_base,daily,soonest,5,daily|A3r_base|soonest|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,174.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,TOTAL,560.0,92.0,106.0,1381.7972222222222,2273.6908333333336,14459.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Slow / unresponsive,249.0,62.0,65.0,617.6027777777776,647.1144444444444,5324.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Disk space / storage,75.0,21.0,28.0,756.76,926.8252777777778,1351.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Driver reinstall,107.0,8.0,12.0,7.411666666666667,699.7283333333335,2423.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r_base,daily,soonest,split,daily|A3r_base|soonest|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,TOTAL,560.0,115.0,129.0,2604.315,3722.969722222222,14460.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Slow / unresponsive,249.0,73.0,83.0,1334.5819444444446,1679.1108333333332,7746.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,294.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,490.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Boot / power,36.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Disk space / storage,75.0,38.0,39.0,1268.4727777777778,1353.0872222222222,5269.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Driver reinstall,107.0,4.0,7.0,1.2602777777777778,690.7716666666666,661.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w1,1,daily|A4_base|w1|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,TOTAL,560.0,183.0,197.0,6065.071944444444,7229.683333333334,72305.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Slow / unresponsive,249.0,127.0,132.0,4199.6177777777775,4577.983611111111,44660.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,427.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,409.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Boot / power,36.0,1.0,1.0,0.03138888888888889,0.03138888888888889,1034.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Disk space / storage,75.0,48.0,50.0,1840.4933333333333,1935.2994444444446,21827.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Driver reinstall,107.0,7.0,14.0,24.929444444444442,716.3688888888888,3948.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w1,5,daily|A4_base|w1|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,TOTAL,560.0,104.0,118.0,1986.570833333333,2739.7883333333334,14459.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Slow / unresponsive,249.0,62.0,65.0,1226.2033333333331,1227.6827777777776,5324.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Disk space / storage,75.0,23.0,27.0,752.535,812.7652777777778,1351.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Driver reinstall,107.0,19.0,26.0,7.8325,699.3402777777778,2423.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A4_base,daily,w1,split,daily|A4_base|w1|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,TOTAL,560.0,112.0,123.0,3002.293888888889,3193.8713888888888,14460.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Slow / unresponsive,249.0,69.0,76.0,1733.6016666666665,1786.6494444444445,7786.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,481.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,183.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Boot / power,36.0,0.0,0.0,0.0,0.0,36.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Disk space / storage,75.0,39.0,41.0,1266.968611111111,1404.9908333333333,5670.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Driver reinstall,107.0,4.0,6.0,1.7236111111111112,2.231111111111111,272.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w3,1,daily|A4_base|w3|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,32.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,TOTAL,560.0,179.0,201.0,6428.682222222223,7837.841944444446,72305.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Slow / unresponsive,249.0,124.0,137.0,4810.849722222222,5415.252777777778,54453.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,687.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,622.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Boot / power,36.0,0.0,0.0,0.0,0.0,359.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Disk space / storage,75.0,43.0,46.0,1590.1394444444445,1702.0616666666667,10697.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Driver reinstall,107.0,12.0,18.0,27.693055555555553,720.5274999999999,5424.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,46.0
+A4_base,daily,w3,5,daily|A4_base|w3|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,17.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,TOTAL,560.0,109.0,124.0,2353.5930555555556,3261.5538888888887,14459.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Slow / unresponsive,249.0,63.0,67.0,1458.4630555555555,1569.7041666666667,5324.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Disk space / storage,75.0,24.0,26.0,744.0913888888889,847.7641666666667,1351.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Driver reinstall,107.0,21.0,30.0,8.634722222222221,701.6816666666666,2423.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Wi-Fi,24.0,1.0,1.0,142.4038888888889,142.4038888888889,1726.0
+A4_base,daily,w3,split,daily|A4_base|w3|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,TOTAL,560.0,122.0,132.0,2260.2191666666663,3196.4275,14460.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Slow / unresponsive,249.0,78.0,81.0,1129.8569444444445,1280.8844444444444,8544.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,222.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,209.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,448.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Disk space / storage,75.0,35.0,38.0,1127.5102777777777,1222.7280555555556,4172.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Driver reinstall,107.0,8.0,12.0,2.778888888888889,692.7419444444444,670.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,w7,1,daily|A4_base|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,195.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,TOTAL,560.0,186.0,198.0,6585.208055555556,6765.550833333333,72305.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Slow / unresponsive,249.0,127.0,131.0,4151.907499999999,4235.7283333333335,43899.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1363.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,267.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Boot / power,36.0,3.0,3.0,149.48083333333335,149.48083333333335,8458.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Disk space / storage,75.0,43.0,45.0,1590.1394444444445,1684.9455555555558,12628.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Driver reinstall,107.0,13.0,19.0,693.6802777777777,695.396111111111,4249.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,153.0
+A4_base,daily,w7,5,daily|A4_base|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,1288.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,TOTAL,560.0,120.0,131.0,1996.7380555555555,2896.8163888888885,14459.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Slow / unresponsive,249.0,60.0,64.0,1009.8172222222222,1122.2302777777777,5324.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,897.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Disk space / storage,75.0,27.0,30.0,829.7116666666667,926.9077777777777,1351.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Driver reinstall,107.0,31.0,35.0,14.732222222222223,705.2013888888888,2423.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Wi-Fi,24.0,1.0,1.0,142.4038888888889,142.4038888888889,1726.0
+A4_base,daily,w7,split,daily|A4_base|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,TOTAL,560.0,122.0,130.0,3149.0933333333332,3992.3747222222223,14460.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Slow / unresponsive,249.0,78.0,83.0,1873.8797222222222,2025.6466666666668,7679.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,436.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,718.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,457.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Disk space / storage,75.0,38.0,39.0,1273.0872222222222,1275.2369444444444,4565.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Driver reinstall,107.0,5.0,7.0,2.0533333333333332,691.4180555555555,415.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4_base,daily,soonest,1,daily|A4_base|soonest|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,190.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,TOTAL,560.0,190.0,207.0,6204.174722222223,7473.561111111111,72305.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Slow / unresponsive,249.0,125.0,134.0,4350.994166666666,4683.7675,42096.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1513.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,1100.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Boot / power,36.0,2.0,3.0,0.10444444444444445,149.48083333333335,3967.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Disk space / storage,75.0,47.0,49.0,1823.888888888889,1918.6950000000002,17430.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Driver reinstall,107.0,16.0,21.0,29.187222222222218,721.6177777777776,5966.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,76.0
+A4_base,daily,soonest,5,daily|A4_base|soonest|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,157.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,TOTAL,560.0,118.0,131.0,2589.9786111111107,3540.4727777777775,14459.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Slow / unresponsive,249.0,63.0,67.0,1611.7986111111109,1723.8608333333332,5324.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Boot / power,36.0,1.0,1.0,0.07305555555555555,0.07305555555555555,897.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Disk space / storage,75.0,30.0,31.0,969.0233333333333,971.1730555555555,1351.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Driver reinstall,107.0,24.0,31.0,9.08361111111111,702.9619444444444,2423.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Wi-Fi,24.0,0.0,1.0,0.0,142.4038888888889,1726.0
+A4_base,daily,soonest,split,daily|A4_base|soonest|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,TOTAL,560.0,112.0,126.0,1794.9530555555557,1861.9255555555555,14460.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Slow / unresponsive,249.0,63.0,68.0,287.1877777777778,289.14611111111105,6257.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,0.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Boot / power,36.0,0.0,0.0,0.0,0.0,467.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Disk space / storage,75.0,41.0,43.0,1502.6794444444445,1565.161388888889,6381.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Driver reinstall,107.0,8.0,15.0,5.0858333333333325,7.618055555555556,1342.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,13.0
+A3r,weekly,w7,1,weekly|A3r|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,TOTAL,560.0,166.0,187.0,4310.498611111111,5322.428333333333,72305.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Slow / unresponsive,249.0,105.0,114.0,2693.773611111111,2901.6013888888892,52299.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1149.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Boot / power,36.0,0.0,0.0,0.0,0.0,807.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Disk space / storage,75.0,46.0,47.0,1607.5133333333335,1718.6661111111114,13697.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Driver reinstall,107.0,15.0,26.0,9.211666666666666,702.1608333333332,4339.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,14.0
+A3r,weekly,w7,5,weekly|A3r|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,TOTAL,560.0,101.0,110.0,1227.154722222222,1414.356111111111,14459.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Slow / unresponsive,249.0,59.0,61.0,614.6763888888888,620.0088888888888,5324.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Crash / blue screen / restart,26.0,1.0,1.0,0.02277777777777778,0.02277777777777778,967.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Disk space / storage,75.0,18.0,23.0,601.5313888888888,782.8558333333333,1351.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Driver reinstall,107.0,23.0,25.0,10.924166666666666,11.468611111111112,2423.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A3r,weekly,w7,split,weekly|A3r|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0
+A4,weekly,w7,1,weekly|A4|w7|1,TOTAL,560.0,123.0,137.0,2426.8505555555553,2817.4155555555553,14460.0
+A4,weekly,w7,1,weekly|A4|w7|1,Slow / unresponsive,249.0,64.0,72.0,1171.8902777777778,1515.3927777777776,7724.0
+A4,weekly,w7,1,weekly|A4|w7|1,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,55.0
+A4,weekly,w7,1,weekly|A4|w7|1,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A4,weekly,w7,1,weekly|A4|w7|1,Boot / power,36.0,0.0,0.0,0.0,0.0,0.0
+A4,weekly,w7,1,weekly|A4|w7|1,Disk space / storage,75.0,37.0,38.0,1245.8380555555555,1291.2038888888887,4618.0
+A4,weekly,w7,1,weekly|A4|w7|1,Driver reinstall,107.0,22.0,27.0,9.122222222222222,10.81888888888889,2063.0
+A4,weekly,w7,1,weekly|A4|w7|1,Wi-Fi,24.0,0.0,0.0,0.0,0.0,0.0
+A4,weekly,w7,1,weekly|A4|w7|1,Battery / charger,8.0,0.0,0.0,0.0,0.0,0.0
+A4,weekly,w7,5,weekly|A4|w7|5,TOTAL,560.0,183.0,205.0,5974.942222222222,6643.382500000001,72305.0
+A4,weekly,w7,5,weekly|A4|w7|5,Slow / unresponsive,249.0,106.0,117.0,3688.23,4144.710555555556,42413.0
+A4,weekly,w7,5,weekly|A4|w7|5,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,367.0
+A4,weekly,w7,5,weekly|A4|w7|5,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,0.0
+A4,weekly,w7,5,weekly|A4|w7|5,Boot / power,36.0,0.0,0.0,0.0,0.0,1129.0
+A4,weekly,w7,5,weekly|A4|w7|5,Disk space / storage,75.0,45.0,48.0,1582.4230555555557,1769.5702777777778,14679.0
+A4,weekly,w7,5,weekly|A4|w7|5,Driver reinstall,107.0,32.0,40.0,704.2891666666667,729.1016666666667,12819.0
+A4,weekly,w7,5,weekly|A4|w7|5,Wi-Fi,24.0,0.0,0.0,0.0,0.0,10.0
+A4,weekly,w7,5,weekly|A4|w7|5,Battery / charger,8.0,0.0,0.0,0.0,0.0,888.0
+A4,weekly,w7,split,weekly|A4|w7|split,TOTAL,560.0,117.0,121.0,1589.5913888888888,1593.3344444444444,14459.0
+A4,weekly,w7,split,weekly|A4|w7|split,Slow / unresponsive,249.0,61.0,62.0,579.3719444444444,580.3358333333332,5324.0
+A4,weekly,w7,split,weekly|A4|w7|split,Freezing / hanging,35.0,0.0,0.0,0.0,0.0,1047.0
+A4,weekly,w7,split,weekly|A4|w7|split,Crash / blue screen / restart,26.0,0.0,0.0,0.0,0.0,967.0
+A4,weekly,w7,split,weekly|A4|w7|split,Boot / power,36.0,0.0,0.0,0.0,0.0,897.0
+A4,weekly,w7,split,weekly|A4|w7|split,Disk space / storage,75.0,29.0,30.0,999.0572222222222,1001.2069444444444,1351.0
+A4,weekly,w7,split,weekly|A4|w7|split,Driver reinstall,107.0,27.0,29.0,11.162222222222223,11.791666666666668,2423.0
+A4,weekly,w7,split,weekly|A4|w7|split,Wi-Fi,24.0,0.0,0.0,0.0,0.0,1726.0
+A4,weekly,w7,split,weekly|A4|w7|split,Battery / charger,8.0,0.0,0.0,0.0,0.0,724.0

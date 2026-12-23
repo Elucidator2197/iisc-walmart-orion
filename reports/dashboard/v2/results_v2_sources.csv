@@ -1,0 +1,9 @@
+stage,target,value_pct_1dp,tickets,file,rows_read
+Most common fix for the issue (B1),fix,36.5,970,reports/kg_final/table_4_5_given_true_issue.csv,"target=right fix type, method=B1, issue=TOTAL, measure=hit_at_3, column value"
+Most common fix for the issue (B1),team,46.3,1305,reports/kg_final/table_4_5_given_true_issue.csv,"target=right team, method=B1, issue=TOTAL, measure=hit_at_3, column value"
+"PC's own last fix, else model (B3)",fix,50.7,970,reports/kg_final/table_4_5_given_true_issue.csv,"target=right fix type, method=B3, issue=TOTAL, measure=hit_at_3, column value"
+"PC's own last fix, else model (B3)",team,71.6,1305,reports/kg_final/table_4_5_given_true_issue.csv,"target=right team, method=B3, issue=TOTAL, measure=hit_at_3, column value"
+Learned ranker with the graph,fix,55.1,970,reports/kg_final/table_4_5_given_true_issue.csv,"target=right fix type, method=LTRH, issue=TOTAL, measure=hit_at_3, column value"
+Learned ranker with the graph,team,74.9,1305,reports/kg_final/table_4_5_given_true_issue.csv,"target=right team, method=LTRH, issue=TOTAL, measure=hit_at_3, column value"
+Triage when the ticket opens,fix,82.0,970,reports/improve_v2/i1_validation_hit_rates.csv,"model=stack_lgbm, tickets='8 issues (the step-21 ticket set)', target=fix, column hit_at_3"
+Triage when the ticket opens,team,91.9,1305,reports/improve_v2/i1_validation_hit_rates.csv,"model=stack_lgbm, tickets='8 issues (the step-21 ticket set)', target=team, column hit_at_3"

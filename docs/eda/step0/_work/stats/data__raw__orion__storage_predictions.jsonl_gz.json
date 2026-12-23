@@ -1,0 +1,227 @@
+{
+ "id": "data__raw__orion__storage_predictions.jsonl_gz",
+ "rows": 3868387,
+ "ncols": 38,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-07-30 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 3868387,
+   "rows_nonnull": 3868387,
+   "unparsed": 0,
+   "min_rows_week": 169940,
+   "median_rows_week": 297141,
+   "max_rows_week": 353808,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) + computer_id (all 3,868,387 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 3868387,
+   "distinct": 108266,
+   "surplus": 3760121,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 3868387,
+   "distinct": 3789422,
+   "surplus": 78965,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 3868387,
+   "distinct": 108266,
+   "surplus": 3760121,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 3868387,
+   "distinct": 3789422,
+   "surplus": 78965,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + flag_disk_capacity_event",
+   "rows_tested": 3868387,
+   "distinct": 3793707,
+   "surplus": 74680,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + reason_disk_cap_event",
+   "rows_tested": 3868387,
+   "distinct": 3793707,
+   "surplus": 74680,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + reason_n_codes",
+   "rows_tested": 3868387,
+   "distinct": 3808300,
+   "surplus": 60087,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + diskcap_event_count_7d",
+   "rows_tested": 3868387,
+   "distinct": 3800639,
+   "surplus": 67748,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + disklat_event_count_7d",
+   "rows_tested": 3868387,
+   "distinct": 3814535,
+   "surplus": 53852,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + computer_id",
+   "rows_tested": 3868387,
+   "distinct": 3868387,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + smart_severity",
+   "rows_tested": 3868387,
+   "distinct": 3816316,
+   "surplus": 52071,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + is_newly_flagged",
+   "rows_tested": 3868387,
+   "distinct": 3792802,
+   "surplus": 75585,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + day (day)",
+  "groups_with_dups": 45100,
+  "surplus_rows": 78965,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 45100,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_predictions",
+   "rows": 3868387,
+   "files": 13,
+   "first": "2026-07-30 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 108266
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 3868387
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "load_lag_days",
+   "rows_differ": 0
+  },
+  {
+   "a": "source_lag_days",
+   "b": "data_is_stale",
+   "rows_differ": 0
+  },
+  {
+   "a": "flag_disk_low",
+   "b": "reason_disk_low",
+   "rows_differ": 0
+  },
+  {
+   "a": "flag_smart_failure",
+   "b": "reason_smart_failure",
+   "rows_differ": 0
+  },
+  {
+   "a": "flag_disk_capacity_event",
+   "b": "reason_disk_cap_event",
+   "rows_differ": 0
+  },
+  {
+   "a": "flag_disk_latency",
+   "b": "reason_disk_latency",
+   "rows_differ": 0
+  },
+  {
+   "a": "flag_slow_boot",
+   "b": "reason_slow_boot",
+   "rows_differ": 0
+  },
+  {
+   "a": "cross_stability_signal",
+   "b": "reason_cross_stability",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`serial`: 0.0% blank strings (not null)",
+  "`storage_risk_level`: constant column (one distinct value, 0.0% null)",
+  "`source_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`load_lag_days`: constant column (one distinct value, 0.0% null)",
+  "`data_is_stale`: constant column (one distinct value, 0.0% null)",
+  "`computer_name` and `host` are identical in every row",
+  "`source_lag_days` and `load_lag_days` are identical in every row",
+  "`source_lag_days` and `data_is_stale` are identical in every row",
+  "`flag_disk_low` and `reason_disk_low` are identical in every row",
+  "`flag_smart_failure` and `reason_smart_failure` are identical in every row",
+  "`flag_disk_capacity_event` and `reason_disk_cap_event` are identical in every row",
+  "`flag_disk_latency` and `reason_disk_latency` are identical in every row",
+  "`flag_slow_boot` and `reason_slow_boot` are identical in every row",
+  "`cross_stability_signal` and `reason_cross_stability` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "serial",
+  "computer_id"
+ ],
+ "seconds": 197.0
+}

@@ -1,0 +1,41 @@
+{
+ "id": "archive__artifacts.parquet_v3",
+ "rows": 26280,
+ "ncols": 6,
+ "primary_date": null,
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {},
+ "one_row": "no tested key is unique. Closest: host -> 26,280 rows, 23,108 distinct, 3,172 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 26280,
+   "distinct": 23108,
+   "surplus": 3172,
+   "unique": false,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [
+  "`model`: 0.0% blank strings (not null)",
+  "`manufacturer`: 0.0% blank strings (not null)",
+  "`chassis_type`: 0.0% blank strings (not null)"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 0.4
+}

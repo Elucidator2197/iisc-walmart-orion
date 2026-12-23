@@ -1,0 +1,7 @@
+opened_from,region,px_25b,px_new,same_size,differing_pixels,diff_any_pct,max_abs_diff_level
+file,4.7a,"[2880, 3801]","[2880, 3801]",True,0,0.0,0
+file,4.7b,"[2880, 1011]","[2880, 1011]",True,0,0.0,0
+file,4.8a,"[2880, 2613]","[2880, 2613]",True,0,0.0,0
+file,4.8b,"[2880, 2670]","[2880, 2670]",True,0,0.0,0
+file,4.9,"[2925, 1451]","[2925, 1451]",True,0,0.0,0
+file,4.10,"[2925, 1409]","[2925, 1409]",True,0,0.0,0

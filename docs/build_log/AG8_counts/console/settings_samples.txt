@@ -1,0 +1,68 @@
+== addons
+    addon_forest {"group": "ledger_system_events", "model": "reference", "with_group": false} {} fold 2026-W39 ref False rank 1
+    addon_forest {"group": "ledger_system_events", "model": "reference", "with_group": true} {} fold 2026-W39 ref False rank 1
+   distinct settings: 2
+   addon metrics group-ish: {'group_inputs': 0, 'rows_with_data': 3415, 'training_rows_with_data': 3356, 'validation_rows_with_data': 59}
+== a_plus_b
+    logistic_regression {"C": 0.1, "class_weight": "balanced", "part": "test", "penalty": "l1", "profile_codes": false, "score_set": "none"} {} fold 2026-W39 ref True rank 1
+    logistic_regression {"C": 0.1, "class_weight": "balanced", "part": "test", "penalty": "l1", "profile_codes": false, "score_set": "top1"} {} fold 2026-W39 ref False rank 1
+    logistic_regression {"C": 0.1, "class_weight": "balanced", "part": "test", "penalty": "l1", "profile_codes": false, "score_set": "top3"} {} fold 2026-W39 ref False rank 1
+   distinct settings: 3
+   a_plus_b score_columns: []
+== learning_curve
+    curve_forest {"model": "reference", "train_weeks": null} {} fold 2026-W39 ref True rank 1
+    curve_forest {"model": "reference", "train_weeks": 5} {} fold 2026-W39 ref False rank 1
+   distinct settings: 2
+== extras
+    extras {"kind": "survival_cox", "model": "reference", "penalizer": 2.0} {} fold 2026-W39 ref False rank 1
+   distinct settings: 1
+== macs
+    xgboost {"learning_rate": 0.03, "max_depth": 3, "min_child_weight": 1, "n_estimators": 200, "profile_codes": false, "subsample": 0.8} {} fold 2026-W36 ref False rank 12
+    random_forest {"class_weight": "balanced", "max_depth": null, "max_features": "sqrt", "min_samples_leaf": 5, "n_estimators": 400, "profile_codes": false} {} fold 2026-W36 ref True rank 8
+    extra_trees {"class_weight": "balanced", "max_depth": null, "min_samples_leaf": 5, "n_estimators": 400, "profile_codes": false} {} fold 2026-W36 ref False rank 9
+   distinct settings: 3
+== fusion
+    logistic {"C": 0.01, "inputs": "top1", "interaction": false} {} fold 2026-W39 ref False rank 8
+    average {"inputs": "top1"} {} fold 2026-W39 ref False rank 1
+    rank_average {"inputs": "top1"} {} fold 2026-W39 ref False rank 5
+    calibrated_average {"calibrator": "platt", "inputs": "top1"} {} fold 2026-W39 ref False rank 7
+    noisy_or {"inputs": "top1"} {} fold 2026-W39 ref False rank 4
+    weighted_rank_average {"inputs": "top1"} {} fold 2026-W39 ref False rank 6
+   distinct settings: 10
+== window
+    window_forest {"min_days": 7, "model": "reference", "window_days": 45} {"min_days":7,"window_days":45} fold 2026-W39 ref True rank 1
+    window_forest {"min_days": 7, "model": "reference", "window_days": 30} {"min_days":7,"window_days":30} fold 2026-W39 ref False rank 1
+    window_forest {"min_days": 7, "model": "reference", "window_days": 30} {} fold 2026-W36 ref False rank 1
+   distinct settings: 3
+== gap
+    gap_forest {"design": "r1", "gap_days": 3, "model": "reference"} {"design":"r1","gap_days":3} fold 2026-W39 ref True rank 1
+    gap_forest {"design": "all_saturday", "gap_days": 14, "model": "reference"} {"design":"all_saturday","gap_days":14} fold 2026-W36 ref False rank 1
+    gap_forest {"design": "r1", "gap_days": 1, "model": "reference"} {"design":"r1","gap_days":1} fold 2026-W39 ref False rank 1
+    gap_forest {"design": "all_saturday", "gap_days": 1, "model": "reference"} {"design":"all_saturday","gap_days":1} fold 2026-W36 ref False rank 1
+    gap_forest {"design": "r1", "gap_days": 1, "model": "reference"} {} fold 2026-W36 ref False rank 1
+    gap_forest {"design": "all_saturday", "gap_days": 3, "model": "reference"} {"design":"all_saturday","gap_days":3} fold 2026-W36 ref True rank 1
+   distinct settings: 6
+== predictor
+    hist_gradient_boosting {"l2_regularization": 0.0, "learning_rate": 0.03, "max_depth": 6, "max_iter": 200, "profile_codes": false} {} fold 2026-W36 ref False rank 10
+    logistic_regression {"C": 0.1, "class_weight": "balanced", "penalty": "l1", "profile_codes": false} {} fold 2026-W38 ref False rank 3
+    sgd {"alpha": 1e-05, "class_weight": "balanced", "loss": "log_loss", "penalty": "l2", "profile_codes": false} {} fold 2026-W38 ref False rank 5
+    gaussian_nb {"profile_codes": false, "var_smoothing": 1e-09} {} fold 2026-W38 ref False rank 2
+    lightgbm {"class_weight": null, "learning_rate": 0.03, "min_child_samples": 20, "n_estimators": 200, "num_leaves": 15, "profile_codes": false} {} fold 2026-W36 ref False rank 11
+    decision_tree {"class_weight": "balanced", "criterion": "entropy", "max_depth": 5, "min_samples_leaf": 5, "profile_codes": false} {} fold 2026-W39 ref False rank 7
+   distinct settings: 15
+== calibration
+    histogram {"method": "histogram"} {} fold 2026-W39 ref False rank 5
+    beta {"method": "beta"} {} fold 2026-W39 ref False rank 4
+    none {"method": "none"} {} fold 2026-W39 ref True rank 1
+    logit {"method": "logit"} {} fold 2026-W39 ref False rank 3
+    platt {"method": "platt"} {} fold 2026-W39 ref False rank 2
+    isotonic {"method": "isotonic"} {} fold 2026-W39 ref False rank 6
+   distinct settings: 7
+== kg
+    text_classifier {} {} fold 2026-W37 ref False rank 6
+    most_common_fix {} {} fold 2026-W37 ref True rank 1
+    graph_patterns {"min_support": 15, "percentile": 80, "scoring": "lift"} {} fold 2026-W37 ref False rank 5
+    random_fix {"draw_seed": 0} {} fold 2026-W37 ref False rank 2
+    graph_nearest_cases {"drop_factor": "none", "k": 5} {} fold 2026-W37 ref False rank 4
+    text_plus_graph {"graph_weight": 0.3, "k": 15} {} fold 2026-W37 ref False rank 7
+   distinct settings: 7

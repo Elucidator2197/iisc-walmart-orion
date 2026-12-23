@@ -1,0 +1,162 @@
+{
+ "id": "data__raw__orion__system_events_daily.jsonl_gz",
+ "rows": 64159579,
+ "profiled_rows": 3216189,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 51,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-03-23 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 31,
+   "weeks_with_rows": 31,
+   "missing_weeks": [],
+   "rows_parsed": 64159579,
+   "rows_nonnull": 64159579,
+   "unparsed": null,
+   "min_rows_week": 1469651,
+   "median_rows_week": 2085523,
+   "max_rows_week": 2131251,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) (all 3,216,189 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 3216189,
+   "distinct": 19421,
+   "surplus": 3196768,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 3216189,
+   "distinct": 3216189,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 3216189,
+   "distinct": 19421,
+   "surplus": 3196768,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 3216189,
+   "distinct": 3216189,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "d3_system_events",
+   "rows": 64159579,
+   "files": 31,
+   "first": "2026-03-23 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 387954
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 64159579
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_critical",
+   "b": "system_critical",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_warning",
+   "b": "system_warning",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_verbose",
+   "b": "system_verbose",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_verbose",
+   "b": "storage_critical",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_verbose",
+   "b": "storage_warning",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_verbose",
+   "b": "storage_information",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_verbose",
+   "b": "storage_verbose",
+   "rows_differ": 0
+  },
+  {
+   "a": "all_other_level",
+   "b": "evid_none",
+   "rows_differ": 68
+  }
+ ],
+ "odd": [
+  "`all_verbose`: constant column (one distinct value, 0.0% null)",
+  "`system_verbose`: constant column (one distinct value, 0.0% null)",
+  "`storage_critical`: constant column (one distinct value, 0.0% null)",
+  "`storage_warning`: constant column (one distinct value, 0.0% null)",
+  "`storage_information`: constant column (one distinct value, 0.0% null)",
+  "`storage_verbose`: constant column (one distinct value, 0.0% null)",
+  "`evid_other`: constant column (one distinct value, 0.0% null)",
+  "`computer_name` and `host` are identical in every row",
+  "`all_critical` and `system_critical` are identical in every row",
+  "`all_warning` and `system_warning` are identical in every row",
+  "`all_verbose` and `system_verbose` are identical in every row",
+  "`all_verbose` and `storage_critical` are identical in every row",
+  "`all_verbose` and `storage_warning` are identical in every row",
+  "`all_verbose` and `storage_information` are identical in every row",
+  "`all_verbose` and `storage_verbose` are identical in every row",
+  "`all_other_level` and `evid_none` are identical in the sample but differ in 68 rows"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "computer_id",
+  "serial"
+ ],
+ "seconds": 57.7
+}

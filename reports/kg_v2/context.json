@@ -1,0 +1,23 @@
+{
+ "pairs": 1718,
+ "queries": 1641,
+ "alert_queries": 1045,
+ "shap_coverage_all_queries": 0.7093235831809872,
+ "shap_coverage_alert_queries_direct": 1.0,
+ "own_vector_share": 0.5167580743449116,
+ "methods_run": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "G1",
+  "G2",
+  "G3"
+ ],
+ "seconds": 240.22349405288696,
+ "known_label_pairs": {
+  "class": 806,
+  "fixtype": 1385,
+  "team": 1414
+ }
+}

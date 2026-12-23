@@ -1,0 +1,31 @@
+24:_NOT_BUILT: dict[str, str] = {
+25:    "report":       "AG8",
+29:def _stub(cmd: str) -> None:
+30:    ag = _NOT_BUILT.get(cmd, "a future AG")
+35:def _sha256_file(path: Path) -> str:
+47:def cmd_env(_args: argparse.Namespace) -> None:
+100:def cmd_setup(args: argparse.Namespace) -> None:
+115:def cmd_snapshot(args: argparse.Namespace) -> None:
+138:    def _copy_tree(src: Path, dst: Path) -> None:
+180:def cmd_run_data(args: argparse.Namespace) -> None:
+184:    guard.require_temp_root("run data")             # a test never runs the data gate on the real data (AG8 decision 3)
+202:def cmd_smoke(args: argparse.Namespace) -> None:
+211:def cmd_plan(args: argparse.Namespace) -> None:
+218:def cmd_run(args: argparse.Namespace) -> None:
+226:def cmd_status(_args: argparse.Namespace) -> None:
+231:def cmd_doctor(_args: argparse.Namespace) -> None:
+238:def cmd_audit(args: argparse.Namespace) -> None:
+249:def main() -> None:
+270:    # freeze / score-locked
+271:    fz = sub.add_parser("freeze", help="Gate G6, fit A, B and A+B on W05 to W39, write models/ and the freeze marker")
+274:    sl = sub.add_parser("score-locked", help="Score A, B and A+B once on W40 to W41 and once on W42 to W43 (a second call is refused)")
+276:                    help="full scores the models of the full freeze; smoke and dev score the models frozen at that scale and run only on a temporary root (tests)")
+285:    sub.add_parser("report", help=f"Not built yet (built in {_NOT_BUILT.get('report', '?')})")
+296:def _dispatch(parser: argparse.ArgumentParser, args: argparse.Namespace) -> None:
+323:    elif args.command == "freeze":
+324:        from ew.freeze import command as freeze_command
+325:        sys.exit(freeze_command.run(args.scale))
+326:    elif args.command == "score-locked":
+327:        from ew.freeze import locked_command
+329:    elif args.command in _NOT_BUILT:
+eda

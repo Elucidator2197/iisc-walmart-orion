@@ -1,0 +1,3 @@
+nearest centre of the saved close-note vector,tickets,same as the saved fix type,share,vector_norm_min,vector_norm_max
+"inner product (FAISS flat, as used)",12025,12025,1.0,0.9999998571400273,1.000000168680581
+euclidean (control),12025,12025,1.0,0.9999998571400273,1.000000168680581

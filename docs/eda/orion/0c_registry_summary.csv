@@ -1,0 +1,3 @@
+side,pcs,pcs_with_telemetry_rows,telemetry_rows,median_telemetry_days,in_population,retired_flag,store_pcs
+pcs_only,53579,53579.0,8692504.0,181.0,45120.0,52698.0,0.0
+in_both,385644,385644.0,117689639.0,397.0,313613.0,0.0,33108.0

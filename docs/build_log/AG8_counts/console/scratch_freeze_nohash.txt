@@ -1,0 +1,16 @@
+G6: passed for scale smoke (21 winners checked; check saved in results/freeze/g6_check_20261026T032629Z.csv)
+  fitted ocsvm__e761c44c (0.9 s)
+  fitted simple_rule_any_critical__2e8ba5a3 (2.1 s)
+  B: fitted in 0.5 s
+  A+B: not fitted (not adopted: no score set passed the add-on rule; B stays)
+  A: fitted in 0.1 s
+frozen: A, B; manifest MANIFEST.sha256; the freeze marker unlocks W40 to W43
+exit 0
+models: ['A/manifest.json', 'A/model.joblib', 'B/manifest.json', 'B/model.joblib', 'MANIFEST.sha256', 'freeze_record.json']
+verify: []
+marker exists: True
+{'B': ('ok', 0.541, 752.09), 'A+B': ('skipped', None, None), 'A': ('ok', 0.1012, 752.39)}
+training {'scale': 'smoke', 'first_week': '2026-W05', 'last_week': '2026-W39', 'rows': 4341, 'cases': 101, 'pcs': 492, 'weeks': 35, 'rows_outside_weeks': 0, 'purged_rows': 0, 'first_unread_week': '2026-W40'}
+calibration none 626 236
+served None
+second: 4 ['refused: the models are already frozen (models/ or the freeze marker exists); nothing is overwritten']

@@ -1,0 +1,9 @@
+39:def _u(key, salt):
+44:def _week(ts):
+49:def test_days():
+55:def assign(tickets, pcs_main, pcs_fresh, include_test):
+166:def _profile_codes(hosts, end_days, history, latest):
+187:def build(lookback=None, min_coverage=None, include_test=False, log=print, store=None):
+226:def sample_healthy(rows, per_case=None):
+251:def known_problem(rows, tickets):
+266:def fold_of(week):

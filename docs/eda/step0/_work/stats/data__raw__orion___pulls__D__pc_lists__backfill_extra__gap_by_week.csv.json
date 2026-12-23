@@ -1,0 +1,81 @@
+{
+ "id": "data__raw__orion___pulls__D__pc_lists__backfill_extra__gap_by_week.csv",
+ "rows": 7,
+ "ncols": 6,
+ "primary_date": "week",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W35",
+   "last": "2026-W41",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 7,
+   "rows_nonnull": 7,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "weekstr",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per `week` (distinct = rows = 7, no nulls)",
+ "key_tests": [
+  {
+   "key": "week",
+   "rows_tested": 7,
+   "distinct": 7,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "complete",
+   "rows_tested": 7,
+   "distinct": 7,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "no extra rows at all",
+   "rows_tested": 7,
+   "distinct": 7,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "examples",
+   "rows_tested": 7,
+   "distinct": 7,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pcs_to_pull",
+   "rows_tested": 7,
+   "distinct": 7,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [],
+ "odd": [],
+ "notes": [],
+ "id_stored": [],
+ "seconds": 0.4
+}

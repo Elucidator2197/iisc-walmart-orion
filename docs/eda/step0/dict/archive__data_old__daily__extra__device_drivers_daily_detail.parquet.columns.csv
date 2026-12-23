@@ -1,0 +1,15 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+driver_name,VARCHAR,0.000005,0.022665,0.022670,3253,exact,,,0,33,123,True,False,,hidden_id,"<id: 3,253 distinct>"
+driver_version,VARCHAR,0.000005,0.006581,0.006586,4392,exact,,,0,10,49,True,False,,hidden_id,"<id: 4,392 distinct>"
+driver_date,VARCHAR,0.000005,0.029181,0.029186,2442,exact,,,0,25,102,True,False,,hidden_id,"<id: 2,442 distinct>"
+first_seen,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-06 ; 2026-08-17 ; 2026-10-19 ; 2026-09-28 ; 2026-10-12
+last_seen,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-08-09 ; 2026-08-23 ; 2026-10-21 ; 2026-10-04 ; 2026-10-18
+days_seen,INTEGER,0.000000,0.000000,0.000000,7,exact,1,7,,,,False,False,,sample,4 ; 7 ; 3 ; 5 ; 1
+n_raw,BIGINT,0.000000,0.000000,0.000000,2,exact,1,2,,,,False,False,,sample,1 ; 2
+driver_class,VARCHAR,0.945381,0.001294,0.946675,49,exact,,,0,6,105,False,False,,sample,AUDIOPROCESSINGOBJECT ; SYSTEM ; NET ; DISPLAY ; 
+driver_provider,VARCHAR,0.945381,0.001685,0.947066,121,exact,,,0,6,52,False,False,,hidden_hicard,<string: 121 distinct>
+hardware_id,VARCHAR,0.945381,0.001685,0.947066,3366,exact,,,0,40,108,True,False,,hidden_id,"<id: 3,366 distinct>"
+driver_id,VARCHAR,0.945381,0.000391,0.945772,9718,exact (64-bit hash),,,0,60,143,False,True,,length_only,<text/list: length min 0 / median 60 / max 143>
+host,VARCHAR,0.000000,0.000000,0.000000,29044,exact,,,3,15,52,True,False,,hidden_id,"<id: 29,044 distinct>"
+pulls,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,7,8,26,False,False,,top_values,"option_a (4,831,933) ; oct_extend (2,690,584) ; new_pcs (809,360) ; option_a+sep_incident_pull (522,582) ; option_a+oct_extend (252,509)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,29044,exact,,,15,15,15,True,False,,hidden_id,"<id: 29,044 distinct>"

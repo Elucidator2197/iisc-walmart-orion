@@ -1,0 +1,31 @@
+{
+ "rule": "first alert of the 1% list of the last validation Saturday (list order = highest chance first) with no same-issue ticket opened or resolved in the 14 days before, and a daily reading among its three main reasons with a clear change (build.clear_change)",
+ "alerts_examined": 15,
+ "skipped_same_issue_ticket_14d": 11,
+ "skipped_no_daily_reading_among_reasons": 2,
+ "skipped_no_clear_change": 0,
+ "list_rank": 14,
+ "on_1pct_list": true,
+ "issue": "Driver reinstall",
+ "reading": "Problem events each day",
+ "reason_meaning": "events, all kinds: lowest day",
+ "reason_position": 2,
+ "chance": 1.0,
+ "peak_of_plotted_series": 249.5,
+ "peak_value_saved_in_reason_input": 39.5,
+ "peak_difference": 210.0,
+ "percent_axis_0_100": false,
+ "days_with_a_reading_of_43": 43,
+ "fixes_shown": [
+  "Accessibility feature pack ready",
+  "Accessibility feature reinstalled",
+  "Headset or audio device"
+ ],
+ "fix_places_in_ranker_order": [
+  1,
+  2,
+  3
+ ],
+ "tile_peak_shown": 249.5,
+ "tile_statistic_saved": "Fewest problem events on any day: 39.5"
+}

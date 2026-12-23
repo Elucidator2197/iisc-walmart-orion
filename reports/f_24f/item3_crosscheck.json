@@ -1,0 +1,10 @@
+{
+ "dashboard_rows": 2890,
+ "dashboard_by_issue": {
+  "Slow / unresponsive": 1748,
+  "Disk space / storage": 894,
+  "Driver reinstall": 238,
+  "Freezing / hanging": 10
+ },
+ "dashboard_chance_eq_1": 81
+}

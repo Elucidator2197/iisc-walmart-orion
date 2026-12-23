@@ -1,0 +1,50 @@
+{
+ "groups": [
+  "CORE",
+  "EVENTS",
+  "NEW"
+ ],
+ "n_inputs": 624,
+ "params": {
+  "subsample": 0.8,
+  "min_child_weight": 1,
+  "tree_method": "hist",
+  "eval_metric": "logloss",
+  "n_jobs": -1,
+  "balance": "scale_pos_weight",
+  "learning_rate": 0.03,
+  "max_depth": 3,
+  "n_estimators": 200
+ },
+ "seed": 0,
+ "cal_weeks": [
+  28,
+  29,
+  30,
+  31
+ ],
+ "oof_folds": {
+  "oof1": [
+   22,
+   23
+  ],
+  "oof2": [
+   24,
+   25
+  ],
+  "oof3": [
+   26,
+   27
+  ],
+  "oof4": [
+   28,
+   29
+  ],
+  "oof5": [
+   30,
+   31
+  ]
+ },
+ "n_train_rows": 71631,
+ "n_validation_rows": 65943
+}

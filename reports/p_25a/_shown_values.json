@@ -1,0 +1,537 @@
+[
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1971",
+  "shown": {
+   "rank": 1971,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Desktop",
+   "model_mask": "Model D",
+   "chance_txt": "1.2%",
+   "reason": "Disk used on its fullest day: 99% (most PCs: 43%)",
+   "reading": null,
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1972",
+  "shown": {
+   "rank": 1972,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Mini PC",
+   "model_mask": "Model B",
+   "chance_txt": "1.2%",
+   "reason": "Disk capacity events per day, on average: 0.07 (most PCs: 0)",
+   "reading": null,
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1973",
+  "shown": {
+   "rank": 1973,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Mini PC",
+   "model_mask": "Model B",
+   "chance_txt": "1.2%",
+   "reason": "Disk used on its fullest day: 99% (most PCs: 43%)",
+   "reading": null,
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1974",
+  "shown": {
+   "rank": 1974,
+   "issue_index": 5,
+   "issue": "Driver reinstall",
+   "issue_full": "Driver reinstall",
+   "chassis": "Desktop",
+   "model_mask": "Hardware model X",
+   "chance_txt": "1.2%",
+   "reason": "Installed software: App 55 missing (on 85% of PCs)",
+   "reading": "Fewest problem events on any day: 74 (most PCs: 0)",
+   "fix_code": "FT25",
+   "fix_place": 1,
+   "fix_txt": "Reinstall the speech and captions accessibility feature, and show the user how to use it (ranker's #1)",
+   "team": "Team E",
+   "status": "Ticket followed",
+   "status_kind": "good"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1975",
+  "shown": {
+   "rank": 1975,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Mini PC",
+   "model_mask": "Model B",
+   "chance_txt": "1.1%",
+   "reason": "Disk used on its fullest day: 99% (most PCs: 43%)",
+   "reading": null,
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1976",
+  "shown": {
+   "rank": 1976,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Mini PC",
+   "model_mask": "Model B",
+   "chance_txt": "1.1%",
+   "reason": "Last Disk ticket 33 days ago (most PCs: no ticket in the last 216 days)",
+   "reading": "Disk capacity events per day, on average: 0.16 (most PCs: 0)",
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1977",
+  "shown": {
+   "rank": 1977,
+   "issue_index": 4,
+   "issue": "Disk space",
+   "issue_full": "Disk space / storage",
+   "chassis": "Mini PC",
+   "model_mask": "Model B",
+   "chance_txt": "1.1%",
+   "reason": "Disk used on its fullest day: 96% (most PCs: 43%)",
+   "reading": null,
+   "fix_code": "FT10",
+   "fix_place": 4,
+   "fix_txt": "Free up disk space or increase storage (ranker's #4)",
+   "team": "Team D",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1978",
+  "shown": {
+   "rank": 1978,
+   "issue_index": 0,
+   "issue": "Slow",
+   "issue_full": "Slow / unresponsive",
+   "chassis": "Notebook",
+   "model_mask": "Model C",
+   "chance_txt": "1.1%",
+   "reason": "Last Slow ticket 4 days ago (most PCs: no ticket in the last 216 days)",
+   "reading": null,
+   "fix_code": "FT16",
+   "fix_place": 4,
+   "fix_txt": "Remove unneeded files and programs to speed up the PC (ranker's #4)",
+   "team": "Team F",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1979",
+  "shown": {
+   "rank": 1979,
+   "issue_index": 0,
+   "issue": "Slow",
+   "issue_full": "Slow / unresponsive",
+   "chassis": "Desktop",
+   "model_mask": "Hardware model X",
+   "chance_txt": "1.1%",
+   "reason": "Installed driver: Driver 15 present (on 44% of PCs)",
+   "reading": "Program CPU use on its highest day: 13% (most PCs: 8%)",
+   "fix_code": "FT16",
+   "fix_place": 5,
+   "fix_txt": "Remove unneeded files and programs to speed up the PC (ranker's #5)",
+   "team": "Team E",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) rows",
+  "item": "row 1980",
+  "shown": {
+   "rank": 1980,
+   "issue_index": 0,
+   "issue": "Slow",
+   "issue_full": "Slow / unresponsive",
+   "chassis": "Notebook",
+   "model_mask": "Model E",
+   "chance_txt": "1.1%",
+   "reason": "Last Slow ticket 16 days ago (most PCs: no ticket in the last 216 days)",
+   "reading": null,
+   "fix_code": "FT16",
+   "fix_place": 5,
+   "fix_txt": "Remove unneeded files and programs to speed up the PC (ranker's #5)",
+   "team": "Team F",
+   "status": "No ticket",
+   "status_kind": "none"
+  }
+ },
+ {
+  "page": "4.7(a) tiles",
+  "item": "Tickets predicted ahead",
+  "shown": "About 70 | a week, at the validation rate"
+ },
+ {
+  "page": "4.7(a) tiles",
+  "item": "Ticket hours of predicted tickets",
+  "shown": "About 1,200 h | a week; upper bound"
+ },
+ {
+  "page": "4.7(a) tiles",
+  "item": "Median warning",
+  "shown": "3 days | before the ticket is raised"
+ },
+ {
+  "page": "4.7(a) tiles",
+  "item": "Right issue in top 3",
+  "shown": "85% | of all 1,346 scorable tickets, against 76% for always naming the three most common issues"
+ },
+ {
+  "page": "4.8(a) header",
+  "item": "line",
+  "shown": "Mini PC · Model B · reporting on 38 of the last 43 days · 2 past tickets in 90 days"
+ },
+ {
+  "page": "4.8(a) header",
+  "item": "Likely issue",
+  "shown": "Disk space"
+ },
+ {
+  "page": "4.8(a) header",
+  "item": "Chance (ranking score)",
+  "shown": "3.6%"
+ },
+ {
+  "page": "4.8(a) header",
+  "item": "What happened",
+  "shown": "Ticket followed"
+ },
+ {
+  "page": "4.8(a) chart",
+  "item": "peak",
+  "shown": "16"
+ },
+ {
+  "page": "4.8(a) chart",
+  "item": "days with no reading",
+  "shown": "5"
+ },
+ {
+  "page": "4.8(a) why",
+  "item": "input 1",
+  "shown": "Disk used on its fullest day | 100% · most PCs: 43%"
+ },
+ {
+  "page": "4.8(a) why",
+  "item": "input 2",
+  "shown": "Last Disk ticket | 21 days ago · most PCs: no ticket in the last 216 days"
+ },
+ {
+  "page": "4.8(a) why",
+  "item": "input 3",
+  "shown": "Disk capacity events per day, on average | 1.6 · most PCs: 0"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Slow",
+  "shown": "0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Freezing",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Crash",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Boot / power",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Disk space",
+  "shown": "3.6%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Driver reinstall",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Wi-Fi",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(a) chance by issue",
+  "item": "Battery",
+  "shown": "<0.01%"
+ },
+ {
+  "page": "4.8(b) fixes",
+  "item": "fix 1",
+  "shown": "Free up disk space or increase storage (ranker's #4)"
+ },
+ {
+  "page": "4.8(b) fixes",
+  "item": "fix 2",
+  "shown": "Correct the office-app licence or storage account (ranker's #9)"
+ },
+ {
+  "page": "4.8(b) teams",
+  "item": "team 1",
+  "shown": "Team D"
+ },
+ {
+  "page": "4.8(b) teams",
+  "item": "team 2",
+  "shown": "Team Q"
+ },
+ {
+  "page": "4.8(b) teams",
+  "item": "team 3",
+  "shown": "Team FH"
+ },
+ {
+  "page": "4.8(b) steps",
+  "item": "step 1",
+  "shown": "Run disk clean-up (temporary files, caches, old update files)."
+ },
+ {
+  "page": "4.8(b) steps",
+  "item": "step 2",
+  "shown": "Move large user files to cloud storage."
+ },
+ {
+  "page": "4.8(b) steps",
+  "item": "step 3",
+  "shown": "If still below 15% free, expand or replace the disk."
+ },
+ {
+  "page": "4.9 readings",
+  "item": "CPU use",
+  "shown": "9.7% | 4.9–19% | above 35% | Slow: 16% vs 9.7% | highlighted=True"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Memory use",
+  "shown": "61% | 52–74% | above 85% | Slow: 57% vs 61% | highlighted=False"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Free disk share",
+  "shown": "60% | 40–70% | below 8.6% | Disk space: 11% vs 60% | highlighted=True"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Orion performance score",
+  "shown": "92 | 85–97 | below 72 | Slow: 91 vs 92 | highlighted=False"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Uptime",
+  "shown": "4.9 days | 2.5–9.5 days | above 21 days | Boot: 2.8 days vs 4.9 days | highlighted=True"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Application crashes per day",
+  "shown": "0.29 | 0–1.1 | above 55 | Crash: 0.29 vs 0.29 | highlighted=False"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Driver error rows per day",
+  "shown": "0 | 0–1 | above 2 | Driver reinstall: 0.43 vs 0 | highlighted=True"
+ },
+ {
+  "page": "4.9 readings",
+  "item": "Battery health",
+  "shown": "82% | 71–98% | below 44% | Battery: 81% vs 82% | highlighted=False"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Slow",
+  "shown": "47%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Driver reinstall",
+  "shown": "17%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Disk space",
+  "shown": "12%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Freezing",
+  "shown": "7.4%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Boot",
+  "shown": "5.6%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Crash",
+  "shown": "5.6%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Wi-Fi",
+  "shown": "4%"
+ },
+ {
+  "page": "4.9 tickets by first issue",
+  "item": "Battery",
+  "shown": "1.6%"
+ },
+ {
+  "page": "4.9 hardware model X",
+  "item": "scored PCs",
+  "shown": "0.27% (802 of 299,172)"
+ },
+ {
+  "page": "4.9 hardware model X",
+  "item": "scorable tickets",
+  "shown": "13% (171 of 1,346)"
+ },
+ {
+  "page": "4.9 hardware model X",
+  "item": "Driver reinstall tickets",
+  "shown": "36% (80 of 225)"
+ },
+ {
+  "page": "4.10 chain",
+  "item": "Predicted with the right issue",
+  "shown": "341 · 6,039 h | 561 · 19,404 h"
+ },
+ {
+  "page": "4.10 chain",
+  "item": "Also the right fix",
+  "shown": "225 · 2,858 h | 303 · 6,821 h"
+ },
+ {
+  "page": "4.10 chain",
+  "item": "Also the right team",
+  "shown": "332 · 5,409 h | 486 · 14,035 h"
+ },
+ {
+  "page": "4.10 chain",
+  "item": "Scorable tickets",
+  "shown": "1,346 · 107,866 h | 1,346 · 107,866 h"
+ },
+ {
+  "page": "4.10 per year",
+  "item": "Top 0.1%",
+  "shown": "6,050 h"
+ },
+ {
+  "page": "4.10 per year",
+  "item": "Top 0.25%",
+  "shown": "14,650 h"
+ },
+ {
+  "page": "4.10 per year",
+  "item": "Top 1%",
+  "shown": "64,650 h"
+ },
+ {
+  "page": "4.10 per year",
+  "item": "Top 5%",
+  "shown": "207,750 h"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Right issue in top 3",
+  "shown": "1,143 | 1,131 | not significant"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Tickets, 0.1% list",
+  "shown": "71 | 65 | not significant"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Tickets, 0.25% list",
+  "shown": "145 | 152 | not significant"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Tickets, 1% list",
+  "shown": "341 | 270 | significant: direct larger"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Tickets, 5% list",
+  "shown": "561 | 523 | significant: direct larger"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Hours, 0.1% list",
+  "shown": "566 | 1,102 | significant: mixed larger"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Hours, 0.25% list",
+  "shown": "1,370 | 2,166 | significant: mixed larger"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Hours, 1% list",
+  "shown": "6,039 | 7,951 | not significant"
+ },
+ {
+  "page": "4.10 direct against mixed",
+  "item": "Hours, 5% list",
+  "shown": "19,404 | 16,298 | not significant"
+ }
+]

@@ -1,0 +1,145 @@
+method,named_in_top,scope,issue,scorable_tickets,scorable_hours,scorable_tickets_with_known_fix,named_tickets,named_hours,named_with_known_fix,right_fix_in_top3_tickets,right_fix_in_top3_hours,right_fix_in_top1_tickets,right_fix_in_top1_hours
+direct + KG (PageRank + vector edges),3,all tickets,TOTAL,1359,108181.25027777777,628,1158,88965.09861111111,530,317,15579.331666666669,121,8080.405277777778
+direct + KG (PageRank + vector edges),3,all tickets,Slow / unresponsive,637,35617.717777777776,326,632,35398.27972222222,324,182,8216.769444444444,77,4488.528888888888
+direct + KG (PageRank + vector edges),3,all tickets,Freezing / hanging,101,28971.456944444442,35,75,26261.309444444443,21,11,1514.2825,5,121.57444444444445
+direct + KG (PageRank + vector edges),3,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,50,11457.970000000001,21,8,336.2402777777778,5,269.6044444444444
+direct + KG (PageRank + vector edges),3,all tickets,Boot / power,77,6425.754166666667,40,37,4376.246388888887,22,16,2852.3708333333334,9,883.0922222222223
+direct + KG (PageRank + vector edges),3,all tickets,Disk space / storage,166,9854.216944444444,25,139,6529.678055555556,15,13,1528.7536111111115,8,1241.1402777777778
+direct + KG (PageRank + vector edges),3,all tickets,Driver reinstall,225,5580.004722222222,123,202,3893.767500000001,113,78,1127.4355555555555,9,1073.1519444444443
+direct + KG (PageRank + vector edges),3,all tickets,Wi-Fi,57,4859.087222222222,28,11,827.7922222222223,6,1,0.6169444444444444,1,0.6169444444444444
+direct + KG (PageRank + vector edges),3,all tickets,Battery / charger,21,806.8583333333332,13,12,220.05527777777775,8,8,2.8625000000000003,7,2.6961111111111107
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,1144,72312.11805555556,530,317,15579.331666666669,121,8080.405277777778
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,632,35398.27972222222,324,182,8216.769444444444,77,4488.528888888888
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,61,9608.32888888889,21,11,1514.2825,5,121.57444444444445
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,50,11457.970000000001,21,8,336.2402777777778,5,269.6044444444444
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,37,4376.246388888887,22,16,2852.3708333333334,9,883.0922222222223
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,139,6529.678055555556,15,13,1528.7536111111115,8,1241.1402777777778
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,202,3893.767500000001,113,78,1127.4355555555555,9,1073.1519444444443
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,11,827.7922222222223,6,1,0.6169444444444444,1,0.6169444444444444
+direct + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,12,220.05527777777775,8,8,2.8625000000000003,7,2.6961111111111107
+direct + KG (PageRank + vector edges),1,all tickets,TOTAL,1359,108181.25027777777,628,786,49653.1175,347,208,8329.825833333334,72,5110.623611111111
+direct + KG (PageRank + vector edges),1,all tickets,Slow / unresponsive,637,35617.717777777776,326,520,27938.324444444443,275,153,6263.309722222222,58,3365.729722222222
+direct + KG (PageRank + vector edges),1,all tickets,Freezing / hanging,101,28971.456944444442,35,38,12446.090277777777,5,4,256.3366666666667,3,80.89194444444445
+direct + KG (PageRank + vector edges),1,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,3,2323.133611111111,2,0,0.0,0,0.0
+direct + KG (PageRank + vector edges),1,all tickets,Boot / power,77,6425.754166666667,40,1,52.96527777777778,1,1,52.96527777777778,0,0.0
+direct + KG (PageRank + vector edges),1,all tickets,Disk space / storage,166,9854.216944444444,25,126,4998.836944444445,8,6,649.3522222222222,4,598.348611111111
+direct + KG (PageRank + vector edges),1,all tickets,Driver reinstall,225,5580.004722222222,123,98,1893.7669444444443,56,44,1107.8619444444444,7,1065.6533333333332
+direct + KG (PageRank + vector edges),1,all tickets,Wi-Fi,57,4859.087222222222,28,0,0.0,0,0,0.0,0,0.0
+direct + KG (PageRank + vector edges),1,all tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,778,40242.19333333333,347,208,8329.825833333334,72,5110.623611111111
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,520,27938.324444444443,275,153,6263.309722222222,58,3365.729722222222
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,30,3035.166111111111,5,4,256.3366666666667,3,80.89194444444445
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,3,2323.133611111111,2,0,0.0,0,0.0
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,1,52.96527777777778,1,1,52.96527777777778,0,0.0
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,126,4998.836944444445,8,6,649.3522222222222,4,598.348611111111
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,98,1893.7669444444443,56,44,1107.8619444444444,7,1065.6533333333332
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,0,0.0,0,0,0.0,0,0.0
+direct + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",3,all tickets,TOTAL,1359,108181.25027777777,628,1158,88965.09861111111,530,317,15577.91888888889,120,6767.600833333334
+"direct + KG (PageRank, no vector edges)",3,all tickets,Slow / unresponsive,637,35617.717777777776,326,632,35398.27972222222,324,181,8214.868611111111,76,3175.7244444444445
+"direct + KG (PageRank, no vector edges)",3,all tickets,Freezing / hanging,101,28971.456944444442,35,75,26261.309444444443,21,11,1514.2825,5,121.57444444444445
+"direct + KG (PageRank, no vector edges)",3,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,50,11457.970000000001,21,8,336.2402777777778,5,269.6044444444444
+"direct + KG (PageRank, no vector edges)",3,all tickets,Boot / power,77,6425.754166666667,40,37,4376.246388888887,22,16,2852.3708333333334,9,883.0922222222223
+"direct + KG (PageRank, no vector edges)",3,all tickets,Disk space / storage,166,9854.216944444444,25,139,6529.678055555556,15,13,1528.7536111111115,8,1241.1402777777778
+"direct + KG (PageRank, no vector edges)",3,all tickets,Driver reinstall,225,5580.004722222222,123,202,3893.767500000001,113,79,1127.923611111111,9,1073.1519444444443
+"direct + KG (PageRank, no vector edges)",3,all tickets,Wi-Fi,57,4859.087222222222,28,11,827.7922222222223,6,1,0.6169444444444444,1,0.6169444444444444
+"direct + KG (PageRank, no vector edges)",3,all tickets,Battery / charger,21,806.8583333333332,13,12,220.05527777777775,8,8,2.8625000000000003,7,2.6961111111111107
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,1144,72312.11805555556,530,317,15577.91888888889,120,6767.600833333334
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,632,35398.27972222222,324,181,8214.868611111111,76,3175.7244444444445
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,61,9608.32888888889,21,11,1514.2825,5,121.57444444444445
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,50,11457.970000000001,21,8,336.2402777777778,5,269.6044444444444
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,37,4376.246388888887,22,16,2852.3708333333334,9,883.0922222222223
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,139,6529.678055555556,15,13,1528.7536111111115,8,1241.1402777777778
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,202,3893.767500000001,113,79,1127.923611111111,9,1073.1519444444443
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,11,827.7922222222223,6,1,0.6169444444444444,1,0.6169444444444444
+"direct + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,12,220.05527777777775,8,8,2.8625000000000003,7,2.6961111111111107
+"direct + KG (PageRank, no vector edges)",1,all tickets,TOTAL,1359,108181.25027777777,628,786,49653.1175,347,209,8328.024166666666,79,4572.254722222222
+"direct + KG (PageRank, no vector edges)",1,all tickets,Slow / unresponsive,637,35617.717777777776,326,520,27938.324444444443,275,152,6261.408888888889,65,2827.360833333333
+"direct + KG (PageRank, no vector edges)",1,all tickets,Freezing / hanging,101,28971.456944444442,35,38,12446.090277777777,5,4,256.3366666666667,3,80.89194444444445
+"direct + KG (PageRank, no vector edges)",1,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,3,2323.133611111111,2,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",1,all tickets,Boot / power,77,6425.754166666667,40,1,52.96527777777778,1,1,52.96527777777778,0,0.0
+"direct + KG (PageRank, no vector edges)",1,all tickets,Disk space / storage,166,9854.216944444444,25,126,4998.836944444445,8,6,649.3522222222222,4,598.348611111111
+"direct + KG (PageRank, no vector edges)",1,all tickets,Driver reinstall,225,5580.004722222222,123,98,1893.7669444444443,56,46,1107.961111111111,7,1065.6533333333332
+"direct + KG (PageRank, no vector edges)",1,all tickets,Wi-Fi,57,4859.087222222222,28,0,0.0,0,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",1,all tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,778,40242.19333333333,347,209,8328.024166666666,79,4572.254722222222
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,520,27938.324444444443,275,152,6261.408888888889,65,2827.360833333333
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,30,3035.166111111111,5,4,256.3366666666667,3,80.89194444444445
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,3,2323.133611111111,2,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,1,52.96527777777778,1,1,52.96527777777778,0,0.0
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,126,4998.836944444445,8,6,649.3522222222222,4,598.348611111111
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,98,1893.7669444444443,56,46,1107.961111111111,7,1065.6533333333332
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,0,0.0,0,0,0.0,0,0.0
+"direct + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),3,all tickets,TOTAL,1359,108181.25027777777,628,1139,85476.62972222222,518,307,14147.907777777778,121,8925.049166666666
+mixed + KG (PageRank + vector edges),3,all tickets,Slow / unresponsive,637,35617.717777777776,326,632,35415.397777777776,324,179,7330.997222222222,80,4490.106666666667
+mixed + KG (PageRank + vector edges),3,all tickets,Freezing / hanging,101,28971.456944444442,35,79,27127.073333333334,24,10,1799.1705555555557,4,99.67583333333334
+mixed + KG (PageRank + vector edges),3,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,40,7620.586111111112,16,8,151.1,5,104.60388888888889
+mixed + KG (PageRank + vector edges),3,all tickets,Boot / power,77,6425.754166666667,40,44,2064.332777777778,21,16,598.4963888888889,10,519.4486111111112
+mixed + KG (PageRank + vector edges),3,all tickets,Disk space / storage,166,9854.216944444444,25,132,7428.866388888889,17,14,2059.25,9,1554.4722222222222
+mixed + KG (PageRank + vector edges),3,all tickets,Driver reinstall,225,5580.004722222222,123,204,4365.059166666667,111,76,1125.3036111111112,9,1073.1519444444443
+mixed + KG (PageRank + vector edges),3,all tickets,Wi-Fi,57,4859.087222222222,28,7,1455.18,4,3,1083.4558333333334,3,1083.4558333333334
+mixed + KG (PageRank + vector edges),3,all tickets,Battery / charger,21,806.8583333333332,13,1,0.13416666666666666,1,1,0.13416666666666666,1,0.13416666666666666
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,1125,68823.64916666667,518,307,14147.907777777778,121,8925.049166666666
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,632,35415.397777777776,324,179,7330.997222222222,80,4490.106666666667
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,65,10474.092777777778,24,10,1799.1705555555557,4,99.67583333333334
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,40,7620.586111111112,16,8,151.1,5,104.60388888888889
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,44,2064.332777777778,21,16,598.4963888888889,10,519.4486111111112
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,132,7428.866388888889,17,14,2059.25,9,1554.4722222222222
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,204,4365.059166666667,111,76,1125.3036111111112,9,1073.1519444444443
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,7,1455.18,4,3,1083.4558333333334,3,1083.4558333333334
+mixed + KG (PageRank + vector edges),3,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,1,0.13416666666666666,1,1,0.13416666666666666,1,0.13416666666666666
+mixed + KG (PageRank + vector edges),1,all tickets,TOTAL,1359,108181.25027777777,628,766,49717.36472222222,339,188,8809.655833333334,76,5377.3274999999985
+mixed + KG (PageRank + vector edges),1,all tickets,Slow / unresponsive,637,35617.717777777776,326,530,29673.65861111111,279,147,5690.920277777778,65,3620.768333333333
+mixed + KG (PageRank + vector edges),1,all tickets,Freezing / hanging,101,28971.456944444442,35,38,12031.85138888889,9,4,1298.1180555555557,1,20.339444444444446
+mixed + KG (PageRank + vector edges),1,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,1,1047.1372222222221,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,all tickets,Boot / power,77,6425.754166666667,40,2,30.962777777777777,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,all tickets,Disk space / storage,166,9854.216944444444,25,109,4999.224166666667,6,5,730.8452777777778,3,679.8416666666667
+mixed + KG (PageRank + vector edges),1,all tickets,Driver reinstall,225,5580.004722222222,123,85,1883.305833333333,45,32,1089.7722222222221,7,1056.3780555555554
+mixed + KG (PageRank + vector edges),1,all tickets,Wi-Fi,57,4859.087222222222,28,1,51.22472222222222,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,all tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,760,42705.337222222224,339,188,8809.655833333334,76,5377.3274999999985
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,530,29673.65861111111,279,147,5690.920277777778,65,3620.768333333333
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,32,5019.823888888889,9,4,1298.1180555555557,1,20.339444444444446
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,1,1047.1372222222221,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,2,30.962777777777777,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,109,4999.224166666667,6,5,730.8452777777778,3,679.8416666666667
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,85,1883.305833333333,45,32,1089.7722222222221,7,1056.3780555555554
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,1,51.22472222222222,0,0,0.0,0,0.0
+mixed + KG (PageRank + vector edges),1,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",3,all tickets,TOTAL,1359,108181.25027777777,628,1139,85476.62972222222,518,307,14146.494999999999,118,7611.528888888888
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Slow / unresponsive,637,35617.717777777776,326,632,35415.397777777776,324,178,7329.096388888889,77,3176.586388888889
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Freezing / hanging,101,28971.456944444442,35,79,27127.073333333334,24,10,1799.1705555555557,4,99.67583333333334
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,40,7620.586111111112,16,8,151.1,5,104.60388888888889
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Boot / power,77,6425.754166666667,40,44,2064.332777777778,21,16,598.4963888888889,10,519.4486111111112
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Disk space / storage,166,9854.216944444444,25,132,7428.866388888889,17,14,2059.25,9,1554.4722222222222
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Driver reinstall,225,5580.004722222222,123,204,4365.059166666667,111,77,1125.7916666666665,9,1073.1519444444443
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Wi-Fi,57,4859.087222222222,28,7,1455.18,4,3,1083.4558333333334,3,1083.4558333333334
+"mixed + KG (PageRank, no vector edges)",3,all tickets,Battery / charger,21,806.8583333333332,13,1,0.13416666666666666,1,1,0.13416666666666666,1,0.13416666666666666
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,1125,68823.64916666667,518,307,14146.494999999999,118,7611.528888888888
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,632,35415.397777777776,324,178,7329.096388888889,77,3176.586388888889
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,65,10474.092777777778,24,10,1799.1705555555557,4,99.67583333333334
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,40,7620.586111111112,16,8,151.1,5,104.60388888888889
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,44,2064.332777777778,21,16,598.4963888888889,10,519.4486111111112
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,132,7428.866388888889,17,14,2059.25,9,1554.4722222222222
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,204,4365.059166666667,111,77,1125.7916666666665,9,1073.1519444444443
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,7,1455.18,4,3,1083.4558333333334,3,1083.4558333333334
+"mixed + KG (PageRank, no vector edges)",3,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,1,0.13416666666666666,1,1,0.13416666666666666,1,0.13416666666666666
+"mixed + KG (PageRank, no vector edges)",1,all tickets,TOTAL,1359,108181.25027777777,628,766,49717.36472222222,339,191,8810.409722222223,77,4179.527222222221
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Slow / unresponsive,637,35617.717777777776,326,530,29673.65861111111,279,147,5690.920277777778,66,2422.9680555555556
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Freezing / hanging,101,28971.456944444442,35,38,12031.85138888889,9,4,1298.1180555555557,1,20.339444444444446
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Crash / blue screen / restart,75,16066.154166666667,38,1,1047.1372222222221,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Boot / power,77,6425.754166666667,40,2,30.962777777777777,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Disk space / storage,166,9854.216944444444,25,109,4999.224166666667,6,5,730.8452777777778,3,679.8416666666667
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Driver reinstall,225,5580.004722222222,123,85,1883.305833333333,45,35,1090.526111111111,7,1056.3780555555554
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Wi-Fi,57,4859.087222222222,28,1,51.22472222222222,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,all tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,TOTAL,1344,90310.79944444445,628,760,42705.337222222224,339,191,8810.409722222223,77,4179.527222222221
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Slow / unresponsive,637,35617.717777777776,326,530,29673.65861111111,279,147,5690.920277777778,66,2422.9680555555556
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Freezing / hanging,86,11101.00611111111,35,32,5019.823888888889,9,4,1298.1180555555557,1,20.339444444444446
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Crash / blue screen / restart,75,16066.154166666667,38,1,1047.1372222222221,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Boot / power,77,6425.754166666667,40,2,30.962777777777777,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Disk space / storage,166,9854.216944444444,25,109,4999.224166666667,6,5,730.8452777777778,3,679.8416666666667
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Driver reinstall,225,5580.004722222222,123,85,1883.305833333333,45,35,1090.526111111111,7,1056.3780555555554
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Wi-Fi,57,4859.087222222222,28,1,51.22472222222222,0,0,0.0,0,0.0
+"mixed + KG (PageRank, no vector edges)",1,without the 15 bulk-closed Freezing tickets,Battery / charger,21,806.8583333333332,13,0,0.0,0,0,0.0,0,0.0

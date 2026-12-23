@@ -1,0 +1,28 @@
+{
+ "validation": {
+  "base": 1346,
+  "predicted": {
+   "0.1": 71,
+   "0.25": 145,
+   "1.0": 341,
+   "5.0": 561
+  },
+  "fix_known_all41_B3_1pct": 216,
+  "team_B3_1pct": 329,
+  "fix_known_all41_LTRH_1pct": 225,
+  "team_LTRH_1pct": 332
+ },
+ "test": {
+  "base": 1289,
+  "predicted": {
+   "0.1": 54,
+   "0.25": 141,
+   "1.0": 317,
+   "5.0": 523
+  },
+  "fix_known_all41_B3_1pct": 181,
+  "team_B3_1pct": 303,
+  "fix_known_all41_LTRH_1pct": 182,
+  "team_LTRH_1pct": 305
+ }
+}

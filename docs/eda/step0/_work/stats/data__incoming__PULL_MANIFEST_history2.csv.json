@@ -1,0 +1,182 @@
+{
+ "id": "data__incoming__PULL_MANIFEST_history2.csv",
+ "rows": 14,
+ "ncols": 19,
+ "primary_date": "week",
+ "pc_cols": [],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W05",
+   "last": "2026-W18",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 14,
+   "rows_nonnull": 14,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "weekstr",
+   "is_primary": true
+  },
+  "first_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-04-27 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 14,
+   "rows_nonnull": 14,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": false
+  },
+  "last_day": {
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-04-30 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 14,
+   "rows_nonnull": 14,
+   "unparsed": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 1,
+   "max_rows_week": 1,
+   "kind": "date",
+   "is_primary": false
+  },
+  "pulled_at": {
+   "first": "2026-10-24 01:44:39",
+   "last": "2026-10-24 01:49:57",
+   "weeks_total": 1,
+   "weeks_with_rows": 1,
+   "missing_weeks": [],
+   "rows_parsed": 14,
+   "rows_nonnull": 14,
+   "unparsed": 0,
+   "min_rows_week": 14,
+   "median_rows_week": 14,
+   "max_rows_week": 14,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per `week` (distinct = rows = 14, no nulls)",
+ "key_tests": [
+  {
+   "key": "week",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "file",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "rows",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pcs",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "first_day",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "last_day",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "size_bytes",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_gz",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "sha256_plain_before_gzip",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  },
+  {
+   "key": "pulled_at",
+   "rows_tested": 14,
+   "distinct": 14,
+   "surplus": 0,
+   "unique": true,
+   "how": "from column stats"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [
+  {
+   "a": "bytes_scanned",
+   "b": "cost_usd",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`source`: constant column (one distinct value, 0.0% null)",
+  "`table`: constant column (one distinct value, 0.0% null)",
+  "`pull`: constant column (one distinct value, 0.0% null)",
+  "`group`: constant column (one distinct value, 0.0% null)",
+  "`verified`: constant column (one distinct value, 0.0% null)",
+  "`bytes_scanned`: constant column (one distinct value, 0.0% null)",
+  "`cost_usd`: constant column (one distinct value, 0.0% null)",
+  "`query_job`: constant column (one distinct value, 0.0% null)",
+  "`bytes_scanned` and `cost_usd` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [],
+ "seconds": 0.4
+}

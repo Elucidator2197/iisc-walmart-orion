@@ -1,0 +1,5 @@
+fixed triple,issues,scope,tickets,fixed_right,fixed_pct,model_right,model_pct,model_minus_fixed_tickets,lo,hi,diff_points,lo_points,hi_points
+"3 most common by tickets carrying the issue (training): Slow, Driver, Wi-Fi","Slow, Driver, Wi-Fi",all scorable tickets,1346,906,67.31054977711739,1143,84.9182763744428,237,199.0,278.0250244140625,17.60772659732541,14.784546805349184,20.655648173407318
+"3 most common by tickets carrying the issue (training): Slow, Driver, Wi-Fi","Slow, Driver, Wi-Fi",outside Slow (first issue not Slow),713,278,38.99018232819074,516,72.3702664796634,238,200.0,279.0,33.38008415147265,28.050490883590463,39.130434782608695
+"3 most common by first issue (training): Slow, Driver, Disk","Slow, Driver, Disk",all scorable tickets,1346,1016,75.48291233283804,1143,84.9182763744428,127,95.0,159.0250244140625,9.435364041604755,7.057949479940564,11.81463777221861
+"3 most common by first issue (training): Slow, Driver, Disk","Slow, Driver, Disk",outside Slow (first issue not Slow),713,388,54.4179523141655,516,72.3702664796634,128,97.0,161.0,17.952314165497896,13.604488078541374,22.580645161290324

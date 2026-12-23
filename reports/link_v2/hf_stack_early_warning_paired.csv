@@ -1,0 +1,5 @@
+contrast,flag_share_pct,measure,difference,lo,hi
+A4 + hard-failure score minus direct A4,1.0,tickets,7.0,-7.0,22.0
+A4 + hard-failure score minus direct A4,1.0,hours,557.403888888889,-687.9578680555554,2111.0469861111105
+A4 + hard-failure score minus direct A4,5.0,tickets,-1.0,-20.0,17.0
+A4 + hard-failure score minus direct A4,5.0,hours,143.04500000000007,-2009.7633541666664,1960.793388888888

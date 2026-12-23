@@ -1,0 +1,73 @@
+set,issue,alerts_naming_it,right_alerts,tickets_of_issue_in_windows,tickets_caught,hours_total,hours_caught
+random_forest | raw,Slow / unresponsive,0.0,0.0,787.0,0.0,21747.777777777777,0.0
+random_forest | raw,Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+random_forest | raw,Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+random_forest | raw,Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+random_forest | raw,Disk space / storage,1235.7292409240922,16.0,204.0,17.0,8544.073055555556,493.45750000000004
+random_forest | raw,Driver reinstall,0.0,0.0,261.0,0.0,2503.1150000000002,0.0
+random_forest | raw,Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+random_forest | raw,Battery / charger,14.270759075907689,0.0,39.0,0.0,890.1655555555556,0.0
+random_forest | per_training_rate,Slow / unresponsive,0.0,0.0,787.0,0.0,21747.777777777777,0.0
+random_forest | per_training_rate,Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+random_forest | per_training_rate,Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+random_forest | per_training_rate,Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+random_forest | per_training_rate,Disk space / storage,0.0,0.0,204.0,0.0,8544.073055555556,0.0
+random_forest | per_training_rate,Driver reinstall,0.0,0.0,261.0,0.0,2503.1150000000002,0.0
+random_forest | per_training_rate,Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+random_forest | per_training_rate,Battery / charger,1250.0,0.0,39.0,0.0,890.1655555555556,0.0
+xgboost | raw,Slow / unresponsive,350.5923629943789,17.0,787.0,20.0,21747.777777777777,8.220555555555555
+xgboost | raw,Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+xgboost | raw,Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+xgboost | raw,Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+xgboost | raw,Disk space / storage,864.6111872163312,16.0,204.0,18.0,8544.073055555556,572.1177777777777
+xgboost | raw,Driver reinstall,11.914347826086956,0.0,261.0,0.0,2503.1150000000002,0.0
+xgboost | raw,Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+xgboost | raw,Battery / charger,22.882101963202796,0.0,39.0,0.0,890.1655555555556,0.0
+xgboost | per_training_rate,Slow / unresponsive,0.0,0.0,787.0,0.0,21747.777777777777,0.0
+xgboost | per_training_rate,Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+xgboost | per_training_rate,Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+xgboost | per_training_rate,Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+xgboost | per_training_rate,Disk space / storage,0.0,0.0,204.0,0.0,8544.073055555556,0.0
+xgboost | per_training_rate,Driver reinstall,0.0,0.0,261.0,0.0,2503.1150000000002,0.0
+xgboost | per_training_rate,Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+xgboost | per_training_rate,Battery / charger,1250.0,0.0,39.0,0.0,890.1655555555556,0.0
+logistic_regression | raw,Slow / unresponsive,12.635445544554456,0.0,787.0,0.0,21747.777777777777,0.0
+logistic_regression | raw,Freezing / hanging,57.29283684890228,0.0,227.0,0.0,11437.306111111113,0.0
+logistic_regression | raw,Crash / blue screen / restart,215.15761683282457,0.0,143.0,0.0,8929.677777777775,0.0
+logistic_regression | raw,Boot / power,221.9018822227669,0.0,180.0,0.0,5714.721111111111,0.0
+logistic_regression | raw,Disk space / storage,69.05658009762404,0.0,204.0,0.0,8544.073055555556,0.0
+logistic_regression | raw,Driver reinstall,49.093518858453066,0.0,261.0,0.0,2503.1150000000002,0.0
+logistic_regression | raw,Wi-Fi,31.831412046270444,0.0,112.0,0.0,4418.513888888889,0.0
+logistic_regression | raw,Battery / charger,593.0307075486045,0.0,39.0,0.0,890.1655555555556,0.0
+logistic_regression | per_training_rate,Slow / unresponsive,0.0,0.0,787.0,0.0,21747.777777777777,0.0
+logistic_regression | per_training_rate,Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+logistic_regression | per_training_rate,Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+logistic_regression | per_training_rate,Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+logistic_regression | per_training_rate,Disk space / storage,0.0,0.0,204.0,0.0,8544.073055555556,0.0
+logistic_regression | per_training_rate,Driver reinstall,0.0,0.0,261.0,0.0,2503.1150000000002,0.0
+logistic_regression | per_training_rate,Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+logistic_regression | per_training_rate,Battery / charger,1250.0,0.0,39.0,0.0,890.1655555555556,0.0
+"r1 own tickets of the previous 28 days, most recent first",Slow / unresponsive,577.0,18.0,787.0,20.0,21747.777777777777,252.09416666666667
+"r1 own tickets of the previous 28 days, most recent first",Freezing / hanging,94.0,1.0,227.0,1.0,11437.306111111113,0.2425
+"r1 own tickets of the previous 28 days, most recent first",Crash / blue screen / restart,75.0,0.0,143.0,0.0,8929.677777777775,0.0
+"r1 own tickets of the previous 28 days, most recent first",Boot / power,74.0,2.0,180.0,2.0,5714.721111111111,168.06083333333333
+"r1 own tickets of the previous 28 days, most recent first",Disk space / storage,153.0,3.0,204.0,3.0,8544.073055555556,35.5325
+"r1 own tickets of the previous 28 days, most recent first",Driver reinstall,211.0,5.0,261.0,6.0,2503.1150000000002,2.3758333333333335
+"r1 own tickets of the previous 28 days, most recent first",Wi-Fi,46.0,0.0,112.0,0.0,4418.513888888889,0.0
+"r1 own tickets of the previous 28 days, most recent first",Battery / charger,20.0,0.0,39.0,0.0,890.1655555555556,0.0
+"r2 random PCs, most common training issue",Slow / unresponsive,1250.0000000000591,0.536039715100487,787.0,0.5556317534813094,21747.777777777777,14.720358648556036
+"r2 random PCs, most common training issue",Freezing / hanging,0.0,0.0,227.0,0.0,11437.306111111113,0.0
+"r2 random PCs, most common training issue",Crash / blue screen / restart,0.0,0.0,143.0,0.0,8929.677777777775,0.0
+"r2 random PCs, most common training issue",Boot / power,0.0,0.0,180.0,0.0,5714.721111111111,0.0
+"r2 random PCs, most common training issue",Disk space / storage,0.0,0.0,204.0,0.0,8544.073055555556,0.0
+"r2 random PCs, most common training issue",Driver reinstall,0.0,0.0,261.0,0.0,2503.1150000000002,0.0
+"r2 random PCs, most common training issue",Wi-Fi,0.0,0.0,112.0,0.0,4418.513888888889,0.0
+"r2 random PCs, most common training issue",Battery / charger,0.0,0.0,39.0,0.0,890.1655555555556,0.0
+"r3 random PCs, random issue",Slow / unresponsive,156.2500000000074,0.06700496438756087,787.0,0.06945396918516368,21747.777777777777,1.8400448310695046
+"r3 random PCs, random issue",Freezing / hanging,156.2500000000074,0.01725090239621389,227.0,0.01769610241642911,11437.306111111113,1.1058165759686995
+"r3 random PCs, random issue",Crash / blue screen / restart,156.2500000000074,0.011796641340781597,143.0,0.011796641340781597,8929.677777777775,0.7585140468391646
+"r3 random PCs, random issue",Boot / power,156.2500000000074,0.010574330167151766,180.0,0.010574330167151766,5714.721111111111,0.3973571474233455
+"r3 random PCs, random issue",Disk space / storage,156.2500000000074,0.018587186457036463,204.0,0.019032273878580426,8544.073055555556,0.8986405691584861
+"r3 random PCs, random issue",Driver reinstall,156.2500000000074,0.023935858373362522,261.0,0.026050936242995593,2503.1150000000002,0.20005435631352214
+"r3 random PCs, random issue",Wi-Fi,156.2500000000074,0.007457906758934353,112.0,0.007791787449490806,4418.513888888889,0.3067457193107691
+"r3 random PCs, random issue",Battery / charger,156.2500000000074,0.0025594921387935604,39.0,0.0025594921387935604,890.1655555555556,0.05596042254243681

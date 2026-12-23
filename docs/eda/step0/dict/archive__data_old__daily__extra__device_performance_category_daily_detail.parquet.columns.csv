@@ -1,0 +1,11 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,35373,exact,,,2,15,52,True,False,,hidden_id,"<id: 35,373 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-15 ; 2026-09-25 ; 2026-10-10 ; 2026-08-31 ; 2026-10-19
+computer_name,VARCHAR,0.000000,0.000000,0.000000,37783,exact,,,2,15,52,True,False,,hidden_id,"<id: 37,783 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-10-15 ; 2026-09-25 ; 2026-10-10 ; 2026-08-31 ; 2026-10-19
+performance_key,VARCHAR,0.000013,0.000000,0.000013,76,exact,,,1,17,266,False,False,,hidden_hicard,<string: 76 distinct>
+performance_value,VARCHAR,0.205322,0.001192,0.206515,86,exact,,,0,2,12,False,False,,sample,100 ; 90 ; 10 ; 86 ; 5
+health_status,VARCHAR,0.000013,0.043084,0.043096,6,exact,,,0,9,12,False,False,,top_values,"Very Poor (14,324,938) ; Good (11,047,452) ;  (1,193,923) ; Poor (963,932) ; Fair (180,462)"
+n_raw,BIGINT,0.000000,0.000000,0.000000,231,exact,1,384,,,,False,False,,sample,1 ; 2 ; 3 ; 4 ; 227
+pulls,VARCHAR,0.000000,0.000000,0.000000,8,exact,,,7,10,26,False,False,,top_values,"oct_extend (9,187,638) ; option_a (8,883,486) ; backfill_extra (5,689,527) ; new_pcs (2,500,614) ; option_a+sep_incident_pull (626,247)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,35373,exact,,,15,15,15,True,False,,hidden_id,"<id: 35,373 distinct>"

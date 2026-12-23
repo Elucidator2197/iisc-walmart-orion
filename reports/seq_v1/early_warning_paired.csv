@@ -1,0 +1,17 @@
+contrast,flag_share_pct,measure,a_minus_b,lo,hi
+S1 GRU minus S0 summaries,1.0,tickets,4.0,-18.0,24.0
+S1 GRU minus S0 summaries,1.0,hours,-867.857222222222,-2588.427847222222,269.4987222222217
+S1 GRU minus S0 summaries,5.0,tickets,-41.0,-68.0,-15.975000000000023
+S1 GRU minus S0 summaries,5.0,hours,-2959.6358333333324,-5757.956277777779,-640.3690555555557
+S1 TCN minus S0 summaries,1.0,tickets,8.0,-17.0,32.0
+S1 TCN minus S0 summaries,1.0,hours,-178.25277777777774,-1888.2752638888885,1137.9783055555558
+S1 TCN minus S0 summaries,5.0,tickets,-49.0,-79.0,-21.0
+S1 TCN minus S0 summaries,5.0,hours,-2641.8974999999996,-5636.15484722222,-97.9540208333337
+S2 A4 + GRU minus direct A4,1.0,tickets,24.0,6.0,42.0
+S2 A4 + GRU minus direct A4,1.0,hours,987.7172222222225,-111.25824305555557,2596.9617152777782
+S2 A4 + GRU minus direct A4,5.0,tickets,2.0,-23.0,25.0
+S2 A4 + GRU minus direct A4,5.0,hours,87.45111111111095,-1998.1106458333334,1936.4673819444442
+S2 A4 + TCN minus direct A4,1.0,tickets,-4.0,-23.0,15.0
+S2 A4 + TCN minus direct A4,1.0,hours,561.9430555555558,-1327.6267569444444,2428.922770833332
+S2 A4 + TCN minus direct A4,5.0,tickets,-14.0,-38.0,10.0
+S2 A4 + TCN minus direct A4,5.0,hours,942.9900000000004,-1362.3819513888889,3547.668368055555

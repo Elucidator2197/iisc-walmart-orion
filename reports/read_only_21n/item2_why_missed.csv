@@ -1,0 +1,15 @@
+list,category,tickets,share_of_1798,share_of_misses,hours
+1%,0. opened on 8 Aug (day 0 of the first list: no earlier list exists),14,0.00778642936596218,0.009608785175017159,315.07500000000005
+1%,"3. PREDICTED: on the list, a ticket issue in the top 3, opened day 1-7",341,0.1896551724137931,,6038.660555555556
+1%,"4. on the list, no ticket issue in the PC's top 3",19,0.010567296996662959,0.013040494166094716,1680.8297222222225
+1%,"5. scored, PC not on the list",986,0.5483870967741935,0.6767330130404942,100146.81944444444
+1%,A. PC not in the registry population (never scored),373,0.20745272525027808,0.2560054907343857,17830.00972222222
+1%,"B. in the registry, no reading day in the 43 days",23,0.012791991101223582,0.015785861358956762,3506.71
+1%,"C. in the registry, 1 to 6 reading days (7 needed)",42,0.02335928809788654,0.028826355525051476,1855.582222222222
+5%,0. opened on 8 Aug (day 0 of the first list: no earlier list exists),14,0.00778642936596218,0.01131770412287793,315.07500000000005
+5%,"3. PREDICTED: on the list, a ticket issue in the top 3, opened day 1-7",561,0.3120133481646274,,19404.164444444443
+5%,"4. on the list, no ticket issue in the PC's top 3",57,0.03170189098998888,0.046079223928860144,5346.782222222223
+5%,"5. scored, PC not on the list",728,0.40489432703003336,0.5885206143896524,83115.36305555556
+5%,A. PC not in the registry population (never scored),373,0.20745272525027808,0.301535974130962,17830.00972222222
+5%,"B. in the registry, no reading day in the 43 days",23,0.012791991101223582,0.018593371059013743,3506.71
+5%,"C. in the registry, 1 to 6 reading days (7 needed)",42,0.02335928809788654,0.03395311236863379,1855.582222222222

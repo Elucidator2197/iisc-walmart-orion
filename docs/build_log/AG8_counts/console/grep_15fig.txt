@@ -1,0 +1,5 @@
+docs/PLAN.md
+_archive/old_root/THESIS_STATUS.md
+_archive/docs_old/DATA_INVENTORY.md
+---
+docs/PLAN.md:816:**Reports.** `make report` builds every table and figure from `results/`. The 15 figures and 12 tables the thesis plan still lists as deferred are generated here, and gate G7 checks that none is typed by hand.

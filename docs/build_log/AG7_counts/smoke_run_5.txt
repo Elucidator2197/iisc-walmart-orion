@@ -1,0 +1,23 @@
+smoke gap: done in 0.2 s
+smoke window: done in 0.1 s
+smoke metric_detectors: done in 12.5 s
+smoke log_detectors: done in 10.4 s
+smoke seq_detectors: done in 60.2 s
+smoke fusion: done in 0.2 s
+smoke predictor: done in 0.3 s
+smoke addons: done in 0.1 s
+smoke learning_curve: done in 0.1 s
+smoke a_plus_b: done in 0.1 s
+smoke calibration: done in 0.3 s
+smoke lists: done in 0.2 s
+smoke macs: done in 0.1 s
+smoke extras: done in 0.1 s
+smoke label_classifier: done in 0.2 s
+smoke fix_classifier: done in 0.1 s
+smoke issue_type: done in 0.1 s
+smoke vectordb: done in 0.1 s
+smoke retrieval: done in 0.1 s
+smoke duplicates: done in 0.2 s
+smoke kg: done in 28.9 s
+smoke variants: skipped in 0.0 s
+smoke: 114.6 s (within the 30-minute limit); failed: none

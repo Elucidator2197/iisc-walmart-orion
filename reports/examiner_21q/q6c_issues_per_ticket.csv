@@ -1,0 +1,4 @@
+block,tickets,ticket_issue_links,tickets_with_1_issue,with_2,with_3_or_more,share_with_2_or_more_pct
+training W22-W31 (opened 30 May .. 7 Aug),4686,5586,3814,845,27,18.608621425522834
+validation W32-W36 (opened 8 Aug .. 11 Sep),1798,1960,1641,152,5,8.731924360400445
+all tickets of the 8 issues opened before 12 Sep,13011,14958,11127,1822,62,14.4800553377911

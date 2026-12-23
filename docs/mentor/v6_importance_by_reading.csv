@@ -1,0 +1,16 @@
+reading,summed impurity importance
+disk_free,0.1205
+perf_score,0.1
+disk_pct,0.0906
+uptime,0.0893
+cpu_util,0.0857
+mem_util,0.0825
+event_total,0.0758
+event_netlat,0.0722
+cpu_kernel,0.0689
+cpu_queue,0.055
+event_netoutage,0.0547
+crash_count,0.0456
+event_appcrash,0.0378
+event_mem,0.0214
+mem_pressure,0.0

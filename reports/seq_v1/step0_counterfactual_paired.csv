@@ -1,0 +1,73 @@
+contrast,issue,group,measure,a_minus_b,lo,hi,scope
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top3,tickets,-16.0,-33.0,1.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top3,hours,-1467.1188888888894,-7310.611638888888,3660.569131944443,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top3,tickets,1.0,0.0,3.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top3,hours,17.419444444444444,0.0,52.25833333333333,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top3,tickets,-1.0,-6.0,4.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top3,hours,563.8197222222223,-2977.0283333333327,4220.986229166667,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top3,tickets,1.0,-6.0,7.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top3,hours,-299.9205555555556,-2431.4612152777777,1407.294083333333,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top3,tickets,6.0,-2.0,14.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top3,hours,-1145.2725000000003,-4991.287368055556,948.4164999999999,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top3,tickets,-4.0,-9.0,1.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top3,hours,-115.225,-806.5886388888889,672.8441666666668,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top3,tickets,-18.0,-29.0,-8.975000000000023,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top3,hours,150.7175,-498.5137083333333,951.5911736111111,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top3,tickets,-3.0,-8.0,1.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top3,hours,-639.5605555555555,-1464.1352222222224,-10.316666666666663,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top3,tickets,2.0,0.0,5.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top3,hours,0.9030555555555555,0.0,2.43511805555555,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top1,tickets,0.0,-21.0,24.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top1,hours,1701.020833333333,-3528.225430555555,6812.300388888887,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top1,tickets,23.0,8.0,39.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top1,hours,1371.2597222222223,-1425.3889444444444,4271.439131944444,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top1,tickets,-2.0,-7.0,3.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top1,hours,-2027.6891666666666,-5475.160493055556,454.93786805555555,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top1,tickets,3.0,0.0,7.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top1,hours,1716.1886111111112,0.0,3916.9057430555554,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top1,tickets,6.0,2.0,12.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top1,hours,1040.3313888888888,31.53992361111111,3108.482569444444,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top1,tickets,-4.0,-9.0,0.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top1,hours,-46.278055555555575,-620.5879166666667,492.3469583333333,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top1,tickets,-26.0,-38.0,-15.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top1,hours,-352.79166666666674,-1706.0288680555554,722.8312986111112,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top1,tickets,0.0,0.0,0.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top1,hours,0.0,0.0,0.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top3,tickets,-16.0,-33.025,1.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top3,hours,-1516.4538888888899,-5907.563201388891,1645.3211736111105,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top3,tickets,1.0,0.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top3,hours,17.419444444444444,0.0,52.25833333333333,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top3,tickets,-1.0,-5.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top3,hours,514.4847222222222,-64.67972222222222,1418.3788263888887,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top3,tickets,1.0,-6.0,7.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top3,hours,-299.9205555555556,-2431.4612152777777,1407.294083333333,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top3,tickets,6.0,-2.0,14.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top3,hours,-1145.2725000000003,-4991.287368055556,948.4164999999999,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top3,tickets,-4.0,-9.0,1.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top3,hours,-115.225,-806.5886388888889,672.8441666666668,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top3,tickets,-18.0,-29.0,-8.975000000000023,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top3,hours,150.7175,-498.5137083333333,951.5911736111111,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top3,tickets,-3.0,-8.0,1.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top3,hours,-639.5605555555555,-1464.1352222222224,-10.316666666666663,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top3,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top3,hours,0.9030555555555555,0.0,2.43511805555555,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top1,tickets,1.0,-20.0,24.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,TOTAL,top1,hours,2945.1519444444443,-1322.3672986111114,7609.7789166666635,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top1,tickets,23.0,8.0,39.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Slow / unresponsive,top1,hours,1371.2597222222223,-1425.3889444444444,4271.439131944444,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top1,tickets,-1.0,-5.0,3.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Freezing / hanging,top1,hours,-783.5580555555555,-2985.583791666667,532.6623472222216,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top1,tickets,3.0,0.0,7.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Crash / blue screen / restart,top1,hours,1716.1886111111112,0.0,3916.9057430555554,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top1,tickets,6.0,2.0,12.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Boot / power,top1,hours,1040.3313888888888,31.53992361111111,3108.482569444444,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top1,tickets,-4.0,-9.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Disk space / storage,top1,hours,-46.278055555555575,-620.5879166666667,492.3469583333333,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top1,tickets,-26.0,-38.0,-15.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Driver reinstall,top1,hours,-352.79166666666674,-1706.0288680555554,722.8312986111112,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Wi-Fi,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets
+A4 refitted without the two models minus A4 (original) on the same PCs and tickets,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets

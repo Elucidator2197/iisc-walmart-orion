@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+model,VARCHAR,0.000000,0.000385,0.000385,631,exact,,,0,14,173,False,False,,hidden_hicard,<string: 631 distinct>
+manufacturer,VARCHAR,0.000000,0.000356,0.000356,51,exact,,,0,9,134,False,False,,sample,"Dell Inc. ; Apple ; HP ; VMware, Inc. ; Microsoft Corporation"
+chassis_type,VARCHAR,0.000000,0.000326,0.000326,114,exact,,,0,7,138,False,False,,sample,"Notebook ; MacBookPro18,1 ; Desktop ; Virtual ; All-in-One"
+operating_system,VARCHAR,0.000000,0.000000,0.000000,42,exact,,,2,21,179,False,False,,sample,Windows 11 Enterprise ; macOS ; Windows 10 Enterprise ; Windows 11 Enterprise multi-session ; TSE-Error: Sensor evaluation timed out
+day,TIMESTAMP_NS,0.000000,0.000000,0.000000,87,exact,2026-07-27 00:00:00,2026-10-21 00:00:00,,,,False,False,date,sample,2026-07-27 00:00:00 ; 2026-09-30 00:00:00 ; 2026-08-01 00:00:00 ; 2026-08-06 00:00:00 ; 2026-10-06 00:00:00
+host,VARCHAR,0.000000,0.000000,0.000000,385645,exact,,,15,15,15,True,False,,hidden_id,"<id: 385,645 distinct>"

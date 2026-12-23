@@ -1,0 +1,4 @@
+frame,scorable_tickets,hours,known_fix_type_41,real_fix_not_note_only,known_resolving_team,known_team_in_205
+validation (stored family scores),1346,107866.30972222221,1000,713,1308,1308
+"validation (no family links, like the test)",1346,107866.30972222221,1000,713,1308,1308
+test,747,43061.90305555555,542,411,722,718

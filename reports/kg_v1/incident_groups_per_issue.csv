@@ -1,0 +1,9 @@
+issue_name,groups,training_tickets,median_group_size,largest_group,singleton_groups
+Battery / charger,42,92,1.0,25,29
+Boot / power,148,347,1.0,38,103
+Crash / blue screen / restart,183,371,1.0,30,133
+Disk space / storage,114,536,1.0,278,79
+Driver reinstall,172,963,1.0,163,102
+Freezing / hanging,114,406,1.0,53,76
+Slow / unresponsive,806,2106,1.0,81,538
+Wi-Fi,162,681,1.0,130,88

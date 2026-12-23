@@ -1,0 +1,24 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+computer_name,VARCHAR,0.000000,0.000000,0.000000,9948,exact,,,1,31,76,True,False,,hidden_id,"<id: 9,948 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,9535,exact,,,1,15,52,True,False,,hidden_id,"<id: 9,535 distinct>"
+serial,VARCHAR,0.000000,0.000000,0.000000,9543,exact,,,7,7,54,True,False,,hidden_id,"<id: 9,543 distinct>"
+computer_id,VARCHAR,0.000000,0.000000,0.000000,9756,exact,,,10,10,10,True,False,,hidden_id,"<id: 9,756 distinct>"
+day,DATE,0.000000,0.000000,0.000000,74,exact,2026-07-14,2026-10-23,,,,False,False,date,sample,2026-10-15 00:00:00 ; 2026-10-09 00:00:00 ; 2026-10-08 00:00:00 ; 2026-10-21 00:00:00 ; 2026-10-07 00:00:00
+action,VARCHAR,0.000000,0.000000,0.000000,6,exact,,,12,19,23,False,False,,top_values,"disk_cleanup_enhanced (14,445) ; disk_cleanup (12,503) ; user_profile_delete (5,455) ; clear_app_cache (54) ; reset_update_components (2)"
+action_version,VARCHAR,0.006007,0.000000,0.006007,5,exact,,,5,5,5,False,False,,top_values,"2.1.0 (19,876) ; 1.0.1 (8,614) ; 1.0.0 (3,724) ; 2.0.0 (50) ; 1.7.0 (1)"
+model_version,VARCHAR,0.000000,0.000000,0.000000,1,exact,,,4,4,4,False,False,,top_values,"v3.0 (32,460)"
+os,VARCHAR,0.168053,0.000000,0.168053,2,exact,,,5,7,7,False,False,,top_values,"Windows (23,335) ; macOS (3,670)"
+remediation_tag,VARCHAR,0.000000,0.000000,0.000000,3,exact,,,12,16,16,False,False,,top_values,"storagecheck_win (23,335) ; storagecheck (5,455) ; storagecheck_mac (3,670)"
+status,VARCHAR,0.000000,0.000000,0.000000,7,exact,,,5,7,20,False,False,,top_values,"success (26,808) ; skipped_empty (4,706) ; deleted (627) ; error (183) ; skipped_unverifiable (79)"
+retry_count,BIGINT,0.000000,0.000000,0.000000,4,exact,0,3,,,,False,False,,sample,0 ; 2 ; 1
+disk_total_gb_before,DOUBLE,0.175447,0.000000,0.175447,315,exact,78.9,951.9,,,,False,False,,sample,236.5 ; 118.7 ; 236.6 ; 237.2 ; 236.2
+disk_free_gb_before,DOUBLE,0.175447,0.000000,0.175447,4044,exact,0,804.9,,,,False,False,,sample,2.06 ; 8.77 ; 9.25 ; 10.42 ; 31.69
+disk_total_gb_after,DOUBLE,0.175447,0.000000,0.175447,315,exact,78.9,951.9,,,,False,False,,sample,236.5 ; 118.7 ; 236.6 ; 237.2 ; 236.2
+disk_free_gb_after,DOUBLE,0.175447,0.000000,0.175447,4800,exact,0,804.9,,,,False,False,,sample,2.07 ; 8.93 ; 10.18 ; 10.73 ; 33.41
+freed_mb,DOUBLE,0.175447,0.000000,0.175447,15125,exact,0,1.771e+05,,,,False,False,,sample,23.2 ; 81.2 ; 941.7 ; 321.8 ; 1134
+cleanup_error_count,BIGINT,0.173783,0.000000,0.173783,688,exact,0,115419,,,,False,False,,sample,73 ; 56 ; 24 ; 178 ; 34
+user_profile_resolved,BIGINT,0.175447,0.000000,0.175447,2,exact,0,1,,,,False,False,,sample,1 ; 0
+duration_s,BIGINT,0.005638,0.000000,0.005638,2171,exact,0,403875,,,,False,False,,sample,835 ; 624 ; 397 ; 691 ; 1094
+load_lag_days,HUGEINT,0.000000,0.000000,0.000000,46,exact,-1,92,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 6
+precondition_detail,VARCHAR,0.005638,0.168053,0.173691,17250,exact (64-bit hash),,,0,59,73,False,True,,length_only,<text/list: length min 0 / median 59 / max 73>
+error,VARCHAR,0.168053,0.825878,0.993931,7,exact,,,0,0,47,False,False,,top_values," (26,808) ; unexpected_failure: CimException (108) ; unexpected_failure: CmdletInvocationE... (31) ; unexpected_failure: UnauthorizedAcces... (29) ; cleanup_failed_no_space_freed (14)"

@@ -1,0 +1,121 @@
+a,b,group,measure,a_minus_b,lo,hi
+Robust z-score,Isolation Forest,top3,tickets,27.0,7.0,47.0
+Robust z-score,Isolation Forest,top3,hours,6196.02972222222,748.71675,12282.39350694444
+Robust z-score,Isolation Forest,top1,tickets,12.0,-13.0,36.0
+Robust z-score,Isolation Forest,top1,hours,5041.253611111113,85.11775000000006,10493.138465277778
+Robust z-score,Isolation Forest,alerts 1%,tickets,0.6311530758189292,-14.0,15.271527324742376
+Robust z-score,Isolation Forest,alerts 1%,hours,254.19330018438825,-1486.5317746312232,1886.969014633442
+Robust z-score,Isolation Forest,alerts 5%,tickets,23.0,3.0,41.0
+Robust z-score,Isolation Forest,alerts 5%,hours,1125.7102777777775,-516.3699097222224,2739.7480763888884
+Robust z-score,Local Outlier Factor (novelty),top3,tickets,23.0,-1.0,44.02499999999998
+Robust z-score,Local Outlier Factor (novelty),top3,hours,2079.0938888888895,-2673.8314791666667,6793.055930555553
+Robust z-score,Local Outlier Factor (novelty),top1,tickets,24.0,-2.0,49.0
+Robust z-score,Local Outlier Factor (novelty),top1,hours,4499.6552777777815,-173.6514166666669,9847.810111111112
+Robust z-score,Local Outlier Factor (novelty),alerts 1%,tickets,2.631153075818929,-13.737693848362142,17.63115307581893
+Robust z-score,Local Outlier Factor (novelty),alerts 1%,hours,612.9310779621661,-1243.7213056397259,2430.614437499999
+Robust z-score,Local Outlier Factor (novelty),alerts 5%,tickets,19.0,-0.02499999999999858,38.02499999999998
+Robust z-score,Local Outlier Factor (novelty),alerts 5%,hours,878.2305555555556,-114.35909027777778,2117.272868055555
+Robust z-score,ECOD (PyOD),top3,tickets,10.0,-12.0,31.0
+Robust z-score,ECOD (PyOD),top3,hours,5186.181388888886,-539.5285902777777,11005.527881944443
+Robust z-score,ECOD (PyOD),top1,tickets,11.0,-12.024999999999999,33.0
+Robust z-score,ECOD (PyOD),top1,hours,2859.8394444444443,-2560.950506944445,8874.834215277777
+Robust z-score,ECOD (PyOD),alerts 1%,tickets,1.6311530758189292,-12.36884692418107,15.0
+Robust z-score,ECOD (PyOD),alerts 1%,hours,461.6413557399438,-1389.2399674182207,2254.4356866712765
+Robust z-score,ECOD (PyOD),alerts 5%,tickets,16.0,-5.0,35.0
+Robust z-score,ECOD (PyOD),alerts 5%,hours,1047.8747222222223,-314.6079236111112,2461.4778888888877
+Robust z-score,Autoencoder,top3,tickets,27.0,3.0,48.0
+Robust z-score,Autoencoder,top3,hours,3344.860277777778,-1185.3420624999997,8150.725145833335
+Robust z-score,Autoencoder,top1,tickets,6.0,-17.0,28.024999999999977
+Robust z-score,Autoencoder,top1,hours,-1118.7577777777767,-4737.003305555555,2778.618159722222
+Robust z-score,Autoencoder,alerts 1%,tickets,-4.368846924181071,-20.74035736767572,11.262306151637858
+Robust z-score,Autoencoder,alerts 1%,hours,47.734133517721546,-1775.9151063071095,1853.9199329575558
+Robust z-score,Autoencoder,alerts 5%,tickets,14.0,-6.0,33.0
+Robust z-score,Autoencoder,alerts 5%,hours,769.3441666666665,-620.6046180555556,2262.2244652777777
+Robust z-score,CUSUM change point,top3,tickets,3.0,-19.0,23.0
+Robust z-score,CUSUM change point,top3,hours,-193.6444444444448,-4338.9130347222235,4225.8980624999995
+Robust z-score,CUSUM change point,top1,tickets,-2.0,-29.0,24.0
+Robust z-score,CUSUM change point,top1,hours,3900.6686111111107,-625.9465763888886,9537.393555555554
+Robust z-score,CUSUM change point,alerts 1%,tickets,-5.368846924181071,-18.36884692418107,8.262306151637858
+Robust z-score,CUSUM change point,alerts 1%,hours,-977.9022553711675,-2504.5396442600563,252.9785178641665
+Robust z-score,CUSUM change point,alerts 5%,tickets,3.0,-20.0,24.024999999999977
+Robust z-score,CUSUM change point,alerts 5%,hours,-354.74444444444447,-2515.3656944444433,1601.3697152777777
+Isolation Forest,Local Outlier Factor (novelty),top3,tickets,-4.0,-25.0,18.0
+Isolation Forest,Local Outlier Factor (novelty),top3,hours,-4116.935833333334,-9723.371847222224,1154.8446666666657
+Isolation Forest,Local Outlier Factor (novelty),top1,tickets,12.0,-14.0,36.0
+Isolation Forest,Local Outlier Factor (novelty),top1,hours,-541.5983333333331,-5406.518645833333,4307.574187499997
+Isolation Forest,Local Outlier Factor (novelty),alerts 1%,tickets,2.0,-12.0,14.0
+Isolation Forest,Local Outlier Factor (novelty),alerts 1%,hours,358.7377777777778,-620.0434513888888,1624.4523263888887
+Isolation Forest,Local Outlier Factor (novelty),alerts 5%,tickets,-4.0,-22.0,14.024999999999977
+Isolation Forest,Local Outlier Factor (novelty),alerts 5%,hours,-247.4797222222221,-1781.4057638888892,1218.5349513888882
+Isolation Forest,ECOD (PyOD),top3,tickets,-17.0,-35.0,0.0
+Isolation Forest,ECOD (PyOD),top3,hours,-1009.8483333333338,-6028.852250000001,3529.9237499999995
+Isolation Forest,ECOD (PyOD),top1,tickets,-1.0,-23.025,20.0
+Isolation Forest,ECOD (PyOD),top1,hours,-2181.4141666666665,-8415.750881944445,3855.5819583333314
+Isolation Forest,ECOD (PyOD),alerts 1%,tickets,1.0,-11.024999999999999,14.0
+Isolation Forest,ECOD (PyOD),alerts 1%,hours,207.44805555555558,-525.2880277777778,977.559736111111
+Isolation Forest,ECOD (PyOD),alerts 5%,tickets,-7.0,-22.025,9.0
+Isolation Forest,ECOD (PyOD),alerts 5%,hours,-77.83555555555557,-1404.8682083333338,1296.3636041666666
+Isolation Forest,Autoencoder,top3,tickets,0.0,-20.025,19.024999999999977
+Isolation Forest,Autoencoder,top3,hours,-2851.169444444445,-7735.583034722223,2073.0471805555553
+Isolation Forest,Autoencoder,top1,tickets,-6.0,-30.0,16.0
+Isolation Forest,Autoencoder,top1,hours,-6160.011388888891,-11779.379319444446,-1077.1086458333348
+Isolation Forest,Autoencoder,alerts 1%,tickets,-5.0,-18.0,8.0
+Isolation Forest,Autoencoder,alerts 1%,hours,-206.45916666666665,-856.3829166666667,335.1340694444442
+Isolation Forest,Autoencoder,alerts 5%,tickets,-9.0,-27.025,8.024999999999977
+Isolation Forest,Autoencoder,alerts 5%,hours,-356.3661111111111,-1381.2771319444448,641.9670069444444
+Isolation Forest,CUSUM change point,top3,tickets,-24.0,-47.0,-2.9750000000000227
+Isolation Forest,CUSUM change point,top3,hours,-6389.674166666665,-11698.062569444442,-1297.9612083333336
+Isolation Forest,CUSUM change point,top1,tickets,-14.0,-42.0,12.0
+Isolation Forest,CUSUM change point,top1,hours,-1140.5849999999998,-6790.375756944445,4585.8821805555535
+Isolation Forest,CUSUM change point,alerts 1%,tickets,-6.0,-20.025,8.024999999999977
+Isolation Forest,CUSUM change point,alerts 1%,hours,-1232.0955555555556,-2583.605173611111,-125.78656944444461
+Isolation Forest,CUSUM change point,alerts 5%,tickets,-20.0,-42.025,0.024999999999977263
+Isolation Forest,CUSUM change point,alerts 5%,hours,-1480.454722222222,-3578.934895833333,243.92225
+Local Outlier Factor (novelty),ECOD (PyOD),top3,tickets,-13.0,-37.0,8.024999999999977
+Local Outlier Factor (novelty),ECOD (PyOD),top3,hours,3107.087499999999,-2234.1223194444437,8312.125993055555
+Local Outlier Factor (novelty),ECOD (PyOD),top1,tickets,-13.0,-38.025,11.0
+Local Outlier Factor (novelty),ECOD (PyOD),top1,hours,-1639.8158333333338,-8161.6820277777815,4671.621458333333
+Local Outlier Factor (novelty),ECOD (PyOD),alerts 1%,tickets,-1.0,-14.0,12.024999999999977
+Local Outlier Factor (novelty),ECOD (PyOD),alerts 1%,hours,-151.28972222222217,-1649.1838125,1090.6941111111112
+Local Outlier Factor (novelty),ECOD (PyOD),alerts 5%,tickets,-3.0,-23.025,15.0
+Local Outlier Factor (novelty),ECOD (PyOD),alerts 5%,hours,169.6441666666667,-1110.6615208333337,1404.6402083333337
+Local Outlier Factor (novelty),Autoencoder,top3,tickets,4.0,-17.0,25.0
+Local Outlier Factor (novelty),Autoencoder,top3,hours,1265.766388888889,-3031.933625000001,5860.212472222222
+Local Outlier Factor (novelty),Autoencoder,top1,tickets,-18.0,-43.0,6.024999999999977
+Local Outlier Factor (novelty),Autoencoder,top1,hours,-5618.41305555556,-11617.592805555556,-264.86219444444436
+Local Outlier Factor (novelty),Autoencoder,alerts 1%,tickets,-7.0,-20.0,8.0
+Local Outlier Factor (novelty),Autoencoder,alerts 1%,hours,-565.1969444444445,-1865.326951388889,475.4149722222221
+Local Outlier Factor (novelty),Autoencoder,alerts 5%,tickets,-5.0,-26.0,14.0
+Local Outlier Factor (novelty),Autoencoder,alerts 5%,hours,-108.88638888888886,-1358.981590277778,1200.0421875000002
+Local Outlier Factor (novelty),CUSUM change point,top3,tickets,-20.0,-43.0,2.0
+Local Outlier Factor (novelty),CUSUM change point,top3,hours,-2272.7383333333364,-7585.515881944443,3098.6802083333296
+Local Outlier Factor (novelty),CUSUM change point,top1,tickets,-26.0,-53.0,2.0249999999999773
+Local Outlier Factor (novelty),CUSUM change point,top1,hours,-598.9866666666676,-6346.013673611112,5407.17776388889
+Local Outlier Factor (novelty),CUSUM change point,alerts 1%,tickets,-8.0,-23.0,7.0
+Local Outlier Factor (novelty),CUSUM change point,alerts 1%,hours,-1590.8333333333335,-3390.8927499999995,-73.76813888888935
+Local Outlier Factor (novelty),CUSUM change point,alerts 5%,tickets,-16.0,-37.025,6.0
+Local Outlier Factor (novelty),CUSUM change point,alerts 5%,hours,-1232.975,-3664.6504583333326,893.790361111111
+ECOD (PyOD),Autoencoder,top3,tickets,17.0,-3.0,37.0
+ECOD (PyOD),Autoencoder,top3,hours,-1841.3211111111116,-6461.1052222222215,2538.175166666665
+ECOD (PyOD),Autoencoder,top1,tickets,-5.0,-26.0,17.0
+ECOD (PyOD),Autoencoder,top1,hours,-3978.597222222222,-9640.14475,1543.4637430555538
+ECOD (PyOD),Autoencoder,alerts 1%,tickets,-6.0,-19.0,7.0
+ECOD (PyOD),Autoencoder,alerts 1%,hours,-413.90722222222223,-1311.8314375,350.305722222222
+ECOD (PyOD),Autoencoder,alerts 5%,tickets,-2.0,-21.0,16.024999999999977
+ECOD (PyOD),Autoencoder,alerts 5%,hours,-278.5305555555557,-1685.2830624999995,1103.5938888888895
+ECOD (PyOD),CUSUM change point,top3,tickets,-7.0,-30.0,15.0
+ECOD (PyOD),CUSUM change point,top3,hours,-5379.825833333329,-10154.736777777778,-116.3917777777783
+ECOD (PyOD),CUSUM change point,top1,tickets,-13.0,-40.0,13.024999999999977
+ECOD (PyOD),CUSUM change point,top1,hours,1040.8291666666664,-2679.617347222222,4945.7538541666645
+ECOD (PyOD),CUSUM change point,alerts 1%,tickets,-7.0,-22.0,7.0
+ECOD (PyOD),CUSUM change point,alerts 1%,hours,-1439.5436111111112,-3028.649652777779,-141.73092361111117
+ECOD (PyOD),CUSUM change point,alerts 5%,tickets,-13.0,-34.0,9.0
+ECOD (PyOD),CUSUM change point,alerts 5%,hours,-1402.6191666666668,-3592.628749999998,638.6236111111115
+Autoencoder,CUSUM change point,top3,tickets,-24.0,-48.0,-1.9750000000000227
+Autoencoder,CUSUM change point,top3,hours,-3538.504722222221,-8703.684604166667,1576.100812499999
+Autoencoder,CUSUM change point,top1,tickets,-8.0,-35.0,20.0
+Autoencoder,CUSUM change point,top1,hours,5019.42638888889,282.7499861111112,10500.063999999995
+Autoencoder,CUSUM change point,alerts 1%,tickets,-1.0,-16.0,14.024999999999977
+Autoencoder,CUSUM change point,alerts 1%,hours,-1025.636388888889,-2469.4786527777774,251.11712499999987
+Autoencoder,CUSUM change point,alerts 5%,tickets,-11.0,-33.0,10.0
+Autoencoder,CUSUM change point,alerts 5%,hours,-1124.0886111111113,-3339.345937499999,687.5583472222222

@@ -1,0 +1,6 @@
+measure,before,after,before_count,before_lo,before_hi,after_count,after_lo,after_hi,after_minus_before,diff_lo,diff_hi,of_scorable_tickets
+top 3 named right,A1,A3r,1117.0,1044.0,1193.025,1162.0,1088.975,1238.0,45.0,22.0,67.0,1359
+top 3 named right,A1,A3,1117.0,1044.0,1193.025,1161.0,1084.0,1238.05,44.0,20.0,67.0,1359
+"fleet flag 5%, caught",A3,A4,411.0,368.975,460.0,427.0,380.975,475.025,16.0,-6.0,39.0,1359
+"fleet flag 5%, caught",A3r,A4,391.0,348.975,437.0,427.0,380.975,475.025,36.0,12.0,61.0,1359
+"fleet flag 1%, caught",A3,A4,242.0,207.0,279.025,257.0,221.0,295.0,15.0,-3.0,34.0,1359

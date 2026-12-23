@@ -1,0 +1,87 @@
+{
+ "id": "data__incoming__fleet_names__apps_presence.parquet",
+ "rows": 4649352,
+ "ncols": 102,
+ "primary_date": "week",
+ "pc_cols": [
+  "host"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "week": {
+   "first": "2026-W31",
+   "last": "2026-W43",
+   "weeks_total": 13,
+   "weeks_with_rows": 13,
+   "missing_weeks": [],
+   "rows_parsed": 4649352,
+   "rows_nonnull": 4649352,
+   "unparsed": 0,
+   "min_rows_week": 344733,
+   "median_rows_week": 358114,
+   "max_rows_week": 369943,
+   "kind": "weekstr",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per host + week (day) (all 4,649,352 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "host",
+   "rows_tested": 4649352,
+   "distinct": 377227,
+   "surplus": 4272125,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + week (day)",
+   "rows_tested": 4649352,
+   "distinct": 4649352,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": null,
+ "off_week": null,
+ "copies": [
+  {
+   "a": "r21",
+   "b": "r22",
+   "rows_differ": 51
+  },
+  {
+   "a": "r26",
+   "b": "r27",
+   "rows_differ": 135
+  },
+  {
+   "a": "r88",
+   "b": "r89",
+   "rows_differ": 0
+  },
+  {
+   "a": "r88",
+   "b": "r90",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`r21` and `r22` are identical in the sample but differ in 51 rows",
+  "`r26` and `r27` are identical in the sample but differ in 135 rows",
+  "`r88` and `r89` are identical in every row",
+  "`r88` and `r90` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host"
+ ],
+ "seconds": 6.3
+}

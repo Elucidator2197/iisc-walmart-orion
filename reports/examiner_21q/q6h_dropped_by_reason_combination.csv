@@ -1,0 +1,10 @@
+reasons,columns
+exact copy of an earlier column,74
+over 90% empty,41
+constant (or no value at all),39
+source has no value in some weeks (W16-W36),21
+over 90% empty + constant (or no value at all) + source has no value in some weeks (W16-W36) + no input value for any row of some Saturday weeks,5
+over 90% empty + no input value for any row of some Saturday weeks,5
+over 90% empty + source has no value in some weeks (W16-W36) + no input value for any row of some Saturday weeks,3
+constant (or no value at all) + source has no value in some weeks (W16-W36),1
+over 90% empty + constant (or no value at all),1

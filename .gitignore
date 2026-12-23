@@ -25,6 +25,11 @@
 /docs/build_log/*
 !/docs/build_log/DATA_DESCRIPTION_V1.md
 
+# Default-deny stays on for docs/*, reports/ and dashboard_site/: the files published from docs/build_log, docs/eda,
+# docs/parameters, docs/mentor, docs/dashboard_design, reports/, dashboard_site/ (code) and thesis/ were added one by one
+# (git add -f) after `python -m ew privacy-scan` and a manual filter (no identifier hits, no row-level CSVs, no images/HTML/JS
+# with embedded rows, no run logs). New files there are NOT published unless they are scanned and force-added the same way.
+
 # Never published, wherever they sit
 configs/local.yaml
 .secrets/

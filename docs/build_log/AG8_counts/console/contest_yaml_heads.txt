@@ -1,0 +1,346 @@
+== configs/contests/a_plus_b.yaml
+# configs/contests/a_plus_b.yaml — contest "a_plus_b": B plus the detector scores as extra inputs (PLAN 6).
+# Part 1 (stage 1, "test"): B's winning setting with and without each score set, 4 forward folds, full scale; add-on rule
+# (+0.02 mean ROC-AUC, better on 3 of 4 folds). Part 2 (stage 2, "finalists"): only if a set passed, B's finalists rerun with that set
+# (the better one if both passed), the best 3 get seeds 1 and 2, and the setting is chosen by the tie and switching rules.
+# Settings are produced at run time from the predictor contest (winner and finalists): the entries below only name the 12 families
+# (B's grids are in predictor.yaml). Score sets: none; top1 = the best detector of each of the metric and log contests (2 columns);
+# top3 = the best three of each (6 columns). No availability flag (AG6 decision 2); a missing score is median-filled. The log contest here is
+# the served one (event-ID counts and simple rules); the sequence detectors are not served.
+# Scores are read from data/features/detector_scores/ (written by AG5): see the schema in src/ew/predictor/a_plus_b.py.
+contest: a_plus_b
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+== configs/contests/addons.yaml
+# configs/contests/addons.yaml — contest "addons": each add-on group added to B's winning setting, one group at a time (PLAN 4.4, 2.7).
+# Add-on rule: +0.02 mean ROC-AUC and better on 3 of 4 folds. Every group is tested on the rows where it has data
+# (training and validation alike), as the setting pair with_group false / true on the SAME rows.
+# Tier 1: event-ID counts (ledger_system_events), drivers and apps (driver_app_presence), the top 25 of the pool of extra inputs,
+# performance categories, and the profile codes. The plan also names disk and SMART and battery groups: no such table is in the
+# 25 Oct store (see docs/OPEN_QUESTIONS.md OQ-30). Tier 2: the other groups. The model is the reference forest until the
+# predictor contest has a winner (the run function substitutes the winner of results/predictor/winner.json).
+contest: addons
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+== configs/contests/calibration.yaml
+# configs/contests/calibration.yaml — contest "calibration": 8 calibration methods on SAVED predictions (no training).
+# PLAN 7.1: fitted on earlier weeks only, measure Brier score, the simpler method wins within 0.01. Method code:
+# src/ew/predictor/calibration.py (ported from _archive/old_src/orion_ew/models/calibration.py).
+contest: calibration
+metric: neg_brier            # the engine ranks by a metric where higher is better: neg_brier = -Brier score
+
+selection:
+  metric: neg_brier
+  margin: 0.01               # the simpler method wins within 0.01 of the best Brier score
+  switching: {min_gain: 0.01, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+== configs/contests/duplicates.yaml
+# configs/contests/duplicates.yaml: contest "duplicates": duplicate ticket groups (PLAN 8.5).
+# Leader clustering in time order: a ticket joins the most similar open group opened inside the window if the cosine similarity of the embeddings reaches
+# the threshold, otherwise it starts a new group. Tier 1 = every combination of threshold (0.60 ... 0.975) x window (1, 3, 7 days) x templated-text cut
+# (10, 20, 50 tickets of the same title on one day) x same assignment group (on/off) x same CI class (on/off) = 324 settings (machine-expanded).
+# Tier 2: average-link clustering inside a 3-day window (9 thresholds) and connected components over a k-nearest-neighbour graph (k 5, 10 x 9 thresholds).
+# Truth = ServiceNow parent and problem links. Decided by pair F1 against those links (a choice of the plan); reported: pair precision and recall, root-cause purity
+# against chance, share of tickets grouped, group size (median and 95th percentile), steps saved. A fold is a week of tickets (no training).
+contest: duplicates
+metric: pair_f1
+
+selection:
+  metric: pair_f1
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+== configs/contests/extras.yaml
+# configs/contests/extras.yaml — contest "extras" (Tier 2): the candidates tried before on the 11e frame, rerun on R1 (PLAN 4.5).
+# Survival models (Cox, penalizer 2.0; random survival forest, 200 trees, leaf 20), CNN (channels 16/32/64 x kernel 3/7) and GRU
+# (hidden 16/32/64 x layers 1/2) on the raw daily values, tsfresh summaries (false-discovery rate 0.01/0.05/0.10) added to the 135
+# inputs, and one model per device group (chassis, maker, role, country). Reported against B's winning setting; adopted only
+# through the add-on or switching rule. Values not in the plan (epochs, batch size, learning rate, training samples for the slow
+# candidates) are in the extras block and listed in docs/OPEN_QUESTIONS.md (OQ-31).
+contest: extras
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/fix_classifier.yaml
+# configs/contests/fix_classifier.yaml: contest "fix_classifier": the likely fix of a ticket (PLAN 8.2).
+# Rows scored: the R1 case tickets of the validation week that have a known fix (the same rows the knowledge graph is scored on). Training: tickets with a
+# known fix that were resolved before the validation week (text candidates read the whole pool; the nearest-ticket and hybrid candidates need an embedding,
+# the hybrid also the telemetry of the ticket's R1 case row, so they use the pool rows that have them). Classes with fewer than 15 training cases are
+# merged into "Other fix". Decided by macro-F1 with a top-3 floor: only a candidate whose top-3 accuracy is at least that of the reference (always the most
+# common fix) can win (the floor is a choice of this plan, OQ-47). Tier 1 = this whole list (30 settings).
+contest: fix_classifier
+metric: f1_macro
+
+selection:
+  metric: f1_macro
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/fusion.yaml
+# configs/contests/fusion.yaml — contest "fusion": 10 ways to combine detector scores (PLAN 5.4).
+# Inputs: top1 (the best detector of each of the two detector contests: 2 columns) or top3 (the best three of each: 6 columns); scores are the
+# out-of-fold training scores and the validation scores written by ew.detectors.scores. Methods without weights (average, maximum, geometric mean,
+# noisy-OR, rank average) skip a missing score; the learning methods use the median percentile for it. No flag and no population split by the
+# availability of log data (AG6 decision 2); one population, all R1 rows. A fusion beats the best single detector only with +0.02 mean ROC-AUC and better on 3 of 4 folds.
+# Stacking uses the top 3 of each contest whatever the input set (one setting). The weight of the weighted rank average (0.0 to 1.0, step 0.1)
+# is picked on the out-of-fold training rows, so it is not a setting.
+contest: fusion
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.02, folds_better: 3}
+== configs/contests/g3_reproduction.yaml
+# configs/contests/g3_reproduction.yaml — gate G3: the reference forest on frame R1, 4 forward folds, seed 0.
+# Values from docs/PLAN.md 12 (Gates): random forest, 400 trees, depth none, leaf 5, max features sqrt,
+# class weight balanced, window 45 days with 7 minimum, rule C6 (5 donor draws). Written directly with scikit-learn.
+contest: g3_reproduction
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching:
+    min_gain: 0.008
+    folds_better: 3
+  addon:
+    min_gain: 0.02
+== configs/contests/gap.yaml
+# configs/contests/gap.yaml — contest "gap": warning gap of 1, 3 and 14 days on two frame designs (PLAN 4.3).
+# Random forest reference setting, seed 0, Tier 1. Selection: the switching rule, comparing each gap with gap 3 on the SAME design.
+# The agent never changes the default gap: the outcome goes into winner.json (per design) and the user decides.
+contest: gap
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+== configs/contests/issue_type.yaml
+# configs/contests/issue_type.yaml — contest "issue_type": which kind of device-health problem an alerted PC has (PLAN 8.3, 10).
+# Random forest and logistic regression on the 135 inputs, 5 classes (Disk / Storage, Performance / Slowness, Crash / Freeze,
+# Boot / Power, Hardware Fault), trained on the cases only; decided by macro-F1 (a choice of the plan, section 13).
+# The frame holds no issue-type column: the loader (ew.predictor.issue_type) joins it from the ticket store by the salted
+# ticket key; see docs/OPEN_QUESTIONS.md OQ-32. Ported from _archive/old_src/orion_ew/models/issue_type.py.
+contest: issue_type
+metric: f1_macro
+
+selection:
+  metric: f1_macro
+  margin: 0.006
+  switching: {min_gain: 0.02, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+== configs/contests/kg.yaml
+# configs/contests/kg.yaml: contest "kg": the knowledge graph (RQ3) and its fix-suggestion methods (PLAN 9).
+# One graph per fold, built from the R1 case tickets of the fold's training weeks only (no later ticket or symptom is in it). Node types and the
+# relations of plan 9.2; LOGGED (PC -> log template) is NOT built and there are no log-template nodes (AG6 decision 2). Symptoms: level (the window's mean)
+# and trend (the window's slope) of each of the 15 readings beyond the healthy `percentile`th percentile (below the (100 - percentile)th for perf_score and
+# disk_free), cut-offs from healthy training rows only. Methods (plan 9.7): always the most common fix (reference); random fix by class frequency (seeds 0 to 4);
+# nearest cases by Jaccard on shared factors (k 5, 15, 30; each factor type switched off in turn); mined patterns (percentile 80, 90, 95 x minimum support
+# 15, 30, 60 x ranking by lift, lift x log support, Wilson bound); TF-IDF nearest cases without the graph; the fix-classifier winner; text plus graph (Tier 2).
+# Scored on the case tickets of the validation week that have a known fix; decided by top-1 accuracy; a method beats the reference only with McNemar p < 0.05== configs/contests/label_classifier.yaml
+# configs/contests/label_classifier.yaml: contest "label_classifier": a second opinion on the keyword rules, from the ticket text (PLAN 8.1).
+# 7 families (33 settings) x the TF-IDF grid (n-gram (1,1) or (1,2) x min_df 1 or 3 x sublinear on or off = 8) = 264 runs, plus sentence embeddings
+# (all-MiniLM-L6-v2) with logistic regression, C 0.1, 1, 10 = 267 settings, all Tier 1 (machine-expanded). Label: hardware fix (1) against software fix (0)
+# by the resolution class (configs/labels.yaml HW_RES / SW_RES). Decided by ROC-AUC on UNSEEN ticket templates (a template is never in both the
+# training and the validation tickets). Data: a sample of 15,000 labelled tickets of W35 to W39 (ew.classifiers.label_data); folds W36 to W39 (train on the
+# earlier weeks, score on the week). The locked weeks W40 to W41 stay unread until the freeze. Simplicity order for ties: ridge, naive Bayes, logistic, SVM, SGD, PA, embeddings.
+contest: label_classifier
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/learning_curve.yaml
+# configs/contests/learning_curve.yaml — contest "learning_curve": train on the last 5, 9, 13, 17, 25 weeks and on all weeks (PLAN 4.4).
+# Reported as a curve; no setting changes. Random forest reference setting, seed 0. train_weeks: null = all training weeks.
+contest: learning_curve
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+  list_size: 50
+== configs/contests/lists.yaml
+# configs/contests/lists.yaml — contest "lists": 18 list designs on SAVED predictions (no training).
+# PLAN 7.2: daily or weekly x 50, 100 or 500 PCs x 7, 14 or 30 days, scored with Recall@k and Precision@k.
+# The design in use (weekly list of 50 on Mondays, 14-day horizon, High = top 10, Elevated = next 40) stays unless the user changes it.
+contest: lists
+metric: precision
+
+selection:
+  metric: precision
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+== configs/contests/log_detectors.yaml
+# configs/contests/log_detectors.yaml — contest "log_detectors": 5 kinds of log detector plus two simple rules (PLAN 5.3).
+# AG6 decision 2: only whole-fleet sources are served. The Markov chain and the LSTM (raw text) moved to configs/contests/seq_detectors.yaml.
+# The `source` field of each candidate is the choice of step L0 (docs/build_log/L0.md): count-based detectors and the simple rules
+# read the event-ID counts of the whole fleet (d3_system_events); Drain3 templates, the Markov chain and the LSTM read the raw message
+# text, only for the PCs that have it (pulls not selected by tickets); Macs use event details, performance events and crashes
+# (source_mac; Tier 2, not run on real Mac data in AG5). Decided by the R1 label (mean ROC-AUC over the 4 forward folds, ties within
+# 0.006 go to the simpler setting); the Critical-event label (1 to 3 days later) and the ticket label (3 to 9 days later) are reported beside it.
+# Tier 1 = the plan table: count PCA all, count IF 300 trees, count LOF all, Markov (Drain similarity 0.5, depth 4) all four, LSTM
+# embedding 16 x hidden 32, 64 x context 10, 20 x 3 epochs x both scores = 8, both simple rules. Never run the full 72-setting LSTM== configs/contests/macs.yaml
+# configs/contests/macs.yaml — contest "macs": the same code on group = mac (PLAN 4.6): random forest, extra trees and XGBoost.
+# The settings below are the defaults; run_macs replaces them with the settings the Windows predictor contest chose
+# (its best setting of each of these three families) when results/predictor/ has rows. Reported beside the Windows result.
+contest: macs
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:
+  top_fraction: 0.05
+== configs/contests/metric_detectors.yaml
+# configs/contests/metric_detectors.yaml — contest "metric_detectors": 9 detectors of the metric readings (PLAN 5.1).
+# Each detector is fitted on the HEALTHY rows (label 0) of the fold's training weeks and gives one score per row, higher = more unusual;
+# a missing reading follows rule C6. Row-based detectors read the 135 inputs, day-by-day detectors the 43 daily values of the window.
+# No detector reads profile codes or add-on groups. Decided by mean ROC-AUC over the 4 forward folds on the R1 label (ties within 0.006
+# go to the simpler setting). Tier 1 as in the plan table; for the Isolation Forest the Tier 1 settings keep max_features 1.0
+# (the plan names 300 trees and max_samples 256 and auto; max_features is not named, so 0.5 is left to Tier 2: OPEN_QUESTIONS OQ-38).
+contest: metric_detectors
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/predictor.yaml
+# configs/contests/predictor.yaml — architecture B: 12 families, 393 settings (docs/PLAN.md 4.1).
+# MACHINE-EXPANDED (AG4) from the grids and the Tier 1 subsets of the plan table; counts per family are checked by
+# tests/unit/test_predictor_families.py (393 settings, 87 of them Tier 1). Every setting carries profile_codes: false
+# (decision AG4-3: the reference stays "no"; the add-on contest tries "yes"). The reference setting (random forest,
+# 400 trees, depth none, leaf 5, max features sqrt, balanced) is marked reference: true.
+contest: predictor
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+== configs/contests/retrieval.yaml
+# configs/contests/retrieval.yaml: contest "retrieval": similar-ticket retrieval (PLAN 8.4). No training.
+# For each query ticket of the fold's week (5,000 a week on W36 to W39) the memory is every ticket with a known fix that was fixed before the query was
+# opened; a retrieved ticket is right when it has the query's fix class. Methods: embeddings (all-MiniLM-L6-v2 cosine), TF-IDF cosine, a random past
+# ticket. Measures: Recall@1, 3, 5 (a right ticket among the top k), Precision@3, MRR. The rule used so far: embeddings are adopted over TF-IDF only if
+# they beat it on BOTH MRR and Precision@3 (mean over the folds); the contest metric is MRR.
+contest: retrieval
+metric: mrr
+
+selection:
+  metric: mrr
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+== configs/contests/seq_detectors.yaml
+# configs/contests/seq_detectors.yaml: contest "seq_detectors": the sequence detectors (Markov chain, LSTM) on Drain3 templates of the raw text.
+# RESTRICTED POPULATION, NOT SERVED (AG6 decisions 2 and 3): rows of PCs with raw text from the three pulls option_a, backfill_extra and oct_extend
+# (healthy rows are the frame rows of the same PCs). The check results/eda/log_text_restricted_checks.csv failed for every minimum number of text days
+# (OQ-44); AG7 matched healthy to case rows on the exact number of text days (results/eda/log_text_matched.csv: gap 0 in every week by construction, OQ-52), so
+# the detectors may run on these rows only, labelled "restricted, matched, not served". Values are those of the AG5 log_detectors file; the `l0` block (pulls) is read
+# from log_detectors.yaml.
+contest: seq_detectors
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/toy.yaml
+# configs/contests/toy.yaml — toy contest used by tests only (synthetic data, no real PCs).
+# 3 candidates (two scikit-learn models and one that always fails), 12 settings, 4 folds, 2 seeds,
+# tiny smoke, dev and full scales. Every value the toy code uses is here (rule 8).
+contest: toy
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching:
+    min_gain: 0.008
+    folds_better: 3
+  addon:
+    min_gain: 0.02
+== configs/contests/variants.yaml
+# configs/contests/variants.yaml — contest "variants": which of B, A+B and A is served (PLAN 7.6, decision 9). It trains nothing.
+# Each job reads the SAVED validation predictions of the winner of the source contest (B: predictor, A+B: a_plus_b, A: fusion) for one fold and one seed, scores them
+# with the measures of the source contest (ew.evaluation.metrics.fold_metrics, so the ROC-AUC equals the source row's) and stores a row. A variant with no winner
+# (A+B when no score set passed its test) or a seed the winner did not run is stored as a skipped row with the reason.
+# Rule (ew/contest/variants.py): B is served unless A+B passes the add-on rule (+0.02 mean ROC-AUC over the four forward folds, better on 3 of 4) or A passes the
+# switching rule (+0.008, better on 3 of 4) against the current choice. PR-AUC, Recall@50 and Precision@50 are reported beside it; a different order is stated.
+contest: variants
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+== configs/contests/vectordb.yaml
+# configs/contests/vectordb.yaml: contest "vectordb": the Qdrant index of the ticket embeddings (PLAN 8.4).
+# The collection `tickets` of the app is embedded Qdrant (no server), cosine distance; the INDEX STUDY runs in process with hnswlib (AG7: embedded Qdrant ignores the
+# index settings, OQ-48; the Qdrant server entry is "not measured"; hnswlib is pinned but not installed, OQ-51, so the study rows are skipped). Embeddings: all-MiniLM-L6-v2 (384 numbers, CPU, normalised, stored as float16);
+# text = short description + ". " + the first 300 characters of the description. The 669,597 saved embeddings (26 Aug to 10 Oct) are looked up by
+# ticket number; only the missing tickets are embedded (ew.explain.embed). Decided by Recall@10 against exact cosine search first, then p95 query time
+# and size on disk (a choice of the plan, section 13). Tier 1 = m 16 and 32 x construction ef 128 and 256 x no quantization, plus the defaults;
+# the rest (m 8, ef 64, scalar int8) is Tier 2. Search ef 32, 64, 128 is a query-time setting of every index (each is a setting of its own).
+contest: vectordb
+metric: recall_at_10
+
+selection:
+  metric: recall_at_10
+  margin: 0.006
+  switching: {min_gain: 0.008,== configs/contests/window.yaml
+# configs/contests/window.yaml — contest "window": look-back of 30, 45, 60, 90, 180 days at 7 minimum days (PLAN 4.3).
+# window_days is the look-back (the window runs from window_days before the reference day to 3 days before it).
+# Tier 1: random forest, seed 0. Tier 2: look-back 120, minimum days 14, and extra trees. Selection: the switching rule against
+# look-back 45 / 7 days (the setting in use); the agent never changes the default.
+contest: window
+metric: roc_auc
+
+selection:
+  metric: roc_auc
+  margin: 0.006
+  switching: {min_gain: 0.008, folds_better: 3}
+  addon: {min_gain: 0.02, folds_better: 3}
+
+thresholds:

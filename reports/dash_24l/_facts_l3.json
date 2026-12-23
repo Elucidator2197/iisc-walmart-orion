@@ -1,0 +1,355 @@
+{
+ "X_chassis_counts": {
+  "Desktop": 1394
+ },
+ "X_registry_pcs": 1394,
+ "fig315": {
+  "scorable": 1346,
+  "X_scorable": 171,
+  "driver_first": 225,
+  "X_driver_first": 80,
+  "first_issue_counts": {
+   "Slow / unresponsive": 633,
+   "Freezing / hanging": 99,
+   "Crash / unexpected restart": 75,
+   "Boot / power": 76,
+   "Disk space / storage": 163,
+   "Driver reinstall": 225,
+   "Wi-Fi": 54,
+   "Battery / charger": 21
+  },
+  "X_pcs": 802,
+  "scored_pcs": 299172
+ },
+ "item_c": {
+  "fixed_three_most_common_Slow_Driver_Disk_any_issue_carried": 1021,
+  "Boot_Disk_Driver_any_issue_carried": 496,
+  "Boot_Disk_Driver_first_issue_in_set": 464,
+  "non_Slow_first_issue": 713,
+  "first_issue_counts_Boot_Disk_Driver": [
+   76,
+   163,
+   225
+  ],
+  "saved_21q3_rows": [
+   {
+    "scope": "outside Slow (first issue not Slow)",
+    "tickets": 713,
+    "baseline_right": 463
+   },
+   {
+    "scope": "all scorable tickets",
+    "tickets": 1346,
+    "baseline_right": 494
+   }
+  ]
+ },
+ "item_d": {
+  "predicted": 341,
+  "alert_queries_found_in_saved_scores": 341,
+  "real_recorded": 242,
+  "any_recorded_50": 334,
+  "ranker_top3_raw": 153,
+  "ranker_top3_skip9": 155,
+  "b3_top3_raw": 145,
+  "b3_top3_skip9": 147,
+  "saved_chain_e1_all_known": 225,
+  "reproduced_e1_all_known": 225,
+  "displayed_rule_equals_recorded_real": 80,
+  "displayed_none": 4,
+  "displayed_some": 337,
+  "displayed_equals_recorded_any_type": 80
+ },
+ "item_b": [
+  {
+   "set": "validation, first issue Driver reinstall, scorable, hardware model X",
+   "tickets": 80,
+   "with_recorded_fix_type": 77,
+   "FT25": 73,
+   "FT25_share_of_all_pct": 91.25,
+   "FT25_share_of_recorded_pct": 94.8051948051948,
+   "distinct_weeks_with_ticket": 4,
+   "weeks_with_at_least_5": 3,
+   "tickets_per_week": {
+    "33": 1,
+    "34": 28,
+    "35": 23,
+    "36": 25
+   }
+  },
+  {
+   "set": "training (resolved before the first validation Saturday), first issue Driver reinstall, hardware model X",
+   "tickets": 158,
+   "with_recorded_fix_type": 158,
+   "FT25": 73,
+   "FT25_share_of_all_pct": 46.20253164556962,
+   "FT25_share_of_recorded_pct": 46.20253164556962,
+   "distinct_weeks_with_ticket": 11,
+   "weeks_with_at_least_5": 6,
+   "tickets_per_week": {
+    "19": 3,
+    "20": 4,
+    "21": 2,
+    "25": 2,
+    "26": 5,
+    "27": 3,
+    "28": 6,
+    "29": 13,
+    "30": 13,
+    "31": 88,
+    "32": 19
+   }
+  }
+ ],
+ "words": {
+  "validation_tickets_with_text": 80,
+  "training_tickets_with_text": 158,
+  "all_with_text": 238,
+  "validation_top30": [
+   [
+    "hardware",
+    80
+   ],
+   [
+    "reinstall",
+    80
+   ],
+   [
+    "ece",
+    80
+   ],
+   [
+    "standards",
+    80
+   ],
+   [
+    "ade",
+    80
+   ],
+   [
+    "driver",
+    80
+   ],
+   [
+    "windows",
+    80
+   ],
+   [
+    "live",
+    76
+   ],
+   [
+    "captions",
+    44
+   ],
+   [
+    "working",
+    42
+   ],
+   [
+    "issue",
+    36
+   ],
+   [
+    "caption",
+    33
+   ],
+   [
+    "microphone",
+    1
+   ],
+   [
+    "greyed",
+    1
+   ],
+   [
+    "teams",
+    1
+   ],
+   [
+    "calls",
+    1
+   ],
+   [
+    "during",
+    1
+   ],
+   [
+    "out",
+    1
+   ],
+   [
+    "ive",
+    1
+   ],
+   [
+    "audio",
+    1
+   ],
+   [
+    "vcc",
+    1
+   ]
+  ],
+  "training_top30": [
+   [
+    "hardware",
+    158
+   ],
+   [
+    "ece",
+    158
+   ],
+   [
+    "standards",
+    158
+   ],
+   [
+    "ade",
+    158
+   ],
+   [
+    "driver",
+    158
+   ],
+   [
+    "windows",
+    158
+   ],
+   [
+    "reinstall",
+    156
+   ],
+   [
+    "live",
+    141
+   ],
+   [
+    "caption",
+    126
+   ],
+   [
+    "issue",
+    121
+   ],
+   [
+    "working",
+    26
+   ],
+   [
+    "captions",
+    16
+   ],
+   [
+    "headset",
+    5
+   ],
+   [
+    "reinstall-live",
+    1
+   ],
+   [
+    "headphones",
+    1
+   ]
+  ],
+  "all_top30": [
+   [
+    "hardware",
+    238
+   ],
+   [
+    "ece",
+    238
+   ],
+   [
+    "standards",
+    238
+   ],
+   [
+    "ade",
+    238
+   ],
+   [
+    "driver",
+    238
+   ],
+   [
+    "windows",
+    238
+   ],
+   [
+    "reinstall",
+    236
+   ],
+   [
+    "live",
+    217
+   ],
+   [
+    "caption",
+    159
+   ],
+   [
+    "issue",
+    157
+   ],
+   [
+    "working",
+    68
+   ],
+   [
+    "captions",
+    60
+   ],
+   [
+    "headset",
+    5
+   ],
+   [
+    "microphone",
+    1
+   ],
+   [
+    "greyed",
+    1
+   ],
+   [
+    "teams",
+    1
+   ],
+   [
+    "calls",
+    1
+   ],
+   [
+    "during",
+    1
+   ],
+   [
+    "out",
+    1
+   ],
+   [
+    "ive",
+    1
+   ],
+   [
+    "audio",
+    1
+   ],
+   [
+    "vcc",
+    1
+   ],
+   [
+    "reinstall-live",
+    1
+   ],
+   [
+    "headphones",
+    1
+   ]
+  ]
+ }
+}

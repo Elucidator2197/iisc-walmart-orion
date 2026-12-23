@@ -1,0 +1,17 @@
+# configs/split_allpc.yaml — the split of the all-PC system (owner decisions of 2 Nov 2026). Weeks are ISO weeks; the Saturday of week w is the alert day S (W22 = Sat 30 May ... W37 = Sat 12 Sep).
+# A ticket belongs to the week of the alert it is labelled for: the Saturday-to-Friday week [S, S+7). (docs/build_log/ALLPC_SPLIT_V1.md counted tickets by ISO week of the opened date; that table is also reproduced.)
+contest: allpc_compare_v1
+history: [5, 21]                       # W05-W21: history only (ticket history inputs, counts); no training row
+development: [22, 37]                  # Saturdays 30 May - 12 Sep
+folds:
+  fold1: {train: [22, 27], check: [28, 31]}
+  fold2: {train: [22, 31], check: [32, 34]}
+  fold3: {train: [22, 34], check: [35, 37]}
+final:
+  train: [22, 33]
+  calibration: [34, 37]
+  test: [38, 42]                       # Saturdays 19 Sep - 17 Oct; step 22 only; NEVER read in allpc_compare_v1 (counts of tickets only)
+dropped: [43, 99]                      # W43 and later
+calibration_inside_fold: "out-of-fold scores of the last 4 training weeks of the fold"
+reading_limit: "no reading after Fri 18 Sep 2026; none after Fri 11 Sep for the weekly rows (the W37 Saturday window ends Fri 11 Sep)"
+folds_score: "tickets named correctly in the top 3 (and caught on the 1% list) on each fold's check weeks, averaged over the 3 folds"

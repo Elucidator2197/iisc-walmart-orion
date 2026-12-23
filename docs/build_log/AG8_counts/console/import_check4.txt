@@ -1,0 +1,4 @@
+imports ok
+study config problems: []
+catalog keys: ['decimals', 'file_stem_weeks', 'header', 'na_text', 'scope_words', 'tables_note', 'type_separator', 'week_placeholder']
+ParquetFile.close: True

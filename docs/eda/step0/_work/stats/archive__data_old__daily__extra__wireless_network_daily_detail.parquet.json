@@ -1,0 +1,225 @@
+{
+ "id": "archive__data_old__daily__extra__wireless_network_daily_detail.parquet",
+ "rows": 1701827,
+ "ncols": 10,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "ip_address"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 1701827,
+   "rows_nonnull": 1701827,
+   "unparsed": 0,
+   "min_rows_week": 755,
+   "median_rows_week": 137464,
+   "max_rows_week": 182351,
+   "kind": "str",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 1701827,
+   "rows_nonnull": 1701827,
+   "unparsed": 0,
+   "min_rows_week": 755,
+   "median_rows_week": 137464,
+   "max_rows_week": 182351,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per computer_name + load_date (day) + signal_strength (all 1,701,827 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 1701827,
+   "distinct": 29417,
+   "surplus": 1672410,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 1701827,
+   "distinct": 29416,
+   "surplus": 1672411,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 1701827,
+   "distinct": 1701690,
+   "surplus": 137,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 1701827,
+   "distinct": 1701690,
+   "surplus": 137,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address",
+   "rows_tested": 73764,
+   "distinct": 164,
+   "surplus": 73600,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "ip_address + load_date (day)",
+   "rows_tested": 73764,
+   "distinct": 1298,
+   "surplus": 72466,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + day (day)",
+   "rows_tested": 73764,
+   "distinct": 1298,
+   "surplus": 72466,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pc_key",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + n_raw",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + pulls",
+   "rows_tested": 1701827,
+   "distinct": 1701718,
+   "surplus": 109,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + signal_strength",
+   "rows_tested": 1701827,
+   "distinct": 1701827,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + day",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + ip_address",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + load_date (day) + host",
+   "rows_tested": 1701827,
+   "distinct": 1701715,
+   "surplus": 112,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + load_date (day)",
+  "groups_with_dups": 112,
+  "surplus_rows": 112,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 112,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 1701827,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 29417
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 1701827
+ },
+ "copies": [
+  {
+   "a": "day",
+   "b": "load_date",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`signal_strength`: stored as text but 100.0% of sampled values are numbers",
+  "`signal_strength`: 97.4% blank strings (not null)",
+  "`ip_address`: 4.3% blank strings (not null)",
+  "`day` and `load_date` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "computer_name",
+  "ip_address",
+  "pc_key"
+ ],
+ "seconds": 1.5
+}

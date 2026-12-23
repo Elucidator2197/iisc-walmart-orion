@@ -1,0 +1,15 @@
+item,n
+scorable tickets with 2+ issues,126
+"  of them hit (an issue in the top 3), counted once",122
+  of them with 2+ of their issues in the top 3 (would be 2 hits if issues were counted),71
+  of them hit in first place,100
+"all scorable tickets, hit in top 3 (each ticket once)",1143
+sum over tickets of the number of their issues in the top 3 (if counted per issue),1217
+predicted at 0.1% (each ticket once),71
+  of them multi-issue tickets,6
+predicted at 0.25% (each ticket once),145
+  of them multi-issue tickets,7
+predicted at 1.0% (each ticket once),341
+  of them multi-issue tickets,24
+predicted at 5.0% (each ticket once),561
+  of them multi-issue tickets,50

@@ -1,0 +1,7 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,23108,exact,,,2,15,25,True,False,,hidden_id,"<id: 23,108 distinct>"
+day,BIGINT,0.000000,0.000000,0.000000,75,exact,20661,20735,,,,False,False,,sample,20661 ; 20666 ; 20722 ; 20663 ; 20669
+model,VARCHAR,0.000000,0.000114,0.000114,246,exact,,,0,13,116,False,False,,sample,Dell Pro Tower Plus QBT1250 ; HP EliteDesk 800 G3 DM 65W ; Dell Pro Slim Plus QBS1250 ; OptiPlex 3050 ; OptiPlex 3070
+manufacturer,VARCHAR,0.000000,0.000266,0.000266,19,exact,,,0,9,120,False,False,,top_values,"Dell Inc. (12,079) ; Apple (6,098) ; LENOVO (3,934) ; HP (2,560) ; Microsoft Corporation (743)"
+chassis_type,VARCHAR,0.000000,0.000190,0.000190,59,exact,,,0,7,130,False,False,,sample,Desktop ; Mini PC ; Notebook ; Mini Tower ; TSE-Error: Error
+operating_system,VARCHAR,0.000000,0.000000,0.000000,21,exact,,,5,21,130,False,False,,top_values,"Windows 11 Enterprise (17,683) ; macOS (6,072) ; Windows 10 Enterprise (1,647) ; TSE-Error: Sensor evaluation timed out (367) ; Windows 11 企业版 (219)"

@@ -1,0 +1,12 @@
+measure,value
+frame rows (train + validation),137574.0
+family-score cells present,1495335.0
+cells below the cap (5),1213755.0
+cells at the cap,281580.0
+cells changed by a float16 round trip,638292.0
+share of present cells changed,0.42685552066928145
+share of below-cap cells changed,0.5258820766958735
+largest absolute change,0.0019478797912597656
+mean absolute change of the changed cells,0.00036475370870903134
+distinct values (float32 store),27825.0
+distinct values after float16,5583.0

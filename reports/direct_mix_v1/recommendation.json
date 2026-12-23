@@ -1,0 +1,5 @@
+{
+ "rule": "keep weekly unless a mix gains tickets against weekly A4 with the 95% interval above zero at 1% or 5%",
+ "gains_above_zero": [],
+ "recommended": "weekly"
+}

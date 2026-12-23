@@ -1,0 +1,16 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,385644,exact,,,15,15,15,True,False,,hidden_id,"<id: 385,644 distinct>"
+host,VARCHAR,0.000000,0.000000,0.000000,385644,exact,,,1,15,52,True,False,,hidden_id,"<id: 385,644 distinct>"
+case_variants,BIGINT,0.000000,0.000000,0.000000,2,exact,1,2,,,,False,False,,sample,1 ; 2
+ambiguous,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=9 ; false=385,635"
+serials,VARCHAR[],0.000000,0.000000,0.000000,379724,exact,,,0,1,784,True,False,,hidden_id,"<id: 379,724 distinct>"
+first_day,VARCHAR,0.000000,0.000000,0.000000,87,exact,,,10,10,10,False,False,str,sample,2026-07-27 ; 2026-08-13 ; 2026-10-20 ; 2026-07-28 ; 2026-10-06
+last_day,VARCHAR,0.000000,0.000000,0.000000,87,exact,,,10,10,10,False,False,str,sample,2026-10-21 ; 2026-10-07 ; 2026-09-26 ; 2026-09-11 ; 2026-08-30
+is_virtual,VARCHAR,0.000000,0.000166,0.000166,15,exact,,,0,2,134,False,False,,top_values,"No (355,666) ; Yes (29,747) ;  (64) ; TSE-Error: Sensor evaluation timed out (60) ; [no results] (33)"
+model,VARCHAR,0.000000,0.000218,0.000218,585,exact,,,0,13,89,False,False,,hidden_hicard,<string: 585 distinct>
+manufacturer,VARCHAR,0.000000,0.000184,0.000184,27,exact,,,0,9,105,False,False,,top_values,"Dell Inc. (216,387) ; HP (67,122) ; Apple (41,048) ; LENOVO (29,869) ; VMware, Inc. (19,565)"
+chassis_type,VARCHAR,0.000000,0.000169,0.000169,88,exact,,,0,7,133,False,False,,sample,Desktop ; Notebook ; Convertible ; Mini PC ; All-in-One
+operating_system,VARCHAR,0.000000,0.000000,0.000000,27,exact,,,2,21,130,False,False,,top_values,"Windows 11 Enterprise (302,124) ; macOS (41,019) ; Windows 10 Enterprise (29,077) ; Windows 11 企业版 (8,928) ; Windows 11 Enterprise multi-session (2,678)"
+names_for_short_host,BIGINT,0.000000,0.000000,0.000000,1,exact,1,1,,,,False,False,,sample,1
+exclusion,VARCHAR,0.000000,0.000000,0.000000,6,exact,,,2,2,52,False,False,,top_values,"in (313,613) ; Mac (41,062) ; virtual machine (29,747) ; chassis type not among store PCs (1,067) ; not Windows (146)"
+in_population,BOOLEAN,0.000000,0.000000,0.000000,2,exact,,,,,,False,False,,sample,"true=313,613 ; false=72,031"

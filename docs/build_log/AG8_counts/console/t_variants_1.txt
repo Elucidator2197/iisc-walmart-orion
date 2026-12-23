@@ -1,0 +1,21 @@
+............F
+=================================== FAILURES ===================================
+_ test_the_measures_beside_the_rule_metric_are_compared_and_a_different_order_is_stated _
+
+    def test_the_measures_beside_the_rule_metric_are_compared_and_a_different_order_is_stated():
+        a_plus_b = entry(shifted(B, 0.010), pr=[0.09] * 4)                   # ROC-AUC puts B first? no: A+B has the higher ROC-AUC too, so make B higher by PR only below
+        b = entry(B, pr=[0.04] * 4)
+        r = rules({"B": b, "A+B": a_plus_b, "A": None})
+>       assert r["disagreement"] == []                                       # both measures order A+B above B
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert [{'measure': ...(PLAN 7.6).'}] == []
+E         
+E         Left contains 2 more items, first extra item: {'measure': 'recall_at_50', 'order': ['B', 'A+B'], 'rule_metric_order': ['A+B', 'B'], 'text': 'Recall@50 orders the variants B > A+B; ROC-AUC orders them A+B > B. The rule does not change (PLAN 7.6).'}
+E         Use -v to get more diff
+
+tests/unit/test_variants.py:129: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit/test_variants.py::test_the_measures_beside_the_rule_metric_are_compared_and_a_different_order_is_stated
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 12 passed in 3.49s
+exit 1

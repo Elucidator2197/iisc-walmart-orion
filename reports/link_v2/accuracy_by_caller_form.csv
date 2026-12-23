@@ -1,0 +1,5 @@
+caller value has a space,rule,check_tickets,no PC for the caller,"dropped, caller used 2+ PCs that day",linked,same PC,accuracy,accuracy_lo,accuracy_hi,recall_of_all_check_tickets
+False,last,82453,38671,12360,31422,24172,0.7692699382598179,0.7553813497026021,0.7800848176145148,0.29316095230009825
+False,primary,82453,69761,1216,11476,6683,0.582345765074939,0.564682054373344,0.5982378964796791,0.08105223581919396
+True,last,1308,1308,0,0,0,,,,0.0
+True,primary,1308,1308,0,0,0,,,,0.0

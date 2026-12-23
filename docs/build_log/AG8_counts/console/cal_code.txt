@@ -1,0 +1,5 @@
+29:FACTORIES["calibration"] = post.make_calibration_candidates
+31:PROVIDERS["calibration"] = post.saved_provider("calibration")
+---
+4:runs the jobs, stores every row and predictions, and writes status files. This module only wires them together.
+33:FACTORIES["variants"] = variant_candidates.make_variant_candidates         # AG8: B, A+B and A scored from the saved predictions of their winners

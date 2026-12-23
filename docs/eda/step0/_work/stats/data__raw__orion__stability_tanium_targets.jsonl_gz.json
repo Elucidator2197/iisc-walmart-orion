@@ -1,0 +1,126 @@
+{
+ "id": "data__raw__orion__stability_tanium_targets.jsonl_gz",
+ "rows": 271029,
+ "ncols": 6,
+ "primary_date": "day",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "day": {
+   "first": "2026-09-13 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 7,
+   "weeks_with_rows": 7,
+   "missing_weeks": [],
+   "rows_parsed": 271029,
+   "rows_nonnull": 271029,
+   "unparsed": 0,
+   "min_rows_week": 5193,
+   "median_rows_week": 44145,
+   "max_rows_week": 48618,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "one row per computer_name + day (day) + serial (all 271,029 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 271029,
+   "distinct": 17285,
+   "surplus": 253744,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 271029,
+   "distinct": 270995,
+   "surplus": 34,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 271029,
+   "distinct": 17285,
+   "surplus": 253744,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 271029,
+   "distinct": 270995,
+   "surplus": 34,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + host",
+   "rows_tested": 271029,
+   "distinct": 270995,
+   "surplus": 34,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day) + serial",
+   "rows_tested": 271029,
+   "distinct": 271029,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + day (day)",
+  "groups_with_dups": 34,
+  "surplus_rows": 34,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 34,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "d3_targets",
+   "rows": 271029,
+   "files": 7,
+   "first": "2026-09-13 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 17285
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 271029
+ },
+ "copies": [
+  {
+   "a": "computer_name",
+   "b": "host",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`tag_1`: constant column (one distinct value, 0.0% null)",
+  "`tag_count`: constant column (one distinct value, 0.0% null)",
+  "`computer_name` and `host` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "computer_name",
+  "host",
+  "serial"
+ ],
+ "seconds": 2.4
+}

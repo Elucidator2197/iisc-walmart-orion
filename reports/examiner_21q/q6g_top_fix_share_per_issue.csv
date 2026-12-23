@@ -1,0 +1,73 @@
+block,issue,denominator,tickets,top_type,top_type_words,top_type_share_pct,second_type,second_share_pct
+training W22-W31,Slow / unresponsive,41 fix types (generic types dropped),1651,FT16,unnecessary cleanup disk performance clean,7.147183525136281,FT18,6.480920654149001
+training W22-W31,Slow / unresponsive,50 types (generic kept),2059,FT01,resolved,12.287518212724624,FT16,5.730937348227295
+training W22-W31,Slow / unresponsive,all tickets of the issue (no note = unknown counts),2129,FT01,resolved,11.883513386566463,FT16,5.542508219821513
+training W22-W31,Freezing / hanging,41 fix types (generic types dropped),208,FT35,module language course reflect progress,24.51923076923077,FT30,10.576923076923077
+training W22-W31,Freezing / hanging,50 types (generic kept),250,FT35,module language course reflect progress,20.4,FT01,13.2
+training W22-W31,Freezing / hanging,all tickets of the issue (no note = unknown counts),260,FT35,module language course reflect progress,19.615384615384617,FT01,12.692307692307692
+training W22-W31,Crash / blue screen / restart,41 fix types (generic types dropped),182,FT03,slack browser license search access,12.087912087912088,FT12,11.538461538461538
+training W22-W31,Crash / blue screen / restart,50 types (generic kept),236,FT03,slack browser license search access,9.322033898305085,FT17,9.322033898305085
+training W22-W31,Crash / blue screen / restart,all tickets of the issue (no note = unknown counts),263,FT03,slack browser license search access,8.365019011406844,FT17,8.365019011406844
+training W22-W31,Boot / power,41 fix types (generic types dropped),213,FT13,booting charger button press charging,23.474178403755868,FT08,16.901408450704224
+training W22-W31,Boot / power,50 types (generic kept),296,FT13,booting charger button press charging,16.89189189189189,FT08,12.162162162162161
+training W22-W31,Boot / power,all tickets of the issue (no note = unknown counts),311,FT13,booting charger button press charging,16.077170418006432,FT08,11.57556270096463
+training W22-W31,Disk space / storage,41 fix types (generic types dropped),385,FT02,para local,57.142857142857146,FT10,11.688311688311689
+training W22-W31,Disk space / storage,50 types (generic kept),422,FT02,para local,52.132701421800945,FT10,10.663507109004739
+training W22-W31,Disk space / storage,all tickets of the issue (no note = unknown counts),451,FT02,para local,48.78048780487805,FT10,9.977827050997783
+training W22-W31,Driver reinstall,41 fix types (generic types dropped),700,FT06,problem related resolved,21.714285714285715,FT09,11.285714285714286
+training W22-W31,Driver reinstall,50 types (generic kept),900,FT06,problem related resolved,16.88888888888889,FT01,14.11111111111111
+training W22-W31,Driver reinstall,all tickets of the issue (no note = unknown counts),910,FT06,problem related resolved,16.703296703296704,FT01,13.956043956043956
+training W22-W31,Wi-Fi,41 fix types (generic types dropped),198,FT09,class registry control value remains,17.171717171717173,FT14,13.636363636363637
+training W22-W31,Wi-Fi,50 types (generic kept),259,FT09,class registry control value remains,13.127413127413128,FT14,10.424710424710424
+training W22-W31,Wi-Fi,all tickets of the issue (no note = unknown counts),278,FT09,class registry control value remains,12.23021582733813,FT14,9.712230215827338
+training W22-W31,Battery / charger,41 fix types (generic types dropped),69,FT31,charger faulty charging collected cable,68.1159420289855,FT21,8.695652173913043
+training W22-W31,Battery / charger,50 types (generic kept),83,FT31,charger faulty charging collected cable,56.626506024096386,FT07,8.433734939759036
+training W22-W31,Battery / charger,all tickets of the issue (no note = unknown counts),84,FT31,charger faulty charging collected cable,55.95238095238095,FT07,8.333333333333334
+validation W32-W36,Slow / unresponsive,41 fix types (generic types dropped),430,FT16,unnecessary cleanup disk performance clean,8.837209302325581,FT23,6.976744186046512
+validation W32-W36,Slow / unresponsive,50 types (generic kept),567,FT01,resolved,18.1657848324515,FT16,6.701940035273369
+validation W32-W36,Slow / unresponsive,all tickets of the issue (no note = unknown counts),642,FT01,resolved,16.043613707165107,FT16,5.919003115264798
+validation W32-W36,Freezing / hanging,41 fix types (generic types dropped),78,FT35,module language course reflect progress,37.17948717948718,FT03,11.538461538461538
+validation W32-W36,Freezing / hanging,50 types (generic kept),105,FT35,module language course reflect progress,27.61904761904762,FT01,20.952380952380953
+validation W32-W36,Freezing / hanging,all tickets of the issue (no note = unknown counts),138,FT35,module language course reflect progress,21.014492753623188,FT01,15.942028985507246
+validation W32-W36,Crash / blue screen / restart,41 fix types (generic types dropped),45,FT21,gladly haven charger proceed follow,13.333333333333334,FT06,11.11111111111111
+validation W32-W36,Crash / blue screen / restart,50 types (generic kept),61,FT17,caller closed,11.475409836065573,FT01,9.836065573770492
+validation W32-W36,Crash / blue screen / restart,all tickets of the issue (no note = unknown counts),90,FT17,caller closed,7.777777777777778,FT01,6.666666666666667
+validation W32-W36,Boot / power,41 fix types (generic types dropped),85,FT13,booting charger button press charging,27.058823529411764,FT08,17.647058823529413
+validation W32-W36,Boot / power,50 types (generic kept),115,FT13,booting charger button press charging,20.0,FT07,13.91304347826087
+validation W32-W36,Boot / power,all tickets of the issue (no note = unknown counts),140,FT13,booting charger button press charging,16.428571428571427,FT07,11.428571428571429
+validation W32-W36,Disk space / storage,41 fix types (generic types dropped),121,FT02,para local,68.59504132231405,FT33,9.090909090909092
+validation W32-W36,Disk space / storage,50 types (generic kept),145,FT02,para local,57.241379310344826,FT01,8.96551724137931
+validation W32-W36,Disk space / storage,all tickets of the issue (no note = unknown counts),169,FT02,para local,49.112426035502956,FT01,7.6923076923076925
+validation W32-W36,Driver reinstall,41 fix types (generic types dropped),135,FT25,live caption learn language voice,60.74074074074074,FT06,10.37037037037037
+validation W32-W36,Driver reinstall,50 types (generic kept),193,FT25,live caption learn language voice,42.487046632124354,FT01,27.46113989637306
+validation W32-W36,Driver reinstall,all tickets of the issue (no note = unknown counts),213,FT25,live caption learn language voice,38.497652582159624,FT01,24.88262910798122
+validation W32-W36,Wi-Fi,41 fix types (generic types dropped),52,FT09,class registry control value remains,23.076923076923077,FT12,13.461538461538462
+validation W32-W36,Wi-Fi,50 types (generic kept),64,FT09,class registry control value remains,18.75,FT12,10.9375
+validation W32-W36,Wi-Fi,all tickets of the issue (no note = unknown counts),81,FT09,class registry control value remains,14.814814814814815,FT12,8.641975308641975
+validation W32-W36,Battery / charger,41 fix types (generic types dropped),24,FT31,charger faulty charging collected cable,79.16666666666667,FT12,8.333333333333334
+validation W32-W36,Battery / charger,50 types (generic kept),28,FT31,charger faulty charging collected cable,67.85714285714286,FT12,7.142857142857143
+validation W32-W36,Battery / charger,all tickets of the issue (no note = unknown counts),31,FT31,charger faulty charging collected cable,61.29032258064516,FT12,6.451612903225806
+all W22-W36,Slow / unresponsive,41 fix types (generic types dropped),2081,FT16,unnecessary cleanup disk performance clean,7.496395963479096,FT18,5.814512253724171
+all W22-W36,Slow / unresponsive,50 types (generic kept),2626,FT01,resolved,13.556740289413558,FT16,5.9405940594059405
+all W22-W36,Slow / unresponsive,all tickets of the issue (no note = unknown counts),2771,FT01,resolved,12.847347527968243,FT16,5.629736557199567
+all W22-W36,Freezing / hanging,41 fix types (generic types dropped),286,FT35,module language course reflect progress,27.972027972027973,FT34,8.741258741258742
+all W22-W36,Freezing / hanging,50 types (generic kept),355,FT35,module language course reflect progress,22.535211267605632,FT01,15.492957746478874
+all W22-W36,Freezing / hanging,all tickets of the issue (no note = unknown counts),398,FT35,module language course reflect progress,20.100502512562816,FT01,13.819095477386934
+all W22-W36,Crash / blue screen / restart,41 fix types (generic types dropped),227,FT12,duplicate recovery said chat confirmation,11.45374449339207,FT03,11.013215859030836
+all W22-W36,Crash / blue screen / restart,50 types (generic kept),297,FT17,caller closed,9.764309764309765,FT12,8.754208754208754
+all W22-W36,Crash / blue screen / restart,all tickets of the issue (no note = unknown counts),353,FT17,caller closed,8.215297450424929,FT12,7.36543909348442
+all W22-W36,Boot / power,41 fix types (generic types dropped),298,FT13,booting charger button press charging,24.496644295302012,FT08,17.114093959731544
+all W22-W36,Boot / power,50 types (generic kept),411,FT13,booting charger button press charging,17.761557177615572,FT08,12.408759124087592
+all W22-W36,Boot / power,all tickets of the issue (no note = unknown counts),451,FT13,booting charger button press charging,16.186252771618626,FT08,11.30820399113082
+all W22-W36,Disk space / storage,41 fix types (generic types dropped),506,FT02,para local,59.88142292490119,FT10,10.869565217391305
+all W22-W36,Disk space / storage,50 types (generic kept),567,FT02,para local,53.439153439153436,FT10,9.700176366843033
+all W22-W36,Disk space / storage,all tickets of the issue (no note = unknown counts),620,FT02,para local,48.87096774193548,FT10,8.870967741935484
+all W22-W36,Driver reinstall,41 fix types (generic types dropped),835,FT06,problem related resolved,19.880239520958085,FT25,18.922155688622755
+all W22-W36,Driver reinstall,50 types (generic kept),1093,FT01,resolved,16.46843549862763,FT06,15.187557182067703
+all W22-W36,Driver reinstall,all tickets of the issue (no note = unknown counts),1123,FT01,resolved,16.028495102404275,FT06,14.781834372217276
+all W22-W36,Wi-Fi,41 fix types (generic types dropped),250,FT09,class registry control value remains,18.4,FT14,13.2
+all W22-W36,Wi-Fi,50 types (generic kept),323,FT09,class registry control value remains,14.241486068111454,FT14,10.21671826625387
+all W22-W36,Wi-Fi,all tickets of the issue (no note = unknown counts),359,FT09,class registry control value remains,12.813370473537605,FT14,9.192200557103064
+all W22-W36,Battery / charger,41 fix types (generic types dropped),93,FT31,charger faulty charging collected cable,70.96774193548387,FT21,6.451612903225806
+all W22-W36,Battery / charger,50 types (generic kept),111,FT31,charger faulty charging collected cable,59.45945945945946,FT07,7.207207207207207
+all W22-W36,Battery / charger,all tickets of the issue (no note = unknown counts),115,FT31,charger faulty charging collected cable,57.391304347826086,FT07,6.956521739130435

@@ -1,0 +1,73 @@
+frame,target,subset,base,method,measure,right,share
+validation,fix,all known types,1000,B1 most common for the issue,top3,371,0.371
+validation,fix,all known types,1000,B1 most common for the issue,first,238,0.238
+validation,fix,all known types,1000,B2 issue + hardware model,top3,525,0.525
+validation,fix,all known types,1000,B2 issue + hardware model,first,348,0.348
+validation,fix,all known types,1000,B3 the PC's own history,top3,520,0.52
+validation,fix,all known types,1000,B3 the PC's own history,first,339,0.339
+validation,fix,all known types,1000,graph walk alone,top3,518,0.518
+validation,fix,all known types,1000,graph walk alone,first,300,0.3
+validation,fix,all known types,1000,ranker without the graph,top3,524,0.524
+validation,fix,all known types,1000,ranker without the graph,first,364,0.364
+validation,fix,all known types,1000,ranker with the graph (kept),top3,574,0.574
+validation,fix,all known types,1000,ranker with the graph (kept),first,362,0.362
+validation,fix,real fixes only,713,B1 most common for the issue,top3,205,0.28751753155680226
+validation,fix,real fixes only,713,B1 most common for the issue,first,74,0.10378681626928471
+validation,fix,real fixes only,713,B2 issue + hardware model,top3,328,0.4600280504908836
+validation,fix,real fixes only,713,B2 issue + hardware model,first,185,0.2594670406732118
+validation,fix,real fixes only,713,B3 the PC's own history,top3,329,0.46143057503506313
+validation,fix,real fixes only,713,B3 the PC's own history,first,176,0.24684431977559607
+validation,fix,real fixes only,713,graph walk alone,top3,320,0.4488078541374474
+validation,fix,real fixes only,713,graph walk alone,first,139,0.1949509116409537
+validation,fix,real fixes only,713,ranker without the graph,top3,322,0.45161290322580644
+validation,fix,real fixes only,713,ranker without the graph,first,197,0.2762973352033661
+validation,fix,real fixes only,713,ranker with the graph (kept),top3,353,0.4950911640953717
+validation,fix,real fixes only,713,ranker with the graph (kept),first,195,0.27349228611500703
+validation,team,known team,1308,B1 most common for the issue,top3,588,0.44954128440366975
+validation,team,known team,1308,B1 most common for the issue,first,258,0.19724770642201836
+validation,team,known team,1308,B2 issue + hardware model,top3,950,0.7262996941896025
+validation,team,known team,1308,B2 issue + hardware model,first,688,0.5259938837920489
+validation,team,known team,1308,B3 the PC's own history,top3,960,0.7339449541284404
+validation,team,known team,1308,B3 the PC's own history,first,707,0.540519877675841
+validation,team,known team,1308,graph walk alone,top3,962,0.735474006116208
+validation,team,known team,1308,graph walk alone,first,688,0.5259938837920489
+validation,team,known team,1308,ranker without the graph,top3,958,0.7324159021406728
+validation,team,known team,1308,ranker without the graph,first,731,0.558868501529052
+validation,team,known team,1308,ranker with the graph (kept),top3,1002,0.7660550458715596
+validation,team,known team,1308,ranker with the graph (kept),first,767,0.5863914373088684
+test,fix,all known types,542,B1 most common for the issue,top3,207,0.38191881918819187
+test,fix,all known types,542,B1 most common for the issue,first,136,0.25092250922509224
+test,fix,all known types,542,B2 issue + hardware model,top3,261,0.48154981549815495
+test,fix,all known types,542,B2 issue + hardware model,first,169,0.3118081180811808
+test,fix,all known types,542,B3 the PC's own history,top3,256,0.47232472324723246
+test,fix,all known types,542,B3 the PC's own history,first,165,0.3044280442804428
+test,fix,all known types,542,graph walk alone,top3,240,0.44280442804428044
+test,fix,all known types,542,graph walk alone,first,140,0.25830258302583026
+test,fix,all known types,542,ranker without the graph,top3,254,0.46863468634686345
+test,fix,all known types,542,ranker without the graph,first,157,0.2896678966789668
+test,fix,all known types,542,ranker with the graph (kept),top3,262,0.4833948339483395
+test,fix,all known types,542,ranker with the graph (kept),first,158,0.2915129151291513
+test,fix,real fixes only,411,B1 most common for the issue,top3,136,0.3309002433090024
+test,fix,real fixes only,411,B1 most common for the issue,first,67,0.1630170316301703
+test,fix,real fixes only,411,B2 issue + hardware model,top3,168,0.40875912408759124
+test,fix,real fixes only,411,B2 issue + hardware model,first,95,0.23114355231143552
+test,fix,real fixes only,411,B3 the PC's own history,top3,169,0.41119221411192214
+test,fix,real fixes only,411,B3 the PC's own history,first,92,0.22384428223844283
+test,fix,real fixes only,411,graph walk alone,top3,146,0.35523114355231145
+test,fix,real fixes only,411,graph walk alone,first,66,0.16058394160583941
+test,fix,real fixes only,411,ranker without the graph,top3,156,0.3795620437956204
+test,fix,real fixes only,411,ranker without the graph,first,76,0.18491484184914841
+test,fix,real fixes only,411,ranker with the graph (kept),top3,165,0.40145985401459855
+test,fix,real fixes only,411,ranker with the graph (kept),first,81,0.19708029197080293
+test,team,known team,722,B1 most common for the issue,top3,279,0.3864265927977839
+test,team,known team,722,B1 most common for the issue,first,130,0.18005540166204986
+test,team,known team,722,B2 issue + hardware model,top3,532,0.7368421052631579
+test,team,known team,722,B2 issue + hardware model,first,380,0.5263157894736842
+test,team,known team,722,B3 the PC's own history,top3,532,0.7368421052631579
+test,team,known team,722,B3 the PC's own history,first,387,0.53601108033241
+test,team,known team,722,graph walk alone,top3,538,0.7451523545706371
+test,team,known team,722,graph walk alone,first,375,0.5193905817174516
+test,team,known team,722,ranker without the graph,top3,528,0.7313019390581718
+test,team,known team,722,ranker without the graph,first,388,0.5373961218836565
+test,team,known team,722,ranker with the graph (kept),top3,543,0.7520775623268698
+test,team,known team,722,ranker with the graph (kept),first,400,0.554016620498615

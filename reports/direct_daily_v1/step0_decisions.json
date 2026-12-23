@@ -1,0 +1,15 @@
+{
+ "calibration": "last4",
+ "wifi_kept": false,
+ "summary": {
+  "all training weeks (W22-W31)": 0.4595722373870048,
+  "last four training weeks (W28-W31)": 0.3742524923073365
+ },
+ "step0a": {
+  "wifi_top3_improves_A3r": false,
+  "wifi_top3_improves_A4": false,
+  "no_other_issue_loses_more_than_2_A3r": false,
+  "no_other_issue_loses_more_than_2_A4": true,
+  "keep_wifi": false
+ }
+}

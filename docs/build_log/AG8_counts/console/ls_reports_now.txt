@@ -1,0 +1,26 @@
+eda
+README.md
+_tmp
+chassis_types.csv
+days_in_window_per_pc.csv
+days_in_window_per_pc.png
+device_groups.csv
+device_groups.png
+device_health_rate_per_week.csv
+event_table_rows_per_day.csv
+event_table_rows_per_day.png
+hardware_models_top.csv
+link_share_by_week.png
+link_share_by_week_and_rule.csv
+link_totals_by_rule.csv
+reading_correlation.csv
+reading_correlation.png
+reading_correlation_pairs.csv
+reading_coverage_by_day.csv
+reading_coverage_by_day.png
+reading_start_dates.csv
+tickets_per_week.png
+tickets_per_week_by_issue_type.csv
+value_ranges_by_group.csv
+value_ranges_by_group.png
+free_gb 24

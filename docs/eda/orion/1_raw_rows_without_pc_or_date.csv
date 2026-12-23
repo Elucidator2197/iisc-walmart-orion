@@ -1,0 +1,20 @@
+table,rows,rows_without_pc,rows_without_date,pc_field,date_field
+core_readings_daily,97213297,0,0,computer_name,load_date
+device_user_weekly,8913857,0,0,computer_name,wk
+application_crash_daily_log,36214023,30,0,computer_name,load_date
+battery_daily_detail,31847977,30,0,computer_name,load_date
+device_driver_errors_daily_detail,33509407,24,0,computer_name,load_date
+device_performance_category_daily_detail,30488009,0,0,computer_name,load_date
+dhcp_interface_daily_detail,30707867,24,0,computer_name,load_date
+wireless_network_daily_detail,28040519,24,0,computer_name,load_date
+device_drivers_daily_detail,39692953,0,10072222,"coalesce(computer_name, host)","coalesce(load_date, day)"
+device_performance_daily_summary,32966444,26,0,computer_name,load_date
+device_performance_event_daily_summary,62225160,32,0,computer_name,load_date
+hygiene_checks_daily_summary,84119153,72,0,computer_name,load_date
+network_adapter_daily_detail,123181289,83,0,computer_name,load_date
+device_daily_detail,35486450,26,0,computer_name,load_date
+installed_application_daily_detail,110625433,0,56749005,"coalesce(computer_name, host)","coalesce(load_date, day)"
+top_process_metric_daily_detail,154230499,46,0,computer_name,load_date
+application_performance_daily_summary,270497801,0,0,computer_name,load_date
+system_events_daily_log,308610349,0,0,"coalesce(computer_name, host)","coalesce(load_date, day)"
+event_details_daily_log,395744992,0,0,computer_name,load_date

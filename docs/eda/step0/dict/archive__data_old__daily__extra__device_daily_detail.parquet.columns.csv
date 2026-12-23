@@ -1,0 +1,61 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,37228,exact,,,2,15,52,True,False,,hidden_id,"<id: 37,228 distinct>"
+day,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-16 ; 2026-08-14 ; 2026-09-01 ; 2026-08-09 ; 2026-10-16
+computer_name,VARCHAR,0.000000,0.000000,0.000000,39701,exact,,,2,15,52,True,False,,hidden_id,"<id: 39,701 distinct>"
+load_date,VARCHAR,0.000000,0.000000,0.000000,89,exact,,,10,10,10,False,False,str,sample,2026-09-16 ; 2026-08-14 ; 2026-09-01 ; 2026-08-09 ; 2026-10-16
+operating_system,VARCHAR,0.466761,0.000000,0.466761,22,exact,,,5,21,130,False,False,,top_values,"Windows 11 Enterprise (1,990,124) ; macOS (610,756) ; Windows 10 Enterprise (181,717) ; Windows 11 企业版 (34,021) ; Windows 11 Enterprise multi-session (20,087)"
+os_version,VARCHAR,0.466761,0.000669,0.467430,52,exact,,,0,4,120,False,False,,sample,10.0 ;  ; 26.7.1 ; 26.5.2 ; 26.6.2
+operating_system_build_number,VARCHAR,0.466761,0.000100,0.466861,288,exact,,,0,10,134,True,False,,hidden_id,<id: 288 distinct>
+os_release_id,VARCHAR,0.466761,0.000086,0.466847,19,exact,,,0,4,147,False,False,,top_values,"24H2 (1,315,134) ; 25H2 (691,209) ; Not Available in Tanium (613,976) ; 22H2 (183,430) ; 23H2 (41,763)"
+bios_version,VARCHAR,0.466761,0.000066,0.466827,754,exact,,,0,7,105,False,False,,hidden_hicard,<string: 754 distinct>
+device_uptime_days,VARCHAR,0.466761,0.000076,0.466837,480,exact,,,0,6,135,True,False,,hidden_id,<id: 480 distinct>
+disk_used_percent,VARCHAR,0.466761,0.000089,0.466850,102184,exact (64-bit hash),,,0,6,3861,False,True,,length_only,<text/list: length min 0 / median 6 / max 3861>
+disk_free_space_gb,VARCHAR,0.466761,0.000103,0.466864,138644,exact (64-bit hash),,,0,9,3949,False,True,,length_only,<text/list: length min 0 / median 9 / max 3949>
+disk_total_space_gb,VARCHAR,0.466761,0.000094,0.466855,34448,exact (64-bit hash),,,0,9,5433,False,True,,length_only,<text/list: length min 0 / median 9 / max 5433>
+ram_gb,VARCHAR,0.466761,0.000000,0.466761,21,exact,,,6,7,25,False,False,,top_values,"16.0000 (1,195,660) ; 32.0000 (942,135) ; 48.0000 (223,065) ; 8.0000 (190,854) ; 36.0000 (136,691)"
+cpu,VARCHAR,0.466895,0.000101,0.466996,191,exact,,,0,30,42,False,False,,hidden_hicard,<string: 191 distinct>
+model,VARCHAR,0.466761,0.000026,0.466787,298,exact,,,0,13,134,False,False,,sample,"OptiPlex SFF 7020 ; Mac16,7 ; Mac14,10 ; VMware7,1 ; OptiPlex 3050"
+manufacturer,VARCHAR,0.466761,0.000031,0.466791,25,exact,,,0,9,134,False,False,,top_values,"Dell Inc. (1,444,971) ; Apple (613,885) ; HP (335,385) ; LENOVO (306,819) ; Microsoft Corporation (89,027)"
+chassis_type,VARCHAR,0.466761,0.000023,0.466784,70,exact,,,0,7,133,False,False,,sample,"Desktop ; Mac16,7 ; Mac14,10 ; Virtual ; Notebook"
+is_virtual,VARCHAR,0.466761,0.000023,0.466784,16,exact,,,0,2,132,False,False,,top_values,"No (2,705,251) ; Yes (143,190) ; TSE-Error: Sensor evaluation timed out (313) ; [no results] (237) ;  (121)"
+country,VARCHAR,0.466761,0.362307,0.829068,11,exact,,,0,0,23,False,False,,top_values," (1,935,993) ; Not Available in Tanium (613,976) ; US (267,105) ; IN (28,460) ; CL (1,266)"
+device_role_type,VARCHAR,0.466761,0.000000,0.466761,9,exact,,,5,8,25,False,False,,top_values,"Standard (1,554,040) ; Not Available in Tanium (613,976) ; Kiosk (550,108) ; Empty string found (114,333) ; Not Provided (8,908)"
+serial_number,VARCHAR,0.466761,0.000006,0.466767,38642,exact,,,0,7,134,True,False,,hidden_id,"<id: 38,642 distinct>"
+reboot_required,VARCHAR,0.466761,0.000116,0.466877,64,exact (64-bit hash),,,0,133,262,False,True,,length_only,<text/list: length min 0 / median 133 / max 262>
+domain,VARCHAR,0.466761,0.000019,0.466780,31,exact,,,0,17,97,False,False,,hidden_hicard,<string: 31 distinct>
+n_raw,BIGINT,0.000000,0.000000,0.000000,81,exact,1,105,,,,False,False,,sample,1 ; 2 ; 67 ; 12 ; 13
+device_ipv4_address,VARCHAR,0.893345,0.000009,0.893353,80096,exact,,,0,13,130,True,False,,hidden_id,"<id: 80,096 distinct>"
+network_dns_server,VARCHAR,0.893345,0.000016,0.893361,8591,exact,,,0,27,113,True,False,,hidden_id,"<id: 8,591 distinct>"
+network_gateway,VARCHAR,0.893345,0.000009,0.893353,19433,exact,,,0,11,96,True,False,,hidden_id,"<id: 19,433 distinct>"
+device_last_online_ts,VARCHAR,0.893345,0.000009,0.893353,42559,exact,,,0,31,31,True,False,,hidden_id,"<id: 42,559 distinct>"
+device_last_reboot_ts,VARCHAR,0.893345,0.000021,0.893365,113948,exact,,,0,31,120,True,False,,hidden_id,"<id: 113,948 distinct>"
+last_logged_in_user,VARCHAR,0.426584,0.000122,0.426706,92285,exact,,,0,16,130,True,False,,hidden_id,"<id: 92,285 distinct>"
+os_install_date,VARCHAR,0.893345,0.000000,0.893345,2313,exact,,,8,9,62,True,False,,hidden_id,"<id: 2,313 distinct>"
+ad_primary_user,VARCHAR,0.893345,0.000035,0.893379,24785,exact,,,0,18,120,True,False,,hidden_id,"<id: 24,785 distinct>"
+cpu_architecture,VARCHAR,0.893345,0.000000,0.893345,9,exact,,,5,12,65,False,False,,top_values,"x64-based PC (481,774) ; arm64 (87,573) ; x86_64 (339) ; [no results] (93) ; TSE-Error: Sensor evaluation timed out (73)"
+custom_tags,VARCHAR,0.893345,0.000015,0.893360,12681,exact (64-bit hash),,,0,239,457,False,True,,length_only,<text/list: length min 0 / median 239 / max 457>
+provisioning_method,VARCHAR,0.893345,0.000000,0.893345,68,exact,,,8,19,42,False,False,,hidden_hicard,<string: 68 distinct>
+device_first_seen_ts,VARCHAR,0.893345,0.000000,0.893345,12148,exact,,,31,31,31,True,False,,hidden_id,"<id: 12,148 distinct>"
+win11_tpm_compatible,VARCHAR,0.893372,0.081653,0.975026,6,exact,,,0,0,23,False,False,,top_values," (436,317) ; Not Available in Tanium (87,940) ; Fail (39,011) ; Pass (6,438) ; WMI Error (58)"
+primary_disk_total_space_gb,VARCHAR,0.893345,0.000000,0.893345,75,exact,,,7,8,25,False,False,,sample,128.0000 ; 995.0000 ; 236.0000 ; 494.0000 ; 474.0000
+win11_secure_boot_compatible,VARCHAR,0.893372,0.081653,0.975026,6,exact,,,0,0,23,False,False,,top_values," (436,317) ; Not Available in Tanium (87,940) ; Fail (29,096) ; Pass (16,409) ; [no results] (4)"
+fqdn,VARCHAR,0.893345,0.000000,0.893345,19492,exact,,,4,38,136,True,False,,hidden_id,"<id: 19,492 distinct>"
+os_available_ram_gb,VARCHAR,0.893345,0.000000,0.893345,274,exact,,,6,7,25,False,False,,sample,15.9990 ; 64.0000 ; 7.6348 ; 36.0000 ; 15.7529
+provisioning_role,VARCHAR,0.893345,0.000000,0.893345,162,exact,,,17,29,47,False,False,,sample,BUILD:Win11x64.US.VPC.HO.EUS ; Not Available in Tanium ; BUILD:WIN10x64.MX.STORE.MX.MPC ; BUILD:WIN10x64.US.STORE.US.RXCO ; BUILD:Win11x64.CL.HO.CL.EUS
+primary_disk_free_space_gb,VARCHAR,0.893345,0.000000,0.893345,2123,exact,,,6,8,25,True,False,,hidden_id,"<id: 2,123 distinct>"
+win11_processor_compatible,VARCHAR,0.893372,0.081653,0.975026,6,exact,,,0,0,23,False,False,,top_values," (436,317) ; Not Available in Tanium (87,940) ; Fail (40,668) ; Pass (4,645) ; WMI Error (194)"
+bios_release_date,VARCHAR,0.893345,0.000016,0.893361,476,exact,,,0,10,120,False,False,,hidden_hicard,<string: 476 distinct>
+win11_memory_compatible,VARCHAR,0.893372,0.081653,0.975026,5,exact,,,0,0,23,False,False,,top_values," (436,317) ; Not Available in Tanium (87,940) ; Pass (45,441) ; WMI Error (66) ; [no results] (4)"
+last_managed_reboot_triggered_ts,VARCHAR,0.893345,0.084795,0.978140,790,exact,,,0,0,23,False,False,,hidden_hicard,<string: 790 distinct>
+cpu_total_cores,VARCHAR,0.893378,0.000019,0.893397,15,exact,,,0,1,2,False,False,,top_values,"6 (129,610) ; 4 (101,498) ; 14 (76,587) ; 12 (73,114) ; 8 (54,273)"
+ram_slots_unused,VARCHAR,0.893382,0.016462,0.909844,13,exact,,,0,1,12,False,False,,top_values,"0 (219,790) ; 1 (185,270) ;  (87,966) ; 63 (22,562) ; 3 (21,286)"
+cpu_speed,VARCHAR,0.893378,0.000019,0.893397,60,exact,,,0,8,8,False,False,,hidden_hicard,<string: 60 distinct>
+cpu_logical_processors,VARCHAR,0.893378,0.000019,0.893397,16,exact,,,0,2,2,False,False,,top_values,"12 (157,263) ; 8 (85,981) ; 4 (77,504) ; 14 (72,140) ; 20 (67,118)"
+ram_max_capacity_gb,VARCHAR,0.893345,0.000031,0.893376,29,exact,,,0,5,81,False,False,,top_values,"64 GB (219,587) ; 32 GB (139,873) ; N/A on Mac (87,885) ; Error / Unknown (35,532) ; 128 GB (33,447)"
+ram_slots_used,VARCHAR,0.893382,0.000000,0.893382,13,exact,,,1,1,81,False,False,,top_values,"1 (229,293) ; 2 (128,287) ; 8 (104,772) ; N/A on Mac (87,882) ; 3 (13,833)"
+cpu_system_type,VARCHAR,0.893378,0.000000,0.893378,6,exact,,,12,12,62,False,False,,top_values,"x64-based PC (482,086) ; arm64-based PC (87,551) ; TSE-Error: Sensor evaluation timed out (43) ; TSE-Error: Error (35) ; TSE-Error: Failed to send to sensor c... (21)"
+action_lock_status,VARCHAR,0.893345,0.000044,0.893388,8,exact,,,0,15,120,False,False,,top_values,"Action Lock Off (569,629) ;  (233) ; TSE-Error: Sensor evaluation timed out (24) ; TSE-Error: Failed to send to sensor c... (22) ; [no results] (4)"
+cpu_physical_processors,VARCHAR,0.893378,0.000019,0.893397,4,exact,,,0,1,1,False,False,,top_values,"1 (546,966) ; 2 (21,513) ; 4 (1,158) ;  (101)"
+hardware_model,VARCHAR,0.893345,0.000008,0.893353,43,exact,,,0,23,75,False,False,,sample,"Not Available in Tanium ; MacBook Pro (16-inch, Nov 2024) M4 Max ; MacBook Pro (14-inch, Nov 2023) M3 Pro ; MacBook Pro (16-inch, M5 Pro) M5 Pro ; MacBook Pro (16-inch, Nov 2024) M4 Pro"
+pulls,VARCHAR,0.000000,0.000000,0.000000,15,exact,,,7,14,26,False,False,,top_values,"backfill_extra (2,494,147) ; fresh_controls (681,986) ; option_a (541,355) ; option_a+sep_controls (456,059) ; option_a_topup (452,518)"
+pc_key,VARCHAR,0.000000,0.000000,0.000000,37228,exact,,,15,15,15,True,False,,hidden_id,"<id: 37,228 distinct>"

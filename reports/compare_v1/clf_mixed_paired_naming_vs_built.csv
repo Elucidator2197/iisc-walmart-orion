@@ -1,0 +1,361 @@
+contrast,issue,group,measure,a_minus_b,lo,hi,scope,algorithm
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top3,tickets,4.0,-16.0,26.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top3,hours,-249.96527777777774,-4147.999430555556,3913.8654583333314,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,-2.0,-7.0,3.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-3.940555555555555,-18.730277777777776,6.3521874999999985,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,2.0,-3.0,7.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,1030.8922222222222,-797.0196944444446,3773.7489791666662,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,-1.0,-11.0,9.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,-1632.073888888889,-4328.782409722222,881.2192152777774,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-4.0,-15.0,6.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top3,hours,783.8874999999999,-295.6139305555555,2005.3796458333331,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-3.0,-10.0,5.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-640.3580555555554,-1737.9741388888885,387.4919305555555,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,3.0,-4.0,10.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,5.354999999999998,-2.4080625000000007,17.68734027777777,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,7.0,1.0,15.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,203.7488888888889,-144.27624305555554,630.5200416666667,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,2.0,0.0,5.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top3,hours,2.5236111111111112,0.0,7.570833333333334,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-41.0,-73.0,-8.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top1,hours,-7638.18583333333,-14174.499166666666,-1527.126048611111,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,5.0,-19.0,30.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,-1443.8447222222217,-4585.066236111111,1602.3169722222228,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-10.0,-19.0,-1.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-7356.666666666667,-12940.822215277778,-2484.7449930555567,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-1.0,-5.0,2.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top1,hours,-9.671388888888888,-92.88833333333334,54.20277777777778,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-6.0,-13.0,1.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-142.1733333333333,-958.8204236111112,717.7177986111111,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-30.0,-50.025,-11.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,1204.2280555555556,-148.06538194444443,3046.1970833333326,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,1.0,-2.0,5.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,109.94222222222224,-134.9111111111111,432.3368194444444,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top3,tickets,3.0,-17.0,25.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top3,hours,-1467.4355555555562,-4913.885756944444,1391.4170486111097,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,-2.0,-7.0,3.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-3.940555555555555,-18.730277777777776,6.3521874999999985,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,1.0,-3.0,6.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-186.57805555555558,-921.7441666666667,363.0458333333333,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,-1.0,-11.0,9.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,-1632.073888888889,-4328.782409722222,881.2192152777774,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-4.0,-15.0,6.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top3,hours,783.8874999999999,-295.6139305555555,2005.3796458333331,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-3.0,-10.0,5.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-640.3580555555554,-1737.9741388888885,387.4919305555555,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,3.0,-4.0,10.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,5.354999999999998,-2.4080625000000007,17.68734027777777,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,7.0,1.0,15.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,203.7488888888889,-144.27624305555554,630.5200416666667,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,2.0,0.0,5.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top3,hours,2.5236111111111112,0.0,7.570833333333334,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-37.0,-68.0,-4.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,TOTAL,top1,hours,-2853.7886111111125,-7218.77151388889,1634.654881944446,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,5.0,-19.0,30.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,-1443.8447222222217,-4585.066236111111,1602.3169722222228,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-6.0,-14.0,2.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-2572.269444444444,-5520.033388888888,-405.54767361111135,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-1.0,-5.0,2.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Boot / power,top1,hours,-9.671388888888888,-92.88833333333334,54.20277777777778,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-6.0,-13.0,1.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-142.1733333333333,-958.8204236111112,717.7177986111111,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-30.0,-50.025,-11.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,1204.2280555555556,-148.06538194444443,3046.1970833333326,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,1.0,-2.0,5.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,109.94222222222224,-134.9111111111111,432.3368194444444,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Logistic regression (saga) minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Logistic regression (saga)
+Random forest minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-3.0,-21.025,16.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top3,hours,-559.6261111111114,-5807.858708333333,4561.99950694444,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-553.7772222222221,-1662.2358333333332,0.9041666666666666,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-1.0,-6.0,4.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-114.53111111111126,-3515.8173124999994,3502.116506944444,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,0.0,-10.0,10.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,1222.8141666666666,-1710.375236111111,4321.76342361111,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-3.0,-13.0,8.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top3,hours,611.0141666666666,-395.0166111111111,1693.5094097222218,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-1.0,-7.0,6.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-602.9711111111111,-1298.218798611111,35.72346527777774,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,4.0,-5.0,12.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,3.745,-0.2372777777777778,8.728222222222218,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,-2.0,-7.0,2.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,-1127.8736111111111,-3251.7940972222227,18.358840277777773,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,0.0,-2.0249999999999986,3.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top3,hours,1.953611111111111,-0.2683333333333333,6.263333333333334,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-3.0,-30.0,25.024999999999977,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top1,hours,-2716.3911111111124,-8722.363479166665,2621.7344375,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,44.0,22.975,65.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,-819.2530555555552,-4343.672840277778,1559.9922013888888,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,6.0,-2.0,14.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-1034.790833333333,-5439.784020833334,2957.974319444444,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-2.0,-5.0,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top1,hours,-30.962777777777777,-92.88833333333334,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-5.0,-9.0,-1.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-598.4811111111111,-1620.4265416666667,-7.262777777777778,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-44.0,-63.0,-27.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,865.458611111112,-401.57203472222227,2706.9921388888883,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-3.0,-22.0,16.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top3,hours,-575.3975000000003,-4923.304777777779,3299.458486111109,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-553.7772222222221,-1662.2358333333332,0.9041666666666666,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-1.0,-6.0,3.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-130.30250000000007,-817.5929166666667,384.22194444444443,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,0.0,-10.0,10.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,1222.8141666666666,-1710.375236111111,4321.76342361111,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-3.0,-13.0,8.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top3,hours,611.0141666666666,-395.0166111111111,1693.5094097222218,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-1.0,-7.0,6.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-602.9711111111111,-1298.218798611111,35.72346527777774,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,4.0,-5.0,12.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,3.745,-0.2372777777777778,8.728222222222218,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,-2.0,-7.0,2.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,-1127.8736111111111,-3251.7940972222227,18.358840277777773,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,0.0,-2.0249999999999986,3.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top3,hours,1.953611111111111,-0.2683333333333333,6.263333333333334,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-2.0,-28.025,26.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,TOTAL,top1,hours,-1479.1002777777774,-6207.189145833334,2467.6318680555546,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,44.0,22.975,65.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,-819.2530555555552,-4343.672840277778,1559.9922013888888,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,7.0,0.0,15.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,202.50000000000006,-1150.0480069444443,1747.2502013888886,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-2.0,-5.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Boot / power,top1,hours,-30.962777777777777,-92.88833333333334,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-5.0,-9.0,-1.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-598.4811111111111,-1620.4265416666667,-7.262777777777778,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-44.0,-63.0,-27.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,865.458611111112,-401.57203472222227,2706.9921388888883,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+Random forest minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Random forest
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-74.0,-101.0,-47.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top3,hours,-21929.95944444446,-30888.21175,-13305.120319444442,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,-14.0,-24.0,-6.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-1449.2177777777779,-3047.0025694444444,-303.5973611111112,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-38.0,-50.025,-26.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-15068.79861111111,-22902.727944444443,-7311.471319444446,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,-4.0,-14.0,6.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,-1844.800833333333,-5184.443194444444,1462.727999999998,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-12.0,-24.0,-1.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top3,hours,-310.8255555555557,-1499.875451388889,719.8737638888883,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-19.0,-28.0,-11.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-2398.0805555555553,-3844.4393819444444,-1177.9952986111114,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,15.0,5.0,24.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,317.7652777777778,-7.230854166666668,951.9428125,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,-1.0,-6.0,4.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,-1175.8672222222224,-3389.0942083333334,261.6786180555552,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,-1.0,-3.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top3,hours,-0.13416666666666666,-0.40249999999999997,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-55.0,-84.025,-24.975000000000023,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top1,hours,-13736.707777777787,-21297.349916666666,-6405.7932361111125,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,53.0,33.0,73.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,198.35333333333324,-2988.3399375000004,3718.892680555555,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-35.0,-47.0,-25.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-11682.488888888889,-18219.537458333332,-5814.967902777777,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-1.0,-5.0,2.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top1,hours,277.7238888888889,-92.88833333333334,926.06,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-10.0,-16.0,-4.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1219.101111111111,-2377.6091458333335,-371.68178472222223,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-60.0,-80.0,-41.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,-212.83305555555515,-2149.258861111111,1565.6097777777784,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-65.0,-92.0,-39.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top3,hours,-11175.346666666668,-16488.30082638889,-6122.417180555554,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,-14.0,-24.0,-6.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-1449.2177777777779,-3047.0025694444444,-303.5973611111112,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-29.0,-40.0,-18.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-4314.185833333333,-7178.194555555556,-2061.9615555555565,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,-4.0,-14.0,6.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,-1844.800833333333,-5184.443194444444,1462.727999999998,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-12.0,-24.0,-1.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top3,hours,-310.8255555555557,-1499.875451388889,719.8737638888883,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-19.0,-28.0,-11.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-2398.0805555555553,-3844.4393819444444,-1177.9952986111114,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,15.0,5.0,24.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,317.7652777777778,-7.230854166666668,951.9428125,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,-1.0,-6.0,4.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,-1175.8672222222224,-3389.0942083333334,261.6786180555552,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top3,hours,-0.13416666666666666,-0.40249999999999997,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-49.0,-79.025,-19.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,TOTAL,top1,hours,-6724.680277777776,-12072.624000000002,-1811.8855763888896,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,53.0,33.0,73.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,198.35333333333324,-2988.3399375000004,3718.892680555555,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-29.0,-41.0,-19.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-4670.461388888889,-7669.822944444444,-2016.2922777777783,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-1.0,-5.0,2.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Boot / power,top1,hours,277.7238888888889,-92.88833333333334,926.06,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-10.0,-16.0,-4.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1219.101111111111,-2377.6091458333335,-371.68178472222223,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-60.0,-80.0,-41.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,-212.83305555555515,-2149.258861111111,1565.6097777777784,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+XGBoost (early stopping) minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,XGBoost (early stopping)
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-72.0,-100.0,-45.97500000000002,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top3,hours,-16493.511388888888,-27215.619055555548,-6364.3142708333335,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-5.940555555555555,-18.725833333333334,0.9041666666666666,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-67.0,-85.0,-51.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-25172.018055555563,-35098.83478472221,-16064.212625,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,25.0,14.0,35.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,6488.215,3142.2439930555556,10120.293229166664,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-21.0,-33.0,-9.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top3,hours,1370.7624999999998,-746.4336111111111,4657.773201388889,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,3.0,-6.0,13.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,838.0455555555554,-547.3426388888888,2644.7469166666665,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,-21.0,-33.0,-11.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,-334.25805555555553,-1564.195423611111,613.6007569444445,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,10.0,2.9750000000000014,18.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,321.8163888888889,38.11248611111111,718.1170208333332,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,-1.0,-3.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top3,hours,-0.13416666666666666,-0.40249999999999997,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-39.0,-71.025,-5.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top1,hours,-12908.521388888892,-20629.735347222224,-5834.280104166667,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,-11.0,-33.0,12.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,640.1758333333332,-2206.702458333333,3990.9393402777773,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-38.0,-51.0,-27.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-12031.851388888888,-18702.699555555555,-6110.135541666666,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top1,tickets,3.0,-1.0,8.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top1,hours,703.598611111111,21.29138888888889,1667.6174027777777,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-19.0,-28.025,-11.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1485.8952777777781,-2764.701430555556,-613.9647291666666,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,26.0,8.975000000000001,44.02499999999998,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,196.91833333333332,-852.0402638888886,1668.3705347222221,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,1.0,-3.0,6.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,115.66972222222223,-153.67416666666665,500.68333333333334,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-59.0,-86.0,-32.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top3,hours,-1058.0011111111112,-8169.13928472222,5163.610326388888,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,-5.940555555555555,-18.725833333333334,0.9041666666666666,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,-54.0,-70.0,-40.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-9736.507777777779,-14301.383430555557,-5803.797125000001,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,25.0,14.0,35.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,6488.215,3142.2439930555556,10120.293229166664,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-21.0,-33.0,-9.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top3,hours,1370.7624999999998,-746.4336111111111,4657.773201388889,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,3.0,-6.0,13.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,838.0455555555554,-547.3426388888888,2644.7469166666665,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,-21.0,-33.0,-11.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,-334.25805555555553,-1564.195423611111,613.6007569444445,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,10.0,2.9750000000000014,18.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,321.8163888888889,38.11248611111111,718.1170208333332,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top3,hours,-0.13416666666666666,-0.40249999999999997,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-33.0,-64.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,TOTAL,top1,hours,-5896.493888888886,-11395.914999999999,-549.3055902777787,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,-11.0,-33.0,12.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,640.1758333333332,-2206.702458333333,3990.9393402777773,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-32.0,-44.0,-21.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-5019.823888888889,-8021.884451388889,-2209.477152777778,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top1,tickets,3.0,-1.0,8.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Boot / power,top1,hours,703.598611111111,21.29138888888889,1667.6174027777777,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-19.0,-28.025,-11.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1485.8952777777781,-2764.701430555556,-613.9647291666666,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,26.0,8.975000000000001,44.02499999999998,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,196.91833333333332,-852.0402638888886,1668.3705347222221,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,1.0,-3.0,6.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,115.66972222222223,-153.67416666666665,500.68333333333334,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+LightGBM minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,LightGBM
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-12.0,-36.0,12.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top3,hours,2317.4555555555576,-3185.6204652777774,7837.777166666666,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,1.0,-2.0,4.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,2.798611111111111,-0.1511111111111111,8.245555555555555,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,1.0,-4.0,7.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,838.2830555555556,-1939.979013888889,4048.608736111111,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,4.0,-7.0,16.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,3531.4008333333327,-315.286923611111,7569.917423611108,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-6.0,-17.0,4.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top3,hours,-496.84583333333336,-2661.4413749999994,844.074895833333,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-19.0,-29.0,-9.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-2178.3613888888876,-3622.066263888889,-985.4465972222221,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,-3.0,-13.0,6.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,-182.6297222222222,-557.6959513888887,6.654027777777774,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,10.0,2.0,19.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,802.5083333333333,-22.690763888888874,1932.7571180555553,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,0.0,-3.0,3.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top3,hours,0.3016666666666667,-0.2683333333333333,1.3075,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-44.0,-76.025,-10.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top1,hours,-13612.991388888897,-21018.725840277784,-6743.932284722223,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,15.0,-8.0,40.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,1422.9241666666665,-1181.1432708333336,4461.417666666666,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-37.0,-51.0,-25.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-12016.787499999999,-18691.573708333333,-6095.071652777778,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-2.0,-5.0,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top1,hours,-30.962777777777777,-92.88833333333334,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-9.0,-15.0,-3.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1024.4808333333333,-2178.4691458333336,-176.44052777777796,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-9.0,-30.0,12.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,-865.3224999999998,-2532.5377291666664,126.79986111111107,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,all tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top3,tickets,-13.0,-37.0,11.024999999999977,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top3,hours,1099.9852777777787,-3824.3778125000003,5728.999986111109,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top3,tickets,1.0,-2.0,4.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top3,hours,2.798611111111111,-0.1511111111111111,8.245555555555555,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top3,tickets,0.0,-5.0,5.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top3,hours,-379.1872222222222,-2365.2915625,974.5365277777778,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,tickets,4.0,-7.0,16.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top3,hours,3531.4008333333327,-315.286923611111,7569.917423611108,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top3,tickets,-6.0,-17.0,4.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top3,hours,-496.84583333333336,-2661.4413749999994,844.074895833333,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top3,tickets,-19.0,-29.0,-9.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top3,hours,-2178.3613888888876,-3622.066263888889,-985.4465972222221,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top3,tickets,-3.0,-13.0,6.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top3,hours,-182.6297222222222,-557.6959513888887,6.654027777777774,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top3,tickets,10.0,2.0,19.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top3,hours,802.5083333333333,-22.690763888888874,1932.7571180555553,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top3,tickets,0.0,-3.0,3.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top3,hours,0.3016666666666667,-0.2683333333333333,1.3075,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top1,tickets,-38.0,-71.0,-4.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,TOTAL,top1,hours,-6600.963888888882,-11464.210979166668,-1720.818340277779,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top1,tickets,15.0,-8.0,40.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Slow / unresponsive,top1,hours,1422.9241666666665,-1181.1432708333336,4461.417666666666,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top1,tickets,-31.0,-44.0,-20.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Freezing / hanging,top1,hours,-5004.76,-8021.884451388889,-2207.014597222223,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Crash / blue screen / restart,top1,hours,-1047.1372222222221,-3141.4116666666664,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top1,tickets,-2.0,-5.0,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Boot / power,top1,hours,-30.962777777777777,-92.88833333333334,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top1,tickets,-9.0,-15.0,-3.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Disk space / storage,top1,hours,-1024.4808333333333,-2178.4691458333336,-176.44052777777796,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top1,tickets,-9.0,-30.0,12.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Driver reinstall,top1,hours,-865.3224999999998,-2532.5377291666664,126.79986111111107,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top1,tickets,-1.0,-3.0,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Wi-Fi,top1,hours,-51.22472222222222,-153.67416666666665,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top1,tickets,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron
+Multilayer perceptron minus built choice: mixed_v2_F3,Battery / charger,top1,hours,0.0,0.0,0.0,without the 15 bulk-closed Freezing tickets,Multilayer perceptron

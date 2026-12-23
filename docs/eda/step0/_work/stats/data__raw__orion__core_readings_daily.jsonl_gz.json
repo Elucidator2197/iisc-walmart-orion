@@ -1,0 +1,140 @@
+{
+ "id": "data__raw__orion__core_readings_daily.jsonl_gz",
+ "rows": 97213297,
+ "profiled_rows": 4878548,
+ "sample": "PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept)",
+ "ncols": 17,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "load_date": {
+   "first": "2025-09-08 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 59,
+   "weeks_with_rows": 47,
+   "missing_weeks": [
+    "2026-W31",
+    "2026-W32",
+    "2026-W33",
+    "2026-W34",
+    "2026-W35",
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42"
+   ],
+   "rows_parsed": 97213297,
+   "rows_nonnull": 97213297,
+   "unparsed": null,
+   "min_rows_week": 661623,
+   "median_rows_week": 2286457,
+   "max_rows_week": 2364846,
+   "kind": "date",
+   "is_primary": true
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_name + load_date (day) -> 4,878,548 rows, 4,876,537 distinct, 2,011 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 4878548,
+   "distinct": 34914,
+   "surplus": 4843634,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 4878548,
+   "distinct": 4876537,
+   "surplus": 2011,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 2011,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_name + load_date (day)",
+  "groups_with_dups": 2011,
+  "surplus_rows": 2011,
+  "groups_over_multiple_pulls": 2011,
+  "groups_with_conflicting_values": 0,
+  "groups_identical_copies": 2011
+ },
+ "pulls": [
+  {
+   "pull": "older_readings",
+   "rows": 38613264,
+   "files": 21,
+   "first": "2025-09-08 00:00:00",
+   "last": "2026-01-31 00:00:00",
+   "distinct_pc": 549159
+  },
+  {
+   "pull": "fleet_history",
+   "rows": 27661074,
+   "files": 13,
+   "first": "2026-05-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "distinct_pc": 350021
+  },
+  {
+   "pull": "fleet_history_2",
+   "rows": 26387855,
+   "files": 14,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-04-30 00:00:00",
+   "distinct_pc": 318127
+  },
+  {
+   "pull": "retired_pcs",
+   "rows": 3250887,
+   "files": 26,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "distinct_pc": 46421
+  },
+  {
+   "pull": "newest_readings",
+   "rows": 661623,
+   "files": 1,
+   "first": "2026-10-22 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 331934
+  },
+  {
+   "pull": "retired_mac_other",
+   "rows": 638594,
+   "files": 26,
+   "first": "2026-02-01 00:00:00",
+   "last": "2026-07-26 00:00:00",
+   "distinct_pc": 7823
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 97213297
+ },
+ "copies": [],
+ "odd": [
+  "`cpu_util`: max 158 is above 100 in a percentage-named column",
+  "date column `load_date`: 12 ISO weeks between first and last have no rows"
+ ],
+ "notes": [
+  "SAMPLE PROFILE - PC sample: rows of every PC whose hashed normalised `computer_name` falls in 1 of 20 buckets (all weeks kept). Row count, date range, rows per week and distinct PCs per week are from the FULL data; everything else (columns, distinct counts, keys, duplicates) is from the sample."
+ ],
+ "id_stored": [
+  "computer_name"
+ ],
+ "seconds": 109.0
+}

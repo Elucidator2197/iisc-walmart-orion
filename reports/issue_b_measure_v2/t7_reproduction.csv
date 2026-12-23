@@ -1,0 +1,10 @@
+item,value
+"tickets in the windows (P, 8 issues, opened from the first Saturday to before the last Saturday + 7 days)",1787
+of them with a row (PC eligible),1345
+round 1 validation tickets / with a row,1787 / 1345
+"top-3 right-issue rate, random forest, rebuilt from the saved predictions",0.8409
+round 1 total resolution hours of the scored tickets (uncapped),86957.2
+"same tickets, hours capped at 7 days",44969.1
+"all window tickets, hours capped at 7 days",57784.1
+"all window tickets, hours uncapped",104998.9
+tickets without a resolved time (all / with a row),119 / 88

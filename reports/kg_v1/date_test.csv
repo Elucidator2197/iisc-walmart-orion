@@ -1,0 +1,6 @@
+alert_day,tickets_in_graph,latest_resolved_in_graph,days_between_latest_and_alert_day,tickets_resolved_on_or_after_the_day_in_the_graph,tickets_resolved_on_or_after_the_day_not_in_graph,queries_checked,queries_whose_top3_fixes_change_if_the_next_7_days_are_added
+2026-08-08,10780,2026-08-07,0.060821759259259256,0,1552,150,20
+2026-08-15,11199,2026-08-14,0.03796296296296296,0,1133,150,52
+2026-08-22,11598,2026-08-21,0.07864583333333333,0,734,150,35
+2026-08-29,11936,2026-08-28,0.022997685185185184,0,396,150,19
+2026-09-05,12304,2026-09-04,0.05472222222222222,0,28,15,1

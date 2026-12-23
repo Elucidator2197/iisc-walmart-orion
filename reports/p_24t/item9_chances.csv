@@ -1,0 +1,12 @@
+measure,value,of
+alerts on the 1% lists (5 Saturdays),14460.0,
+mean calibrated top chance of the alerted PCs,0.06193369448637103,
+median calibrated top chance,0.016264276579022408,
+alerts followed by a ticket of a named issue (top 3),307.0,14460.0
+... share,0.021230982019363763,
+alerts followed by a ticket of any of the 8 issues,326.0,14460.0
+... share,0.022544951590594744,
+scored PC-Saturdays,1446092.0,
+PC-Saturdays followed by a ticket of the 8 issues (day 1-7),1283.0,1446092.0
+... fleet base rate,0.0008872187938250125,
+"PC-Saturdays followed by a ticket, if the 8-issue tickets of unscored PCs are excluded this is all scorable",1283.0,1446092.0

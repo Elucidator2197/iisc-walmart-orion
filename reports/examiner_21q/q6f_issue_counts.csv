@@ -1,0 +1,9 @@
+issue,training_tickets_carrying_the_issue,training_first_issue,validation_base_tickets_carrying_the_issue,validation_base_first_issue
+Slow / unresponsive,2129,2129,633,633
+Freezing / hanging,419,260,151,99
+Crash / blue screen / restart,387,263,105,75
+Boot / power,359,311,93,76
+Disk space / storage,540,451,170,163
+Driver reinstall,969,910,234,225
+Wi-Fi,690,278,67,54
+Battery / charger,93,84,24,21

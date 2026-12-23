@@ -1,0 +1,6 @@
+key_path,occurrences,types,array_length_min_max,id_like_name
+<root>,1,list:1,100..100,False
+[],100,object:100,,False
+[].n_pcs,100,int:100,,False
+[].name,100,str:100,,False
+[].rank,100,int:100,,False

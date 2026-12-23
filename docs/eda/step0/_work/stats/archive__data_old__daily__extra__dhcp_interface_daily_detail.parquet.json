@@ -1,0 +1,262 @@
+{
+ "id": "archive__data_old__daily__extra__dhcp_interface_daily_detail.parquet",
+ "rows": 1895221,
+ "ncols": 11,
+ "primary_date": "load_date",
+ "pc_cols": [
+  "computer_name",
+  "host",
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [
+  "dhcp_lease_expiration_ts",
+  "ip_address",
+  "dhcp_server"
+ ],
+ "date_summary": {
+  "load_date": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 1895221,
+   "rows_nonnull": 1895221,
+   "unparsed": 0,
+   "min_rows_week": 850,
+   "median_rows_week": 152247,
+   "max_rows_week": 205230,
+   "kind": "str",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "weeks_total": 14,
+   "weeks_with_rows": 14,
+   "missing_weeks": [],
+   "rows_parsed": 1895221,
+   "rows_nonnull": 1895221,
+   "unparsed": 0,
+   "min_rows_week": 850,
+   "median_rows_week": 152247,
+   "max_rows_week": 205230,
+   "kind": "str",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: ip_address + load_date (day) + pc_key -> 482,570 rows, 482,560 distinct, 10 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "computer_name",
+   "rows_tested": 1895221,
+   "distinct": 29417,
+   "surplus": 1865804,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_name + load_date (day)",
+   "rows_tested": 1895221,
+   "distinct": 1701718,
+   "surplus": 193503,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_name + day (day)",
+   "rows_tested": 1895221,
+   "distinct": 1701718,
+   "surplus": 193503,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host",
+   "rows_tested": 1895221,
+   "distinct": 29416,
+   "surplus": 1865805,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "host + load_date (day)",
+   "rows_tested": 1895221,
+   "distinct": 1701693,
+   "surplus": 193528,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "host + day (day)",
+   "rows_tested": 1895221,
+   "distinct": 1701693,
+   "surplus": 193528,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts",
+   "rows_tested": 1495980,
+   "distinct": 938766,
+   "surplus": 557214,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts + load_date (day)",
+   "rows_tested": 1495980,
+   "distinct": 1347359,
+   "surplus": 148621,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "dhcp_lease_expiration_ts + day (day)",
+   "rows_tested": 1495980,
+   "distinct": 1347359,
+   "surplus": 148621,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address",
+   "rows_tested": 482570,
+   "distinct": 32921,
+   "surplus": 449649,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "ip_address + load_date (day)",
+   "rows_tested": 482570,
+   "distinct": 451737,
+   "surplus": 30833,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + day (day)",
+   "rows_tested": 482570,
+   "distinct": 451737,
+   "surplus": 30833,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + interface_alias",
+   "rows_tested": 482570,
+   "distinct": 453811,
+   "surplus": 28759,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + pc_key",
+   "rows_tested": 482570,
+   "distinct": 482560,
+   "surplus": 10,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + computer_name",
+   "rows_tested": 482570,
+   "distinct": 482560,
+   "surplus": 10,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + n_raw",
+   "rows_tested": 482570,
+   "distinct": 452102,
+   "surplus": 30468,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + pulls",
+   "rows_tested": 482570,
+   "distinct": 454786,
+   "surplus": 27784,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + day",
+   "rows_tested": 482570,
+   "distinct": 451737,
+   "surplus": 30833,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + dhcp_server",
+   "rows_tested": 482570,
+   "distinct": 456326,
+   "surplus": 26244,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "ip_address + load_date (day) + host",
+   "rows_tested": 482570,
+   "distinct": 482560,
+   "surplus": 10,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "ip_address + load_date (day)",
+  "groups_with_dups": 11579,
+  "surplus_rows": 30833,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 11579,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 1895221,
+   "files": 14,
+   "first": "2026-07-25 00:00:00",
+   "last": "2026-10-21 00:00:00",
+   "distinct_pc": 29417
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 1895221
+ },
+ "copies": [
+  {
+   "a": "day",
+   "b": "load_date",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`dhcp_lease_expiration_ts`: 0.1% blank strings (not null)",
+  "`ip_address`: 0.0% blank strings (not null)",
+  "`dhcp_server`: 0.0% blank strings (not null)",
+  "`day` and `load_date` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "host",
+  "computer_name",
+  "interface_alias",
+  "dhcp_lease_expiration_ts",
+  "ip_address",
+  "dhcp_server",
+  "pc_key"
+ ],
+ "seconds": 1.9
+}

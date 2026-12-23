@@ -1,0 +1,21 @@
+column,source,free_text,share_empty_L1,distinct_L1,share_empty_G0,distinct_G0,use
+category,ServiceNow field,False,0.0006,27,0.001,34.0,"used (group rules, first)"
+subcategory,ServiceNow field,False,0.2152,99,0.3693,136.0,"used (group rules, first)"
+short_description,ServiceNow field,True,0.0,57023,0.0,1287586.0,used (title words; examples; word counts)
+description,ServiceNow field,True,0.0276,131586,0.051,,not used for grouping
+close_code,ServiceNow field,False,0.0225,12,0.0567,17.0,used (item 12 most common close code)
+close_notes,ServiceNow field,True,0.0599,84509,0.0941,,not used for grouping
+u_resolution_type,ServiceNow field,False,0.0318,28,0.081,33.0,not used for grouping
+assignment_group,ServiceNow field,False,0.0,783,0.0,4778.0,not used for grouping
+u_ci_class_name,ServiceNow field,False,0.0003,85,0.0003,344.0,not used for grouping
+affected_application,ServiceNow field,False,0.3318,742,0.6957,2557.0,not used for grouping
+business_service,ServiceNow field,False,0.9957,2,0.9993,,not used for grouping
+cause,ServiceNow field,True,0.9752,954,0.9593,,not used for grouping
+u_possible_root_cause,ServiceNow field,True,1.0,2,1.0,,not used for grouping
+u_workaround,ServiceNow field,True,0.9824,1883,0.9943,,not used for grouping
+u_record_producer,ServiceNow field,False,0.9445,47,0.8898,,not used for grouping
+u_requested_item,ServiceNow field,False,0.9579,5899,0.9927,,not used for grouping
+contact_type,ServiceNow field,False,0.0,7,0.0001,9.0,not used for grouping
+issue_type,"project keyword rule (label v4), not a ServiceNow field",False,0.0,10,0.0,10.0,not used for grouping
+resolution,"project keyword rule (label v4), not a ServiceNow field",False,0.0,12,0.0,12.0,not used for grouping
+is_device_health,"project keyword rule (label v4), not a ServiceNow field",False,0.0,2,0.0,,not used for grouping

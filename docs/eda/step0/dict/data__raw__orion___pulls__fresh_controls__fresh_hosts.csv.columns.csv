@@ -1,0 +1,2 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+host,VARCHAR,0.000000,0.000000,0.000000,10000,exact,,,3,15,52,True,False,,hidden_id,"<id: 10,000 distinct>"

@@ -1,0 +1,123 @@
+{
+ "a_week15": {
+  "alerts": 2890,
+  "fix_scores_identical": true,
+  "fix_max_abs_difference": 0.0,
+  "team_scores_identical": true,
+  "team_max_abs_difference": 0.0,
+  "fix_full_order_identical_alerts": 2890,
+  "team_full_order_identical_alerts": 2890,
+  "fix_top10_identical_alerts": 2890,
+  "team_top3_identical_alerts": 2890,
+  "passed": true
+ },
+ "b_validation": {
+  "tickets_in_table": 1784,
+  "fix_1pct": {
+   "predicted_tickets": 341,
+   "right_in_top3": 225,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 225,
+   "expected_by_the_thesis": 225,
+   "equals_expected": true
+  },
+  "team_1pct": {
+   "predicted_tickets": 341,
+   "right_in_top3": 332,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 332,
+   "expected_by_the_thesis": 332,
+   "equals_expected": true
+  },
+  "fix_5pct": {
+   "predicted_tickets": 561,
+   "right_in_top3": 303,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 303,
+   "expected_by_the_thesis": 303,
+   "equals_expected": true
+  },
+  "team_5pct": {
+   "predicted_tickets": 561,
+   "right_in_top3": 486,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 486,
+   "expected_by_the_thesis": 486,
+   "equals_expected": true
+  },
+  "given_issue_fixtype": {
+   "tickets": 1784,
+   "hit_at_3": 674,
+   "saved_hit_at_3": 674,
+   "hit_at_3_differences": 0,
+   "hit_at_1": 418,
+   "saved_hit_at_1": 418,
+   "hit_at_1_differences": 0
+  },
+  "given_issue_team": {
+   "tickets": 1784,
+   "hit_at_3": 1268,
+   "saved_hit_at_3": 1268,
+   "hit_at_3_differences": 0,
+   "hit_at_1": 944,
+   "saved_hit_at_1": 944,
+   "hit_at_1_differences": 0
+  },
+  "passed": true
+ },
+ "c_test": {
+  "tickets_in_table": 1001,
+  "fix_1pct": {
+   "predicted_tickets": 181,
+   "right_in_top3": 92,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 92
+  },
+  "team_1pct": {
+   "predicted_tickets": 181,
+   "right_in_top3": 173,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 173
+  },
+  "fix_5pct": {
+   "predicted_tickets": 309,
+   "right_in_top3": 134,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 134
+  },
+  "team_5pct": {
+   "predicted_tickets": 309,
+   "right_in_top3": 268,
+   "per_ticket_flags_identical": true,
+   "per_ticket_differences": 0,
+   "saved_right_in_top3": 268
+  },
+  "given_issue_fixtype": {
+   "tickets": 1001,
+   "hit_at_3": 322,
+   "saved_hit_at_3": 322,
+   "hit_at_3_differences": 0,
+   "hit_at_1": 185,
+   "saved_hit_at_1": 185,
+   "hit_at_1_differences": 0
+  },
+  "given_issue_team": {
+   "tickets": 1001,
+   "hit_at_3": 673,
+   "saved_hit_at_3": 673,
+   "hit_at_3_differences": 0,
+   "hit_at_1": 483,
+   "saved_hit_at_1": 483,
+   "hit_at_1_differences": 0
+  },
+  "passed": true
+ },
+ "all_passed": true
+}

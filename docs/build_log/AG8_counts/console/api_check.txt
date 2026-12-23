@@ -1,0 +1,83 @@
+43:def load_project_config(config_path: Path | str | None = None) -> Dict[str, Any]:
+88:def load_contest_config(contest_name_or_path: Path | str) -> Dict[str, Any]:
+163:def load_section(name: str) -> Dict[str, Any]:
+---SG
+30:def _auc_fast(y: np.ndarray, s: np.ndarray) -> float:
+37:def bootstrap_auc_samples(y, s, resamples: int = RESAMPLES, seed: int = SEED) -> np.ndarray:
+50:def interval(vals, alpha: float = ALPHA) -> Dict[str, float]:
+56:def bootstrap_auc(y, s, resamples: int = RESAMPLES, seed: int = SEED, alpha: float = ALPHA) -> Dict[str, float]:
+63:def paired_gain_ci(folds: Sequence[Dict[str, np.ndarray]], resamples: int = RESAMPLES, seed: int = SEED,
+81:def fast_delong(scores_2d: np.ndarray, y: np.ndarray):
+104:def delong_test(y, s1, s2) -> Dict[str, float]:
+118:def mcnemar_exact(correct_a, correct_b) -> Dict[str, float]:
+---RES
+27:def all_rows(contest: str) -> pd.DataFrame:
+32:def counted_rows(contest: str, scale: Optional[str] = None, hashes: bool = True, current: Optional[CU.Current] = None) -> pd.DataFrame:
+45:def status_counts(contest: str, scale: Optional[str] = None, hashes: bool = True, current: Optional[CU.Current] = None) -> Dict[str, int]:
+64:def chosen_setting(contest: str, body: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+85:def claimed_fold_scores(body: Dict[str, Any]) -> Optional[Dict[str, float]]:
+99:def setting_rows(rows: pd.DataFrame, chosen: Dict[str, Any]) -> pd.DataFrame:
+109:def chosen_rows(contest: str, scale: str, body: Optional[Dict[str, Any]] = None, hashes: bool = True) -> pd.DataFrame:
+122:def fold_scores(rows: pd.DataFrame, metric: str) -> Dict[str, float]:
+---REQ
+4:- One schema (REQUIRED_COLUMNS); a row that lacks a column, holds a null, or holds bad JSON is refused.
+5-- A row whose frame hash differs from the provider's frame hash is refused.
+6-- Every row is written atomically the moment its job ends (temp file, fsync, rename), so a kill at
+7-  any instant leaves either the whole row or nothing.
+8-- The validation predictions of every ok job (zstd parquet) go to results/<contest>/predictions/<key>.parquet
+9-  and are written before the row, so an ok row always points to an existing file.
+10-- Rows are compacted into rows.parquet.
+11-- A 'failed', 'trimmed' or 'skipped' row is stored under key '<job key>.<status>' (a second failed attempt of the same job
+12-  under '<job key>.failed.2', and so on) so that a later run of the same job is not blocked and no stored row is ever overwritten
+13-  (AG8 decision 2c: only an ok row is a result; a later ok run of the job is the one that counts).
+14-- With a `current` (ew.contest.current.Current) compact() leaves out the rows of other code, settings or frames (they stay in
+15-  the row parts; nothing is deleted).
+16-"""
+--
+28:REQUIRED_COLUMNS: List[str] = [
+29-    "key",
+30-    "run_id",
+31-    "contest",
+32-    "candidate",
+33-    "family",
+34-    "params_json",
+35-    "tier",
+36-    "stage",
+37-    "scale",
+38-    "variant_json",
+39-    "fold",
+40-    "seed",
+--
+96:        return pd.DataFrame(columns=REQUIRED_COLUMNS)
+97:    return pd.DataFrame(rows_data)[REQUIRED_COLUMNS]
+98-
+99-
+100-class ResultStore:
+101-    """Manages persistent results, row parts, and predictions for a contest."""
+102-
+103-    def __init__(self, contest: str, create: bool = True, current: Any = None):
+104-        self.contest = contest
+105-        self.rows_path = paths.get_rows_path(contest)
+106-        self.parts_dir = paths.get_rows_parts_dir(contest)
+107-        self.predictions_dir = paths.get_predictions_dir(contest)
+---P95
+src/ew/explain/vector.py:124:        t95.setdefault(sid, []).append(json.loads(r.metrics_json).get("p95_query_ms", float("nan")))
+src/ew/explain/vector.py:126:        e["p95_query_ms"] = float(np.nanmean(t95.get(f"{e['candidate']}|{json.dumps(e['setting'], sort_keys=True)}", [np.nan])))
+src/ew/explain/vector.py:129:    chosen = sorted(near, key=lambda e: (e["p95_query_ms"], e["simplicity_rank"]))[0]
+src/ew/explain/vector.py:131:        "winner": dict(studies._brief(chosen), p95_query_ms=chosen["p95_query_ms"]), "settings_within_margin": len(near), "index_library": index_library.used_library(libs),
+src/ew/explain/vector.py:134:        "settings": [dict(studies._brief(e), p95_query_ms=e["p95_query_ms"]) for e in selector.rank(table)]})
+---VDB
+results/vectordb:
+_rows
+predictions
+report.md
+rows.parquet
+tables
+winner_smoke.json
+
+results/vectordb/tables:
+dev_vs_full_order.csv
+family_verdicts.csv
+status_counts.csv
+summary_by_candidate.csv
+tier2_queue.csv

@@ -1,0 +1,78 @@
+{
+ "11": {
+  "alerts": 2898,
+  "ranker_scores": false,
+  "n_history_days": 188,
+  "example": {
+   "alerts": 2898,
+   "fail_a_same_issue_ticket_14d": 246,
+   "pass_a": 2652,
+   "pass_c_ticket_followed": 40,
+   "pass_a_and_c": 35,
+   "above_pick_pass_a_and_c_but_no_clear_change": 2,
+   "list_rank": 229,
+   "reason_position": 1
+  }
+ },
+ "12": {
+  "alerts": 2896,
+  "ranker_scores": false,
+  "n_history_days": 195,
+  "example": {
+   "alerts": 2896,
+   "fail_a_same_issue_ticket_14d": 191,
+   "pass_a": 2705,
+   "pass_c_ticket_followed": 46,
+   "pass_a_and_c": 39,
+   "above_pick_pass_a_and_c_but_no_clear_change": 5,
+   "list_rank": 245,
+   "reason_position": 3
+  }
+ },
+ "13": {
+  "alerts": 2890,
+  "ranker_scores": false,
+  "n_history_days": 202,
+  "example": {
+   "alerts": 2890,
+   "fail_a_same_issue_ticket_14d": 181,
+   "pass_a": 2709,
+   "pass_c_ticket_followed": 56,
+   "pass_a_and_c": 45,
+   "above_pick_pass_a_and_c_but_no_clear_change": 4,
+   "list_rank": 213,
+   "reason_position": 3
+  }
+ },
+ "14": {
+  "alerts": 2886,
+  "ranker_scores": false,
+  "n_history_days": 209,
+  "example": {
+   "alerts": 2886,
+   "fail_a_same_issue_ticket_14d": 178,
+   "pass_a": 2708,
+   "pass_c_ticket_followed": 52,
+   "pass_a_and_c": 43,
+   "above_pick_pass_a_and_c_but_no_clear_change": 13,
+   "list_rank": 328,
+   "reason_position": 1
+  }
+ },
+ "15": {
+  "alerts": 2890,
+  "ranker_scores": true,
+  "n_history_days": 216,
+  "example": {
+   "alerts": 2890,
+   "fail_a_same_issue_ticket_14d": 170,
+   "pass_a": 2720,
+   "pass_c_ticket_followed": 48,
+   "pass_a_and_c": 42,
+   "above_pick_pass_a_and_c_but_no_clear_change": 2,
+   "list_rank": 249,
+   "reason_position": 3
+  }
+ },
+ "week15_example_equals_24D_pick": true
+}

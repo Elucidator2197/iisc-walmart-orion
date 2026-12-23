@@ -1,0 +1,41 @@
+rule,block,tickets,device tickets (8 + 7 left-out),8-issue tickets,8-issue tickets without a resolved time,8-issue hours,all hours
+"existing P (name, serial, text name)",before,53861.0,14644.0,6527.0,113.0,958456.5436111111,5279655.398333333
+"existing P (name, serial, text name)",train,36734.0,9927.0,4686.0,49.0,338571.7041666666,2499216.9058333337
+"existing P (name, serial, text name)",validation,17721.0,4455.0,1798.0,57.0,131373.68666666668,1017726.4616666667
+"existing P (name, serial, text name)",W05-W36,108316.0,29026.0,13011.0,219.0,1428401.9344444443,8796598.765833335
+last: extra tickets linked,before,301940.0,30101.0,15842.0,,4987677.671944444,
+last: extra P tickets (the PC has a reading before the ticket),before,301484.0,30040.0,15797.0,616.0,4980386.365277777,38670393.56972222
+last: extra P tickets as a share of the existing P,before,5.597445275802529,2.0513520895930073,2.4202543281752718,,5.196256834465876,
+last: extra tickets linked,train,177836.0,17127.0,9273.0,,1882544.4344444447,
+last: extra P tickets (the PC has a reading before the ticket),train,177693.0,17103.0,9258.0,357.0,1882341.8533333335,19974216.076111104
+last: extra P tickets as a share of the existing P,train,4.8372897043610825,1.7228770021154427,1.9756722151088348,,5.559654956891273,
+last: extra tickets linked,validation,82523.0,8432.0,4488.0,,359104.2775,
+last: extra P tickets (the PC has a reading before the ticket),validation,82490.0,8427.0,4485.0,597.0,359100.0302777778,7807545.451388888
+last: extra P tickets as a share of the existing P,validation,4.654929180068845,1.8915824915824915,2.4944382647385983,,2.7334243210279943,
+last: extra tickets linked,W05-W36,562299.0,55660.0,29603.0,,7229326.383888888,
+last: extra P tickets (the PC has a reading before the ticket),W05-W36,561667.0,55570.0,29540.0,1570.0,7221828.248888889,66452155.09722224
+last: extra P tickets as a share of the existing P,W05-W36,5.18544813323978,1.914490456831806,2.270386595957267,,5.055879633555461,
+primary: extra tickets linked,before,148137.0,19058.0,10536.0,,3889304.3825,
+primary: extra P tickets (the PC has a reading before the ticket),before,148042.0,19043.0,10529.0,319.0,3882467.2102777776,20553964.229999997
+primary: extra P tickets as a share of the existing P,before,2.7485936020497204,1.3003960666484566,1.6131453960471887,,4.0507493387755185,
+primary: extra tickets linked,train,91997.0,11425.0,6164.0,,1692436.2705555558,
+primary: extra P tickets (the PC has a reading before the ticket),train,91959.0,11417.0,6160.0,241.0,1691479.1225,13326447.362777779
+primary: extra P tickets as a share of the existing P,train,2.5033756193172536,1.1500956985997783,1.3145539906103287,,4.995925831023806,
+primary: extra tickets linked,validation,48659.0,5879.0,3096.0,,305526.1533333333,
+primary: extra P tickets (the PC has a reading before the ticket),validation,48642.0,5874.0,3093.0,481.0,305526.05083333334,5240440.3133333335
+primary: extra P tickets as a share of the existing P,validation,2.74487895716946,1.3185185185185184,1.7202447163515018,,2.3256259193558444,
+primary: extra tickets linked,W05-W36,288793.0,36362.0,19796.0,,5887266.806388889,
+primary: extra P tickets (the PC has a reading before the ticket),W05-W36,288643.0,36334.0,19782.0,1041.0,5879472.383611111,39120851.906111114
+primary: extra P tickets as a share of the existing P,W05-W36,2.6648232948040915,1.2517742713429338,1.5204058104680656,,4.116119029128762,
+either: extra tickets linked,before,392542.0,41542.0,22102.0,,7447326.983055556,
+either: extra P tickets (the PC has a reading before the ticket),before,392026.0,41473.0,22052.0,813.0,7439803.258055556,50938186.505277775
+either: extra P tickets as a share of the existing P,before,7.278476077310113,2.832081398524993,3.3785812777692663,,7.762274990606374,
+either: extra tickets linked,train,234140.0,24052.0,12954.0,,3002972.8669444444,
+either: extra P tickets (the PC has a reading before the ticket),train,233983.0,24026.0,12938.0,506.0,3002765.6216666666,27942244.265555553
+either: extra P tickets as a share of the existing P,train,6.369657537975717,2.4202679560793796,2.760990183525395,,8.86892077723221,
+either: extra tickets linked,validation,112085.0,12056.0,6396.0,,552947.6347222222,
+either: extra P tickets (the PC has a reading before the ticket),validation,112044.0,12048.0,6392.0,903.0,552943.3491666667,10901929.550277777
+either: extra P tickets as a share of the existing P,validation,6.322668020992043,2.7043771043771043,3.5550611790878754,,4.208935314190011,
+either: extra tickets linked,W05-W36,738767.0,77650.0,41452.0,,11003247.484722223,
+either: extra P tickets (the PC has a reading before the ticket),W05-W36,738053.0,77547.0,41382.0,2222.0,10995512.22888889,89782360.3211111
+either: extra P tickets as a share of the existing P,W05-W36,6.813887145020126,2.6716392200096464,3.1805395434632233,,7.69777186920811,

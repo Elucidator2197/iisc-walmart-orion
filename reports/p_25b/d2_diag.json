@@ -1,0 +1,50 @@
+{
+ "first_equal_in_both_tables": 1001,
+ "tickets": 1001,
+ "s_equal": 1001,
+ "ticket_week": 18,
+ "first_in_both": [
+  6,
+  6
+ ],
+ "true_fixtype_saved": 26,
+ "by_query_issue": [
+  {
+   "query_issue": 0,
+   "rank_of_saved_true_class": 2
+  },
+  {
+   "query_issue": 1,
+   "rank_of_saved_true_class": 1
+  },
+  {
+   "query_issue": 2,
+   "rank_of_saved_true_class": 2
+  },
+  {
+   "query_issue": 3,
+   "rank_of_saved_true_class": 16
+  },
+  {
+   "query_issue": 4,
+   "rank_of_saved_true_class": 13
+  },
+  {
+   "query_issue": 5,
+   "rank_of_saved_true_class": 5
+  },
+  {
+   "query_issue": 6,
+   "rank_of_saved_true_class": 4
+  },
+  {
+   "query_issue": 7,
+   "rank_of_saved_true_class": 27
+  }
+ ],
+ "tickets_of_the_same_pc_and_saturday": 1,
+ "their_first_issues": [
+  6
+ ],
+ "pc_is_node_of_the_base_world": true
+}

@@ -1,0 +1,50 @@
+column,type,share_null,share_blank,share_empty,distinct,distinct_method,min,max,len_min,len_median,len_max,id_like,text_like,date_kind,shown_as,sample_values
+pc_key,VARCHAR,0.000000,0.000000,0.000000,387954,exact,,,15,15,15,True,False,,hidden_id,"<id: 387,954 distinct>"
+date,DATE,0.000000,0.000000,0.000000,215,exact,2026-03-23,2026-10-23,,,,False,False,date,sample,2026-09-15 00:00:00 ; 2026-09-19 00:00:00 ; 2026-09-05 00:00:00 ; 2026-08-23 00:00:00 ; 2026-06-06 00:00:00
+day,DATE,0.000000,0.000000,0.000000,215,exact,2026-03-23,2026-10-23,,,,False,False,date,sample,2026-09-15 00:00:00 ; 2026-09-19 00:00:00 ; 2026-09-05 00:00:00 ; 2026-08-23 00:00:00 ; 2026-06-06 00:00:00
+all_critical,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,370,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 6
+all_error,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,24382,,,,False,False,,sample,0 ; 1 ; 16 ; 28 ; 2
+all_warning,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,37898,,,,False,False,,sample,13 ; 0 ; 1 ; 2 ; 24
+all_information,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,21285,,,,False,False,,sample,28 ; 4 ; 66 ; 87 ; 3
+all_verbose,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+all_other_level,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,1815,,,,False,False,,sample,10 ; 13 ; 11 ; 12 ; 14
+system_critical,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,370,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 6
+system_error,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,16475,,,,False,False,,sample,0 ; 1 ; 16 ; 28 ; 2
+system_warning,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,37898,,,,False,False,,sample,13 ; 0 ; 1 ; 2 ; 24
+system_information,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,9519,,,,False,False,,sample,10 ; 4 ; 1 ; 3 ; 11
+system_verbose,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+storage_critical,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+storage_error,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,24382,,,,False,False,,sample,0 ; 2 ; 1 ; 9849 ; 9545
+storage_warning,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+storage_information,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+storage_verbose,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0
+sys_rows,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),1,48747,,,,False,False,,sample,52 ; 18 ; 77 ; 100 ; 32
+logs,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,5,,,,False,False,,sample,3 ; 2 ; 4 ; 1 ; 0
+evid_507,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,23374,,,,False,False,,sample,0 ; 2 ; 9849 ; 9545 ; 12
+evid_1010,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,21282,,,,False,False,,sample,18 ; 0 ; 62 ; 86 ; 26
+evid_19,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,13943,,,,False,False,,sample,10 ; 4 ; 3 ; 1 ; 9
+evid_17,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,16584,,,,False,False,,sample,0 ; 91 ; 2 ; 3 ; 8
+evid_20,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,16475,,,,False,False,,sample,0 ; 1 ; 16 ; 28 ; 2
+evid_219,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,37898,,,,False,False,,sample,13 ; 0 ; 1 ; 3 ; 2
+evid_37,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,4464,,,,False,False,,sample,0 ; 1 ; 2 ; 24 ; 12
+evid_500,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,11858,,,,False,False,,sample,0 ; 1 ; 2 ; 43 ; 19
+evid_505,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,11900,,,,False,False,,sample,0 ; 2 ; 47 ; 789 ; 29
+evid_502,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,11906,,,,False,False,,sample,0 ; 2 ; 33 ; 1 ; 790
+evid_7026,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,841,,,,False,False,,sample,0 ; 1 ; 9 ; 3 ; 2
+evid_20003,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,9516,,,,False,False,,sample,0 ; 2 ; 3 ; 4 ; 28
+evid_0,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,16,,,,False,False,,sample,0 ; 1 ; 13 ; 15 ; 14
+evid_41,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,370,,,,False,False,,sample,1 ; 0 ; 2 ; 3 ; 6
+evid_504,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,5700,,,,False,False,,sample,0
+evid_503,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,8974,,,,False,False,,sample,0 ; 26 ; 4 ; 9 ; 5
+evid_13,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,12561,,,,False,False,,sample,0 ; 1 ; 3 ; 2 ; 5
+evid_506,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,4571,,,,False,False,,sample,0 ; 25 ; 4 ; 9 ; 5
+evid_10111,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,113,,,,False,False,,sample,0 ; 1 ; 2 ; 5 ; 3
+evid_501,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,2286,,,,False,False,,sample,0 ; 4 ; 2 ; 3
+evid_4101,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,2861,,,,False,False,,sample,0 ; 1 ; 2
+evid_510,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,1819,,,,False,False,,sample,0 ; 1 ; 2 ; 36
+evid_10110,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,35,,,,False,False,,sample,0 ; 1
+evid_86,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,31,,,,False,False,,sample,0 ; 2
+evid_18,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,2,,,,False,False,,sample,0
+evid_none,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,186,,,,False,False,,sample,10 ; 13 ; 11 ; 12 ; 14
+evid_no_results,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,1815,,,,False,False,,sample,0 ; 14
+evid_other,BIGINT,0.000000,0.000000,0.000000,,not computed (light profile),0,0,,,,False,False,,sample,0

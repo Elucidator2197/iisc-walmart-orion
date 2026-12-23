@@ -1,0 +1,2 @@
+run order, Tier 1 (make run TIER=1): gap, window, metric_detectors, log_detectors, fusion, predictor, addons, learning_curve, a_plus_b, calibration, lists, macs, label_classifier, fix_classifier, issue_type, vectordb, retrieval, duplicates, kg, variants
+run order, Tier 2 (make run TIER=2) starts only after Tier 1 has finished: the Tier-2 settings of the same contests, then seq_detectors ("restricted, matched, not served"), extras; variants last

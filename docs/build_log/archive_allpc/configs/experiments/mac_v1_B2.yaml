@@ -1,0 +1,19 @@
+experiment: mac_v1_B2
+contest: mac_v1
+frame: frame_mac_v1
+seed: 0
+parts:
+  classifier: xgboost
+  list: per-issue budgets (main), fleet list (reference), Mac eligible PCs as the
+    base
+variant:
+  platform: Mac
+  method: profile + history
+input_set: B2
+alert:
+  cadence: weekly
+  budget_pct:
+  - 0.25
+  - 1.0
+  - 5.0
+  list: per-issue budgets

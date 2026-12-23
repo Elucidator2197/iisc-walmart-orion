@@ -1,0 +1,104 @@
+{
+ "id": "data__store__fleet__extra__d3_events__events_daily.parquet",
+ "rows": 87321504,
+ "ncols": 17,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-02-05 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 38,
+   "weeks_with_rows": 38,
+   "missing_weeks": [],
+   "rows_parsed": 87321504,
+   "rows_nonnull": 87321504,
+   "unparsed": 0,
+   "min_rows_week": 1338223,
+   "median_rows_week": 2337055,
+   "max_rows_week": 2385488,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-02-05 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 38,
+   "weeks_with_rows": 38,
+   "missing_weeks": [],
+   "rows_parsed": 87321504,
+   "rows_nonnull": 87321504,
+   "unparsed": 0,
+   "min_rows_week": 1338223,
+   "median_rows_week": 2337055,
+   "max_rows_week": 2385488,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "one row per pc_key + date (day) (all 87,321,504 rows distinct on this key)",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 87321504,
+   "distinct": 448365,
+   "surplus": 86873139,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 87321504,
+   "distinct": 87321504,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 87321504,
+   "distinct": 87321504,
+   "surplus": 0,
+   "unique": true,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": null,
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 87321504,
+   "files": 38,
+   "first": "2026-02-05 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 448365
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 87321504
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`date` and `day` are identical in every row"
+ ],
+ "notes": [],
+ "id_stored": [
+  "pc_key"
+ ],
+ "seconds": 46.6
+}

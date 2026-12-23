@@ -1,0 +1,5 @@
+step,tickets_left,removed,pct_of_previous_step,pct_of_all,reason
+all tickets,3954917,0,100.0,100.0,
+tied to a PC,139987,3814930,3.539568592716358,3.539568592716358,"ticket_links gives no PC (no rule matched, or a serial / name matches several machines)"
+conflicts removed,138319,1668,98.80846078564439,3.497393244915127,two rules that fire point at different PCs
+PC has an Orion reading before the ticket (= P),129987,8332,93.97624332159718,3.2867187857545432,"no fleet telemetry reading for the PC on any day before the opened day (PC not in telemetry, or first reading later)"

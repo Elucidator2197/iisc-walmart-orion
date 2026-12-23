@@ -1,0 +1,4 @@
+base,tickets,FT25_tickets,FT25_share,FT25_rank,top_fix_type,top_fix_type_words,top_tickets,top_share,second,second_share
+"A. kg_v2 fix-type table: all Driver reinstall tickets with a fix type (50 types, resolved up to 2026-09-06)",1865,171,0.09168900804289544,3,FT06,problem related resolved,406,0.21769436997319036,FT01,0.0997319034852547
+B. A without the 9 generic types (41 types),1524,171,0.11220472440944881,2,FT06,problem related resolved,406,0.2664041994750656,FT25,0.11220472440944881
+"C. B and resolved before 29 Aug 00:00 = the worked-example base (GraphH, 41 types)",1459,129,0.0884167237834133,2,FT06,problem related resolved,402,0.27553118574366003,FT25,0.0884167237834133

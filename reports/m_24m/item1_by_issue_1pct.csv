@@ -1,0 +1,49 @@
+run,issue,scorable_first_issue,predicted_1pct
+a LOGS only,Slow / unresponsive,633,145
+a LOGS only,Freezing / hanging,99,1
+a LOGS only,Crash / unexpected restart,75,0
+a LOGS only,Boot / power,76,8
+a LOGS only,Disk space / storage,163,30
+a LOGS only,Driver reinstall,225,82
+a LOGS only,Wi-Fi,54,0
+a LOGS only,Battery / charger,21,1
+b METRICS only,Slow / unresponsive,633,134
+b METRICS only,Freezing / hanging,99,1
+b METRICS only,Crash / unexpected restart,75,3
+b METRICS only,Boot / power,76,3
+b METRICS only,Disk space / storage,163,43
+b METRICS only,Driver reinstall,225,70
+b METRICS only,Wi-Fi,54,0
+b METRICS only,Battery / charger,21,0
+"c LOGS + METRICS (readings only, 24-K model)",Slow / unresponsive,633,158
+"c LOGS + METRICS (readings only, 24-K model)",Freezing / hanging,99,0
+"c LOGS + METRICS (readings only, 24-K model)",Crash / unexpected restart,75,0
+"c LOGS + METRICS (readings only, 24-K model)",Boot / power,76,6
+"c LOGS + METRICS (readings only, 24-K model)",Disk space / storage,163,66
+"c LOGS + METRICS (readings only, 24-K model)",Driver reinstall,225,78
+"c LOGS + METRICS (readings only, 24-K model)",Wi-Fi,54,1
+"c LOGS + METRICS (readings only, 24-K model)",Battery / charger,21,0
+d all signals without LOGS,Slow / unresponsive,633,173
+d all signals without LOGS,Freezing / hanging,99,0
+d all signals without LOGS,Crash / unexpected restart,75,0
+d all signals without LOGS,Boot / power,76,1
+d all signals without LOGS,Disk space / storage,163,76
+d all signals without LOGS,Driver reinstall,225,70
+d all signals without LOGS,Wi-Fi,54,2
+d all signals without LOGS,Battery / charger,21,0
+e all signals without METRICS,Slow / unresponsive,633,173
+e all signals without METRICS,Freezing / hanging,99,1
+e all signals without METRICS,Crash / unexpected restart,75,2
+e all signals without METRICS,Boot / power,76,6
+e all signals without METRICS,Disk space / storage,163,74
+e all signals without METRICS,Driver reinstall,225,79
+e all signals without METRICS,Wi-Fi,54,0
+e all signals without METRICS,Battery / charger,21,0
+f all signals (kept),Slow / unresponsive,633,178
+f all signals (kept),Freezing / hanging,99,0
+f all signals (kept),Crash / unexpected restart,75,0
+f all signals (kept),Boot / power,76,5
+f all signals (kept),Disk space / storage,163,76
+f all signals (kept),Driver reinstall,225,82
+f all signals (kept),Wi-Fi,54,0
+f all signals (kept),Battery / charger,21,0

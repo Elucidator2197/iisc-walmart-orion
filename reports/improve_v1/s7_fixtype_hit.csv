@@ -1,0 +1,7 @@
+representation,method,setting_from_step_21,tickets,hit_at_1,hit_at_3,mrr,named_in_top3
+MiniLM (current),B3,{'lookback_days': None},1278,0.33724569640062596,0.5101721439749609,0.4710075904013547,652
+MiniLM (current),PR,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 5, 'w_model': 3}",1278,0.3403755868544601,0.5234741784037559,0.4782223415825915,669
+mpnet (all-mpnet-base-v2),B3,{'lookback_days': None},1278,0.3403755868544601,0.5164319248826291,0.46830755614746844,660
+mpnet (all-mpnet-base-v2),PR,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 5, 'w_model': 3}",1278,0.3442879499217527,0.5211267605633803,0.4771552125342552,666
+TF-IDF + SVD,B3,{'lookback_days': None},1278,0.34820031298904536,0.5860719874804382,0.5057987024608794,749
+TF-IDF + SVD,PR,"{'alpha': 0.5, 'half_life': 90, 'w_hist': 5, 'w_model': 3}",1278,0.352112676056338,0.6189358372456965,0.5162271161997235,791

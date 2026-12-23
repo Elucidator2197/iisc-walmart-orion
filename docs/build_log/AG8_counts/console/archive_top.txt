@@ -1,0 +1,27 @@
+AG2_partial
+AG3_misplaced
+AG3_prefinal
+AG7_dashboard_old
+MOVES.csv
+archive_old
+artifacts
+configs_old
+data_old
+demo
+docs_old
+models_old
+notebooks
+old_root
+old_src
+outputs
+reports_old
+research
+results_history
+runs
+scripts
+_archive/old_src/orion_ew/common/privacy.py
+_archive/scripts/privacy_scan.py
+_archive/configs_old/privacy.yaml
+# Local settings that never leave this laptop (configs/privacy.yaml never_share; git-ignored; not exported).
+# Read through orion_ew.common.config.cfg("local").
+LOCAL_USER_NAME: <value hidden>

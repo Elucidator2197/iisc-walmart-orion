@@ -1,0 +1,73 @@
+target,group,method,method_name,tickets,right_in_top3,rate_points,lo_points,hi_points,pcs
+right fix type,"A. past ticket, same issue",B1,B1 issue popularity,218,100,45.87155963302752,38.3748012718601,52.57236809735456,184
+right fix type,"A. past ticket, same issue",B2,B2 issue + hardware model,218,140,64.22018348623854,56.82794353223869,71.49683281412254,184
+right fix type,"A. past ticket, same issue",B3,B3 the PC's own last label,218,148,67.88990825688074,60.906187424909895,74.88167598240281,184
+right fix type,"A. past ticket, same issue",B4,B4 text nearest neighbours,218,121,55.5045871559633,47.438246385920806,62.871557352241766,184
+right fix type,"A. past ticket, same issue",PR,PageRank on GraphC,218,148,67.88990825688074,60.9265845873233,74.78839441535776,184
+right fix type,"A. past ticket, same issue",PRH,PageRank on GraphH,218,148,67.88990825688074,60.9265845873233,74.78839441535776,184
+right fix type,"A. past ticket, same issue",LTRNOPR,ranker without PageRank,218,152,69.72477064220183,62.89592760180995,76.66891891891893,184
+right fix type,"A. past ticket, same issue",LTR,"ranker, PageRank of GraphC",218,150,68.80733944954129,62.15983224603914,76.00425531914892,184
+right fix type,"A. past ticket, same issue",LTRH,"ranker, PageRank of GraphH",218,153,70.18348623853211,63.63443759630201,77.13004484304933,184
+right fix type,"B. past tickets, none about this issue",B1,B1 issue popularity,51,15,29.411764705882355,17.643382352941178,42.592592592592595,48
+right fix type,"B. past tickets, none about this issue",B2,B2 issue + hardware model,51,23,45.09803921568628,31.570723684210527,58.97959183673469,48
+right fix type,"B. past tickets, none about this issue",B3,B3 the PC's own last label,51,27,52.94117647058824,39.62165880503145,66.66666666666666,48
+right fix type,"B. past tickets, none about this issue",B4,B4 text nearest neighbours,51,16,31.372549019607842,18.602497846683892,44.18604651162791,48
+right fix type,"B. past tickets, none about this issue",PR,PageRank on GraphC,51,22,43.13725490196079,30.0,56.00000000000001,48
+right fix type,"B. past tickets, none about this issue",PRH,PageRank on GraphH,51,22,43.13725490196079,30.0,56.00000000000001,48
+right fix type,"B. past tickets, none about this issue",LTRNOPR,ranker without PageRank,51,22,43.13725490196079,29.725122850122855,57.41452991452991,48
+right fix type,"B. past tickets, none about this issue",LTR,"ranker, PageRank of GraphC",51,27,52.94117647058824,39.46245186136072,66.0,48
+right fix type,"B. past tickets, none about this issue",LTRH,"ranker, PageRank of GraphH",51,27,52.94117647058824,39.58333333333333,65.45611285266457,48
+right fix type,C. no past ticket,B1,B1 issue popularity,701,239,34.0941512125535,30.688913586547763,37.89473684210526,667
+right fix type,C. no past ticket,B2,B2 issue + hardware model,701,325,46.3623395149786,42.61431532363073,50.42750481695568,667
+right fix type,C. no past ticket,B3,B3 the PC's own last label,701,317,45.22111269614836,41.480348505867795,49.42108397855867,667
+right fix type,C. no past ticket,B4,B4 text nearest neighbours,701,276,39.37232524964337,35.98309463685572,43.51614734710442,667
+right fix type,C. no past ticket,PR,PageRank on GraphC,701,331,47.21825962910128,43.24879580594512,51.17711540061569,667
+right fix type,C. no past ticket,PRH,PageRank on GraphH,701,331,47.21825962910128,43.24879580594512,51.17711540061569,667
+right fix type,C. no past ticket,LTRNOPR,ranker without PageRank,701,319,45.50641940085592,41.84019533113618,49.486511113933126,667
+right fix type,C. no past ticket,LTR,"ranker, PageRank of GraphC",701,347,49.50071326676177,45.821435240659184,53.53456033907161,667
+right fix type,C. no past ticket,LTRH,"ranker, PageRank of GraphH",701,354,50.499286733238236,46.50345622119815,54.39750247843168,667
+right fix type,All validation tickets,B1,B1 issue popularity,970,354,36.49484536082474,33.194874957945494,39.86646019685011,872
+right fix type,All validation tickets,B2,B2 issue + hardware model,970,488,50.30927835051546,46.85957696827262,53.70586629820176,872
+right fix type,All validation tickets,B3,B3 the PC's own last label,970,492,50.72164948453608,47.49698500442056,54.35527319665843,872
+right fix type,All validation tickets,B4,B4 text nearest neighbours,970,413,42.577319587628864,39.41742141105857,45.8078968841609,872
+right fix type,All validation tickets,PR,PageRank on GraphC,970,501,51.64948453608248,48.23204334365325,54.9115724848529,872
+right fix type,All validation tickets,PRH,PageRank on GraphH,970,501,51.64948453608248,48.23204334365325,54.9115724848529,872
+right fix type,All validation tickets,LTRNOPR,ranker without PageRank,970,493,50.824742268041234,47.626677737177545,54.25996682258239,872
+right fix type,All validation tickets,LTR,"ranker, PageRank of GraphC",970,524,54.02061855670103,50.626506750241084,57.53769841269841,872
+right fix type,All validation tickets,LTRH,"ranker, PageRank of GraphH",970,534,55.05154639175258,51.62567535888907,58.48120859685555,872
+right team,"A. past ticket, same issue",B1,B1 issue popularity,241,146,60.58091286307054,54.21245421245421,67.35646928828747,206
+right team,"A. past ticket, same issue",B2,B2 issue + hardware model,241,208,86.30705394190872,80.52314071696094,91.45299145299145,206
+right team,"A. past ticket, same issue",B3,B3 the PC's own last label,241,233,96.6804979253112,93.93903993203058,98.70689655172413,206
+right team,"A. past ticket, same issue",B4,B4 text nearest neighbours,241,228,94.6058091286307,91.30389680678333,97.23534012598824,206
+right team,"A. past ticket, same issue",PR,PageRank on GraphC,241,231,95.850622406639,92.9460580912863,98.12742833140817,206
+right team,"A. past ticket, same issue",PRH,PageRank on GraphH,241,231,95.850622406639,92.9460580912863,98.12742833140817,206
+right team,"A. past ticket, same issue",LTRNOPR,ranker without PageRank,241,233,96.6804979253112,93.92707820954254,98.72908061529697,206
+right team,"A. past ticket, same issue",LTR,"ranker, PageRank of GraphC",241,235,97.5103734439834,95.07554525071342,99.20326629987984,206
+right team,"A. past ticket, same issue",LTRH,"ranker, PageRank of GraphH",241,235,97.5103734439834,95.07554525071342,99.20326629987984,206
+right team,"B. past tickets, none about this issue",B1,B1 issue popularity,71,32,45.07042253521127,32.89473684210527,57.14285714285714,68
+right team,"B. past tickets, none about this issue",B2,B2 issue + hardware model,71,43,60.56338028169014,48.204580745341616,71.6507462686567,68
+right team,"B. past tickets, none about this issue",B3,B3 the PC's own last label,71,43,60.56338028169014,48.33286516853932,71.95243902439023,68
+right team,"B. past tickets, none about this issue",B4,B4 text nearest neighbours,71,45,63.38028169014085,51.51403743315508,73.91586674195369,68
+right team,"B. past tickets, none about this issue",PR,PageRank on GraphC,71,59,83.09859154929578,73.32926829268293,91.80549401860877,68
+right team,"B. past tickets, none about this issue",PRH,PageRank on GraphH,71,59,83.09859154929578,73.32926829268293,91.80549401860877,68
+right team,"B. past tickets, none about this issue",LTRNOPR,ranker without PageRank,71,40,56.33802816901409,43.99848484848485,68.00289855072464,68
+right team,"B. past tickets, none about this issue",LTR,"ranker, PageRank of GraphC",71,58,81.69014084507043,71.66554054054053,90.66851851851851,68
+right team,"B. past tickets, none about this issue",LTRH,"ranker, PageRank of GraphH",71,58,81.69014084507043,71.66554054054053,90.66851851851851,68
+right team,C. no past ticket,B1,B1 issue popularity,993,426,42.90030211480362,39.66305101132824,46.20850314605859,949
+right team,C. no past ticket,B2,B2 issue + hardware model,993,670,67.472306143001,64.26322950516499,70.52261995532884,949
+right team,C. no past ticket,B3,B3 the PC's own last label,993,658,66.26384692849949,63.09707596711666,69.29083183425345,949
+right team,C. no past ticket,B4,B4 text nearest neighbours,993,545,54.884189325276935,51.52733501356107,58.132455162885385,949
+right team,C. no past ticket,PR,PageRank on GraphC,993,656,66.06243705941591,63.00610298393441,68.97242909287107,949
+right team,C. no past ticket,PRH,PageRank on GraphH,993,656,66.06243705941591,63.00610298393441,68.97242909287107,949
+right team,C. no past ticket,LTRNOPR,ranker without PageRank,993,655,65.96173212487412,62.772135272135266,69.14133860422923,949
+right team,C. no past ticket,LTR,"ranker, PageRank of GraphC",993,690,69.48640483383686,66.39983606557377,72.50146484375,949
+right team,C. no past ticket,LTRH,"ranker, PageRank of GraphH",993,685,68.9828801611279,65.89277022615303,71.96157221310084,949
+right team,All validation tickets,B1,B1 issue popularity,1305,604,46.28352490421456,43.22352702533278,49.26438929913209,1191
+right team,All validation tickets,B2,B2 issue + hardware model,1305,921,70.57471264367817,67.72280920586005,73.23798381154342,1191
+right team,All validation tickets,B3,B3 the PC's own last label,1305,934,71.57088122605364,68.90815204367671,73.98495289091761,1191
+right team,All validation tickets,B4,B4 text nearest neighbours,1305,818,62.68199233716475,59.75689960277867,65.31401318706517,1191
+right team,All validation tickets,PR,PageRank on GraphC,1305,946,72.4904214559387,69.81251311037012,74.94121251419388,1191
+right team,All validation tickets,PRH,PageRank on GraphH,1305,946,72.4904214559387,69.81251311037012,74.94121251419388,1191
+right team,All validation tickets,LTRNOPR,ranker without PageRank,1305,928,71.11111111111111,68.22647718048583,73.53827704411037,1191
+right team,All validation tickets,LTR,"ranker, PageRank of GraphC",1305,983,75.32567049808429,72.7961908555316,77.70952233734482,1191
+right team,All validation tickets,LTRH,"ranker, PageRank of GraphH",1305,978,74.94252873563218,72.31095369936688,77.26392799793872,1191

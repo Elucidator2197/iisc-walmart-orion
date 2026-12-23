@@ -1,0 +1,23 @@
+experiment: allpc_v1_P0
+contest: allpc_v1
+frame: frame_v3b + frame_mac_v1 (unified)
+seed: 0
+parts:
+  classifier: xgboost
+  list: ONE weekly list for all PCs of the arm, per-issue budgets as a share of all
+    eligible PCs
+variant:
+  arm: P0
+  pc_types:
+  - windows
+  seed: 0
+input_set: A4 (Windows inputs)
+improve:
+  I8: 'off'
+alert:
+  cadence: weekly
+  budget_pct:
+  - 0.25
+  - 1.0
+  - 5.0
+  list: per-issue budgets

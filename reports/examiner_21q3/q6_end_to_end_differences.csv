@@ -1,0 +1,13 @@
+list_pct,target,comparison,difference,lo,hi
+0.25,fix,"ranker (LTRH) minus B3 (same labels), tickets",1,-5.0,8.0
+0.25,fix,"B3 minus B2 (same labels), tickets",1,-2.0,4.0
+1.0,fix,"ranker (LTRH) minus B3 (same labels), tickets",8,-1.0,17.0
+1.0,fix,"B3 minus B2 (same labels), tickets",3,-3.0,10.0
+5.0,fix,"ranker (LTRH) minus B3 (same labels), tickets",18,5.0,30.0
+5.0,fix,"B3 minus B2 (same labels), tickets",1,-5.0,8.0
+0.25,team,"ranker (LTRH) minus B3 (same labels), tickets",0,0.0,0.0
+0.25,team,"B3 minus B2 (same labels), tickets",0,0.0,0.0
+1.0,team,"ranker (LTRH) minus B3 (same labels), tickets",3,0.0,7.0
+1.0,team,"B3 minus B2 (same labels), tickets",6,1.0,12.0
+5.0,team,"ranker (LTRH) minus B3 (same labels), tickets",4,-5.0,13.0
+5.0,team,"B3 minus B2 (same labels), tickets",14,6.0,22.0

@@ -1,0 +1,6 @@
+a,b,scorable,diff_top3,lo_top3,hi_top3,diff_first,lo_first,hi_first,diff_pred_1p0,lo_pred_1p0,hi_pred_1p0,diff_pred_5p0,lo_pred_5p0,hi_pred_5p0
+readings only,profile only,1346,38.0,11.0,65.0,65.0,30.0,100.0,68.0,40.974998474121094,97.0,73.0,38.0,106.0
+readings only,history only,1346,116.0,85.9749984741211,146.0,58.0,24.0,95.0250244140625,80.0,48.0,116.0,162.0,120.0,204.0250244140625
+readings only,all signals (kept),1346,4.0,-11.0,17.0,-4.0,-29.0,21.0,-32.0,-55.0,-10.0,-52.0,-80.0,-25.0
+all signals (kept),profile + history,1346,27.0,3.0,51.0,15.0,-19.0,45.0250244140625,77.0,50.0,105.0,55.0,23.975000381469727,85.0
+all signals (kept),readings + profile,1346,-12.0,-25.0,0.0,-10.0,-34.0,14.0,21.0,0.0,42.0,39.0,10.0,65.0

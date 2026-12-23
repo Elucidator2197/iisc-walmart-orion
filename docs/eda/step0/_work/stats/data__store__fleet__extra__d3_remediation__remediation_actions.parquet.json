@@ -1,0 +1,188 @@
+{
+ "id": "data__store__fleet__extra__d3_remediation__remediation_actions.parquet",
+ "rows": 32460,
+ "profiled_rows": 32460,
+ "sample": null,
+ "ncols": 23,
+ "primary_date": "date",
+ "pc_cols": [
+  "pc_key",
+  "computer_id",
+  "serial"
+ ],
+ "ticket_cols": [],
+ "other_id_cols": [],
+ "date_summary": {
+  "date": {
+   "first": "2026-07-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 15,
+   "weeks_with_rows": 13,
+   "missing_weeks": [
+    "2026-W31",
+    "2026-W32"
+   ],
+   "rows_parsed": 32460,
+   "rows_nonnull": 32460,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 2835,
+   "max_rows_week": 9296,
+   "kind": "date",
+   "is_primary": true
+  },
+  "day": {
+   "first": "2026-07-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "weeks_total": 15,
+   "weeks_with_rows": 13,
+   "missing_weeks": [
+    "2026-W31",
+    "2026-W32"
+   ],
+   "rows_parsed": 32460,
+   "rows_nonnull": 32460,
+   "unparsed": 0,
+   "blank_strings": 0,
+   "min_rows_week": 1,
+   "median_rows_week": 2835,
+   "max_rows_week": 9296,
+   "kind": "date",
+   "is_primary": false
+  }
+ },
+ "one_row": "no tested key is unique. Closest: computer_id + date (day) + user_profile_resolved -> 32,460 rows, 30,620 distinct, 1,840 surplus rows. Rows repeat on that key; one row is NOT one per this key",
+ "key_tests": [
+  {
+   "key": "pc_key",
+   "rows_tested": 32460,
+   "distinct": 9535,
+   "surplus": 22925,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "pc_key + date (day)",
+   "rows_tested": 32460,
+   "distinct": 30362,
+   "surplus": 2098,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "pc_key + day (day)",
+   "rows_tested": 32460,
+   "distinct": 30362,
+   "surplus": 2098,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id",
+   "rows_tested": 32460,
+   "distinct": 9756,
+   "surplus": 22704,
+   "unique": false,
+   "how": "from column stats"
+  },
+  {
+   "key": "computer_id + date (day)",
+   "rows_tested": 32460,
+   "distinct": 30572,
+   "surplus": 1888,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + day (day)",
+   "rows_tested": 32460,
+   "distinct": 30572,
+   "surplus": 1888,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + date (day) + pc_key",
+   "rows_tested": 32460,
+   "distinct": 30572,
+   "surplus": 1888,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + date (day) + os",
+   "rows_tested": 32460,
+   "distinct": 30573,
+   "surplus": 1887,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  },
+  {
+   "key": "computer_id + date (day) + user_profile_resolved",
+   "rows_tested": 32460,
+   "distinct": 30620,
+   "surplus": 1840,
+   "unique": false,
+   "how": "SQL count(distinct)"
+  }
+ ],
+ "dup": {
+  "exact_duplicate_surplus_rows": 0,
+  "method": "count(*) - count(distinct hash(all columns)), 64-bit hash"
+ },
+ "keydup": {
+  "key": "computer_id + date (day)",
+  "groups_with_dups": 1817,
+  "surplus_rows": 1888,
+  "groups_over_multiple_pulls": 0,
+  "groups_with_conflicting_values": 1817,
+  "groups_identical_copies": 0
+ },
+ "pulls": [
+  {
+   "pull": "<W>",
+   "rows": 32460,
+   "files": 13,
+   "first": "2026-07-14 00:00:00",
+   "last": "2026-10-23 00:00:00",
+   "distinct_pc": 9535
+  }
+ ],
+ "off_week": {
+  "rows_off_file_week": 0,
+  "rows_with_file_week": 32460
+ },
+ "copies": [
+  {
+   "a": "date",
+   "b": "day",
+   "rows_differ": 0
+  },
+  {
+   "a": "disk_total_gb_before",
+   "b": "disk_total_gb_after",
+   "rows_differ": 0
+  }
+ ],
+ "odd": [
+  "`model_version`: constant column (one distinct value, 0.0% null)",
+  "`load_lag_days`: stored as text but 100.0% of sampled values are numbers",
+  "`precondition_detail`: 16.8% blank strings (not null)",
+  "`error`: 82.6% blank strings (not null)",
+  "date column `date`: 2 ISO weeks between first and last have no rows",
+  "date column `day`: 2 ISO weeks between first and last have no rows",
+  "`date` and `day` are identical in every row",
+  "`disk_total_gb_before` and `disk_total_gb_after` are identical in every row"
+ ],
+ "notes": [
+  "file read with the fallback reader (mixed-type columns cast to text per file); first error was: columns typed differently in different weekly files (text in some, JSON in others); read with the fallback from the start"
+ ],
+ "id_stored": [
+  "pc_key",
+  "serial",
+  "computer_id",
+  "user_profile_resolved"
+ ],
+ "seconds": 0.9
+}
